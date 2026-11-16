@@ -82,7 +82,7 @@ The full table with links to each instrument page is in the IG under **PRO Libra
 
 ### Architecture in one paragraph
 
-Every instrument follows the same pattern. Items carry canonical linkIds per the module's ID systematics. Answers bind to MII-controlled ValueSets whose codes carry `ordinalValue` weights, so FHIRPath `.ordinal()` works reliably without an external terminology server. Each Questionnaire declares its **capabilities** (displayable, collectable, populatable, calculatable, extractable) through an extension. Scores are computed either inside the form via SDC `calculatedExpression`, or server-side via CQL libraries, and each score is described by an ObservationDefinition and extracted into a profiled Observation. English is the primary language with German supplied through the `translation` extension, except for instruments that are German-only by validation.
+Every instrument follows the same pattern. Items carry canonical linkIds per the module's ID systematics. Answers bind to MII-controlled ValueSets whose codes carry `itemWeight` weights (SDC 4.0), so FHIRPath `.weight()` works reliably without an external terminology server. Each Questionnaire declares its **capabilities** (displayable, collectable, populatable, calculatable, extractable) through an extension. Scores are computed either inside the form via SDC `calculatedExpression`, or server-side via CQL libraries, and each score is described by an ObservationDefinition and extracted into a profiled Observation. English is the primary language with German supplied through the `translation` extension, except for instruments that are German-only by validation.
 
 ## Repository layout
 

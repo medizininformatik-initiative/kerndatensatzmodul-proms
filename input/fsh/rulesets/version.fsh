@@ -4,7 +4,7 @@
 // Central location for all version-related RuleSets.
 // Update the version string here when preparing a new release.
 //
-// Documentation: See CLAUDE.md section "Version Management & Profile Conformance"
+// Documentation: see docs/agent-notes/architecture-decisions.md (version management and profile conformance)
 //
 // Usage by Resource Type:
 //   - Questionnaire instances:     * insert Version
@@ -54,3 +54,10 @@ RuleSet: InstanceVersion
 RuleSet: CqfLibrary(canonical)
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/cqf-library"
 * extension[=].valueCanonical = "{canonical}|2027.0.0-ballot.2"
+
+// SDC sub-questionnaire reference (modular forms) as a VERSIONED canonical on
+// the display item currently addressed by item[=]. SDC: "The canonical
+// reference SHOULD be version-specific" — the version lives only in this file.
+RuleSet: SubQuestionnaire(canonical)
+* item[=].extension[+].url = "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-subQuestionnaire"
+* item[=].extension[=].valueCanonical = "{canonical}|2027.0.0-ballot.2"
