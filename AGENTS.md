@@ -70,8 +70,9 @@ scripts/hapi-smoketest.sh                          # release gate: package boots
   `TODO:REVIEW` placeholders until governance supplies the value.
 - Do not add item texts for licence-restricted instruments: HADS, EPDS, CES-D, K6 stay metadata-only,
   BDI-II ships structure and scoring only. Check the licence tier before making anything displayable.
-- Do not add AI attribution trailers to commits in this MII repository.
-- Work on `dev` or feature branches with PRs to `dev`; never commit directly to `main`.
+- Disclose AI assistance: a commit made with an AI agent ends with a `Co-Authored-By:` or `Assisted-by:` trailer naming tool and model. FSH, pages and generated resources stay free of tool names.
+- Work on `dev` or feature branches with PRs to `dev`; never commit directly to `main`. The only
+  push to `main` is the fast-forward to the release tag after publication (release-finalize, Phase 9).
 - Do not switch branches or rewrite history on behalf of the user without being asked; sibling
   worktrees of this repo exist next to it.
 
