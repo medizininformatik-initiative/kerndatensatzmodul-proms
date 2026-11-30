@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-score-score-health-correlation | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_EX_PRO_Score_Score_Health_Correlation |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_EX_PRO_Score_Score_Health_Correlation |
 
 MII Ex PRO Score Score Health Correlation
 
@@ -76,7 +76,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-pro-s
   "name" : "MII_EX_PRO_Score_Score_Health_Correlation",
   "title" : "MII Ex PRO Score Score Health Correlation",
   "status" : "active",
-  "date" : "2026-11-27T14:16:34+00:00",
+  "date" : "2026-11-30T08:57:10+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

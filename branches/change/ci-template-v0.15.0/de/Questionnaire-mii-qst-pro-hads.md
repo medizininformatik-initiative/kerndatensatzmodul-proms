@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-hads | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*: |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*: |
 
  
 Hospital Anxiety and Depression Scale (HADS) - Metadata-only reference implementation 
@@ -72,7 +72,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
   "title" : "Hospital Anxiety and Depression Scale (HADS)",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-27T14:16:34+00:00",
+  "date" : "2026-11-30T08:57:10+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
