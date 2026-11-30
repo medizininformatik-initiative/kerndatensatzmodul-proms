@@ -2,8 +2,8 @@ MII_IG_PRO : Validation Results
 =========================================
 
 err = 2852, warn = 1566, info = 3975
-IG Publisher Version: 2.3.2 Out of date - current version is 3.0.5
-Generated Wed Nov 25 11:45:50 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro)
+IG Publisher Version: 2.3.2 Out of date - current version is 3.0.8
+Generated Mon Nov 30 11:01:38 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro)
  Build Errors : 27 / 32 / 0
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Bundle-mii-exa-pro-bdi-ii-bundle : 0 / 13 / 72
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Bundle-mii-exa-pro-eortc-qlq-c30-bundle : 212 / 33 / 126
@@ -1954,7 +1954,7 @@ WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[0].uri: A
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[7].uri: A definition could not be found for Canonical URL 'http://fhir.org/packages/de.gematik.isik/ImplementationGuide/de.gematik.isik'
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[0]: The canonical URL http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4 doesn't point to an actual ImplementationGuide resource
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[4]: The ImplementationGuide uses package hl7.terminology.r4#7.3.0 released on 2026-07-27, but the most recent appropriate version is 7.5.0. This reference is getting old and the more recent version should be considered
-WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[5]: The ImplementationGuide uses package hl7.fhir.uv.extensions.r4#5.2.0 released on 2025-02-10, but the most recent appropriate version is 5.4.0. This reference is getting old and the more recent version should be considered
+WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[5]: The ImplementationGuide uses package hl7.fhir.uv.extensions.r4#5.2.0 released on 2025-02-10, but the most recent appropriate version is 5.4.1. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[7]: The canonical URL http://fhir.org/packages/de.gematik.isik/ImplementationGuide/de.gematik.isik doesn't point to an actual ImplementationGuide resource
 INFORMATION: ImplementationGuide/mii-ig-pro: ImplementationGuide.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: ImplementationGuide/mii-ig-pro: ImplementationGuide.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|2.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)

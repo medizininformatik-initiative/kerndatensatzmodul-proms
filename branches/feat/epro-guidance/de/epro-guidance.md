@@ -52,7 +52,7 @@ Das [QuestionnaireResponse-Profil](StructureDefinition-mii-pr-pro-questionnaire-
 * **`language`** sowie Itemtexte und Antwort-Displays **so, wie sie angezeigt wurden**, mit der `translation`-Extension, wenn das Formular in einer zweiten Sprache dargestellt wurde.
 * **`basedOn`** der ServiceRequest (oder CarePlan), wenn die Erhebung angefordert wurde.
 * **`encounter`** nur, wenn die Erhebung während dieses Kontakts stattfand. Ein Follow-up drei Monate nach Entlassung verweist nicht auf den Entlass-Encounter; das gehört in den Erhebungskontext.
-* **Erhebungskontext** (Extension [Collection Context](StructureDefinition-mii-ex-pro-collection-context.md)): der Trigger-Typ, in einer Studie die Protokollposition. Ihr System setzt ihn aus dem ServiceRequest oder dem Launch-Context, nie die Patientin oder der Patient. Regeln und Beispiele: [Workflows › Erhebungskontext](workflows.md#collection-context).
+* **Erhebungskontext** (Extension [Collection Context](StructureDefinition-mii-ex-pro-collection-context.md)): das auslösende Ereignis und der Zweck der Erhebung, in einer Studie die Protokollposition. Ihr System setzt ihn aus dem ServiceRequest oder dem Launch-Context, nie die Patientin oder der Patient. Regeln und Beispiele: [Workflows › Erhebungskontext](workflows.md#collection-context).
 
 ### Umgang mit Fragebögen
 
