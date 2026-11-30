@@ -91,7 +91,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-s
   "name" : "MII_PR_PRO_Score_Instance",
   "title" : "MII PR PRO Score Instance",
   "status" : "active",
-  "date" : "2026-11-30T08:57:10+00:00",
+  "date" : "2026-11-30T18:00:12+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -162,6 +162,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-s
       "mustSupport" : true
     },
     {
+      "id" : "Observation.extension:collectionContext",
+      "path" : "Observation.extension",
+      "sliceName" : "collectionContext",
+      "short" : "Collection context, copied from the source QuestionnaireResponse",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"]
+      }],
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.extension:instantiatesCanonical",
       "path" : "Observation.extension",
       "sliceName" : "instantiatesCanonical",
@@ -176,6 +189,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-s
     {
       "id" : "Observation.identifier",
       "path" : "Observation.identifier",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.basedOn",
+      "path" : "Observation.basedOn",
       "mustSupport" : true
     },
     {
@@ -196,6 +214,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-s
     {
       "id" : "Observation.focus",
       "path" : "Observation.focus",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.encounter",
+      "path" : "Observation.encounter",
       "mustSupport" : true
     },
     {

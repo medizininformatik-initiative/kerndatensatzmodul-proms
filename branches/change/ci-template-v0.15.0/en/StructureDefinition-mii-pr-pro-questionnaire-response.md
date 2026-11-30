@@ -53,7 +53,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-questi
   "name" : "MII_PR_PRO_QuestionnaireResponse",
   "title" : "MII PR PRO QuestionnaireResponse",
   "status" : "active",
-  "date" : "2026-11-30T08:57:10+00:00",
+  "date" : "2026-11-30T18:00:12+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -99,6 +99,31 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-questi
       "id" : "QuestionnaireResponse.language",
       "path" : "QuestionnaireResponse.language",
       "short" : "Sprache der Antwortinhalte",
+      "mustSupport" : true
+    },
+    {
+      "id" : "QuestionnaireResponse.extension:collectionContext",
+      "path" : "QuestionnaireResponse.extension",
+      "sliceName" : "collectionContext",
+      "short" : "Collection context: trigger event / protocol position",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"]
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "QuestionnaireResponse.basedOn",
+      "path" : "QuestionnaireResponse.basedOn",
+      "short" : "Collection plan (CarePlan / ServiceRequest), e.g. the participant plan of a study",
+      "mustSupport" : true
+    },
+    {
+      "id" : "QuestionnaireResponse.encounter",
+      "path" : "QuestionnaireResponse.encounter",
+      "short" : "Encounter / treatment episode during which the collection took place",
       "mustSupport" : true
     },
     {

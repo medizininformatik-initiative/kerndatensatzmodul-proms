@@ -12,7 +12,7 @@
 </head>
 <body style="margin: 20px; background-color: #ffffff">
  <h1>Terminology Server Report for MII_IG_PRO</h1>
- <p>Generated Mon Nov 30 09:04:32 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro">https://www.medizininformatik-initiative.de/fhir/ext/modul-pro</a> (<a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html">history</a>))</p>
+ <p>Generated Mon Nov 30 18:09:23 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro">https://www.medizininformatik-initiative.de/fhir/ext/modul-pro</a> (<a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html">history</a>))</p>
 <p>This page provides a report on which terminology servers were used while publishing this IG. Note that terminology caching reduces the server hit count - this page only reports content that wasn't cached</p>
 <h2>Terminology Parameters</h2>
 <ul>
@@ -27,6 +27,10 @@
   <li>
     <b>system-version</b>
 :     <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-bdi-bdi2|2027.0.0-ballot.2</code>
+  </li>
+  <li>
+    <b>system-version</b>
+:     <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2</code>
   </li>
   <li>
     <b>system-version</b>
@@ -59,6 +63,10 @@
   <li>
     <b>system-version</b>
 :     <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-whodas-12|2027.0.0-ballot.2</code>
+  </li>
+  <li>
+    <b>default-valueset-version</b>
+:     <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type|2027.0.0-ballot.2</code>
   </li>
   <li>
     <b>default-canonical-version</b>
@@ -478,17 +486,57 @@
   </li>
 </ul>
 <h2>Tx Manager report for 'null'</h2>
-<ul>
-  <li>(No Errors/Reports - all good)</li>
-</ul>
+<p>
+  <b>Decisions</b>
+</p>
+<table class="grid">
+  <tr>
+    <td>
+      <b>Message</b>
+    </td>
+    <td>
+      <b>Server</b>
+    </td>
+    <td>
+      <b>ValueSet</b>
+    </td>
+    <td>
+      <b>Systems</b>
+    </td>
+    <td>
+      <b>Choices</b>
+    </td>
+  </tr>
+</table>
+<p>
+  <b>Errors</b>
+</p>
+<table class="grid">
+  <tr>
+    <td>
+      <b>URL</b>
+    </td>
+    <td>
+      <b>Message</b>
+    </td>
+  </tr>
+  <tr>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2</td>
+    <td style="background-color: #ffe3e3">
+      <span title="http://127.0.0.1:8090/fhir/ValueSet?_format=json&amp;url=https%3A%2F%2Fwww.medizininformatik-initiative.de%2Ffhir%2Fext%2Fmodul-pro%2FValueSet%2Fmii-vs-pro-bdi-bdi2">Error resolving valueSet https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2: org.hl7.fhir.r4.utils.client.EFhirClientException: Error from http://127.0.0.1:8090/fhir: Error: [b79fdf44-6f56-4a8b-a531-6291a73a1c4a]: ValueSet not found: implicit-valueset-not-stored-0d775ab6-bad4-4896-9cd9-f5245dc93ff9
+Information: X-Request-Id: a9600d76-56cf-47db-bcd2-77796b0ace9b</span>
+    </td>
+  </tr>
+</table>
 <h2>Primary Server: http://127.0.0.1:8090/fhir</h2>
 <a href="http://127.0.0.1:8090/fhir"></a>
-<p>Use Count: 682. Code Systems used: </p>
+<p>Use Count: 498. Code Systems used: </p>
 <ul>
   <li>(None)</li>
 </ul>
 <p>ValueSets fetched:</p>
 <ul>
+  <li>http://fhir.nhs.wales/ValueSet/DataStandardsWales-PSOM-TriggerEventType</li>
   <li>http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4</li>
   <li>http://fhir.org/packages/de.gematik.isik/ImplementationGuide/de.gematik.isik</li>
   <li>http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250701</li>
@@ -512,6 +560,7 @@
   <li>http://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum</li>
   <li>http://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l</li>
   <li>http://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2</li>
+  <li>https://fhir.nhs.wales/ValueSet/DataStandardsWales-PSOM-TriggerEventType</li>
   <li>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-depression-t-score</li>
   <li>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore</li>
   <li>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore</li>

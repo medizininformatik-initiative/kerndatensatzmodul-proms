@@ -90,6 +90,13 @@
   "name" : "MII_CS_PRO_SSD_12_Answers"
 },
 {
+  "id" : "mii-cs-pro-trigger-event-type",
+  "type" : "CodeSystem",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+  "version" : "2027.0.0-ballot.2",
+  "name" : "MII_CS_PRO_Trigger_Event_Type"
+},
+{
   "id" : "mii-cs-pro-whodas-12",
   "type" : "CodeSystem",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-whodas-12",
@@ -107,6 +114,13 @@
   "type" : "ConceptMap",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ConceptMap/mii-cm-pro-phq-9-linkid-migration",
   "version" : "2027.0.0-ballot.2"
+},
+{
+  "id" : "mii-cm-pro-trigger-event-type-to-wales",
+  "type" : "ConceptMap",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ConceptMap/mii-cm-pro-trigger-event-type-to-wales",
+  "version" : "2027.0.0-ballot.2",
+  "name" : "MII_CM_PRO_Trigger_Event_Type_To_Wales"
 },
 {
   "id" : "mii-ig-pro",
@@ -361,6 +375,13 @@
   "name" : "MII_SP_PRO_Questionnaire_Capabilities"
 },
 {
+  "id" : "mii-ex-pro-collection-context",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context",
+  "version" : "2027.0.0-ballot.2",
+  "name" : "MII_EX_PRO_Collection_Context"
+},
+{
   "id" : "mii-ex-pro-questionnaire-capabilities",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities",
@@ -571,6 +592,13 @@
   "name" : "MII_VS_PRO_BDI_BDI2_AnswerListShort"
 },
 {
+  "id" : "mii-vs-pro-collection-purpose",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose",
+  "version" : "2027.0.0-ballot.2",
+  "name" : "MII_VS_PRO_Collection_Purpose"
+},
+{
   "id" : "mii-vs-pro-dass-21-answer-list",
   "type" : "ValueSet",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-dass-21-answer-list",
@@ -737,6 +765,13 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-ssd-12-answers",
   "version" : "2027.0.0-ballot.2",
   "name" : "MII_VS_PRO_SSD_12_Answers"
+},
+{
+  "id" : "mii-vs-pro-trigger-event-type",
+  "type" : "ValueSet",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type",
+  "version" : "2027.0.0-ballot.2",
+  "name" : "MII_VS_PRO_Trigger_Event_Type"
 },
 {
   "id" : "mii-vs-pro-whodas-12-answer-list",

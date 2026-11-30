@@ -328,7 +328,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 base resources and profiles cannot express; the profiles that use them are on
 the <a href="profiles.html">Profiles</a> page.</p>
 
-<p>The module defines two extensions:</p>
+<p>The module defines three extensions:</p>
 
 <ul>
   <li><strong><a href="StructureDefinition-mii-ex-pro-questionnaire-capabilities.html">Questionnaire Capabilities</a></strong>
@@ -339,6 +339,12 @@ capability architecture behind it is explained under
   <li><strong><a href="StructureDefinition-mii-ex-pro-score-score-health-correlation.html">Score Health Correlation</a></strong>
 — links a score definition to the <a href="domains.html">health domains</a> it
 measures, enabling cross-instrument queries per domain.</li>
+  <li><strong><a href="StructureDefinition-mii-ex-pro-collection-context.html">Collection Context</a></strong>
+— records which point in the course of care or of a study triggered a
+QuestionnaireResponse or score Observation (baseline, discharge, follow-up,
+on demand, study endpoint …) and for which purpose (screening, monitoring …), so that repeated measurements of one patient
+form a measurement series. See
+<a href="workflows.html#collection-context">Workflows › Collection Context</a>.</li>
 </ul>
 
 
@@ -366,7 +372,7 @@ measures, enabling cross-instrument queries per domain.</li>
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 08:57+0000">2026-11-30</span>
+          Generated <span title="Mon, Nov 30, 2026 18:00+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

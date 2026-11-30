@@ -718,6 +718,29 @@
         <text>
           <status value="generated"/>
         </text>
+        <extension url="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context">
+          <extension url="triggerType">
+            <valueCodeableConcept>
+              <coding>
+                <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+                <code value="baseline"/>
+                <display value="Baseline / admission"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
+          <extension url="triggerDate">
+            <valueDate value="2023-10-01"/>
+          </extension>
+          <extension url="purpose">
+            <valueCodeableConcept>
+              <coding>
+                <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+                <code value="screening"/>
+                <display value="Screening"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
+        </extension>
         <questionnaire value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9|2027.0.0-ballot.2"/>
         <status value="completed"/>
         <subject>
@@ -858,8 +881,31 @@
         </meta>
         <language value="de"/>
         <text>
-          <status value="generated"/>
+          <status value="extensions"/>
         </text>
+        <extension url="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context">
+          <extension url="triggerType">
+            <valueCodeableConcept>
+              <coding>
+                <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+                <code value="baseline"/>
+                <display value="Baseline / admission"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
+          <extension url="triggerDate">
+            <valueDate value="2023-10-01"/>
+          </extension>
+          <extension url="purpose">
+            <valueCodeableConcept>
+              <coding>
+                <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+                <code value="screening"/>
+                <display value="Screening"/>
+              </coding>
+            </valueCodeableConcept>
+          </extension>
+        </extension>
         <status value="final"/>
         <code>
           <coding>
@@ -878,6 +924,9 @@
           <system value="http://unitsofmeasure.org"/>
           <code value="{score}"/>
         </valueQuantity>
+        <derivedFrom>
+          <reference value="QuestionnaireResponse/mii-exa-pro-phq-9-response"/>
+        </derivedFrom>
       </Observation>
     </resource>
     <request>

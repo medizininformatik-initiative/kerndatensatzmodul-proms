@@ -317,6 +317,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#capabilities" id="markdown-toc-capabilities">Capabilities</a></li>
   <li><a href="#workflow-patterns" id="markdown-toc-workflow-patterns">Workflow Patterns</a></li>
   <li><a href="#score-representation" id="markdown-toc-score-representation">Score Representation</a></li>
+  <li><a href="#collection-context" id="markdown-toc-collection-context">Collection Context</a></li>
   <li><a href="#implementation-patterns" id="markdown-toc-implementation-patterns">Implementation Patterns</a></li>
   <li><a href="#best-practices" id="markdown-toc-best-practices">Best Practices</a></li>
 </ul>
@@ -522,6 +523,86 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <hr />
 
+<h3 id="collection-context">Collection Context</h3>
+
+<p>A QuestionnaireResponse or score Observation on its own does not say <em>when in the
+course of care or of a study</em> it was collected. Change scores, MCID/MID, trend
+displays and register analyses need exactly that: the PHQ-9 at admission, at
+discharge and three months later form a measurement series only if each
+instance carries its position. The
+<a href="StructureDefinition-mii-ex-pro-collection-context.html">Collection Context</a>
+extension (ballot comment HDB-1030) records it on the QuestionnaireResponse and
+on every score Observation derived from it.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Sub-extension</th>
+      <th>Content</th>
+      <th>Mode</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">triggerType</code></td>
+      <td><a href="ValueSet-mii-vs-pro-trigger-event-type.html">Trigger event type</a>: baseline, pre-/post-intervention, discharge, follow-up, clinician- or patient-initiated …</td>
+      <td>routine</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">triggerDate</code></td>
+      <td>Date of the triggering event (surgery, discharge), <strong>not</strong> the completion date; follow-ups refer to the reference event</td>
+      <td>routine</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">purpose</code></td>
+      <td><a href="ValueSet-mii-vs-pro-collection-purpose.html">Collection purpose</a>: screening, diagnostic assessment, monitoring, study endpoint</td>
+      <td>routine, optional</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">protocol</code></td>
+      <td>Canonical of the study or care-pathway protocol (PlanDefinition)</td>
+      <td>protocol</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">protocolPosition</code></td>
+      <td>Position in that protocol, e.g. visit code <code class="language-plaintext highlighter-rouge">FU-3M</code></td>
+      <td>protocol</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>At least <code class="language-plaintext highlighter-rouge">triggerType</code>, <code class="language-plaintext highlighter-rouge">purpose</code> or <code class="language-plaintext highlighter-rouge">protocol</code> is required (invariant <code class="language-plaintext highlighter-rouge">mii-pro-cc-1</code>); both
+modes can be combined, e.g. when discharge is also the reference event of a study.
+Event and purpose are independent: a PHQ-9 at admission is <code class="language-plaintext highlighter-rouge">baseline</code> with purpose
+<code class="language-plaintext highlighter-rouge">screening</code>, the same instrument at discharge <code class="language-plaintext highlighter-rouge">discharge</code> with purpose <code class="language-plaintext highlighter-rouge">monitoring</code>.
+Measurement series are formed on the event; the purpose explains why it was collected.</p>
+
+<p>Rules:</p>
+
+<ul>
+  <li>The form filler or the ordering system sets the context from the launch context
+or from <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.basedOn</code> (CarePlan / ServiceRequest), never the
+patient. It is not the recall period inside an instrument ("over the last two weeks").</li>
+  <li>Score Observations copy the value of the QuestionnaireResponse they are derived from
+(<code class="language-plaintext highlighter-rouge">derivedFrom</code>), so a series can be queried on Observations alone.</li>
+  <li><code class="language-plaintext highlighter-rouge">encounter</code> binds the collection to the treatment episode, <code class="language-plaintext highlighter-rouge">basedOn</code> to the
+collection plan; both are must-support on both profiles.</li>
+  <li>A measurement series is subject + score code + collection context. The
+<a href="Observation-mii-exa-pro-phq-9-observation.html">PHQ-9 examples</a> show baseline,
+<a href="Observation-mii-exa-pro-phq-9-observation-discharge.html">discharge</a> and
+<a href="Observation-mii-exa-pro-phq-9-observation-follow-up-3m.html">3-month follow-up</a>.</li>
+</ul>
+
+<p>The trigger event types extend the NHS Wales PROMs Trigger Event Type by
+measurement-series positions, purpose concepts and study endpoints; the property
+<code class="language-plaintext highlighter-rouge">axis</code> assigns each concept to event or purpose, and two value sets select them for
+<code class="language-plaintext highlighter-rouge">triggerType</code> and <code class="language-plaintext highlighter-rouge">purpose</code>. The
+<a href="ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html">ConceptMap</a> maps the events to Wales.
+A fully modelled study example (protocol as PlanDefinition, participant plan as
+CarePlan) is in the repository under <code class="language-plaintext highlighter-rouge">docs/discussion/hdb-1030-erhebungskontext/</code>.</p>
+
+<hr />
+
 <h3 id="implementation-patterns">Implementation Patterns</h3>
 
 <h4 id="calculated-expressions">Calculated Expressions</h4>
@@ -616,7 +697,7 @@ iif(%sourceResponse.exists(), %sourceResponse.item.where(linkId='q1').answer.val
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 08:57+0000">2026-11-30</span>
+          Generated <span title="Mon, Nov 30, 2026 18:00+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
