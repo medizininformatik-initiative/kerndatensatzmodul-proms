@@ -184,14 +184,18 @@ daraus abgeleiteten Score-Observation fest.
 
 | Sub-Extension | Inhalt | Modus |
 |---|---|---|
-| `triggerType` | [Trigger-Ereignistyp](ValueSet-mii-vs-pro-trigger-event-type.html): Baseline, prä-/post-interventionell, Entlassung, Follow-up, kliniker- oder patienteninitiiert, Screening, Diagnostik, Monitoring, Studienendpunkt … | Routine |
+| `triggerType` | [Trigger-Ereignistyp](ValueSet-mii-vs-pro-trigger-event-type.html): Baseline, prä-/post-interventionell, Entlassung, Follow-up, kliniker- oder patienteninitiiert … | Routine |
 | `triggerDate` | Datum des auslösenden Ereignisses (OP, Entlassung), **nicht** das Ausfülldatum; Follow-ups beziehen sich auf das Referenzereignis | Routine |
+| `purpose` | [Erhebungszweck](ValueSet-mii-vs-pro-collection-purpose.html): Screening, Diagnostik, Monitoring, Studienendpunkt | Routine, optional |
 | `protocol` | Canonical des Studien- oder Pfadprotokolls (PlanDefinition) | Protokoll |
 | `protocolPosition` | Position im Protokoll, z. B. Visitencode `FU-3M` | Protokoll |
 
-Mindestens `triggerType` oder `protocol` ist Pflicht (Invariante `mii-pro-cc-1`);
+Mindestens `triggerType`, `purpose` oder `protocol` ist Pflicht (Invariante `mii-pro-cc-1`);
 beide Modi sind kombinierbar, etwa wenn die Entlassung zugleich Referenzereignis
-einer Studie ist.
+einer Studie ist. Ereignis und Zweck sind unabhängig: Ein PHQ-9 bei Aufnahme ist
+`baseline` mit Zweck `screening`, dasselbe Instrument bei Entlassung `discharge` mit
+Zweck `monitoring`. Messreihen bilden sich über das Ereignis; der Zweck sagt, warum
+erhoben wurde.
 
 Regeln:
 
@@ -211,9 +215,10 @@ Regeln:
 
 Die Trigger-Ereignistypen erweitern den NHS Wales PROMs Trigger Event Type um
 Messreihenpositionen, Zweck-Konzepte und Studienendpunkte; die Property `axis`
-unterscheidet Ereignis und Zweck. Die
-[ConceptMap](ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html) bildet auf
-Wales ab. Ein vollständig ausmodelliertes Studienbeispiel (Protokoll als
+ordnet jedes Konzept Ereignis oder Zweck zu, zwei ValueSets wählen sie für
+`triggerType` und `purpose` aus. Die
+[ConceptMap](ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html) bildet die
+Ereignisse auf Wales ab. Ein vollständig ausmodelliertes Studienbeispiel (Protokoll als
 PlanDefinition, Probandenplan als CarePlan) liegt im Repository unter
 `docs/discussion/hdb-1030-erhebungskontext/`.
 

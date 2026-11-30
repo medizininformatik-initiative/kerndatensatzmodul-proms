@@ -12,6 +12,7 @@ Title: "PHQ-9 Observation Example"
 // Collection context copied from the source QuestionnaireResponse (HDB-1030)
 * extension[collectionContext].extension[triggerType].valueCodeableConcept = $mii-cs-pro-trigger-event-type#baseline "Baseline / admission"
 * extension[collectionContext].extension[triggerDate].valueDate = "2023-10-01"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = $mii-cs-pro-trigger-event-type#screening "Screening"
 * code = $LNC#44261-6 "Patient Health Questionnaire 9 item (PHQ-9) total score [Reported]"
 * valueQuantity.value = 27
 * valueQuantity.code = #{score}

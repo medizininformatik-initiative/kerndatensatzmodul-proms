@@ -19,6 +19,7 @@ Description: "Second point of a PHQ-9 measurement series: total score at dischar
 * valueQuantity.system = $UCUM
 * extension[collectionContext].extension[triggerType].valueCodeableConcept = $mii-cs-pro-trigger-event-type#discharge "Discharge"
 * extension[collectionContext].extension[triggerDate].valueDate = "2023-10-20"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = $mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 Instance: mii-exa-pro-phq-9-observation-follow-up-3m
 InstanceOf: MII_PR_PRO_Observation_PHQ_9
@@ -36,3 +37,4 @@ Description: "Third point of a PHQ-9 measurement series: total score three month
 * valueQuantity.system = $UCUM
 * extension[collectionContext].extension[triggerType].valueCodeableConcept = $mii-cs-pro-trigger-event-type#follow-up "Follow-up"
 * extension[collectionContext].extension[triggerDate].valueDate = "2023-10-20"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = $mii-cs-pro-trigger-event-type#monitoring "Monitoring"

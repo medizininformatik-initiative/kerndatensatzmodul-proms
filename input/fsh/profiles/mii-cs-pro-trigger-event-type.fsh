@@ -6,7 +6,7 @@
 CodeSystem: MII_CS_PRO_Trigger_Event_Type
 Id: mii-cs-pro-trigger-event-type
 Title: "MII CS PRO Trigger Event Type"
-Description: "Which event or purpose in the course of care or of a study triggered the collection of a questionnaire or score (collection context, HDB-1030). Based on the value set PROMs Trigger Event Type of the NHS Wales PROMs Information Standard, extended by concepts for measurement series (baseline, follow-up), collection purpose (screening, diagnostic assessment, monitoring) and study endpoints. The property `axis` marks whether a concept names a triggering event or the purpose of the collection. The mapping to NHS Wales is the ConceptMap mii-cm-pro-trigger-event-type-to-wales."
+Description: "Collection context of a questionnaire or score (HDB-1030) on two axes: which event in the course of care or of a study triggered the collection, and for which purpose it was collected. Based on the value set PROMs Trigger Event Type of the NHS Wales PROMs Information Standard, extended by concepts for measurement series (baseline, follow-up), collection purpose (screening, diagnostic assessment, monitoring) and study endpoints. The property `axis` assigns each concept to one axis; the value sets MII VS PRO Trigger Event Type and MII VS PRO Collection Purpose select them. Other and Unknown belong to both. The mapping to NHS Wales is the ConceptMap mii-cm-pro-trigger-event-type-to-wales."
 * insert PR_CS_VS_Version
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"
 * ^status = #draft
@@ -16,7 +16,7 @@ Description: "Which event or purpose in the course of care or of a study trigger
 * ^language = #en
 * ^property[+].code = #axis
 * ^property[=].uri = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#axis"
-* ^property[=].description = "Whether the concept names a triggering event in the course of care or study (event) or the purpose of the collection (purpose). While the extension carries a single trigger type, choose the purpose concept when no concrete event triggered the collection."
+* ^property[=].description = "Whether the concept names a triggering event in the course of care or study (event, used in collectionContext.triggerType) or the purpose of the collection (purpose, used in collectionContext.purpose). Other and Unknown carry no axis; they belong to both value sets."
 * ^property[=].type = #string
 * #onboarding "Onboarding / registration" "Registration for future collections; no content measurement yet."
 * #onboarding ^designation[+].language = #de
@@ -93,24 +93,48 @@ Description: "Which event or purpose in the course of care or of a study trigger
 * #study-endpoint ^designation[=].value = "Studienendpunkt"
 * #study-endpoint ^property[+].code = #axis
 * #study-endpoint ^property[=].valueString = "purpose"
-* #other "Other" "None of the triggers in this list applies."
+* #other "Other" "None of the concepts of the respective axis applies."
 * #other ^designation[+].language = #de
 * #other ^designation[=].value = "Sonstiges"
-* #other ^property[+].code = #axis
-* #other ^property[=].valueString = "event"
-* #unknown "Unknown" "Trigger not known."
+* #unknown "Unknown" "Not known."
 * #unknown ^designation[+].language = #de
 * #unknown ^designation[=].value = "Unbekannt"
-* #unknown ^property[+].code = #axis
-* #unknown ^property[=].valueString = "event"
 
 ValueSet: MII_VS_PRO_Trigger_Event_Type
 Id: mii-vs-pro-trigger-event-type
 Title: "MII VS PRO Trigger Event Type"
-Description: "All concepts of the MII CS PRO Trigger Event Type: the triggering event or purpose of a PRO collection (collection context, HDB-1030)."
+Description: "Triggering events of a PRO collection (collection context, HDB-1030): the event-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown."
 * insert PR_CS_VS_Version
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type"
 * ^status = #draft
 * ^experimental = false
 * ^language = #en
-* include codes from system MII_CS_PRO_Trigger_Event_Type
+* $mii-cs-pro-trigger-event-type#onboarding
+* $mii-cs-pro-trigger-event-type#primary-care
+* $mii-cs-pro-trigger-event-type#referral
+* $mii-cs-pro-trigger-event-type#outpatient-appointment
+* $mii-cs-pro-trigger-event-type#baseline
+* $mii-cs-pro-trigger-event-type#pre-intervention
+* $mii-cs-pro-trigger-event-type#post-intervention
+* $mii-cs-pro-trigger-event-type#discharge
+* $mii-cs-pro-trigger-event-type#follow-up
+* $mii-cs-pro-trigger-event-type#clinician-initiated
+* $mii-cs-pro-trigger-event-type#patient-initiated
+* $mii-cs-pro-trigger-event-type#other
+* $mii-cs-pro-trigger-event-type#unknown
+
+ValueSet: MII_VS_PRO_Collection_Purpose
+Id: mii-vs-pro-collection-purpose
+Title: "MII VS PRO Collection Purpose"
+Description: "Purpose of a PRO collection (collection context, HDB-1030): the purpose-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown."
+* insert PR_CS_VS_Version
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose"
+* ^status = #draft
+* ^experimental = false
+* ^language = #en
+* $mii-cs-pro-trigger-event-type#screening
+* $mii-cs-pro-trigger-event-type#diagnostic
+* $mii-cs-pro-trigger-event-type#monitoring
+* $mii-cs-pro-trigger-event-type#study-endpoint
+* $mii-cs-pro-trigger-event-type#other
+* $mii-cs-pro-trigger-event-type#unknown

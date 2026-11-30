@@ -23,7 +23,7 @@ The module publishes four kinds of CodeSystems:
   and [score catalogue](CodeSystem-mii-cs-pro-score-catalogue.html): the
   registry of instruments and scores this module governs.
 * **Collection context** — the [trigger event type](CodeSystem-mii-cs-pro-trigger-event-type.html)
-  of a collection (baseline, discharge, follow-up, screening, study endpoint …),
+  and purpose of a collection (baseline, discharge, follow-up; screening, monitoring, study endpoint …),
   based on the NHS Wales PROMs Trigger Event Type and mapped to it by a
   [ConceptMap](ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html).
 * **Instrument answer scales** — one CodeSystem per instrument whose answers

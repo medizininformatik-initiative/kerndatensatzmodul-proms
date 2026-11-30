@@ -3,7 +3,7 @@
   "id": "mii-cm-pro-trigger-event-type-to-wales",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ConceptMap/mii-cm-pro-trigger-event-type-to-wales",
   "title": "MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type",
-  "description": "Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Wales knows triggering events only, no purpose concepts and no measurement-series positions; these are unmatched.",
+  "description": "Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Covers the event axis only (value set MII VS PRO Trigger Event Type); Wales has no purpose concepts. Measurement-series positions without a Wales equivalent are unmatched.",
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -138,46 +138,6 @@
           ],
           "code": "patient-initiated",
           "display": "Patient-initiated (on demand)"
-        },
-        {
-          "target": [
-            {
-              "equivalence": "unmatched",
-              "comment": "Purpose concept; not part of the Wales value set."
-            }
-          ],
-          "code": "screening",
-          "display": "Screening"
-        },
-        {
-          "target": [
-            {
-              "equivalence": "unmatched",
-              "comment": "Purpose concept; not part of the Wales value set."
-            }
-          ],
-          "code": "diagnostic",
-          "display": "Diagnostic assessment"
-        },
-        {
-          "target": [
-            {
-              "equivalence": "unmatched",
-              "comment": "Purpose concept; not part of the Wales value set."
-            }
-          ],
-          "code": "monitoring",
-          "display": "Monitoring"
-        },
-        {
-          "target": [
-            {
-              "equivalence": "unmatched",
-              "comment": "Wales covers care pathways only, not study protocols."
-            }
-          ],
-          "code": "study-endpoint",
-          "display": "Study endpoint"
         },
         {
           "target": [

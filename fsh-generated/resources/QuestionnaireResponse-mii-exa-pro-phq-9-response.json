@@ -24,6 +24,18 @@
         {
           "url": "triggerDate",
           "valueDate": "2023-10-01"
+        },
+        {
+          "url": "purpose",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "screening",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Screening"
+              }
+            ]
+          }
         }
       ],
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"

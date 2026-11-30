@@ -11,6 +11,7 @@ Title: "PHQ-9 Questionnaire Response Example"
 // mii-exa-pro-phq-9-observation -> -discharge -> -follow-up-3m
 * extension[collectionContext].extension[triggerType].valueCodeableConcept = $mii-cs-pro-trigger-event-type#baseline "Baseline / admission"
 * extension[collectionContext].extension[triggerDate].valueDate = "2023-10-01"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = $mii-cs-pro-trigger-event-type#screening "Screening"
 * insert QuestionnaireRef(https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9)
 // Severe depression responses (score = 27)
 * item[+].linkId = "phq-phq2a" // Little interest or pleasure

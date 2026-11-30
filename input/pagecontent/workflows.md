@@ -183,13 +183,17 @@ on every score Observation derived from it.
 
 | Sub-extension | Content | Mode |
 |---|---|---|
-| `triggerType` | [Trigger event type](ValueSet-mii-vs-pro-trigger-event-type.html): baseline, pre-/post-intervention, discharge, follow-up, clinician- or patient-initiated, screening, diagnostic assessment, monitoring, study endpoint … | routine |
+| `triggerType` | [Trigger event type](ValueSet-mii-vs-pro-trigger-event-type.html): baseline, pre-/post-intervention, discharge, follow-up, clinician- or patient-initiated … | routine |
 | `triggerDate` | Date of the triggering event (surgery, discharge), **not** the completion date; follow-ups refer to the reference event | routine |
+| `purpose` | [Collection purpose](ValueSet-mii-vs-pro-collection-purpose.html): screening, diagnostic assessment, monitoring, study endpoint | routine, optional |
 | `protocol` | Canonical of the study or care-pathway protocol (PlanDefinition) | protocol |
 | `protocolPosition` | Position in that protocol, e.g. visit code `FU-3M` | protocol |
 
-At least `triggerType` or `protocol` is required (invariant `mii-pro-cc-1`); both
+At least `triggerType`, `purpose` or `protocol` is required (invariant `mii-pro-cc-1`); both
 modes can be combined, e.g. when discharge is also the reference event of a study.
+Event and purpose are independent: a PHQ-9 at admission is `baseline` with purpose
+`screening`, the same instrument at discharge `discharge` with purpose `monitoring`.
+Measurement series are formed on the event; the purpose explains why it was collected.
 
 Rules:
 
@@ -207,8 +211,9 @@ Rules:
 
 The trigger event types extend the NHS Wales PROMs Trigger Event Type by
 measurement-series positions, purpose concepts and study endpoints; the property
-`axis` marks event versus purpose. The
-[ConceptMap](ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html) maps to Wales.
+`axis` assigns each concept to event or purpose, and two value sets select them for
+`triggerType` and `purpose`. The
+[ConceptMap](ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html) maps the events to Wales.
 A fully modelled study example (protocol as PlanDefinition, participant plan as
 CarePlan) is in the repository under `docs/discussion/hdb-1030-erhebungskontext/`.
 
