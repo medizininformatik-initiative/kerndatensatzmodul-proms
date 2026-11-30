@@ -336,12 +336,16 @@ SNOMED CT) werden in diesem Modul <strong>nicht</strong> publiziert, sondern üb
 zentralen KDS-Terminologieserver (SU-TermServ) bezogen:
 <a href="https://mii-termserv.de/">https://mii-termserv.de/</a>.</p>
 
-<p>Das Modul publiziert drei Arten von CodeSystemen:</p>
+<p>Das Modul publiziert vier Arten von CodeSystemen:</p>
 
 <ul>
   <li><strong>Kataloge</strong> — <a href="CodeSystem-mii-cs-pro-questionnaire-catalogue.html">Fragebogen-Katalog</a>
 und <a href="CodeSystem-mii-cs-pro-score-catalogue.html">Score-Katalog</a>: das
 Register der Instrumente und Scores, die dieses Modul verantwortet.</li>
+  <li><strong>Erhebungskontext</strong> — der <a href="CodeSystem-mii-cs-pro-trigger-event-type.html">Trigger-Ereignistyp</a>
+und Zweck einer Erhebung (Baseline, Entlassung, Follow-up; Screening, Monitoring, Studienendpunkt …),
+angelehnt an den NHS Wales PROMs Trigger Event Type und per
+<a href="ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html">ConceptMap</a> darauf abgebildet.</li>
   <li><strong>Instrumenten-Antwortskalen</strong> — je ein CodeSystem pro Instrument, dessen
 Antworten die MII kontrolliert (BDI-II, DASS-21, EORTC QLQ-C30, EQ-5D,
 ISR, MIDOS2, PHQ-15, PRO-CTCAE, SSD-12, WHODAS 2.0). Die Antwortkonzepte
@@ -383,7 +387,7 @@ können; Übersetzungsautorität über LOINC beansprucht es nicht.</li>
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Nov 19, 2026 13:37+0000">2026-11-19</span>
+          Erstellt <span title="Mon, Nov 30, 2026 16:54+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

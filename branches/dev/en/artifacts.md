@@ -119,6 +119,7 @@ These define constraints on FHIR data types for systems conforming to this imple
 
 | | |
 | :--- | :--- |
+| [ MII EX PRO Collection Context  ](StructureDefinition-mii-ex-pro-collection-context.md) | Collection context of a QuestionnaireResponse or score Observation: which point in the course of care or of a study triggered the collection (baseline, discharge, follow-up, pre-/post-intervention, on demand …) and for which purpose (screening, diagnostic assessment, monitoring, study endpoint). Two modes, combinable: (a) routine: triggerType + triggerDate, optionally purpose; (b) protocol: protocol + protocolPosition, with index date and target intervals in the study protocol (PlanDefinition) and ResearchSubject.period.start. Filled by the form filler or the ordering system from the launch context or from QuestionnaireResponse.basedOn, never by patient input. A score Observation carries the same value as the QuestionnaireResponse it is derived from. Not to be confused with the recall period reported inside an instrument ("over the last two weeks"). |
 | [ MII Ex PRO Score Score Health Correlation  ](StructureDefinition-mii-ex-pro-score-score-health-correlation.md) | MII Ex PRO Score Score Health Correlation |
 | [ MII PR PRO Questionnaire Capabilities  ](StructureDefinition-mii-ex-pro-questionnaire-capabilities.md) | MII PR PRO Questionnaire Capabilities, based on the FHIR Structure Data Capture Specification |
 
@@ -130,6 +131,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | :--- | :--- |
 | [ MII VS PRO BDI-II  ](ValueSet-mii-vs-pro-bdi-bdi2-long.md) | MII VS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire |
 | [ MII VS PRO BDI-II  ](ValueSet-mii-vs-pro-bdi-bdi2-short.md) | MII VS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire |
+| [ MII VS PRO Collection Purpose  ](ValueSet-mii-vs-pro-collection-purpose.md) | Purpose of a PRO collection (collection context, HDB-1030): the purpose-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown. |
 | [ MII VS PRO DASS-21 Answer List  ](ValueSet-mii-vs-pro-dass-21-answer-list.md) | 4-point Likert response scale for all DASS-21 items (0 = Did not apply to me at all, 3 = Applied to me very much) |
 | [ MII VS PRO EORTC QLQ-C30 4-Point Scale  ](ValueSet-mii-vs-pro-eortc-qlq-c30-scale-4pt.md) | Standard 4-point response scale for EORTC QLQ-C30 items |
 | [ MII VS PRO EORTC QLQ-C30 7-Point Scale  ](ValueSet-mii-vs-pro-eortc-qlq-c30-scale-7pt.md) | 7-point response scale for EORTC QLQ-C30 global health status and quality of life items |
@@ -154,6 +156,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [ MII VS PRO PROMIS Physical Function Response Scale  ](ValueSet-mii-vs-pro-promis-physical-function-response-scale.md) | PROMIS Physical Function response scale based on LOINC LL1022-4 |
 | [ MII VS PRO PROMIS Social Roles Response Scale  ](ValueSet-mii-vs-pro-promis-social-roles-response-scale.md) | Response scale of the PROMIS Ability to Participate in Social Roles and Activities items (LOINC answer list LL3003-2): Never, Rarely, Sometimes, Usually, Always. Reverse-scored (Never = 5 … Always = 1). |
 | [ MII VS PRO SSD-12 Answers  ](ValueSet-mii-vs-pro-ssd-12-answers.md) | SSD-12 frequency answer options (0 = nie, 1 = selten, 2 = manchmal, 3 = oft, 4 = sehr oft). MII-controlled for reliable ordinal() score calculation. |
+| [ MII VS PRO Trigger Event Type  ](ValueSet-mii-vs-pro-trigger-event-type.md) | Triggering events of a PRO collection (collection context, HDB-1030): the event-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown. |
 | [ MII VS PRO WHODAS 2.0 12-Item Answer List  ](ValueSet-mii-vs-pro-whodas-12-answer-list.md) | 5-point response scale for all WHODAS-12 items (0 = None, 1 = Mild, 2 = Moderate, 3 = Severe, 4 = Extreme or cannot do). MII-controlled for reliable ordinal() score calculation; German labels via designations on mii-cs-pro-whodas-12. |
 
 ### Terminology: Code Systems 
@@ -174,6 +177,7 @@ These define new code systems used by systems conforming to this implementation 
 | [ MII CS PRO Questionnaire Catalogue  ](CodeSystem-mii-cs-pro-questionnaire-catalogue.md) | MII CS PRO Questionnaire Catalogue for PRO Questionnaires used in the MII PROMs Module |
 | [ MII CS PRO SSD-12 Answers  ](CodeSystem-mii-cs-pro-ssd-12-answers.md) | MII-controlled frequency answer scale for SSD-12 (0-4). English display with German designation (original instrument wording). itemWeight properties on each concept enable SDC ordinal scoring via answerValueSet. |
 | [ MII CS PRO Score Catalogue  ](CodeSystem-mii-cs-pro-score-catalogue.md) | MII CS PRO Score Catalogue for PRO Scores used in the MII PROMs Module |
+| [ MII CS PRO Trigger Event Type  ](CodeSystem-mii-cs-pro-trigger-event-type.md) | Collection context of a questionnaire or score (HDB-1030) on two axes: which event in the course of care or of a study triggered the collection, and for which purpose it was collected. Based on the value set PROMs Trigger Event Type of the NHS Wales PROMs Information Standard, extended by concepts for measurement series (baseline, follow-up), collection purpose (screening, diagnostic assessment, monitoring) and study endpoints. The property `axis` assigns each concept to one axis; the value sets MII VS PRO Trigger Event Type and MII VS PRO Collection Purpose select them. Other and Unknown belong to both. The mapping to NHS Wales is the ConceptMap mii-cm-pro-trigger-event-type-to-wales. |
 | [ MII CS PRO WHODAS 2.0 12-Item Response Scale and Item Codes  ](CodeSystem-mii-cs-pro-whodas-12.md) | CodeSystem for the WHO Disability Assessment Schedule 2.0, 12-item self-administered version (WHODAS-12), with item codes and a 5-point answer scale. English primary displays with German designations. The answer concepts carry itemWeight properties (0-4) enabling SDC ordinal scoring via answerValueSet. WHODAS 2.0 © WHO 2010; electronic use requires a WHO licence (see copyright). |
 
 ### Terminology: Concept Maps 
@@ -184,6 +188,7 @@ These define transformations to convert between codes by systems conforming with
 | :--- | :--- |
 | [ MII CM PRO GAD-7 Item-Nummerierung → PHQ-D-linkIds  ](ConceptMap-mii-cm-pro-gad-7-linkids.md) | Bildet die übliche GAD-7-Itemnummerierung (Item 1–7, wie publiziert und in Fremdsystemen verbreitet) auf die kanonischen linkIds des PHQ-D-Block-Namespace (phq-phq5a…phq-phq5g) ab. Lesehilfe für die Übernahme von Daten aus Systemen, die die konventionelle Nummerierung verwenden — keine Migration einer veröffentlichten Fassung. |
 | [ MII CM PRO PHQ-9 linkId Migration (2026.4.x → 2026.5.0)  ](ConceptMap-mii-cm-pro-phq-9-linkid-migration.md) | Maps PHQ-9 item linkIds from the pre-2026.5.0 scheme (phq-phq9-q01…q10) to the PHQ-D block namespace (phq-phq2a…i and phq-phq9-difficulty) introduced in 2026.5.0. Apply to existing PHQ-9 QuestionnaireResponses so their item.linkId values match the current Questionnaire. The calculated items phq-phq9-score-total and phq-phq9-promis-tscore were not renamed. |
+| [ MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type  ](ConceptMap-mii-cm-pro-trigger-event-type-to-wales.md) | Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Covers the event axis only (value set MII VS PRO Trigger Event Type); Wales has no purpose concepts. Measurement-series positions without a Wales equivalent are unmatched. |
 
 ### Testing Artifacts: TestScripts 
 
@@ -250,6 +255,8 @@ These are example instances that show what data produced and consumed by systems
 | [ PHQ-15 Questionnaire Response Example  ](QuestionnaireResponse-mii-exa-pro-phq-15-response.md) |  |
 | [ PHQ-15 Score Observation Example  ](Observation-mii-exa-pro-phq-15-observation.md) |  |
 | [ PHQ-9 Observation Example  ](Observation-mii-exa-pro-phq-9-observation.md) |  |
+| [ PHQ-9 Observation Example – 3-Month Follow-up  ](Observation-mii-exa-pro-phq-9-observation-follow-up-3m.md) | Third point of a PHQ-9 measurement series: total score three months after discharge (collection context: follow-up; triggerDate = discharge date as reference event). |
+| [ PHQ-9 Observation Example – Discharge  ](Observation-mii-exa-pro-phq-9-observation-discharge.md) | Second point of a PHQ-9 measurement series: total score at discharge (collection context: discharge). |
 | [ PHQ-9 Questionnaire Response Example  ](QuestionnaireResponse-mii-exa-pro-phq-9-response.md) |  |
 | [ PHQ-9 Transaction Bundle Example  ](Bundle-mii-exa-pro-phq-9-bundle.md) | Transaction bundle containing PHQ-9 questionnaire, response, and derived observation - flagship example |
 | [ PROMIS Depression T-Score, derived from BDI-II Observation Example  ](Observation-mii-exa-pro-promis-depression-tscore-from-bdi-ii-observation.md) |  |

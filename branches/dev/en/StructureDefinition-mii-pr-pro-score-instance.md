@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-19 | *Computable Name*:MII_PR_PRO_Score_Instance |
+| Active as of 2026-11-30 | *Computable Name*:MII_PR_PRO_Score_Instance |
 
  
 MII PR PRO Score Instance 
@@ -55,7 +55,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-score-
   "name" : "MII_PR_PRO_Score_Instance",
   "title" : "MII PR PRO Score Instance",
   "status" : "active",
-  "date" : "2026-11-19T13:37:43+00:00",
+  "date" : "2026-11-30T16:54:17+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -126,6 +126,19 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-score-
       "mustSupport" : true
     },
     {
+      "id" : "Observation.extension:collectionContext",
+      "path" : "Observation.extension",
+      "sliceName" : "collectionContext",
+      "short" : "Collection context, copied from the source QuestionnaireResponse",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"]
+      }],
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.extension:instantiatesCanonical",
       "path" : "Observation.extension",
       "sliceName" : "instantiatesCanonical",
@@ -140,6 +153,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-score-
     {
       "id" : "Observation.identifier",
       "path" : "Observation.identifier",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.basedOn",
+      "path" : "Observation.basedOn",
       "mustSupport" : true
     },
     {
@@ -160,6 +178,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-score-
     {
       "id" : "Observation.focus",
       "path" : "Observation.focus",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.encounter",
+      "path" : "Observation.encounter",
       "mustSupport" : true
     },
     {

@@ -780,6 +780,33 @@
       "text" : {
         "status" : "generated"
       },
+      "extension" : [{
+        "extension" : [{
+          "url" : "triggerType",
+          "valueCodeableConcept" : {
+            "coding" : [{
+              "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+              "code" : "baseline",
+              "display" : "Baseline / admission"
+            }]
+          }
+        },
+        {
+          "url" : "triggerDate",
+          "valueDate" : "2023-10-01"
+        },
+        {
+          "url" : "purpose",
+          "valueCodeableConcept" : {
+            "coding" : [{
+              "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+              "code" : "screening",
+              "display" : "Screening"
+            }]
+          }
+        }],
+        "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
+      }],
       "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9|2027.0.0-ballot.2",
       "status" : "completed",
       "subject" : {
@@ -919,8 +946,35 @@
       },
       "language" : "de",
       "text" : {
-        "status" : "generated"
+        "status" : "extensions"
       },
+      "extension" : [{
+        "extension" : [{
+          "url" : "triggerType",
+          "valueCodeableConcept" : {
+            "coding" : [{
+              "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+              "code" : "baseline",
+              "display" : "Baseline / admission"
+            }]
+          }
+        },
+        {
+          "url" : "triggerDate",
+          "valueDate" : "2023-10-01"
+        },
+        {
+          "url" : "purpose",
+          "valueCodeableConcept" : {
+            "coding" : [{
+              "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+              "code" : "screening",
+              "display" : "Screening"
+            }]
+          }
+        }],
+        "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
+      }],
       "status" : "final",
       "code" : {
         "coding" : [{
@@ -938,7 +992,10 @@
         "unit" : "{score}",
         "system" : "http://unitsofmeasure.org",
         "code" : "{score}"
-      }
+      },
+      "derivedFrom" : [{
+        "reference" : "QuestionnaireResponse/mii-exa-pro-phq-9-response"
+      }]
     },
     "request" : {
       "method" : "PUT",

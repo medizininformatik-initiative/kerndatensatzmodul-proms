@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-19 | *Maschinenlesbarer Name*:MII_PR_PRO_Score_Instance |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_PRO_Score_Instance |
 
  
 MII PR PRO Score Instance 
@@ -59,12 +59,13 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 ** Summary **
 
 Mandatory: 1 element
- Must-Support: 13 elements
+ Must-Support: 16 elements
 
 **Extensions**
 
 This structure refers to these extensions:
 
+* [https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context](StructureDefinition-mii-ex-pro-collection-context.md)
 * [http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html)
 
 **Slices**
@@ -94,12 +95,13 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 ** Summary **
 
 Mandatory: 1 element
- Must-Support: 13 elements
+ Must-Support: 16 elements
 
 **Extensions**
 
 This structure refers to these extensions:
 
+* [https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context](StructureDefinition-mii-ex-pro-collection-context.md)
 * [http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html)
 
 **Slices**
@@ -125,7 +127,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-s
   "name" : "MII_PR_PRO_Score_Instance",
   "title" : "MII PR PRO Score Instance",
   "status" : "active",
-  "date" : "2026-11-19T13:37:43+00:00",
+  "date" : "2026-11-30T16:54:17+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -196,6 +198,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-s
       "mustSupport" : true
     },
     {
+      "id" : "Observation.extension:collectionContext",
+      "path" : "Observation.extension",
+      "sliceName" : "collectionContext",
+      "short" : "Collection context, copied from the source QuestionnaireResponse",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"]
+      }],
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.extension:instantiatesCanonical",
       "path" : "Observation.extension",
       "sliceName" : "instantiatesCanonical",
@@ -210,6 +225,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-s
     {
       "id" : "Observation.identifier",
       "path" : "Observation.identifier",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.basedOn",
+      "path" : "Observation.basedOn",
       "mustSupport" : true
     },
     {
@@ -230,6 +250,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-s
     {
       "id" : "Observation.focus",
       "path" : "Observation.focus",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.encounter",
+      "path" : "Observation.encounter",
       "mustSupport" : true
     },
     {
