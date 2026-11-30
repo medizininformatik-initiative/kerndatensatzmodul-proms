@@ -1,0 +1,39 @@
+{
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "name": "MII_VS_PRO_Collection_Purpose",
+  "id": "mii-vs-pro-collection-purpose",
+  "title": "MII VS PRO Collection Purpose",
+  "description": "Purpose of a PRO collection (collection context, HDB-1030): the purpose-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown.",
+  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose",
+  "version": "2027.0.0-ballot.2",
+  "experimental": false,
+  "language": "en",
+  "compose": {
+    "include": [
+      {
+        "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+        "concept": [
+          {
+            "code": "screening"
+          },
+          {
+            "code": "diagnostic"
+          },
+          {
+            "code": "monitoring"
+          },
+          {
+            "code": "study-endpoint"
+          },
+          {
+            "code": "other"
+          },
+          {
+            "code": "unknown"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "name": "MII_VS_PRO_Trigger_Event_Type",
+  "id": "mii-vs-pro-trigger-event-type",
+  "title": "MII VS PRO Trigger Event Type",
+  "description": "Triggering events of a PRO collection (collection context, HDB-1030): the event-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown.",
+  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type",
+  "version": "2027.0.0-ballot.2",
+  "experimental": false,
+  "language": "en",
+  "compose": {
+    "include": [
+      {
+        "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+        "concept": [
+          {
+            "code": "onboarding"
+          },
+          {
+            "code": "primary-care"
+          },
+          {
+            "code": "referral"
+          },
+          {
+            "code": "outpatient-appointment"
+          },
+          {
+            "code": "baseline"
+          },
+          {
+            "code": "pre-intervention"
+          },
+          {
+            "code": "post-intervention"
+          },
+          {
+            "code": "discharge"
+          },
+          {
+            "code": "follow-up"
+          },
+          {
+            "code": "clinician-initiated"
+          },
+          {
+            "code": "patient-initiated"
+          },
+          {
+            "code": "other"
+          },
+          {
+            "code": "unknown"
+          }
+        ]
+      }
+    ]
+  }
+}
