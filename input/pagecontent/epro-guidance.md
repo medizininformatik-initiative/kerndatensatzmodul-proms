@@ -50,7 +50,7 @@ The [QuestionnaireResponse profile](StructureDefinition-mii-pr-pro-questionnaire
 * **`language`** and the item texts and answer displays **as they were shown**, with the `translation` extension when the form was presented in a second language.
 * **`basedOn`** the ServiceRequest (or CarePlan) when the collection was ordered.
 * **`encounter`** only when the collection took place during that encounter. A follow-up three months after discharge does not reference the discharge encounter; that belongs in the collection context.
-* **Collection context** (extension [Collection Context](StructureDefinition-mii-ex-pro-collection-context.html)): the trigger type, or the protocol position in a study. Your system sets it from the ServiceRequest or the launch context; the patient never does. Rules and examples: [Workflows › Collection context](workflows.html#collection-context).
+* **Collection context** (extension [Collection Context](StructureDefinition-mii-ex-pro-collection-context.html)): the triggering event and the purpose of the collection, or the protocol position in a study. Your system sets it from the ServiceRequest or the launch context; the patient never does. Rules and examples: [Workflows › Collection context](workflows.html#collection-context).
 
 ### Handling questionnaires {#questionnaires}
 
