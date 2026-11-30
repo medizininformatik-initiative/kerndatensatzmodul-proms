@@ -6,6 +6,8 @@
 
 ## PROMIS-29
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Übersicht
 
 **Status**: Vollständig implementiert (Items, beide Scoring-Kanäle, Review-Framework) **Version**: 2027.0.0-ballot.2 **Letzte Aktualisierung**: 2026-11-04

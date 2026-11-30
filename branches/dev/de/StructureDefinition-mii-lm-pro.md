@@ -38,10 +38,6 @@ Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base)
 
 Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
 
-** Summary **
-
-Mandatory: 0 element(38 nested mandatory elements)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Constraints
@@ -55,10 +51,6 @@ Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Base](http://build.fhir.org/types.html#Base) 
-
-** Summary **
-
-Mandatory: 0 element(38 nested mandatory elements)
 
  
 
@@ -78,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-pro.c
   "title" : "MII Logical Model Modul PRO - Patient-Reported Outcomes und abgeleitete Metriken",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T16:54:17+00:00",
+  "date" : "2026-11-30T18:15:58+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

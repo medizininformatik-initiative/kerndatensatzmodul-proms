@@ -6,6 +6,8 @@
 
 ## PROMIS-16
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Übersicht
 
 **Status**: Implementiert — alle 16 Items, ohne Score-Berechnung **Version**: 2026.5.0 **Stand**: 2026-06-10

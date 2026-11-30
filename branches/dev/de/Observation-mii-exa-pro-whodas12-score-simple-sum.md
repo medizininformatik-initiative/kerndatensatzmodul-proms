@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-pro-observation-whodas12.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-pro-observation-whodas12.md) version: 2027.0.0-ballot.2
 
 **status**: Final
 

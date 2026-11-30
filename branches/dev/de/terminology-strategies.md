@@ -6,7 +6,9 @@
 
 ## Terminology Strategies
 
-## Übersicht der Terminologieansätze
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
+### Übersicht der Terminologieansätze
 
 Das MII PRO Modul unterstützt drei grundlegende Ansätze für die Definition von Antwortoptionen in Questionnaire-Items:
 
@@ -14,11 +16,11 @@ Das MII PRO Modul unterstützt drei grundlegende Ansätze für die Definition vo
 1. **answerValueSet**: Verweis auf externe ValueSets mit flexibler Zusammenstellung
 1. **MII CodeSystems**: Vollständige Kontrolle über Terminologie-Lebenszyklus
 
-## Strategische Entscheidungskriterien
+### Strategische Entscheidungskriterien
 
-### Verwendung von Inline answerOption
+#### Verwendung von Inline answerOption
 
-#### Verfügbare internationale Standards
+##### Verfügbare internationale Standards
 
 **Anwendungsbereich**: LOINC-Codes für Antwortlisten mit verlässlicher Abdeckung vorhanden
 
@@ -39,7 +41,7 @@ Das MII PRO Modul unterstützt drei grundlegende Ansätze für die Definition vo
 * Semantische Eindeutigkeit
 * Etablierte Kodierungsstandards
 
-#### Einfache, statische Antwortlisten
+##### Einfache, statische Antwortlisten
 
 **Anwendungsbereich**: Wenige Antwortoptionen (maximal 5 Optionen), geringe Änderungswahrscheinlichkeit, keine Wiederverwendung erforderlich
 
@@ -59,15 +61,15 @@ Das MII PRO Modul unterstützt drei grundlegende Ansätze für die Definition vo
 * Übersichtliche Implementierung
 * Geringer Wartungsaufwand
 
-#### Umfangreiche Metadaten pro Antwortoption
+##### Umfangreiche Metadaten pro Antwortoption
 
 **Anwendungsbereich**: Mehrsprachige Unterstützung, Score-Gewichtungen, komplexe Darstellungsanforderungen
 
 **Beispiel**: PHQ-9 mit deutschen Übersetzungen und Gewichtungs-Extensions
 
-### Verwendung von answerValueSet mit MII CodeSystem
+#### Verwendung von answerValueSet mit MII CodeSystem
 
-#### Multiple Antwortformat-Varianten
+##### Multiple Antwortformat-Varianten
 
 **Anwendungsbereich**: Identische konzeptuelle Antworten in verschiedenen Textvarianten (Kurzform/Langform/Detail)
 
@@ -96,7 +98,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * Mehrere ValueSet-Varianten aus einem CodeSystem
 * Wiederverwendbarkeit der Konzepte
 
-#### Wiederverwendung über Questionnaires hinweg
+##### Wiederverwendung über Questionnaires hinweg
 
 **Kriterium**: Gleiche Antwortmuster in mehreren Instrumenten
 
@@ -106,13 +108,13 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * Zentrale Wartung
 * Harmonisierte Datenmodelle
 
-#### Komplexe Score-Anforderungen
+##### Komplexe Score-Anforderungen
 
 **Kriterium**: Multiple Score-Gewichte pro Konzept, komplexe Scoring-Regeln
 
 **Beispiel**: BDI-II mit Varianten-Antwort-Gewichten (1a vs 1b) **Implementierung**: CodeSystem-Properties für itemWeight-Management
 
-#### Questionnaire Capabilities-basierte Entscheidungen
+##### Questionnaire Capabilities-basierte Entscheidungen
 
 **Kriterium**: Capability-Profile erfordern spezifische Terminologie-Ansätze
 
@@ -132,7 +134,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 
 ```
 
-#### MII-Terminologiestrategie
+##### MII-Terminologiestrategie
 
 **Kriterium**: Keine zuverlässigen internationalen Standards, deutsche Spezifika erforderlich
 
@@ -143,7 +145,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * Kulturelle Anpassungen der Antwortoptionen
 * Normative Autorität über PRO-Definitionen
 
-## Entscheidungsmatrix
+### Entscheidungsmatrix
 
 | | | |
 | :--- | :--- | :--- |
@@ -158,13 +160,13 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 | **Internationale Interop** | Maximal (mit LOINC) | Begrenzt |
 | **Deutsche Spezifika** | Via Extensions | Native Unterstützung |
 
-## Visuelle Übersicht
+### Visuelle Übersicht
 
 ![](MII-PRO-Terminologie-Vergleichsmatrix.png)
 
-## Implementierungsbeispiele
+### Implementierungsbeispiele
 
-### Beispiel 1: PHQ-9 (LOINC + Inline)
+#### Beispiel 1: PHQ-9 (LOINC + Inline)
 
 ```
 * item[1].answerOption[0].valueCoding.system = $LNC
@@ -180,7 +182,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 
 ```
 
-### Beispiel 2: BDI-II (MII CodeSystem + ValueSet)
+#### Beispiel 2: BDI-II (MII CodeSystem + ValueSet)
 
 ```
 // Questionnaire Item
@@ -200,7 +202,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
 ```
 
-### Beispiel 3: EQ-5D-5L (Einfache Inline)
+#### Beispiel 3: EQ-5D-5L (Einfache Inline)
 
 ```
 * item[=].answerOption[+].valueCoding.display = "Ich habe keine Probleme herumzugehen"
@@ -210,11 +212,11 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
 ```
 
-## Calculated Expressions und .weight() Funktionen
+### Calculated Expressions und .weight() Funktionen
 
 **Kritische Implementierungsanforderung**: FHIRPath `.weight()` Funktionen benötigen korrekte itemWeight-Definitionen:
 
-### Bei Inline answerOption:
+#### Bei Inline answerOption:
 
 ```
 * item[=].answerOption[0].extension.url = "http://hl7.org/fhir/StructureDefinition/itemWeight"
@@ -222,7 +224,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
 ```
 
-### Bei CodeSystem + ValueSet:
+#### Bei CodeSystem + ValueSet:
 
 ```
 CodeSystem: MyCodeSystem
@@ -233,9 +235,9 @@ CodeSystem: MyCodeSystem
 
 ```
 
-## Governance und Lebenszyklus-Management
+### Governance und Lebenszyklus-Management
 
-### MII-Terminologie
+#### MII-Terminologie
 
 **Vorteile**:
 
@@ -250,11 +252,11 @@ CodeSystem: MyCodeSystem
 * Implementierer: Feedback und Anforderungen
 * MII Terminologieservice: Distribution und Wartung
 
-### Internationale Standards Integration
+#### Internationale Standards Integration
 
 **LOINC-Priorität**: Bevorzuge LOINC wo verfügbar und geeignet **Mapping-Strategien**: ConceptMaps für MII zu LOINC Harmonisierung **Zukunftsstrategie**: Graduelle Migration zu internationalen Standards bei Verfügbarkeit
 
-## Fazit
+### Fazit
 
 Die Wahl der Terminologiestrategie ist eine **strategische Architekturentscheidung**, die die langfristige Wartbarkeit, Interoperabilität und Skalierbarkeit von PRO-Implementierungen maßgeblich beeinflusst.
 

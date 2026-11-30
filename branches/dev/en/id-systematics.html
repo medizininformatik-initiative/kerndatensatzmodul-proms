@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -248,6 +249,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
@@ -260,6 +262,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -312,44 +315,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#scope-of-identifier-usage" id="markdown-toc-scope-of-identifier-usage">Scope of Identifier Usage</a></li>
-  <li><a href="#fhir-resource-and-file-naming-conventions" id="markdown-toc-fhir-resource-and-file-naming-conventions">FHIR Resource and File Naming Conventions</a>    <ul>
-      <li><a href="#basic-structure" id="markdown-toc-basic-structure">Basic Structure</a></li>
-      <li><a href="#resource-type-abbreviations" id="markdown-toc-resource-type-abbreviations">Resource Type Abbreviations</a></li>
-    </ul>
-  </li>
-  <li><a href="#namespace-system-for-questionnaires" id="markdown-toc-namespace-system-for-questionnaires">Namespace System for Questionnaires</a>    <ul>
-      <li><a href="#fundamental-principles" id="markdown-toc-fundamental-principles">Fundamental Principles</a></li>
-      <li><a href="#namespace-structure-for-questionnaires" id="markdown-toc-namespace-structure-for-questionnaires">Namespace Structure for Questionnaires</a></li>
-      <li><a href="#established-namespaces-current-status" id="markdown-toc-established-namespaces-current-status">Established Namespaces (Current Status)</a></li>
-    </ul>
-  </li>
-  <li><a href="#linkid-conventions-for-questionnaire-items" id="markdown-toc-linkid-conventions-for-questionnaire-items">LinkId Conventions for Questionnaire Items</a>    <ul>
-      <li><a href="#basic-structure-for-linkids" id="markdown-toc-basic-structure-for-linkids">Basic Structure for linkIds</a></li>
-      <li><a href="#currently-implemented-patterns" id="markdown-toc-currently-implemented-patterns">Currently Implemented Patterns</a></li>
-      <li><a href="#score-item-conventions" id="markdown-toc-score-item-conventions">Score Item Conventions</a></li>
-      <li><a href="#special-item-types" id="markdown-toc-special-item-types">Special Item Types</a></li>
-      <li><a href="#decision-matrix-for-linkid-patterns" id="markdown-toc-decision-matrix-for-linkid-patterns">Decision Matrix for linkId Patterns</a></li>
-      <li><a href="#consistency-rules" id="markdown-toc-consistency-rules">Consistency Rules</a></li>
-      <li><a href="#handling-international-standards" id="markdown-toc-handling-international-standards">Handling International Standards</a></li>
-      <li><a href="#challenges-and-solutions" id="markdown-toc-challenges-and-solutions">Challenges and Solutions</a></li>
-      <li><a href="#best-practices-for-new-instruments" id="markdown-toc-best-practices-for-new-instruments">Best Practices for New Instruments</a></li>
-    </ul>
-  </li>
-  <li><a href="#terminology-strategies-for-answer-options" id="markdown-toc-terminology-strategies-for-answer-options">Terminology Strategies for Answer Options</a>    <ul>
-      <li><a href="#strategic-decision-answeroption-vs-answervalueset" id="markdown-toc-strategic-decision-answeroption-vs-answervalueset">Strategic Decision: answerOption vs answerValueSet</a></li>
-      <li><a href="#decision-matrix" id="markdown-toc-decision-matrix">Decision Matrix</a></li>
-      <li><a href="#implementation-examples" id="markdown-toc-implementation-examples">Implementation Examples</a></li>
-      <li><a href="#decision-guide" id="markdown-toc-decision-guide">Decision Guide</a></li>
-    </ul>
-  </li>
+  <li><a href="#fhir-resource-and-file-naming-conventions" id="markdown-toc-fhir-resource-and-file-naming-conventions">FHIR Resource and File Naming Conventions</a></li>
+  <li><a href="#namespace-system-for-questionnaires" id="markdown-toc-namespace-system-for-questionnaires">Namespace System for Questionnaires</a></li>
+  <li><a href="#linkid-conventions-for-questionnaire-items" id="markdown-toc-linkid-conventions-for-questionnaire-items">LinkId Conventions for Questionnaire Items</a></li>
+  <li><a href="#terminology-strategies-for-answer-options" id="markdown-toc-terminology-strategies-for-answer-options">Terminology Strategies for Answer Options</a></li>
 </ul>
 
 </div>
+
 <p>A consistent identifier system is essential for the standardized representation of PRO data in the MII context.</p>
 
 <p><strong>Important distinction</strong>: Identifiers are explicitly intended as MII-internal business identifiers and should not be confused with semantic codes (LOINC, SNOMED CT) of questionnaires and questionnaire items, which serve terminological annotation in open standards.</p>
 
-<h2 id="scope-of-identifier-usage">Scope of Identifier Usage</h2>
+<h3 id="scope-of-identifier-usage">Scope of Identifier Usage</h3>
 
 <p>Identifiers are needed in the following contexts:</p>
 
@@ -362,11 +340,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Domain Identification</strong>: Designation of health-related domains (e.g., Depression, Anxiety)</li>
 </ol>
 
-<h2 id="fhir-resource-and-file-naming-conventions">FHIR Resource and File Naming Conventions</h2>
+<h3 id="fhir-resource-and-file-naming-conventions">FHIR Resource and File Naming Conventions</h3>
 
 <p>The MII PRO module follows the established MII naming scheme:</p>
 
-<h3 id="basic-structure">Basic Structure</h3>
+<h4 id="basic-structure">Basic Structure</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>mii-[type]-[module]-[specification]
 </code></pre></div></div>
 
@@ -376,9 +354,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>[specification]</strong>: Detailed description of the artifact</li>
 </ul>
 
-<h3 id="resource-type-abbreviations">Resource Type Abbreviations</h3>
+<h4 id="resource-type-abbreviations">Resource Type Abbreviations</h4>
 
-<h4 id="general-mii-conventions">General MII Conventions</h4>
+<h5 id="general-mii-conventions">General MII Conventions</h5>
 <p>These abbreviations are used MII-wide across all modules:</p>
 
 <table>
@@ -436,7 +414,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h4 id="pro-module-specific-additions">PRO Module-Specific Additions</h4>
+<h5 id="pro-module-specific-additions">PRO Module-Specific Additions</h5>
 <p>These abbreviations have been developed specifically for the PRO module:</p>
 
 <table>
@@ -484,20 +462,20 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>Important</strong>: File names and resource IDs are identical and consistently use lowercase with hyphens.</p>
 
-<h2 id="namespace-system-for-questionnaires">Namespace System for Questionnaires</h2>
+<h3 id="namespace-system-for-questionnaires">Namespace System for Questionnaires</h3>
 
-<h3 id="fundamental-principles">Fundamental Principles</h3>
+<h4 id="fundamental-principles">Fundamental Principles</h4>
 <ul>
   <li><strong>Human readability</strong>: Use of descriptive, understandable names instead of hashed strings</li>
   <li><strong>Consistency</strong>: Uniform spelling and structure within the namespace</li>
   <li><strong>Uniqueness</strong>: Clear differentiation of various instruments and versions</li>
 </ul>
 
-<h3 id="namespace-structure-for-questionnaires">Namespace Structure for Questionnaires</h3>
+<h4 id="namespace-structure-for-questionnaires">Namespace Structure for Questionnaires</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>mii-qst-pro-[organization]-[instrument]-[variant]
 </code></pre></div></div>
 
-<h4 id="challenges-in-namespace-definition">Challenges in Namespace Definition</h4>
+<h5 id="challenges-in-namespace-definition">Challenges in Namespace Definition</h5>
 
 <p><strong>Problem</strong>: PROM instrument abbreviations are not unique and may have identical names in different specialties.</p>
 
@@ -512,9 +490,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>Important note</strong>: These different questionnaires may produce identical or comparable scores, which must be considered in score assignment.</p>
 
-<h3 id="established-namespaces-current-status">Established Namespaces (Current Status)</h3>
+<h4 id="established-namespaces-current-status">Established Namespaces (Current Status)</h4>
 
-<h4 id="structured-by-organization">Structured by organization:</h4>
+<h5 id="structured-by-organization">Structured by organization:</h5>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># EuroQol Organization
 mii-qst-pro-euroqol-eq5d5l     # EQ-5D-5L (Five Level)
 mii-qst-pro-euroqol-eq5dy5l    # EQ-5D-Y-5L (Youth Version)
@@ -535,15 +513,15 @@ mii-qst-pro-beck-bdi2         # Beck Depression Inventory-II
 
 <p><strong>Note</strong>: The namespace system is continuously expanded and refined based on the requirements of new instruments.</p>
 
-<h2 id="linkid-conventions-for-questionnaire-items">LinkId Conventions for Questionnaire Items</h2>
+<h3 id="linkid-conventions-for-questionnaire-items">LinkId Conventions for Questionnaire Items</h3>
 
-<h3 id="basic-structure-for-linkids">Basic Structure for linkIds</h3>
+<h4 id="basic-structure-for-linkids">Basic Structure for linkIds</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>[instrument-prefix]-[item-type]-[identifier]
 </code></pre></div></div>
 
-<h3 id="currently-implemented-patterns">Currently Implemented Patterns</h3>
+<h4 id="currently-implemented-patterns">Currently Implemented Patterns</h4>
 
-<h4 id="1-question-abbreviation--numbering-with-leading-zeros">1. Question Abbreviation + Numbering (with Leading Zeros)</h4>
+<h5 id="1-question-abbreviation--numbering-with-leading-zeros">1. Question Abbreviation + Numbering (with Leading Zeros)</h5>
 <p><strong>Pattern</strong>: <code class="language-plaintext highlighter-rouge">{instrument}-q{number}</code> (number always two digits with leading zero)</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># PHQ-9 Examples
@@ -559,7 +537,7 @@ bdi-bdi2-q21        # Item 21: Loss of interest in sex
 bdi-bdi2-score-total # Total score
 </code></pre></div></div>
 
-<h4 id="2-euroqol-domain-based-ids">2. EuroQol Domain-Based IDs</h4>
+<h5 id="2-euroqol-domain-based-ids">2. EuroQol Domain-Based IDs</h5>
 <p><strong>Pattern</strong>: <code class="language-plaintext highlighter-rouge">{instrument}-q{number}-{domain-code}</code> (number two digits)</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># EQ-5D-5L Examples
@@ -571,7 +549,7 @@ euroqol-eq5d5l-q05-AD    # Anxiety/Depression
 euroqol-eq5d5l-vas       # Visual Analog Scale
 </code></pre></div></div>
 
-<h4 id="3-promis-item-bank-ids">3. PROMIS Item Bank IDs</h4>
+<h5 id="3-promis-item-bank-ids">3. PROMIS Item Bank IDs</h5>
 <p><strong>Pattern</strong>: <code class="language-plaintext highlighter-rouge">{instrument}-{item-bank-id}</code> (based on official PROMIS codes)</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># PROMIS Depression SF 4a
@@ -587,7 +565,7 @@ promis-pfa23             # Physical Function Item
 promis-pfa53             # Physical Function Item
 </code></pre></div></div>
 
-<h3 id="score-item-conventions">Score Item Conventions</h3>
+<h4 id="score-item-conventions">Score Item Conventions</h4>
 <p><strong>Pattern</strong>: <code class="language-plaintext highlighter-rouge">{instrument}-{score-type}-{variant}</code></p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># Different score types
@@ -599,9 +577,9 @@ promis-pfa53             # Physical Function Item
 {instrument}-score-profile      # Profile score
 </code></pre></div></div>
 
-<h3 id="special-item-types">Special Item Types</h3>
+<h4 id="special-item-types">Special Item Types</h4>
 
-<h4 id="display-items-instructions-descriptions">Display Items (Instructions, Descriptions)</h4>
+<h5 id="display-items-instructions-descriptions">Display Items (Instructions, Descriptions)</h5>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{instrument}.Description        # Main description/instruction
 {instrument}.{section}          # Section-specific description
 </code></pre></div></div>
@@ -611,7 +589,7 @@ promis-pfa53             # Physical Function Item
 PROMIS-Depression.Description   # PROMIS Depression instruction
 </code></pre></div></div>
 
-<h3 id="decision-matrix-for-linkid-patterns">Decision Matrix for linkId Patterns</h3>
+<h4 id="decision-matrix-for-linkid-patterns">Decision Matrix for linkId Patterns</h4>
 
 <table>
   <thead>
@@ -650,7 +628,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
   </tbody>
 </table>
 
-<h3 id="consistency-rules">Consistency Rules</h3>
+<h4 id="consistency-rules">Consistency Rules</h4>
 
 <ol>
   <li><strong>Lowercase</strong>: All linkIds consistently use lowercase</li>
@@ -661,7 +639,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
   <li><strong>Human readability</strong>: IDs should be understandable for developers and clinicians</li>
 </ol>
 
-<h3 id="handling-international-standards">Handling International Standards</h3>
+<h4 id="handling-international-standards">Handling International Standards</h4>
 
 <p><strong>LOINC Integration</strong>: Where available, LOINC is used as the code element, while linkId follows the MII internal system:</p>
 
@@ -677,9 +655,9 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 * item[1].code = $LNC#71969-0               # LOINC code (if available)
 </code></pre></div></div>
 
-<h3 id="challenges-and-solutions">Challenges and Solutions</h3>
+<h4 id="challenges-and-solutions">Challenges and Solutions</h4>
 
-<h4 id="problem-multiple-use-of-items">Problem: Multiple Use of Items</h4>
+<h5 id="problem-multiple-use-of-items">Problem: Multiple Use of Items</h5>
 <p><strong>Situation</strong>: PROMIS items can appear in different questionnaires (e.g., EDDEP04 in PROMIS-29 and PROMIS Depression SF 4a)</p>
 
 <p><strong>Solution</strong>: Consistent use of the same linkId across all questionnaires enables:</p>
@@ -689,7 +667,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
   <li>Consistent data evaluation</li>
 </ul>
 
-<h4 id="problem-missing-official-item-ids">Problem: Missing Official Item IDs</h4>
+<h5 id="problem-missing-official-item-ids">Problem: Missing Official Item IDs</h5>
 <p><strong>Situation</strong>: Not all instruments have standardized item codes</p>
 
 <p><strong>Solution</strong>: Fallback to structured numbering with semantic additions:</p>
@@ -697,7 +675,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 {instrument}-q{NN}-{domain}     # With domain information
 </code></pre></div></div>
 
-<h3 id="best-practices-for-new-instruments">Best Practices for New Instruments</h3>
+<h4 id="best-practices-for-new-instruments">Best Practices for New Instruments</h4>
 
 <ol>
   <li><strong>Check for official item IDs</strong>: Use established codes (PROMIS, LOINC) where available</li>
@@ -707,13 +685,13 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
   <li><strong>Score suffix</strong>: Use clear score designations (-score-total, -score-raw, etc.)</li>
 </ol>
 
-<h2 id="terminology-strategies-for-answer-options">Terminology Strategies for Answer Options</h2>
+<h3 id="terminology-strategies-for-answer-options">Terminology Strategies for Answer Options</h3>
 
-<h3 id="strategic-decision-answeroption-vs-answervalueset">Strategic Decision: answerOption vs answerValueSet</h3>
+<h4 id="strategic-decision-answeroption-vs-answervalueset">Strategic Decision: answerOption vs answerValueSet</h4>
 
 <p>The choice between inline <code class="language-plaintext highlighter-rouge">answerOption</code> and external <code class="language-plaintext highlighter-rouge">answerValueSet</code> definitions is a fundamental architectural decision that significantly impacts maintainability, reusability, and interoperability.</p>
 
-<h3 id="decision-matrix">Decision Matrix</h3>
+<h4 id="decision-matrix">Decision Matrix</h4>
 
 <table>
   <thead>
@@ -750,9 +728,9 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
   </tbody>
 </table>
 
-<h3 id="implementation-examples">Implementation Examples</h3>
+<h4 id="implementation-examples">Implementation Examples</h4>
 
-<h4 id="pattern-1-loinc--itemweight-extensions-phq-9">Pattern 1: LOINC + itemWeight Extensions (PHQ-9)</h4>
+<h5 id="pattern-1-loinc--itemweight-extensions-phq-9">Pattern 1: LOINC + itemWeight Extensions (PHQ-9)</h5>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>//FSH
 * item[=].answerOption[0].valueCoding.system = $LNC
 * item[=].answerOption[0].valueCoding.code = #LA6568-5
@@ -761,7 +739,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 * item[=].answerOption[0].extension.valueDecimal = 0
 </code></pre></div></div>
 
-<h4 id="pattern-2-mii-codesystem--valueset-bdi-ii">Pattern 2: MII CodeSystem + ValueSet (BDI-II)</h4>
+<h5 id="pattern-2-mii-codesystem--valueset-bdi-ii">Pattern 2: MII CodeSystem + ValueSet (BDI-II)</h5>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>//FSH
 // Questionnaire
 * item[=].answerValueSet = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short"
@@ -771,13 +749,13 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 * #bdi-bdi2-answer-1 ^property[=].valueDecimal = 1
 </code></pre></div></div>
 
-<h4 id="pattern-3-simple-inline-codes-eq-5d-5l">Pattern 3: Simple Inline Codes (EQ-5D-5L)</h4>
+<h5 id="pattern-3-simple-inline-codes-eq-5d-5l">Pattern 3: Simple Inline Codes (EQ-5D-5L)</h5>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>//FSH
 * item[=].answerOption[0].valueCoding.display = "I have no problems in walking about"
 * item[=].answerOption[0].valueCoding.code = #1
 </code></pre></div></div>
 
-<h3 id="decision-guide">Decision Guide</h3>
+<h4 id="decision-guide">Decision Guide</h4>
 
 <p><strong>First check the Questionnaire Capabilities:</strong></p>
 
@@ -831,7 +809,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 16:54+0000">2026-11-30</span>
+          Generated <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -854,10 +832,23 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

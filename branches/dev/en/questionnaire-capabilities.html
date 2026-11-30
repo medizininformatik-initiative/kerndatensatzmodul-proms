@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -248,6 +249,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
@@ -260,6 +262,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -309,28 +312,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div class="markdown-toc">
-<ul id="markdown-toc">
-  <li><a href="#questionnaire-variant-architecture-separation-of-concerns" id="markdown-toc-questionnaire-variant-architecture-separation-of-concerns">Questionnaire Variant Architecture: Separation of Concerns</a>    <ul>
-      <li><a href="#the-architectural-insight" id="markdown-toc-the-architectural-insight">The Architectural Insight</a></li>
-      <li><a href="#the-architectural-breakthrough" id="markdown-toc-the-architectural-breakthrough">The Architectural Breakthrough</a></li>
-      <li><a href="#implementation-example-eq-5d-5l" id="markdown-toc-implementation-example-eq-5d-5l">Implementation Example: EQ-5D-5L</a></li>
-      <li><a href="#advanced-workflow-scenarios" id="markdown-toc-advanced-workflow-scenarios">Advanced Workflow Scenarios</a></li>
-      <li><a href="#technical-implementation-details" id="markdown-toc-technical-implementation-details">Technical Implementation Details</a></li>
-      <li><a href="#advantages-of-the-separation-of-concerns-architecture" id="markdown-toc-advantages-of-the-separation-of-concerns-architecture">Advantages of the Separation-of-Concerns Architecture</a></li>
-      <li><a href="#conclusion" id="markdown-toc-conclusion">Conclusion</a></li>
-    </ul>
-  </li>
-</ul>
-
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<h2 id="questionnaire-variant-architecture-separation-of-concerns">Questionnaire Variant Architecture: Separation of Concerns</h2>
 
-<h3 id="the-architectural-insight">The Architectural Insight</h3>
+<h3 id="questionnaire-variant-architecture-separation-of-concerns">Questionnaire Variant Architecture: Separation of Concerns</h3>
+
+<h4 id="the-architectural-insight">The Architectural Insight</h4>
 
 <p>The MII PRO module implements a sophisticated pattern for separation of concerns for questionnaires, where different variants of the same questionnaire serve different purposes within the healthcare data workflow. This architecture enables maximum flexibility while maintaining semantic consistency across different use cases.</p>
 
-<h4 id="base-capabilities-building-block-principle">Base Capabilities (Building Block Principle)</h4>
+<h5 id="base-capabilities-building-block-principle">Base Capabilities (Building Block Principle)</h5>
 
 <ol>
   <li><strong>Collectable</strong>: How data is ENTERED by users</li>
@@ -342,9 +334,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>The crucial insight is that a concrete deployment often requires <strong>neither single nor all capabilities, but combinations</strong> that define specific use cases.</p>
 
-<h4 id="use-case-based-capability-combinations">Use Case-Based Capability Combinations</h4>
+<h5 id="use-case-based-capability-combinations">Use Case-Based Capability Combinations</h5>
 
-<h5 id="use-case-1-interactive-data-collection-with-real-time-scoring">Use Case 1: Interactive Data Collection with Real-Time Scoring</h5>
+<h6 id="use-case-1-interactive-data-collection-with-real-time-scoring">Use Case 1: Interactive Data Collection with Real-Time Scoring</h6>
 <p><strong>Capabilities</strong>: <code class="language-plaintext highlighter-rouge">[collectable, calculatable, displayable]</code></p>
 <ul>
   <li>Patient enters data</li>
@@ -353,7 +345,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Example</strong>: DiGA smartphone app with live score updates</li>
 </ul>
 
-<h5 id="use-case-2-mobile-data-collection---server-side-calculation">Use Case 2: Mobile Data Collection -&gt; Server-Side Calculation</h5>
+<h6 id="use-case-2-mobile-data-collection---server-side-calculation">Use Case 2: Mobile Data Collection -&gt; Server-Side Calculation</h6>
 <p><strong>Capabilities Client</strong>: <code class="language-plaintext highlighter-rouge">[collectable]</code>
 <strong>Capabilities Server</strong>: <code class="language-plaintext highlighter-rouge">[populatable, calculatable, extractable]</code></p>
 <ul>
@@ -363,7 +355,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Example</strong>: Lightweight mobile PRO app</li>
 </ul>
 
-<h5 id="use-case-3-historical-data-recalculation">Use Case 3: Historical Data Recalculation</h5>
+<h6 id="use-case-3-historical-data-recalculation">Use Case 3: Historical Data Recalculation</h6>
 <p><strong>Capabilities</strong>: <code class="language-plaintext highlighter-rouge">[populatable, calculatable, extractable]</code></p>
 <ul>
   <li>No user interaction</li>
@@ -372,7 +364,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Example</strong>: Migration to new scoring algorithms or data harmonization</li>
 </ul>
 
-<h5 id="use-case-4-clinical-results-view">Use Case 4: Clinical Results View</h5>
+<h6 id="use-case-4-clinical-results-view">Use Case 4: Clinical Results View</h6>
 <p><strong>Capabilities</strong>: <code class="language-plaintext highlighter-rouge">[populatable, displayable]</code></p>
 <ul>
   <li>Read-only access</li>
@@ -381,7 +373,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Example</strong>: Physician dashboard in the HIS</li>
 </ul>
 
-<h5 id="use-case-5-pure-data-collection">Use Case 5: Pure Data Collection</h5>
+<h6 id="use-case-5-pure-data-collection">Use Case 5: Pure Data Collection</h6>
 <p><strong>Capabilities</strong>: <code class="language-plaintext highlighter-rouge">[collectable, extractable]</code></p>
 <ul>
   <li>Collects data without calculation</li>
@@ -390,9 +382,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Example</strong>: Paper-to-digital capture</li>
 </ul>
 
-<h3 id="the-architectural-breakthrough">The Architectural Breakthrough</h3>
+<h4 id="the-architectural-breakthrough">The Architectural Breakthrough</h4>
 
-<h4 id="pre-population-workflow-pattern">Pre-Population Workflow Pattern</h4>
+<h5 id="pre-population-workflow-pattern">Pre-Population Workflow Pattern</h5>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Collectable Questionnaire -&gt; QuestionnaireResponse -&gt; Calculatable Questionnaire -&gt; Calculated Scores -&gt; Observation Resources
 </code></pre></div></div>
@@ -412,7 +404,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Evolution</strong>: Calculation logic can evolve independently from collection</li>
 </ol>
 
-<h3 id="implementation-example-eq-5d-5l">Implementation Example: EQ-5D-5L</h3>
+<h4 id="implementation-example-eq-5d-5l">Implementation Example: EQ-5D-5L</h4>
 
 <p>The EQ-5D-5L questionnaire demonstrates this architecture perfectly:</p>
 
@@ -439,9 +431,9 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
 // Contains FHIRPath expressions for index, VAS, profile scores
 </code></pre></div></div>
 
-<h3 id="advanced-workflow-scenarios">Advanced Workflow Scenarios</h3>
+<h4 id="advanced-workflow-scenarios">Advanced Workflow Scenarios</h4>
 
-<h4 id="scenario-1-mobile-collection---server-side-calculation">Scenario 1: Mobile Collection -&gt; Server-Side Calculation</h4>
+<h5 id="scenario-1-mobile-collection---server-side-calculation">Scenario 1: Mobile Collection -&gt; Server-Side Calculation</h5>
 <ol>
   <li>Patient uses mobile app with <strong>Collectable</strong> variant</li>
   <li>QuestionnaireResponse is sent to the server</li>
@@ -450,7 +442,7 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
   <li>Clinician views results via <strong>Displayable</strong> variant</li>
 </ol>
 
-<h4 id="scenario-2-research-data-collection---multiple-scoring-algorithms">Scenario 2: Research Data Collection -&gt; Multiple Scoring Algorithms</h4>
+<h5 id="scenario-2-research-data-collection---multiple-scoring-algorithms">Scenario 2: Research Data Collection -&gt; Multiple Scoring Algorithms</h5>
 <ol>
   <li>A single <strong>Collectable</strong> variant across all study centers</li>
   <li>Multiple <strong>Calculatable</strong> variants for different scoring approaches:
@@ -463,16 +455,16 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
   <li>All calculations use the same source data</li>
 </ol>
 
-<h4 id="scenario-3-historical-data-migration">Scenario 3: Historical Data Migration</h4>
+<h5 id="scenario-3-historical-data-migration">Scenario 3: Historical Data Migration</h5>
 <ol>
   <li>Legacy data imported as QuestionnaireResponses</li>
   <li><strong>Calculatable</strong> variants applied retrospectively</li>
   <li>Standardized scores generated for historical comparisons</li>
 </ol>
 
-<h3 id="technical-implementation-details">Technical Implementation Details</h3>
+<h4 id="technical-implementation-details">Technical Implementation Details</h4>
 
-<h4 id="capability-extensions">Capability Extensions</h4>
+<h5 id="capability-extensions">Capability Extensions</h5>
 <p>The questionnaire capabilities are implemented as separate boolean sub-extensions:</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>//FSH
@@ -494,14 +486,14 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
 
 <p>This boolean structure enables flexible capability combinations, as multiple capabilities can be active simultaneously.</p>
 
-<h4 id="pre-population-mechanism">Pre-Population Mechanism</h4>
+<h5 id="pre-population-mechanism">Pre-Population Mechanism</h5>
 <p>Utilization of SDC pre-population capabilities:</p>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* extension[sdc-questionnaire-sourceQueries].valueReference = Reference(QuestionnaireResponse/collected-data)
 * extension[sdc-questionnaire-launchContext].extension[name].valueId = "sourceResponse"
 * extension[sdc-questionnaire-launchContext].extension[type].valueCode = #QuestionnaireResponse
 </code></pre></div></div>
 
-<h3 id="advantages-of-the-separation-of-concerns-architecture">Advantages of the Separation-of-Concerns Architecture</h3>
+<h4 id="advantages-of-the-separation-of-concerns-architecture">Advantages of the Separation-of-Concerns Architecture</h4>
 
 <ol>
   <li><strong>Maintainability</strong>: Changes to calculation logic do not affect collection</li>
@@ -528,7 +520,7 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
 
 <p>These advanced capabilities will further improve the integration of PROs into clinical decision-making processes and quality assurance.</p>
 
-<h3 id="conclusion">Conclusion</h3>
+<h4 id="conclusion">Conclusion</h4>
 
 <p>The separation of displayable, collectable, and calculatable questionnaire capabilities provides a structured approach for PRO implementation. This division into fundamentally different responsibilities, which can be combined as needed, supports the development of flexible and maintainable systems for Patient-Reported Outcomes and their instruments.</p>
 
@@ -559,7 +551,7 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 16:54+0000">2026-11-30</span>
+          Generated <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -582,10 +574,23 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

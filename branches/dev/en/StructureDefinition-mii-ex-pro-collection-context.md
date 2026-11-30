@@ -45,7 +45,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-pro-collec
   "name" : "MII_EX_PRO_Collection_Context",
   "title" : "MII EX PRO Collection Context",
   "status" : "draft",
-  "date" : "2026-11-30T16:54:17+00:00",
+  "date" : "2026-11-30T18:15:58+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

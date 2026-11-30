@@ -5,6 +5,8 @@
 
 ## PRO Library
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Die PRO-Bibliothek ist die strukturierte Sammlung der Patient-Reported Outcome Measures (PROMs) des Moduls, standardisiert für das deutsche Gesundheitswesen. Jedes Instrument folgt derselben Architektur — kanonische linkIds, Antwortskalen mit ordinalen Gewichten, Score-Item plus ObservationDefinition — und deklariert seine [Capabilities](questionnaire-capabilities.md) (displayable, collectable, calculatable, extractable, populatable, domain-aligned) maschinenlesbar in der Questionnaire-Ressource selbst; die Instrumentenseiten benennen sie im Einzelnen. Wie und von wem Scores berechnet werden, steht auf der [Scoring](scoring.md)-Seite.
 
 ### Instrumente

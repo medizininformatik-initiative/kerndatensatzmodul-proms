@@ -6,6 +6,8 @@
 
 ## Computer-Adaptive Testing (CAT)
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Was CAT ist
 
 **Computer-adaptives Testen (CAT)** wählt die nächste Frage während der Erhebung aus, abhängig von den bereits gegebenen Antworten. Ein IRT-Modell (Item-Response-Theorie) schätzt nach jeder Antwort den latenten Merkmalswert der antwortenden Person und wählt aus einer **Itembank** das Item, das an der aktuellen Schätzung am informativsten ist. Die Erhebung endet, sobald die Schätzung präzise genug ist — typischerweise nach 4–8 Items statt fester 20–30, bei vergleichbarer Messpräzision.

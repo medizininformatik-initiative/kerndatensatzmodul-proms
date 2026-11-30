@@ -6,6 +6,8 @@
 
 ## WHODAS 2.0
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Der **WHODAS 2.0** (WHO Disability Assessment Schedule 2.0) ist das generische Instrument der WHO zur Erfassung von **Funktionsfähigkeit und Beeinträchtigung** über alle Erkrankungen hinweg, methodisch an der ICF (International Classification of Functioning, Disability and Health) ausgerichtet. Diese Implementierung nutzt die **12-Item-Kurzform (Selbstauskunft)**.

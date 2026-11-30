@@ -6,11 +6,13 @@
 
 ## ID Systematics
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Eine konsistente Systematik der Identifier ist essentiell für die standardisierte Darstellung von PRO-Daten im MII-Kontext.
 
 **Wichtige Abgrenzung**: Identifier sind explizit als MII-interne Business Identifier zu verstehen und nicht zu verwechseln mit semantischen Codes (LOINC, SNOMED CT) von Fragebögen und Fragebogen-Items, die der terminologischen Annotation in offenen Standards dienen.
 
-## Anwendungsbereiche für Identifier
+### Anwendungsbereiche für Identifier
 
 Identifier werden in folgenden Kontexten benötigt:
 
@@ -21,11 +23,11 @@ Identifier werden in folgenden Kontexten benötigt:
 1. **Score-Identifikation**: Eindeutige Kennzeichnung von Score-Definitionen (z.B. EQ-5D-VAS-Score)
 1. **Domänen-Identifikation**: Kennzeichnung gesundheitsbezogener Domänen (z.B. Depression, Angst)
 
-## FHIR Ressourcen- und Dateinamenkonventionen
+### FHIR Ressourcen- und Dateinamenkonventionen
 
 Das MII PRO-Modul folgt dem etablierten MII-Benennungsschema:
 
-### Grundstruktur
+#### Grundstruktur
 
 ```
 mii-[typ]-[modul]-[spezifikation]
@@ -36,9 +38,9 @@ mii-[typ]-[modul]-[spezifikation]
 * **[modul]**: `pro` (Patient-Reported Outcomes)
 * **[spezifikation]**: Detaillierte Beschreibung des Artefakts
 
-### Ressourcentyp-Abkürzungen
+#### Ressourcentyp-Abkürzungen
 
-#### Allgemeine MII-Konventionen
+##### Allgemeine MII-Konventionen
 
 Diese Abkürzungen werden MII-weit in allen Modulen verwendet:
 
@@ -52,7 +54,7 @@ Diese Abkürzungen werden MII-weit in allen Modulen verwendet:
 | `exa` | Example | Beliebige Ressource | `mii-exa-pro-phq-9-response` |
 | `lm` | LogicalModel | StructureDefinition (LogicalModel) | `mii-lm-pro` |
 
-#### PRO-Modul spezifische Ergänzungen
+##### PRO-Modul spezifische Ergänzungen
 
 Diese Abkürzungen sind spezifisch für das PRO-Modul entwickelt worden:
 
@@ -71,22 +73,22 @@ eingeordnet werden sollten, je nach ihrem Verwendungszweck.
 
 **Wichtig**: Dateinamen und Ressourcen-IDs sind identisch und verwenden durchgehend Kleinschreibung mit Bindestrichen.
 
-## Namespace-Systematik für Fragebögen
+### Namespace-Systematik für Fragebögen
 
-### Grundprinzipien
+#### Grundprinzipien
 
 * **Menschenlesbarkeit**: Verwendung aussagekräftiger, verständlicher Bezeichnungen statt gehashter Strings
 * **Konsistenz**: Einheitliche Schreibweise und Struktur innerhalb des Namespaces
 * **Eindeutigkeit**: Klare Abgrenzung verschiedener Instrumente und Versionen
 
-### Namespace-Struktur für Questionnaires
+#### Namespace-Struktur für Questionnaires
 
 ```
 mii-qst-pro-[organisation]-[instrument]-[variant]
 
 ```
 
-#### Herausforderungen bei der Namespace-Definition
+##### Herausforderungen bei der Namespace-Definition
 
 **Problem**: PROM-Instrumenteabkürzungen sind nicht eindeutig und können in verschiedenen Fachgebieten identische Bezeichnungen haben.
 
@@ -100,9 +102,9 @@ mii-qst-pro-[organisation]-[instrument]-[variant]
 
 **Wichtiger Hinweis**: Diese unterschiedlichen Fragebögen können identische oder vergleichbare Scores produzieren, was bei der Score-Zuordnung berücksichtigt werden muss.
 
-### Etablierte Namespaces (Aktueller Stand)
+#### Etablierte Namespaces (Aktueller Stand)
 
-#### Nach Organisation strukturiert:
+##### Nach Organisation strukturiert:
 
 ```
 # EuroQol-Organisation
@@ -126,18 +128,18 @@ mii-qst-pro-beck-bdi2         # Beck Depression Inventory-II
 
 **Hinweis**: Die Namespace-Systematik wird kontinuierlich erweitert und verfeinert, basierend auf den Anforderungen neuer Instrumente.
 
-## LinkId-Konventionen für Questionnaire-Items
+### LinkId-Konventionen für Questionnaire-Items
 
-### Grundstruktur für linkIds
+#### Grundstruktur für linkIds
 
 ```
 [instrument-prefix]-[item-type]-[identifier]
 
 ```
 
-### Aktuell implementierte Patterns
+#### Aktuell implementierte Patterns
 
-#### 1. Fragenkürzel + Nummerierung (mit führenden Nullen)
+##### 1. Fragenkürzel + Nummerierung (mit führenden Nullen)
 
 **Pattern**: `{instrument}-q{number}` (Nummer immer zweistellig mit führender Null)
 
@@ -156,7 +158,7 @@ bdi-bdi2-score-total # Gesamtscore
 
 ```
 
-#### 2. EuroQol Domain-basierte IDs
+##### 2. EuroQol Domain-basierte IDs
 
 **Pattern**: `{instrument}-q{number}-{domain-code}` (Nummer zweistellig)
 
@@ -171,7 +173,7 @@ euroqol-eq5d5l-vas       # Visual Analog Scale
 
 ```
 
-#### 3. PROMIS Item Bank IDs
+##### 3. PROMIS Item Bank IDs
 
 **Pattern**: `{instrument}-{item-bank-id}` (basierend auf offiziellen PROMIS-Codes)
 
@@ -190,7 +192,7 @@ promis-pfa53             # Physical Function Item
 
 ```
 
-### Score-Item Konventionen
+#### Score-Item Konventionen
 
 **Pattern**: `{instrument}-{score-type}-{variant}`
 
@@ -205,9 +207,9 @@ promis-pfa53             # Physical Function Item
 
 ```
 
-### Spezielle Item-Typen
+#### Spezielle Item-Typen
 
-#### Display-Items (Instruktionen, Beschreibungen)
+##### Display-Items (Instruktionen, Beschreibungen)
 
 ```
 {instrument}.Description        # Hauptbeschreibung/Instruktion
@@ -223,7 +225,7 @@ PROMIS-Depression.Description   # PROMIS Depression Instruktion
 
 ```
 
-### Entscheidungsmatrix für linkId-Patterns
+#### Entscheidungsmatrix für linkId-Patterns
 
 | | | |
 | :--- | :--- | :--- |
@@ -233,7 +235,7 @@ PROMIS-Depression.Description   # PROMIS Depression Instruktion
 | **Score-Items** | score-type Suffix | `phq-phq9-score-total` |
 | **Display-Items** | .Description Pattern | `PHQ-9.Description` |
 
-### Konsistenzregeln
+#### Konsistenzregeln
 
 1. **Kleinschreibung**: Alle linkIds verwenden durchgehend Kleinschreibung
 1. **Bindestriche**: Trennung von Komponenten durch Bindestriche (keine Unterstriche)
@@ -242,7 +244,7 @@ PROMIS-Depression.Description   # PROMIS Depression Instruktion
 1. **Eindeutigkeit**: LinkIds müssen innerhalb eines Fragebogens eindeutig sein
 1. **Menschenlesbarkeit**: IDs sollten für Entwickler und Kliniker verständlich sein
 
-### Umgang mit internationalen Standards
+#### Umgang mit internationalen Standards
 
 **LOINC-Integration**: Wo verfügbar, wird LOINC als code-Element verwendet, während linkId der MII-internen Systematik folgt:
 
@@ -262,9 +264,9 @@ PROMIS-Depression.Description   # PROMIS Depression Instruktion
 
 ```
 
-### Herausforderungen und Lösungsansätze
+#### Herausforderungen und Lösungsansätze
 
-#### Problem: Mehrfachverwendung von Items
+##### Problem: Mehrfachverwendung von Items
 
 **Situation**: PROMIS-Items können in verschiedenen Fragebögen vorkommen (z.B. EDDEP04 in PROMIS-29 und PROMIS Depression SF 4a)
 
@@ -274,7 +276,7 @@ PROMIS-Depression.Description   # PROMIS Depression Instruktion
 * Wiederverwendbarkeit von Validierungslogik
 * Konsistente Datenauswertung
 
-#### Problem: Fehlende offizielle Item-IDs
+##### Problem: Fehlende offizielle Item-IDs
 
 **Situation**: Nicht alle Instrumente haben standardisierte Item-Codes
 
@@ -286,7 +288,7 @@ PROMIS-Depression.Description   # PROMIS Depression Instruktion
 
 ```
 
-### Best Practices für neue Instrumente
+#### Best Practices für neue Instrumente
 
 1. **Prüfe auf offizielle Item-IDs**: Verwende etablierte Codes (PROMIS, LOINC) wo vorhanden
 1. **Konsistente Präfixe**: Orientiere dich an bestehenden Namespace-Konventionen
@@ -294,13 +296,13 @@ PROMIS-Depression.Description   # PROMIS Depression Instruktion
 1. **Domain-Codes**: Ergänze bei strukturierten Instrumenten Domain-Abkürzungen
 1. **Score-Suffix**: Verwende klare Score-Bezeichnungen (-score-total, -score-raw, etc.)
 
-## Terminologie-Strategien für Antwortoptionen
+### Terminologie-Strategien für Antwortoptionen
 
-### Strategische Entscheidung: answerOption vs answerValueSet
+#### Strategische Entscheidung: answerOption vs answerValueSet
 
 Die Wahl zwischen inline `answerOption` und externen `answerValueSet` Definitionen ist eine grundlegende Architekturentscheidung, die die Wartbarkeit, Wiederverwendbarkeit und Interoperabilität maßgeblich beeinflusst.
 
-### Entscheidungsmatrix
+#### Entscheidungsmatrix
 
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
@@ -308,9 +310,9 @@ Die Wahl zwischen inline `answerOption` und externen `answerValueSet` Definition
 | **Inline answerOption + Simple Codes** | Einfache, statische Listen (max. 5 Optionen) + displayable | EQ-5D-5L | Minimale Komplexität, direkter Code | Keine Wiederverwendbarkeit |
 | **answerValueSet + MII CodeSystem** | Capabilities-basiert: displayable=false, calculatable=true | BDI-II | Optimiert für Score-only, kein Display-Overhead, deutsche Spezifika | Nicht für interaktive Formulare |
 
-### Implementierungsbeispiele
+#### Implementierungsbeispiele
 
-#### Pattern 1: LOINC + itemWeight Extensions (PHQ-9)
+##### Pattern 1: LOINC + itemWeight Extensions (PHQ-9)
 
 ```
 //FSH
@@ -322,7 +324,7 @@ Die Wahl zwischen inline `answerOption` und externen `answerValueSet` Definition
 
 ```
 
-#### Pattern 2: MII CodeSystem + ValueSet (BDI-II)
+##### Pattern 2: MII CodeSystem + ValueSet (BDI-II)
 
 ```
 //FSH
@@ -335,7 +337,7 @@ Die Wahl zwischen inline `answerOption` und externen `answerValueSet` Definition
 
 ```
 
-#### Pattern 3: Einfache Inline Codes (EQ-5D-5L)
+##### Pattern 3: Einfache Inline Codes (EQ-5D-5L)
 
 ```
 //FSH
@@ -344,7 +346,7 @@ Die Wahl zwischen inline `answerOption` und externen `answerValueSet` Definition
 
 ```
 
-### Entscheidungshilfe
+#### Entscheidungshilfe
 
 **Prüfe zuerst die Questionnaire Capabilities:**
 

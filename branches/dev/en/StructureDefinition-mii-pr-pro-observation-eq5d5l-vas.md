@@ -43,7 +43,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-observ
   "title" : "MII PR PRO Observation EQ-5D-5L VAS",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T16:54:17+00:00",
+  "date" : "2026-11-30T18:15:58+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

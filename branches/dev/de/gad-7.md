@@ -6,6 +6,8 @@
 
 ## GAD-7
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Der **GAD-7** (Generalized Anxiety Disorder Scale-7) ist das Standardinstrument zum Screening auf eine **generalisierte Angststörung**. Sieben Items erfassen die Häufigkeit von Angstsymptomen in den letzten zwei Wochen auf einer vierstufigen Skala (0 = überhaupt nicht bis 3 = beinahe jeden Tag).

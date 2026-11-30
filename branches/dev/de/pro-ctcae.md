@@ -6,6 +6,8 @@
 
 ## PRO-CTCAE
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Übersicht
 
 Das **PRO-CTCAE** ist ein vom US National Cancer Institute (NCI) entwickeltes Messsystem zur patientenberichteten Erfassung symptomatischer Nebenwirkungen in onkologischen klinischen Studien. Anders als klassische PRO-Instrumente ist PRO-CTCAE keine einzelne Fragebogeninstanz, sondern eine **Item-Bibliothek**, aus der studien- und tumorspezifische Fragebögen zusammengestellt werden.

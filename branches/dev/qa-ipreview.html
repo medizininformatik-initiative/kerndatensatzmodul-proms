@@ -1,10 +1,11 @@
-<html>
+<html lang="en">
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
     <title>IP Review</title>
     <link rel="stylesheet" href="fhir.css"/>
   </head>
   <body>
+    <h1>IP Review</h1>
     <h2>Unattributed Code Systems</h2>
     <ul>
       <li>
@@ -59,8 +60,8 @@ This fragment is available on       <a href="en/downloads.html">en/downloads.htm
 
         <li>
 ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page:           <a href="https://www.iso.org/iso-3166-country-codes.html">https://www.iso.org/iso-3166-country-codes.html</a>
-          <div onClick="if (document.getElementById('ipp2_1').innerHTML != '') {document.getElementById('ipp_1').innerHTML = document.getElementById('ipp2_1').innerHTML; document.getElementById('ipp2_1').innerHTML = ''}" id="ipp_1" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+          <div id="ipp_1" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_1'); var s = document.getElementById('ipp2_1'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_1">
 
@@ -70,8 +71,8 @@ ISO maintains the copyright on the country codes, and controls its use carefully
                 <a href="http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html">ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code</a>
 :                 <a href="ConceptMap-mii-cm-pro-gad-7-linkids.html">ConceptMap/mii-cm-pro-gad-7-linkids</a>
 ,                 <a href="ConceptMap-mii-cm-pro-phq-9-linkid-migration.html">ConceptMap/mii-cm-pro-phq-9-linkid-migration</a>
-                <span onClick="document.getElementById('ips_1').innerHTML = document.getElementById('ips2_1').innerHTML" id="ips_1">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 114 more</span>                </span>
+                <span id="ips_1">
+... <button onClick="var s = document.getElementById('ips_1'); s.innerHTML = document.getElementById('ips2_1').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 114 more</button>                </span>
                 <span style="display: none" id="ips2_1">
 , <a href="ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html">MII_CM_PRO_Trigger_Event_Type_To_Wales</a>, <a href="CapabilityStatement-mii-cps-pro-capabilitystatement.html">MII_CPS_PRO_CapabilityStatement</a>, <a href="CodeSystem-mii-cs-pro-bdi-bdi2.html">MII_CS_PRO_BDI_BDI2_AnswerList</a>, <a href="CodeSystem-mii-cs-pro-dass-21.html">MII_CS_PRO_DASS_21</a>, <a href="CodeSystem-mii-cs-pro-eortc-qlq-c30.html">MII_CS_PRO_EORTC_QLQ_C30</a>, <a href="CodeSystem-mii-cs-pro-eq-5d-value-set.html">MII_CS_PRO_EQ_5D_ValueSet</a>, <a href="CodeSystem-mii-cs-pro-isr-z-answers.html">MII_CS_PRO_ISR_Z_Answers</a>, <a href="CodeSystem-mii-cs-pro-loinc-supplement.html">MII_CS_PRO_LOINC_Supplement</a>, <a href="CodeSystem-mii-cs-pro-midos2.html">MII_CS_PRO_MIDOS2</a>, <a href="CodeSystem-mii-cs-pro-phq-15-answers.html">MII_CS_PRO_PHQ_15_Answers</a>, <a href="CodeSystem-mii-cs-pro-pro-ctcae.html">MII_CS_PRO_PRO_CTCAE</a>, <a href="CodeSystem-mii-cs-pro-questionnaire-catalogue.html">MII_CS_PRO_Questionnaire_Catalogue</a>, <a href="CodeSystem-mii-cs-pro-ssd-12-answers.html">MII_CS_PRO_SSD_12_Answers</a>, <a href="CodeSystem-mii-cs-pro-score-catalogue.html">MII_CS_PRO_Score_Catalogue</a>, <a href="CodeSystem-mii-cs-pro-trigger-event-type.html">MII_CS_PRO_Trigger_Event_Type</a>, <a href="CodeSystem-mii-cs-pro-whodas-12.html">MII_CS_PRO_WHODAS_12</a>, <a href="StructureDefinition-mii-ex-pro-collection-context.html">MII_EX_PRO_Collection_Context</a>, <a href="StructureDefinition-mii-ex-pro-score-score-health-correlation.html">MII_EX_PRO_Score_Score_Health_Correlation</a>, <a href="index.html">MII_IG_PRO</a>, <a href="StructureDefinition-mii-lm-pro.html">MII_LM_PRO</a>, <a href="StructureDefinition-mii-pr-pro-depression-t-score.html">MII_PR_PRO_Depression_T_Score</a>, <a href="StructureDefinition-mii-pr-pro-observation-bdi-ii.html">MII_PR_PRO_Observation_BDI_II</a>, <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-index.html">MII_PR_PRO_Observation_EQ5D5L_Index</a>, <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-profile.html">MII_PR_PRO_Observation_EQ5D5L_Profile</a>, <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html">MII_PR_PRO_Observation_EQ5D5L_VAS</a>, <a href="StructureDefinition-mii-pr-pro-observation-phq-15.html">MII_PR_PRO_Observation_PHQ_15</a>, <a href="StructureDefinition-mii-pr-pro-observation-phq-9.html">MII_PR_PRO_Observation_PHQ_9</a>, <a href="StructureDefinition-mii-pr-pro-observation-whodas12.html">MII_PR_PRO_Observation_WHODAS_12</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-anxiety-tscore.html">MII_PR_PRO_PROMIS_29_Anxiety_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-depression-tscore.html">MII_PR_PRO_PROMIS_29_Depression_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-fatigue-tscore.html">MII_PR_PRO_PROMIS_29_Fatigue_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-pain-intensity.html">MII_PR_PRO_PROMIS_29_Pain_Intensity</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-pain-interference-tscore.html">MII_PR_PRO_PROMIS_29_Pain_Interference_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-physical-function-tscore.html">MII_PR_PRO_PROMIS_29_Physical_Function_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-sleep-disturbance-tscore.html">MII_PR_PRO_PROMIS_29_Sleep_Disturbance_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-social-function-tscore.html">MII_PR_PRO_PROMIS_29_Social_Function_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-raw-score.html">MII_PR_PRO_PROMIS_Cognitive_Function_SF4a_Raw_Score</a>, <a href="StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-tscore.html">MII_PR_PRO_PROMIS_Cognitive_Function_SF4a_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score.html">MII_PR_PRO_PROMIS_Depression_SF4a_Raw_Score</a>, <a href="StructureDefinition-mii-pr-pro-questionnaire.html">MII_PR_PRO_Questionnaire</a>, <a href="StructureDefinition-mii-pr-pro-questionnaire-response.html">MII_PR_PRO_QuestionnaireResponse</a>, <a href="StructureDefinition-mii-ex-pro-questionnaire-capabilities.html">MII_PR_PRO_Questionnaire_Capabilities</a>, <a href="StructureDefinition-mii-pr-pro-score-blueprint.html">MII_PR_PRO_Score_Blueprint</a>, <a href="StructureDefinition-mii-pr-pro-score-instance.html">MII_PR_PRO_Score_Instance</a>, <a href="Questionnaire-mii-qst-pro-midos-midos2.html">MII_QST_PRO_MIDOS_MIDOS2</a>, <a href="Questionnaire-mii-qst-pro-pro-ctcae-breast-de.html">MII_QST_PRO_PRO_CTCAE_Breast_DE</a>, <a href="Questionnaire-mii-qst-pro-pro-ctcae-onkologisches-basisscreening.html">MII_QST_PRO_PRO_CTCAE_Onkologisches_Basisscreening</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-code.html">MII_SP_PRO_ObservationDefinition_Code</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-permitted-datatype.html">MII_SP_PRO_ObservationDefinition_PermittedDataType</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-preferred-report-name.html">MII_SP_PRO_ObservationDefinition_PreferredReportName</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-interval-category.html">MII_SP_PRO_ObservationDefinition_QualifiedInterval_Category</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-unit.html">MII_SP_PRO_ObservationDefinition_QuantitativeDetails_Unit</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-health-correlation.html">MII_SP_PRO_ObservationDefinition_ScoreHealthCorrelation</a>, <a href="SearchParameter-mii-sp-pro-questionnaire-capabilities.html">MII_SP_PRO_Questionnaire_Capabilities</a>, <a href="ValueSet-mii-vs-pro-bdi-bdi2-long.html">MII_VS_PRO_BDI_BDI2_AnswerListLong</a>, <a href="ValueSet-mii-vs-pro-bdi-bdi2-short.html">MII_VS_PRO_BDI_BDI2_AnswerListShort</a>, <a href="ValueSet-mii-vs-pro-collection-purpose.html">MII_VS_PRO_Collection_Purpose</a>, <a href="ValueSet-mii-vs-pro-dass-21-answer-list.html">MII_VS_PRO_DASS_21_Answer_List</a>, <a href="ValueSet-mii-vs-pro-eortc-qlq-c30-scale-4pt.html">MII_VS_PRO_EORTC_QLQ_C30_Scale_4pt</a>, <a href="ValueSet-mii-vs-pro-eortc-qlq-c30-scale-7pt.html">MII_VS_PRO_EORTC_QLQ_C30_Scale_7pt</a>, <a href="ValueSet-mii-vs-pro-eortc-qlq-c30-scale-role.html">MII_VS_PRO_EORTC_QLQ_C30_Scale_Role</a>, <a href="ValueSet-mii-vs-pro-isr-z-answers.html">MII_VS_PRO_ISR_Z_Answers</a>, <a href="ValueSet-mii-vs-pro-midos2-severity.html">MII_VS_PRO_MIDOS2_Severity</a>, <a href="ValueSet-mii-vs-pro-midos2-wellbeing.html">MII_VS_PRO_MIDOS2_Wellbeing</a>, <a href="ValueSet-mii-vs-pro-phq-9-answer-list-ll358-3.html">MII_VS_PRO_PHQ9_AnswerList_LL3583</a>, <a href="ValueSet-mii-vs-pro-phq-9-answer-list-ll359-1.html">MII_VS_PRO_PHQ9_AnswerList_LL3591</a>, <a href="ValueSet-mii-vs-pro-phq-15-answers.html">MII_VS_PRO_PHQ_15_Answers</a>, <a href="ValueSet-mii-vs-pro-promis-frequency-response-scale.html">MII_VS_PRO_PROMIS_Frequency_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-intensity-response-scale.html">MII_VS_PRO_PROMIS_Intensity_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-physical-function-response-scale.html">MII_VS_PRO_PROMIS_Physical_Function_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-social-roles-response-scale.html">MII_VS_PRO_PROMIS_Social_Roles_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-frequency.html">MII_VS_PRO_PRO_CTCAE_Frequency</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-frequency-sexual.html">MII_VS_PRO_PRO_CTCAE_Frequency_Sexual</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-interference.html">MII_VS_PRO_PRO_CTCAE_Interference</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence.html">MII_VS_PRO_PRO_CTCAE_Presence</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence-na.html">MII_VS_PRO_PRO_CTCAE_Presence_NA</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence-sexual.html">MII_VS_PRO_PRO_CTCAE_Presence_Sexual</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity.html">MII_VS_PRO_PRO_CTCAE_Severity</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity-radiation.html">MII_VS_PRO_PRO_CTCAE_Severity_Radiation</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity-sexual.html">MII_VS_PRO_PRO_CTCAE_Severity_Sexual</a>, <a href="ValueSet-mii-vs-pro-ssd-12-answers.html">MII_VS_PRO_SSD_12_Answers</a>, <a href="ValueSet-mii-vs-pro-trigger-event-type.html">MII_VS_PRO_Trigger_Event_Type</a>, <a href="ValueSet-mii-vs-pro-whodas-12-answer-list.html">MII_VS_PRO_WHODAS_12_Answer_List</a>, <a href="TestScript-promis29-terminology.html">PROMIS-29 Scoring — Terminologie der Antwortoptionen</a>, <a href="TestScript-promis29-scoring.html">PROMIS-29 Scoring — Validierung und Persistenz</a>, <a href="Questionnaire-mii-qst-pro-bdi-bdi2.html">Questionnaire/mii-qst-pro-bdi-bdi2</a>, <a href="Questionnaire-mii-qst-pro-ces-d.html">Questionnaire/mii-qst-pro-ces-d</a>, <a href="Questionnaire-mii-qst-pro-dass-dass21.html">Questionnaire/mii-qst-pro-dass-dass21</a>, <a href="Questionnaire-mii-qst-pro-eortc-qlq-c30.html">Questionnaire/mii-qst-pro-eortc-qlq-c30</a>, <a href="Questionnaire-mii-qst-pro-epds.html">Questionnaire/mii-qst-pro-epds</a>, <a href="Questionnaire-mii-qst-pro-euronet-soma.html">Questionnaire/mii-qst-pro-euronet-soma</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-displayable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-minimal.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal</a>, <a href="Questionnaire-mii-qst-pro-gad-7.html">Questionnaire/mii-qst-pro-gad-7</a>, <a href="Questionnaire-mii-qst-pro-hads.html">Questionnaire/mii-qst-pro-hads</a>, <a href="Questionnaire-mii-qst-pro-isr-z.html">Questionnaire/mii-qst-pro-isr-z</a>, <a href="Questionnaire-mii-qst-pro-k6.html">Questionnaire/mii-qst-pro-k6</a>, <a href="Questionnaire-mii-qst-pro-pc-ptsd.html">Questionnaire/mii-qst-pro-pc-ptsd</a>, <a href="Questionnaire-mii-qst-pro-phq-15.html">Questionnaire/mii-qst-pro-phq-15</a>, <a href="Questionnaire-mii-qst-pro-phq-9.html">Questionnaire/mii-qst-pro-phq-9</a>, <a href="Questionnaire-mii-qst-pro-promis-16.html">Questionnaire/mii-qst-pro-promis-16</a>, <a href="Questionnaire-mii-qst-pro-promis-29.html">Questionnaire/mii-qst-pro-promis-29</a>, <a href="Questionnaire-mii-qst-pro-promis-29-de.html">Questionnaire/mii-qst-pro-promis-29-de</a>, <a href="Questionnaire-mii-qst-pro-promis-29-minimal.html">Questionnaire/mii-qst-pro-promis-29-minimal</a>, <a href="Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a.html">Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-depression-sf4a.html">Questionnaire/mii-qst-pro-promis-depression-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-global-health.html">Questionnaire/mii-qst-pro-promis-global-health</a>, <a href="Questionnaire-mii-qst-pro-scoff.html">Questionnaire/mii-qst-pro-scoff</a>, <a href="Questionnaire-mii-qst-pro-ssd-12.html">Questionnaire/mii-qst-pro-ssd-12</a>, <a href="Questionnaire-mii-qst-pro-whodas-whodas12.html">Questionnaire/mii-qst-pro-whodas-whodas12</a>, <a href="Questionnaire-mii-qst-pro-wi-7.html">Questionnaire/mii-qst-pro-wi-7</a> and <a href="Library-mii-lib-pro-promis-29.html">mii-lib-pro-promis-29</a>                </span>
               </li>
@@ -84,8 +85,8 @@ ISO maintains the copyright on the country codes, and controls its use carefully
         </li>
 
         <li>
-MIDOS2 ist ein Instrument der Deutschen Gesellschaft für Palliativmedizin (DGP), frei verwendbar für klinische und Forschungszwecke.          <div onClick="if (document.getElementById('ipp2_2').innerHTML != '') {document.getElementById('ipp_2').innerHTML = document.getElementById('ipp2_2').innerHTML; document.getElementById('ipp2_2').innerHTML = ''}" id="ipp_2" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+MIDOS2 ist ein Instrument der Deutschen Gesellschaft für Palliativmedizin (DGP), frei verwendbar für klinische und Forschungszwecke.          <div id="ipp_2" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_2'); var s = document.getElementById('ipp2_2'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_2">
 
@@ -107,8 +108,8 @@ MIDOS2 ist ein Instrument der Deutschen Gesellschaft für Palliativmedizin (DGP)
         </li>
 
         <li>
-PRO-CTCAE is a product of the US National Cancer Institute (NCI). The PRO-CTCAE items, calculation algorithms, and item library are available free of charge for use in cancer clinical trials.          <div onClick="if (document.getElementById('ipp2_3').innerHTML != '') {document.getElementById('ipp_3').innerHTML = document.getElementById('ipp2_3').innerHTML; document.getElementById('ipp2_3').innerHTML = ''}" id="ipp_3" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+PRO-CTCAE is a product of the US National Cancer Institute (NCI). The PRO-CTCAE items, calculation algorithms, and item library are available free of charge for use in cancer clinical trials.          <div id="ipp_3" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_3'); var s = document.getElementById('ipp2_3'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_3">
 
@@ -118,8 +119,8 @@ PRO-CTCAE is a product of the US National Cancer Institute (NCI). The PRO-CTCAE 
                 <a href="CodeSystem-mii-cs-pro-pro-ctcae.html">MII CS PRO PRO-CTCAE Item Library</a>
 :                 <a href="Questionnaire-mii-qst-pro-pro-ctcae-breast-de.html">MII_QST_PRO_PRO_CTCAE_Breast_DE</a>
 ,                 <a href="Questionnaire-mii-qst-pro-pro-ctcae-onkologisches-basisscreening.html">MII_QST_PRO_PRO_CTCAE_Onkologisches_Basisscreening</a>
-                <span onClick="document.getElementById('ips_3').innerHTML = document.getElementById('ips2_3').innerHTML" id="ips_3">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 10 more</span>                </span>
+                <span id="ips_3">
+... <button onClick="var s = document.getElementById('ips_3'); s.innerHTML = document.getElementById('ips2_3').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 10 more</button>                </span>
                 <span style="display: none" id="ips2_3">
 , <a href="ValueSet-mii-vs-pro-pro-ctcae-frequency.html">MII_VS_PRO_PRO_CTCAE_Frequency</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-frequency-sexual.html">MII_VS_PRO_PRO_CTCAE_Frequency_Sexual</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-interference.html">MII_VS_PRO_PRO_CTCAE_Interference</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence.html">MII_VS_PRO_PRO_CTCAE_Presence</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence-na.html">MII_VS_PRO_PRO_CTCAE_Presence_NA</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence-sexual.html">MII_VS_PRO_PRO_CTCAE_Presence_Sexual</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity.html">MII_VS_PRO_PRO_CTCAE_Severity</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity-radiation.html">MII_VS_PRO_PRO_CTCAE_Severity_Radiation</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity-sexual.html">MII_VS_PRO_PRO_CTCAE_Severity_Sexual</a> and <a href="QuestionnaireResponse-mii-exa-pro-pro-ctcae-onkologisches-basisscreening-response-01.html">QuestionnaireResponse/mii-exa-pro-pro-ctcae-onkologisches-basisscreening-response-01</a>                </span>
               </li>
@@ -133,8 +134,8 @@ PRO-CTCAE is a product of the US National Cancer Institute (NCI). The PRO-CTCAE 
 
         <li>
 The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved.           <a href="https://ucum.org/trac/wiki/TermsOfUse">https://ucum.org/trac/wiki/TermsOfUse</a>
-          <div onClick="if (document.getElementById('ipp2_4').innerHTML != '') {document.getElementById('ipp_4').innerHTML = document.getElementById('ipp2_4').innerHTML; document.getElementById('ipp2_4').innerHTML = ''}" id="ipp_4" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+          <div id="ipp_4" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_4'); var s = document.getElementById('ipp2_4'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_4">
 
@@ -144,8 +145,8 @@ The UCUM codes, UCUM table (regardless of format), and UCUM Specification are co
                 <a href="http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html">Unified Code for Units of Measure (UCUM)</a>
 :                 <a href="Bundle-mii-exa-pro-bdi-ii-bundle.html">Bundle/mii-exa-pro-bdi-ii-bundle</a>
 ,                 <a href="Bundle-mii-exa-pro-eortc-qlq-c30-bundle.html">Bundle/mii-exa-pro-eortc-qlq-c30-bundle</a>
-                <span onClick="document.getElementById('ips_4').innerHTML = document.getElementById('ips2_4').innerHTML" id="ips_4">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 109 more</span>                </span>
+                <span id="ips_4">
+... <button onClick="var s = document.getElementById('ips_4'); s.innerHTML = document.getElementById('ips2_4').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 109 more</button>                </span>
                 <span style="display: none" id="ips2_4">
 , <a href="Bundle-mii-exa-pro-phq-9-bundle.html">Bundle/mii-exa-pro-phq-9-bundle</a>, <a href="Bundle-mii-exa-pro-promis-29-bundle.html">Bundle/mii-exa-pro-promis-29-bundle</a>, <a href="Bundle-mii-exa-pro-promis-depression-sf4a-bundle.html">Bundle/mii-exa-pro-promis-depression-sf4a-bundle</a>, <a href="Questionnaire-mii-qst-pro-midos-midos2.html">MII_QST_PRO_MIDOS_MIDOS2</a>, <a href="Observation-mii-exa-pro-bdi-ii-observation.html">Observation/mii-exa-pro-bdi-ii-observation</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-anxiety-equiv.html">Observation/mii-exa-pro-dass-dass21-score-anxiety-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-anxiety-raw.html">Observation/mii-exa-pro-dass-dass21-score-anxiety-raw</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-depression-equiv.html">Observation/mii-exa-pro-dass-dass21-score-depression-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-depression-raw.html">Observation/mii-exa-pro-dass-dass21-score-depression-raw</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-stress-equiv.html">Observation/mii-exa-pro-dass-dass21-score-stress-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-stress-raw.html">Observation/mii-exa-pro-dass-dass21-score-stress-raw</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ap.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ap</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-cf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-cf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-co.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-co</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-di.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-di</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-dy.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-dy</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ef.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ef</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-fa.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-fa</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-fi.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-fi</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-nv.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-nv</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-pa.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-pa</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-pf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-pf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ql.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ql</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-rf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-rf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-sf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-sf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-sl.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-sl</a>, <a href="Observation-mii-exa-pro-gad-7-score.html">Observation/mii-exa-pro-gad-7-score</a>, <a href="Observation-mii-exa-pro-isr-z-score.html">Observation/mii-exa-pro-isr-z-score</a>, <a href="Observation-mii-exa-pro-pc-ptsd-score.html">Observation/mii-exa-pro-pc-ptsd-score</a>, <a href="Observation-mii-exa-pro-phq-15-observation.html">Observation/mii-exa-pro-phq-15-observation</a>, <a href="Observation-mii-exa-pro-phq-9-observation.html">Observation/mii-exa-pro-phq-9-observation</a>, <a href="Observation-mii-exa-pro-phq-9-observation-discharge.html">Observation/mii-exa-pro-phq-9-observation-discharge</a>, <a href="Observation-mii-exa-pro-phq-9-observation-follow-up-3m.html">Observation/mii-exa-pro-phq-9-observation-follow-up-3m</a>, <a href="Observation-mii-exa-pro-promis-depression-sf4a-raw-score.html">Observation/mii-exa-pro-promis-depression-sf4a-raw-score</a>, <a href="Observation-mii-exa-pro-promis-depression-sf4a-tscore.html">Observation/mii-exa-pro-promis-depression-sf4a-tscore</a>, <a href="Observation-mii-exa-pro-promis-depression-tscore-from-bdi-ii-observation.html">Observation/mii-exa-pro-promis-depression-tscore-from-bdi-ii-observation</a>, <a href="Observation-mii-exa-pro-promis-global-health-mental-raw.html">Observation/mii-exa-pro-promis-global-health-mental-raw</a>, <a href="Observation-mii-exa-pro-promis-global-health-physical-raw.html">Observation/mii-exa-pro-promis-global-health-physical-raw</a>, <a href="Observation-mii-exa-pro-scoff-score.html">Observation/mii-exa-pro-scoff-score</a>, <a href="Observation-mii-exa-pro-ssd-12-score.html">Observation/mii-exa-pro-ssd-12-score</a>, <a href="Observation-mii-exa-pro-whodas12-score-simple-sum.html">Observation/mii-exa-pro-whodas12-score-simple-sum</a>, <a href="Observation-mii-exa-pro-wi-7-score.html">Observation/mii-exa-pro-wi-7-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-depression-t-score.html">ObservationDefinition/mii-obsdef-pro-depression-t-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ap.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ap</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-cf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-cf</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-co.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-co</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-di.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-di</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-dy.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-dy</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ef.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ef</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-fa.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-fa</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-fi.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-fi</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-nv.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-nv</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-pa.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pa</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-pf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pf</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ql.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ql</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-rf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-rf</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-sf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-sf</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-sl.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-sl</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-anxiety-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-depression-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-fatigue-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-fatigue-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-intensity.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-interference-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-interference-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-physical-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-physical-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-sleep-disturbance-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-sleep-disturbance-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-social-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-social-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-bdi-ii.html">ObservationDefinition/mii-obsdef-pro-score-bdi-ii</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-index.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-index</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-vas.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-vas</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-gad-7.html">ObservationDefinition/mii-obsdef-pro-score-gad-7</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-isr-z.html">ObservationDefinition/mii-obsdef-pro-score-isr-z</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-pc-ptsd.html">ObservationDefinition/mii-obsdef-pro-score-pc-ptsd</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-15.html">ObservationDefinition/mii-obsdef-pro-score-phq-15</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-9.html">ObservationDefinition/mii-obsdef-pro-score-phq-9</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-proctcae-acs.html">ObservationDefinition/mii-obsdef-pro-score-proctcae-acs</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-proctcae-composite-grade.html">ObservationDefinition/mii-obsdef-pro-score-proctcae-composite-grade</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-scoff.html">ObservationDefinition/mii-obsdef-pro-score-scoff</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-ssd-12.html">ObservationDefinition/mii-obsdef-pro-score-ssd-12</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-whodas12-simple-sum.html">ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-wi-7.html">ObservationDefinition/mii-obsdef-pro-score-wi-7</a>, <a href="Questionnaire-mii-qst-pro-bdi-bdi2.html">Questionnaire/mii-qst-pro-bdi-bdi2</a>, <a href="Questionnaire-mii-qst-pro-dass-dass21.html">Questionnaire/mii-qst-pro-dass-dass21</a>, <a href="Questionnaire-mii-qst-pro-euronet-soma.html">Questionnaire/mii-qst-pro-euronet-soma</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-displayable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-minimal.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal</a>, <a href="Questionnaire-mii-qst-pro-gad-7.html">Questionnaire/mii-qst-pro-gad-7</a>, <a href="Questionnaire-mii-qst-pro-isr-z.html">Questionnaire/mii-qst-pro-isr-z</a>, <a href="Questionnaire-mii-qst-pro-pc-ptsd.html">Questionnaire/mii-qst-pro-pc-ptsd</a>, <a href="Questionnaire-mii-qst-pro-phq-15.html">Questionnaire/mii-qst-pro-phq-15</a>, <a href="Questionnaire-mii-qst-pro-phq-9.html">Questionnaire/mii-qst-pro-phq-9</a>, <a href="Questionnaire-mii-qst-pro-promis-29.html">Questionnaire/mii-qst-pro-promis-29</a>, <a href="Questionnaire-mii-qst-pro-promis-depression-sf4a.html">Questionnaire/mii-qst-pro-promis-depression-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-global-health.html">Questionnaire/mii-qst-pro-promis-global-health</a>, <a href="Questionnaire-mii-qst-pro-scoff.html">Questionnaire/mii-qst-pro-scoff</a>, <a href="Questionnaire-mii-qst-pro-ssd-12.html">Questionnaire/mii-qst-pro-ssd-12</a>, <a href="Questionnaire-mii-qst-pro-whodas-whodas12.html">Questionnaire/mii-qst-pro-whodas-whodas12</a> and <a href="Questionnaire-mii-qst-pro-wi-7.html">Questionnaire/mii-qst-pro-wi-7</a>                </span>
               </li>
@@ -160,8 +161,8 @@ The UCUM codes, UCUM table (regardless of format), and UCUM Specification are co
         <li>
 This material contains content from           <a href="http://loinc.org">LOINC</a>
 . LOINC is copyright &copy; 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the           <a href="http://loinc.org/license">license</a>
-. LOINC&reg; is a registered United States trademark of Regenstrief Institute, Inc.          <div onClick="if (document.getElementById('ipp2_5').innerHTML != '') {document.getElementById('ipp_5').innerHTML = document.getElementById('ipp2_5').innerHTML; document.getElementById('ipp2_5').innerHTML = ''}" id="ipp_5" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+. LOINC&reg; is a registered United States trademark of Regenstrief Institute, Inc.          <div id="ipp_5" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_5'); var s = document.getElementById('ipp2_5'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_5">
 
@@ -171,8 +172,8 @@ This material contains content from           <a href="http://loinc.org">LOINC</
                 <a href="http://terminology.hl7.org/6.5.0/CodeSystem-v3-loinc.html">LOINC</a>
 :                 <a href="Bundle-mii-exa-pro-bdi-ii-bundle.html">Bundle/mii-exa-pro-bdi-ii-bundle</a>
 ,                 <a href="Bundle-mii-exa-pro-phq-9-bundle.html">Bundle/mii-exa-pro-phq-9-bundle</a>
-                <span onClick="document.getElementById('ips_5').innerHTML = document.getElementById('ips2_5').innerHTML" id="ips_5">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 90 more</span>                </span>
+                <span id="ips_5">
+... <button onClick="var s = document.getElementById('ips_5'); s.innerHTML = document.getElementById('ips2_5').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 90 more</button>                </span>
                 <span style="display: none" id="ips2_5">
 , <a href="Bundle-mii-exa-pro-promis-29-bundle.html">Bundle/mii-exa-pro-promis-29-bundle</a>, <a href="Bundle-mii-exa-pro-promis-depression-sf4a-bundle.html">Bundle/mii-exa-pro-promis-depression-sf4a-bundle</a>, <a href="CodeSystem-mii-cs-pro-loinc-supplement.html">MII_CS_PRO_LOINC_Supplement</a>, <a href="StructureDefinition-mii-pr-pro-depression-t-score.html">MII_PR_PRO_Depression_T_Score</a>, <a href="StructureDefinition-mii-pr-pro-observation-bdi-ii.html">MII_PR_PRO_Observation_BDI_II</a>, <a href="StructureDefinition-mii-pr-pro-observation-phq-15.html">MII_PR_PRO_Observation_PHQ_15</a>, <a href="StructureDefinition-mii-pr-pro-observation-phq-9.html">MII_PR_PRO_Observation_PHQ_9</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-anxiety-tscore.html">MII_PR_PRO_PROMIS_29_Anxiety_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-depression-tscore.html">MII_PR_PRO_PROMIS_29_Depression_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-fatigue-tscore.html">MII_PR_PRO_PROMIS_29_Fatigue_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-pain-intensity.html">MII_PR_PRO_PROMIS_29_Pain_Intensity</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-pain-interference-tscore.html">MII_PR_PRO_PROMIS_29_Pain_Interference_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-physical-function-tscore.html">MII_PR_PRO_PROMIS_29_Physical_Function_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-sleep-disturbance-tscore.html">MII_PR_PRO_PROMIS_29_Sleep_Disturbance_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-social-function-tscore.html">MII_PR_PRO_PROMIS_29_Social_Function_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-raw-score.html">MII_PR_PRO_PROMIS_Cognitive_Function_SF4a_Raw_Score</a>, <a href="StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-tscore.html">MII_PR_PRO_PROMIS_Cognitive_Function_SF4a_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score.html">MII_PR_PRO_PROMIS_Depression_SF4a_Raw_Score</a>, <a href="ValueSet-mii-vs-pro-phq-9-answer-list-ll358-3.html">MII_VS_PRO_PHQ9_AnswerList_LL3583</a>, <a href="ValueSet-mii-vs-pro-phq-9-answer-list-ll359-1.html">MII_VS_PRO_PHQ9_AnswerList_LL3591</a>, <a href="ValueSet-mii-vs-pro-promis-frequency-response-scale.html">MII_VS_PRO_PROMIS_Frequency_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-intensity-response-scale.html">MII_VS_PRO_PROMIS_Intensity_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-physical-function-response-scale.html">MII_VS_PRO_PROMIS_Physical_Function_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-social-roles-response-scale.html">MII_VS_PRO_PROMIS_Social_Roles_Response_Scale</a>, <a href="Observation-mii-exa-pro-bdi-ii-observation.html">Observation/mii-exa-pro-bdi-ii-observation</a>, <a href="Observation-mii-exa-pro-gad-7-score.html">Observation/mii-exa-pro-gad-7-score</a>, <a href="Observation-mii-exa-pro-phq-15-observation.html">Observation/mii-exa-pro-phq-15-observation</a>, <a href="Observation-mii-exa-pro-phq-9-observation.html">Observation/mii-exa-pro-phq-9-observation</a>, <a href="Observation-mii-exa-pro-phq-9-observation-discharge.html">Observation/mii-exa-pro-phq-9-observation-discharge</a>, <a href="Observation-mii-exa-pro-phq-9-observation-follow-up-3m.html">Observation/mii-exa-pro-phq-9-observation-follow-up-3m</a>, <a href="Observation-mii-exa-pro-promis-depression-sf4a-raw-score.html">Observation/mii-exa-pro-promis-depression-sf4a-raw-score</a>, <a href="Observation-mii-exa-pro-promis-depression-sf4a-tscore.html">Observation/mii-exa-pro-promis-depression-sf4a-tscore</a>, <a href="Observation-mii-exa-pro-promis-depression-tscore-from-bdi-ii-observation.html">Observation/mii-exa-pro-promis-depression-tscore-from-bdi-ii-observation</a>, <a href="Observation-mii-exa-pro-promis-global-health-mental-raw.html">Observation/mii-exa-pro-promis-global-health-mental-raw</a>, <a href="Observation-mii-exa-pro-promis-global-health-physical-raw.html">Observation/mii-exa-pro-promis-global-health-physical-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-depression-t-score.html">ObservationDefinition/mii-obsdef-pro-depression-t-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-anxiety-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-depression-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-fatigue-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-fatigue-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-intensity.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-interference-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-interference-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-physical-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-physical-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-sleep-disturbance-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-sleep-disturbance-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-social-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-social-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-bdi-ii.html">ObservationDefinition/mii-obsdef-pro-score-bdi-ii</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-gad-7.html">ObservationDefinition/mii-obsdef-pro-score-gad-7</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-15.html">ObservationDefinition/mii-obsdef-pro-score-phq-15</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-9.html">ObservationDefinition/mii-obsdef-pro-score-phq-9</a>, <a href="Questionnaire-mii-qst-pro-bdi-bdi2.html">Questionnaire/mii-qst-pro-bdi-bdi2</a>, <a href="Questionnaire-mii-qst-pro-gad-7.html">Questionnaire/mii-qst-pro-gad-7</a>, <a href="Questionnaire-mii-qst-pro-phq-15.html">Questionnaire/mii-qst-pro-phq-15</a>, <a href="Questionnaire-mii-qst-pro-phq-9.html">Questionnaire/mii-qst-pro-phq-9</a>, <a href="Questionnaire-mii-qst-pro-promis-16.html">Questionnaire/mii-qst-pro-promis-16</a>, <a href="Questionnaire-mii-qst-pro-promis-29.html">Questionnaire/mii-qst-pro-promis-29</a>, <a href="Questionnaire-mii-qst-pro-promis-29-de.html">Questionnaire/mii-qst-pro-promis-29-de</a>, <a href="Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a.html">Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-depression-sf4a.html">Questionnaire/mii-qst-pro-promis-depression-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-global-health.html">Questionnaire/mii-qst-pro-promis-global-health</a>, <a href="QuestionnaireResponse-mii-exa-pro-gad-7-response.html">QuestionnaireResponse/mii-exa-pro-gad-7-response</a>, <a href="QuestionnaireResponse-mii-exa-pro-phq-9-response.html">QuestionnaireResponse/mii-exa-pro-phq-9-response</a>, <a href="QuestionnaireResponse-mii-exa-pro-promis-29-de-response.html">QuestionnaireResponse/mii-exa-pro-promis-29-de-response</a>, <a href="QuestionnaireResponse-mii-exa-pro-promis-29-response.html">QuestionnaireResponse/mii-exa-pro-promis-29-response</a>, <a href="QuestionnaireResponse-mii-exa-pro-promis-depression-sf4a-response.html">QuestionnaireResponse/mii-exa-pro-promis-depression-sf4a-response</a>, <a href="QuestionnaireResponse-mii-exa-pro-promis-global-health-response.html">QuestionnaireResponse/mii-exa-pro-promis-global-health-response</a>, <a href="QuestionnaireResponse-promis29-anxiety-asym.html">QuestionnaireResponse/promis29-anxiety-asym</a>, <a href="QuestionnaireResponse-promis29-anxiety-ceil.html">QuestionnaireResponse/promis29-anxiety-ceil</a>, <a href="QuestionnaireResponse-promis29-anxiety-floor.html">QuestionnaireResponse/promis29-anxiety-floor</a>, <a href="QuestionnaireResponse-promis29-depression-asym.html">QuestionnaireResponse/promis29-depression-asym</a>, <a href="QuestionnaireResponse-promis29-depression-ceil.html">QuestionnaireResponse/promis29-depression-ceil</a>, <a href="QuestionnaireResponse-promis29-depression-floor.html">QuestionnaireResponse/promis29-depression-floor</a>, <a href="QuestionnaireResponse-promis29-fatigue-asym.html">QuestionnaireResponse/promis29-fatigue-asym</a>, <a href="QuestionnaireResponse-promis29-fatigue-ceil.html">QuestionnaireResponse/promis29-fatigue-ceil</a>, <a href="QuestionnaireResponse-promis29-fatigue-floor.html">QuestionnaireResponse/promis29-fatigue-floor</a>, <a href="QuestionnaireResponse-promis29-pain-interference-asym.html">QuestionnaireResponse/promis29-pain-interference-asym</a>, <a href="QuestionnaireResponse-promis29-pain-interference-ceil.html">QuestionnaireResponse/promis29-pain-interference-ceil</a>, <a href="QuestionnaireResponse-promis29-pain-interference-floor.html">QuestionnaireResponse/promis29-pain-interference-floor</a>, <a href="QuestionnaireResponse-promis29-physical-function-asym.html">QuestionnaireResponse/promis29-physical-function-asym</a>, <a href="QuestionnaireResponse-promis29-physical-function-ceil.html">QuestionnaireResponse/promis29-physical-function-ceil</a>, <a href="QuestionnaireResponse-promis29-physical-function-floor.html">QuestionnaireResponse/promis29-physical-function-floor</a>, <a href="QuestionnaireResponse-promis29-sleep-asym.html">QuestionnaireResponse/promis29-sleep-asym</a>, <a href="QuestionnaireResponse-promis29-sleep-ceil.html">QuestionnaireResponse/promis29-sleep-ceil</a>, <a href="QuestionnaireResponse-promis29-sleep-floor.html">QuestionnaireResponse/promis29-sleep-floor</a>, <a href="QuestionnaireResponse-promis29-social-asym.html">QuestionnaireResponse/promis29-social-asym</a>, <a href="QuestionnaireResponse-promis29-social-ceil.html">QuestionnaireResponse/promis29-social-ceil</a>, <a href="QuestionnaireResponse-promis29-social-floor.html">QuestionnaireResponse/promis29-social-floor</a> and <a href="QuestionnaireResponse-promis29-social-teilantwort-guard.html">QuestionnaireResponse/promis29-social-teilantwort-guard</a>                </span>
               </li>
@@ -187,8 +188,8 @@ This material contains content from           <a href="http://loinc.org">LOINC</
         <li>
 This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact           <a href="https://www.snomed.org/get-snomed">https://www.snomed.org/get-snomed</a>
  or           <a href="mailto:info@snomed.org">info@snomed.org</a>
-.          <div onClick="if (document.getElementById('ipp2_6').innerHTML != '') {document.getElementById('ipp_6').innerHTML = document.getElementById('ipp2_6').innerHTML; document.getElementById('ipp2_6').innerHTML = ''}" id="ipp_6" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+.          <div id="ipp_6" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_6'); var s = document.getElementById('ipp2_6'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_6">
 
@@ -198,8 +199,8 @@ This material contains content that is copyright of SNOMED International. Implem
                 <a href="http://hl7.org/fhir/R4/codesystem-snomedct.html">SNOMED Clinical Terms&amp;reg; (SNOMED CT&amp;reg;)</a>
 :                 <a href="Bundle-mii-exa-pro-eortc-qlq-c30-bundle.html">Bundle/mii-exa-pro-eortc-qlq-c30-bundle</a>
 ,                 <a href="CodeSystem-mii-cs-pro-eq-5d-value-set.html">MII_CS_PRO_EQ_5D_ValueSet</a>
-                <span onClick="document.getElementById('ips_6').innerHTML = document.getElementById('ips2_6').innerHTML" id="ips_6">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 31 more</span>                </span>
+                <span id="ips_6">
+... <button onClick="var s = document.getElementById('ips_6'); s.innerHTML = document.getElementById('ips2_6').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 31 more</button>                </span>
                 <span style="display: none" id="ips2_6">
 , <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-index.html">MII_PR_PRO_Observation_EQ5D5L_Index</a>, <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-profile.html">MII_PR_PRO_Observation_EQ5D5L_Profile</a>, <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html">MII_PR_PRO_Observation_EQ5D5L_VAS</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-depression-equiv.html">Observation/mii-exa-pro-dass-dass21-score-depression-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-depression-raw.html">Observation/mii-exa-pro-dass-dass21-score-depression-raw</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-stress-equiv.html">Observation/mii-exa-pro-dass-dass21-score-stress-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-stress-raw.html">Observation/mii-exa-pro-dass-dass21-score-stress-raw</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-pf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-pf</a>, <a href="Observation-mii-exa-pro-whodas12-score-simple-sum.html">Observation/mii-exa-pro-whodas12-score-simple-sum</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-pf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pf</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-index.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-index</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-profile.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-profile</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-vas.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-vas</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-whodas12-simple-sum.html">ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum</a>, <a href="Questionnaire-mii-qst-pro-eortc-qlq-c30.html">Questionnaire/mii-qst-pro-eortc-qlq-c30</a>, <a href="Questionnaire-mii-qst-pro-epds.html">Questionnaire/mii-qst-pro-epds</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-displayable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-minimal.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal</a>, <a href="Questionnaire-mii-qst-pro-hads.html">Questionnaire/mii-qst-pro-hads</a>, <a href="Questionnaire-mii-qst-pro-pc-ptsd.html">Questionnaire/mii-qst-pro-pc-ptsd</a>, <a href="Questionnaire-mii-qst-pro-scoff.html">Questionnaire/mii-qst-pro-scoff</a>, <a href="Questionnaire-mii-qst-pro-wi-7.html">Questionnaire/mii-qst-pro-wi-7</a>, <a href="QuestionnaireResponse-mii-exa-pro-pc-ptsd-response.html">QuestionnaireResponse/mii-exa-pro-pc-ptsd-response</a>, <a href="QuestionnaireResponse-mii-exa-pro-scoff-response.html">QuestionnaireResponse/mii-exa-pro-scoff-response</a> and <a href="QuestionnaireResponse-mii-exa-pro-wi-7-response.html">QuestionnaireResponse/mii-exa-pro-wi-7-response</a>                </span>
               </li>
@@ -213,8 +214,8 @@ This material contains content that is copyright of SNOMED International. Implem
 
         <li>
 This material derives from the HL7 Terminology (THO). THO is copyright &copy;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see:           <a href="https://terminology.hl7.org/license.html">https://terminology.hl7.org/license.html</a>
-          <div onClick="if (document.getElementById('ipp2_7').innerHTML != '') {document.getElementById('ipp_7').innerHTML = document.getElementById('ipp2_7').innerHTML; document.getElementById('ipp2_7').innerHTML = ''}" id="ipp_7" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+          <div id="ipp_7" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_7'); var s = document.getElementById('ipp2_7'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_7">
 
@@ -229,8 +230,8 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
                 <a href="http://terminology.hl7.org/7.3.0/CodeSystem-measure-improvement-notation.html">MeasureImprovementNotation</a>
 :                 <a href="ObservationDefinition-mii-obsdef-pro-depression-t-score.html">ObservationDefinition/mii-obsdef-pro-depression-t-score</a>
 ,                 <a href="ObservationDefinition-mii-obsdef-pro-promis-29-anxiety-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore</a>
-                <span onClick="document.getElementById('ips_8').innerHTML = document.getElementById('ips2_8').innerHTML" id="ips_8">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 31 more</span>                </span>
+                <span id="ips_8">
+... <button onClick="var s = document.getElementById('ips_8'); s.innerHTML = document.getElementById('ips2_8').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 31 more</button>                </span>
                 <span style="display: none" id="ips2_8">
 , <a href="ObservationDefinition-mii-obsdef-pro-promis-29-depression-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-fatigue-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-fatigue-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-intensity.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-interference-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-interference-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-physical-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-physical-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-sleep-disturbance-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-sleep-disturbance-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-social-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-social-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-bdi-ii.html">ObservationDefinition/mii-obsdef-pro-score-bdi-ii</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-index.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-index</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-vas.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-vas</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-gad-7.html">ObservationDefinition/mii-obsdef-pro-score-gad-7</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-isr-z.html">ObservationDefinition/mii-obsdef-pro-score-isr-z</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-pc-ptsd.html">ObservationDefinition/mii-obsdef-pro-score-pc-ptsd</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-15.html">ObservationDefinition/mii-obsdef-pro-score-phq-15</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-9.html">ObservationDefinition/mii-obsdef-pro-score-phq-9</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-proctcae-acs.html">ObservationDefinition/mii-obsdef-pro-score-proctcae-acs</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-proctcae-composite-grade.html">ObservationDefinition/mii-obsdef-pro-score-proctcae-composite-grade</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-scoff.html">ObservationDefinition/mii-obsdef-pro-score-scoff</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-ssd-12.html">ObservationDefinition/mii-obsdef-pro-score-ssd-12</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-whodas12-simple-sum.html">ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum</a> and <a href="ObservationDefinition-mii-obsdef-pro-score-wi-7.html">ObservationDefinition/mii-obsdef-pro-score-wi-7</a>                </span>
               </li>
@@ -239,8 +240,8 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
                 <a href="http://terminology.hl7.org/7.3.0/CodeSystem-observation-category.html">Observation Category Codes</a>
 :                 <a href="Bundle-mii-exa-pro-eortc-qlq-c30-bundle.html">Bundle/mii-exa-pro-eortc-qlq-c30-bundle</a>
 ,                 <a href="Bundle-mii-exa-pro-phq-9-bundle.html">Bundle/mii-exa-pro-phq-9-bundle</a>
-                <span onClick="document.getElementById('ips_9').innerHTML = document.getElementById('ips2_9').innerHTML" id="ips_9">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 85 more</span>                </span>
+                <span id="ips_9">
+... <button onClick="var s = document.getElementById('ips_9'); s.innerHTML = document.getElementById('ips2_9').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 85 more</button>                </span>
                 <span style="display: none" id="ips2_9">
 , <a href="Bundle-mii-exa-pro-promis-depression-sf4a-bundle.html">Bundle/mii-exa-pro-promis-depression-sf4a-bundle</a>, <a href="StructureDefinition-mii-pr-pro-depression-t-score.html">MII_PR_PRO_Depression_T_Score</a>, <a href="StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score.html">MII_PR_PRO_PROMIS_Depression_SF4a_Raw_Score</a>, <a href="Questionnaire-mii-qst-pro-midos-midos2.html">MII_QST_PRO_MIDOS_MIDOS2</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-anxiety-equiv.html">Observation/mii-exa-pro-dass-dass21-score-anxiety-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-anxiety-raw.html">Observation/mii-exa-pro-dass-dass21-score-anxiety-raw</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-depression-equiv.html">Observation/mii-exa-pro-dass-dass21-score-depression-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-depression-raw.html">Observation/mii-exa-pro-dass-dass21-score-depression-raw</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-stress-equiv.html">Observation/mii-exa-pro-dass-dass21-score-stress-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-stress-raw.html">Observation/mii-exa-pro-dass-dass21-score-stress-raw</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ap.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ap</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-cf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-cf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-co.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-co</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-di.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-di</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-dy.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-dy</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ef.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ef</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-fa.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-fa</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-fi.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-fi</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-nv.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-nv</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-pa.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-pa</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-pf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-pf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ql.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ql</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-rf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-rf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-sf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-sf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-sl.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-sl</a>, <a href="Observation-mii-exa-pro-gad-7-score.html">Observation/mii-exa-pro-gad-7-score</a>, <a href="Observation-mii-exa-pro-isr-z-score.html">Observation/mii-exa-pro-isr-z-score</a>, <a href="Observation-mii-exa-pro-pc-ptsd-score.html">Observation/mii-exa-pro-pc-ptsd-score</a>, <a href="Observation-mii-exa-pro-promis-depression-sf4a-raw-score.html">Observation/mii-exa-pro-promis-depression-sf4a-raw-score</a>, <a href="Observation-mii-exa-pro-promis-depression-sf4a-tscore.html">Observation/mii-exa-pro-promis-depression-sf4a-tscore</a>, <a href="Observation-mii-exa-pro-promis-global-health-mental-raw.html">Observation/mii-exa-pro-promis-global-health-mental-raw</a>, <a href="Observation-mii-exa-pro-promis-global-health-physical-raw.html">Observation/mii-exa-pro-promis-global-health-physical-raw</a>, <a href="Observation-mii-exa-pro-scoff-score.html">Observation/mii-exa-pro-scoff-score</a>, <a href="Observation-mii-exa-pro-ssd-12-score.html">Observation/mii-exa-pro-ssd-12-score</a>, <a href="Observation-mii-exa-pro-whodas12-score-simple-sum.html">Observation/mii-exa-pro-whodas12-score-simple-sum</a>, <a href="Observation-mii-exa-pro-wi-7-score.html">Observation/mii-exa-pro-wi-7-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-depression-t-score.html">ObservationDefinition/mii-obsdef-pro-depression-t-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-anxiety-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-depression-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-fatigue-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-fatigue-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-intensity.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-interference-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-interference-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-physical-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-physical-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-sleep-disturbance-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-sleep-disturbance-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-social-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-social-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-bdi-ii.html">ObservationDefinition/mii-obsdef-pro-score-bdi-ii</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-index.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-index</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-profile.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-profile</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-vas.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-vas</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-gad-7.html">ObservationDefinition/mii-obsdef-pro-score-gad-7</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-isr-z.html">ObservationDefinition/mii-obsdef-pro-score-isr-z</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-pc-ptsd.html">ObservationDefinition/mii-obsdef-pro-score-pc-ptsd</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-15.html">ObservationDefinition/mii-obsdef-pro-score-phq-15</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-9.html">ObservationDefinition/mii-obsdef-pro-score-phq-9</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-proctcae-acs.html">ObservationDefinition/mii-obsdef-pro-score-proctcae-acs</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-proctcae-composite-grade.html">ObservationDefinition/mii-obsdef-pro-score-proctcae-composite-grade</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-scoff.html">ObservationDefinition/mii-obsdef-pro-score-scoff</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-ssd-12.html">ObservationDefinition/mii-obsdef-pro-score-ssd-12</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-whodas12-simple-sum.html">ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-wi-7.html">ObservationDefinition/mii-obsdef-pro-score-wi-7</a>, <a href="Questionnaire-mii-qst-pro-dass-dass21.html">Questionnaire/mii-qst-pro-dass-dass21</a>, <a href="Questionnaire-mii-qst-pro-euronet-soma.html">Questionnaire/mii-qst-pro-euronet-soma</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-displayable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable</a>, <a href="Questionnaire-mii-qst-pro-gad-7.html">Questionnaire/mii-qst-pro-gad-7</a>, <a href="Questionnaire-mii-qst-pro-isr-z.html">Questionnaire/mii-qst-pro-isr-z</a>, <a href="Questionnaire-mii-qst-pro-pc-ptsd.html">Questionnaire/mii-qst-pro-pc-ptsd</a>, <a href="Questionnaire-mii-qst-pro-phq-15.html">Questionnaire/mii-qst-pro-phq-15</a>, <a href="Questionnaire-mii-qst-pro-phq-9.html">Questionnaire/mii-qst-pro-phq-9</a>, <a href="Questionnaire-mii-qst-pro-promis-global-health.html">Questionnaire/mii-qst-pro-promis-global-health</a>, <a href="Questionnaire-mii-qst-pro-scoff.html">Questionnaire/mii-qst-pro-scoff</a>, <a href="Questionnaire-mii-qst-pro-ssd-12.html">Questionnaire/mii-qst-pro-ssd-12</a>, <a href="Questionnaire-mii-qst-pro-whodas-whodas12.html">Questionnaire/mii-qst-pro-whodas-whodas12</a> and <a href="Questionnaire-mii-qst-pro-wi-7.html">Questionnaire/mii-qst-pro-wi-7</a>                </span>
               </li>
@@ -254,8 +255,8 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
                 <a href="http://terminology.hl7.org/7.3.0/CodeSystem-usage-context-type.html">UsageContextType</a>
 :                 <a href="Questionnaire-mii-qst-pro-promis-16.html">Questionnaire/mii-qst-pro-promis-16</a>
 ,                 <a href="Questionnaire-mii-qst-pro-promis-29.html">Questionnaire/mii-qst-pro-promis-29</a>
-                <span onClick="document.getElementById('ips_11').innerHTML = document.getElementById('ips2_11').innerHTML" id="ips_11">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 5 more</span>                </span>
+                <span id="ips_11">
+... <button onClick="var s = document.getElementById('ips_11'); s.innerHTML = document.getElementById('ips2_11').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 5 more</button>                </span>
                 <span style="display: none" id="ips2_11">
 , <a href="Questionnaire-mii-qst-pro-promis-29-de.html">Questionnaire/mii-qst-pro-promis-29-de</a>, <a href="Questionnaire-mii-qst-pro-promis-29-minimal.html">Questionnaire/mii-qst-pro-promis-29-minimal</a>, <a href="Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a.html">Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-depression-sf4a.html">Questionnaire/mii-qst-pro-promis-depression-sf4a</a> and <a href="Questionnaire-mii-qst-pro-promis-global-health.html">Questionnaire/mii-qst-pro-promis-global-health</a>                </span>
               </li>
@@ -273,8 +274,8 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
         </li>
 
         <li>
-WHODAS 2.0 &copy; World Health Organization 2010. Scale/item text used under WHO terms; electronic or data-capture use requires a WHO licence agreement (free of charge for non-commercial use) via the WHO Classifications licensing process. MII-authored FHIR content is licensed CC0.          <div onClick="if (document.getElementById('ipp2_8').innerHTML != '') {document.getElementById('ipp_8').innerHTML = document.getElementById('ipp2_8').innerHTML; document.getElementById('ipp2_8').innerHTML = ''}" id="ipp_8" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+WHODAS 2.0 &copy; World Health Organization 2010. Scale/item text used under WHO terms; electronic or data-capture use requires a WHO licence agreement (free of charge for non-commercial use) via the WHO Classifications licensing process. MII-authored FHIR content is licensed CC0.          <div id="ipp_8" data-fhir="generated">
+             <button onClick="var t = document.getElementById('ipp_8'); var s = document.getElementById('ipp2_8'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_8">
 
@@ -313,8 +314,10 @@ WHODAS 2.0 &copy; World Health Organization 2010. Scale/item text used under WHO
           
             
 
+
           Links: Table of Contents |
-                 QA Report
+                 QA Report |
+                 Validate an instance
                  
                  | netzwerk-universitaetsmedizin.de
                  | medizininformatik-initiative.de
@@ -324,7 +327,7 @@ WHODAS 2.0 &copy; World Health Organization 2010. Scale/item text used under WHO
                  HL7&reg;, FHIR&reg; and the FHIR flame design are registered trademarks of Health Level Seven International. Their use does not constitute endorsement by HL7.
 
           
-         (        <a href="en/workflows.html">src</a>
+         (        <a href="validate.html">src</a>
 )
       </li>
       <li>
@@ -339,8 +342,10 @@ WHODAS 2.0 &copy; World Health Organization 2010. Scale/item text used under WHO
           
             
 
+
           Links: Inhaltsverzeichnis |
-                 QA-Bericht
+                 QA-Bericht |
+                 Instanz validieren
                  
                  | netzwerk-universitaetsmedizin.de
                  | medizininformatik-initiative.de
@@ -359,6 +364,512 @@ WHODAS 2.0 &copy; World Health Organization 2010. Scale/item text used under WHO
              
                 CC0
          (        <a href="searchform.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-depression-t-scoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-depression-t-score-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-observation-bdi-iiMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-observation-bdi-ii-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-observation-eq5d5l-indexMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-observation-eq5d5l-index-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-observation-eq5d5l-profileMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-observation-eq5d5l-profile-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-observation-eq5d5l-vasMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-observation-phq-15Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-observation-phq-15-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-observation-phq-9Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-observation-phq-9-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-observation-whodas12Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-observation-whodas12-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-29-anxiety-tscoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-29-anxiety-tscore-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-29-depression-tscoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-29-depression-tscore-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-29-fatigue-tscoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-29-fatigue-tscore-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-29-pain-intensityMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-29-pain-intensity-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-29-pain-interference-tscoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-29-pain-interference-tscore-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-29-physical-function-tscoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-29-physical-function-tscore-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-29-sleep-disturbance-tscoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-29-sleep-disturbance-tscore-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-29-social-function-tscoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-29-social-function-tscore-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-cognitive-function-sf4a-raw-scoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-raw-score-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-cognitive-function-sf4a-tscoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-tscore-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-promis-depression-sf4a-raw-scoreMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-questionnaire-responseMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-questionnaire-response-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-questionnaireMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-questionnaire-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-score-blueprintMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-score-blueprint-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctmii-pr-pro-score-instanceMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="en/StructureDefinition-mii-pr-pro-score-instance-mappings.html">src</a>
 )
       </li>
       <li>
@@ -486,7 +997,7 @@ GAD-7 &copy; Pfizer Inc., entwickelt von Spitzer, Kroenke, Williams und Löwe �
 )
       </li>
       <li>
-HL7&reg;, FHIR&reg; and the FHIR flame design are registered trademarks of Health Level Seven International. Their use does not constitute endorsement by HL7. (        <a href="en/workflows.html">src</a>
+HL7&reg;, FHIR&reg; and the FHIR flame design are registered trademarks of Health Level Seven International. Their use does not constitute endorsement by HL7. (        <a href="validate.html">src</a>
 )
       </li>
       <li>
@@ -647,6 +1158,55 @@ WHODAS-2.0-Itemtext bleibt &copy; WHO (        <a href="de/whodas.html">src</a>
       </tr>
       <tr>
         <td>
+          <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+Question Code:           <a href="https://browser.ihtsdotools.org/" title="http://snomed.info/sct">SNOMED CT</a>
+#405157008 "Personal health status"
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+Initial Value: integer = 999          <br/>
+Question Code:           <a href="https://browser.ihtsdotools.org/" title="http://snomed.info/sct">SNOMED CT</a>
+#446515003 "Health assessment questionnaire score"
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+Question Code:           <a href="https://browser.ihtsdotools.org/" title="http://snomed.info/sct">SNOMED CT</a>
+#406222005 "Population health status"
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-minimal.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+Question Code:           <a href="https://browser.ihtsdotools.org/" title="http://snomed.info/sct">SNOMED CT</a>
+#446515003 "Health assessment questionnaire score"
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="QuestionnaireResponse-mii-exa-pro-pc-ptsd-response.html">web</a>
         </td>
         <td>
@@ -691,19 +1251,6 @@ WHODAS-2.0-Itemtext bleibt &copy; WHO (        <a href="de/whodas.html">src</a>
         <td>
           <a href="http://snomed.info/id/373067005">SNOMED CT: 373067005</a>
  (Nein)
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="TestScript-promis29-scoring.html">web</a>
-        </td>
-        <td>
-          <a href="https://www.medizininformatik-initiative.de">www.medizininformatik-initiative.de</a>
-        </td>
-        <td>
-          <b>contact</b>
-: Medizininformatik-Initiative:           <a href="https://www.medizininformatik-initiative.de">https://www.medizininformatik-initiative.de</a>
-,          <a href="mailto:office@medizininformatik-initiative.de">office@medizininformatik-initiative.de</a>
         </td>
       </tr>
       <tr>
@@ -813,13 +1360,13 @@ Konformität<b class="caret"> </b>          </a>
 .  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Erstellt           <span title="Mon, Nov 30, 2026 16:54+0000">2026-11-30</span>
+          Erstellt           <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
 
                     <br/>
 
                     <span style="color: var(--footer-highlight-text-color)">
 
-                        <!-- Branding override for the fhir2.base.template footer fragment.
+            <!-- Branding override for the fhir2.base.template footer fragment.
      Unlike header/css, the base footer fragment is NOT an empty placeholder: it
      renders "Links: Table of Contents | QA Report [| feedback dashboards]".
      The base uses site.data.stringsBase[include.lang][...] for the labels. The
@@ -839,16 +1386,29 @@ Konformität<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/" target="_blank">medizininformatik-initiative.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/impressum" target="_blank">Impressum</a>
                  <br/>
-                             <!-- HL7 trademark attribution (required wherever the FHIR flame
+                 <!-- HL7 trademark attribution (required wherever the FHIR flame
                       renders - the header shows it on every page; see HL7's
                       trademark guidelines; permission request tracked in issue #109). The sentence is
                       HL7's prescribed formula and stays in English on every
@@ -890,12 +1450,26 @@ Konformität<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -947,12 +1521,26 @@ Konformität<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -1004,12 +1592,26 @@ Konformität<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -1072,8 +1674,8 @@ konkreten Build verwendeten Versionen stehen in dessen           <code class="la
         </td>
         <td>
 ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page:           <a href="https://www.iso.org/iso-3166-country-codes.html">https://www.iso.org/iso-3166-country-codes.html</a>
-          <div onclick="if (document.getElementById('ipp2_1').innerHTML != '') {document.getElementById('ipp_1').innerHTML = document.getElementById('ipp2_1').innerHTML; document.getElementById('ipp2_1').innerHTML = ''}" id="ipp_1" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+          <div id="ipp_1" data-fhir="generated">
+             <button onclick="var t = document.getElementById('ipp_1'); var s = document.getElementById('ipp2_1'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_1">
 
@@ -1083,8 +1685,8 @@ ISO maintains the copyright on the country codes, and controls its use carefully
                 <a href="http://terminology.hl7.org/6.5.0/CodeSystem-ISO3166Part1.html">ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code</a>
 :                 <a href="ConceptMap-mii-cm-pro-gad-7-linkids.html">ConceptMap/mii-cm-pro-gad-7-linkids</a>
 ,                 <a href="ConceptMap-mii-cm-pro-phq-9-linkid-migration.html">ConceptMap/mii-cm-pro-phq-9-linkid-migration</a>
-                <span onclick="document.getElementById('ips_1').innerHTML = document.getElementById('ips2_1').innerHTML" id="ips_1">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 114 more</span>                </span>
+                <span id="ips_1">
+... <button onclick="var s = document.getElementById('ips_1'); s.innerHTML = document.getElementById('ips2_1').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 114 more</button>                </span>
                 <span style="display: none" id="ips2_1">
 , <a href="ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html">MII_CM_PRO_Trigger_Event_Type_To_Wales</a>, <a href="CapabilityStatement-mii-cps-pro-capabilitystatement.html">MII_CPS_PRO_CapabilityStatement</a>, <a href="CodeSystem-mii-cs-pro-bdi-bdi2.html">MII_CS_PRO_BDI_BDI2_AnswerList</a>, <a href="CodeSystem-mii-cs-pro-dass-21.html">MII_CS_PRO_DASS_21</a>, <a href="CodeSystem-mii-cs-pro-eortc-qlq-c30.html">MII_CS_PRO_EORTC_QLQ_C30</a>, <a href="CodeSystem-mii-cs-pro-eq-5d-value-set.html">MII_CS_PRO_EQ_5D_ValueSet</a>, <a href="CodeSystem-mii-cs-pro-isr-z-answers.html">MII_CS_PRO_ISR_Z_Answers</a>, <a href="CodeSystem-mii-cs-pro-loinc-supplement.html">MII_CS_PRO_LOINC_Supplement</a>, <a href="CodeSystem-mii-cs-pro-midos2.html">MII_CS_PRO_MIDOS2</a>, <a href="CodeSystem-mii-cs-pro-phq-15-answers.html">MII_CS_PRO_PHQ_15_Answers</a>, <a href="CodeSystem-mii-cs-pro-pro-ctcae.html">MII_CS_PRO_PRO_CTCAE</a>, <a href="CodeSystem-mii-cs-pro-questionnaire-catalogue.html">MII_CS_PRO_Questionnaire_Catalogue</a>, <a href="CodeSystem-mii-cs-pro-ssd-12-answers.html">MII_CS_PRO_SSD_12_Answers</a>, <a href="CodeSystem-mii-cs-pro-score-catalogue.html">MII_CS_PRO_Score_Catalogue</a>, <a href="CodeSystem-mii-cs-pro-trigger-event-type.html">MII_CS_PRO_Trigger_Event_Type</a>, <a href="CodeSystem-mii-cs-pro-whodas-12.html">MII_CS_PRO_WHODAS_12</a>, <a href="StructureDefinition-mii-ex-pro-collection-context.html">MII_EX_PRO_Collection_Context</a>, <a href="StructureDefinition-mii-ex-pro-score-score-health-correlation.html">MII_EX_PRO_Score_Score_Health_Correlation</a>, <a href="index.html">MII_IG_PRO</a>, <a href="StructureDefinition-mii-lm-pro.html">MII_LM_PRO</a>, <a href="StructureDefinition-mii-pr-pro-depression-t-score.html">MII_PR_PRO_Depression_T_Score</a>, <a href="StructureDefinition-mii-pr-pro-observation-bdi-ii.html">MII_PR_PRO_Observation_BDI_II</a>, <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-index.html">MII_PR_PRO_Observation_EQ5D5L_Index</a>, <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-profile.html">MII_PR_PRO_Observation_EQ5D5L_Profile</a>, <a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html">MII_PR_PRO_Observation_EQ5D5L_VAS</a>, <a href="StructureDefinition-mii-pr-pro-observation-phq-15.html">MII_PR_PRO_Observation_PHQ_15</a>, <a href="StructureDefinition-mii-pr-pro-observation-phq-9.html">MII_PR_PRO_Observation_PHQ_9</a>, <a href="StructureDefinition-mii-pr-pro-observation-whodas12.html">MII_PR_PRO_Observation_WHODAS_12</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-anxiety-tscore.html">MII_PR_PRO_PROMIS_29_Anxiety_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-depression-tscore.html">MII_PR_PRO_PROMIS_29_Depression_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-fatigue-tscore.html">MII_PR_PRO_PROMIS_29_Fatigue_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-pain-intensity.html">MII_PR_PRO_PROMIS_29_Pain_Intensity</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-pain-interference-tscore.html">MII_PR_PRO_PROMIS_29_Pain_Interference_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-physical-function-tscore.html">MII_PR_PRO_PROMIS_29_Physical_Function_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-sleep-disturbance-tscore.html">MII_PR_PRO_PROMIS_29_Sleep_Disturbance_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-29-social-function-tscore.html">MII_PR_PRO_PROMIS_29_Social_Function_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-raw-score.html">MII_PR_PRO_PROMIS_Cognitive_Function_SF4a_Raw_Score</a>, <a href="StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-tscore.html">MII_PR_PRO_PROMIS_Cognitive_Function_SF4a_TScore</a>, <a href="StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score.html">MII_PR_PRO_PROMIS_Depression_SF4a_Raw_Score</a>, <a href="StructureDefinition-mii-pr-pro-questionnaire.html">MII_PR_PRO_Questionnaire</a>, <a href="StructureDefinition-mii-pr-pro-questionnaire-response.html">MII_PR_PRO_QuestionnaireResponse</a>, <a href="StructureDefinition-mii-ex-pro-questionnaire-capabilities.html">MII_PR_PRO_Questionnaire_Capabilities</a>, <a href="StructureDefinition-mii-pr-pro-score-blueprint.html">MII_PR_PRO_Score_Blueprint</a>, <a href="StructureDefinition-mii-pr-pro-score-instance.html">MII_PR_PRO_Score_Instance</a>, <a href="Questionnaire-mii-qst-pro-midos-midos2.html">MII_QST_PRO_MIDOS_MIDOS2</a>, <a href="Questionnaire-mii-qst-pro-pro-ctcae-breast-de.html">MII_QST_PRO_PRO_CTCAE_Breast_DE</a>, <a href="Questionnaire-mii-qst-pro-pro-ctcae-onkologisches-basisscreening.html">MII_QST_PRO_PRO_CTCAE_Onkologisches_Basisscreening</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-code.html">MII_SP_PRO_ObservationDefinition_Code</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-permitted-datatype.html">MII_SP_PRO_ObservationDefinition_PermittedDataType</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-preferred-report-name.html">MII_SP_PRO_ObservationDefinition_PreferredReportName</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-interval-category.html">MII_SP_PRO_ObservationDefinition_QualifiedInterval_Category</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-unit.html">MII_SP_PRO_ObservationDefinition_QuantitativeDetails_Unit</a>, <a href="SearchParameter-mii-sp-pro-observationdefinition-health-correlation.html">MII_SP_PRO_ObservationDefinition_ScoreHealthCorrelation</a>, <a href="SearchParameter-mii-sp-pro-questionnaire-capabilities.html">MII_SP_PRO_Questionnaire_Capabilities</a>, <a href="ValueSet-mii-vs-pro-bdi-bdi2-long.html">MII_VS_PRO_BDI_BDI2_AnswerListLong</a>, <a href="ValueSet-mii-vs-pro-bdi-bdi2-short.html">MII_VS_PRO_BDI_BDI2_AnswerListShort</a>, <a href="ValueSet-mii-vs-pro-collection-purpose.html">MII_VS_PRO_Collection_Purpose</a>, <a href="ValueSet-mii-vs-pro-dass-21-answer-list.html">MII_VS_PRO_DASS_21_Answer_List</a>, <a href="ValueSet-mii-vs-pro-eortc-qlq-c30-scale-4pt.html">MII_VS_PRO_EORTC_QLQ_C30_Scale_4pt</a>, <a href="ValueSet-mii-vs-pro-eortc-qlq-c30-scale-7pt.html">MII_VS_PRO_EORTC_QLQ_C30_Scale_7pt</a>, <a href="ValueSet-mii-vs-pro-eortc-qlq-c30-scale-role.html">MII_VS_PRO_EORTC_QLQ_C30_Scale_Role</a>, <a href="ValueSet-mii-vs-pro-isr-z-answers.html">MII_VS_PRO_ISR_Z_Answers</a>, <a href="ValueSet-mii-vs-pro-midos2-severity.html">MII_VS_PRO_MIDOS2_Severity</a>, <a href="ValueSet-mii-vs-pro-midos2-wellbeing.html">MII_VS_PRO_MIDOS2_Wellbeing</a>, <a href="ValueSet-mii-vs-pro-phq-9-answer-list-ll358-3.html">MII_VS_PRO_PHQ9_AnswerList_LL3583</a>, <a href="ValueSet-mii-vs-pro-phq-9-answer-list-ll359-1.html">MII_VS_PRO_PHQ9_AnswerList_LL3591</a>, <a href="ValueSet-mii-vs-pro-phq-15-answers.html">MII_VS_PRO_PHQ_15_Answers</a>, <a href="ValueSet-mii-vs-pro-promis-frequency-response-scale.html">MII_VS_PRO_PROMIS_Frequency_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-intensity-response-scale.html">MII_VS_PRO_PROMIS_Intensity_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-physical-function-response-scale.html">MII_VS_PRO_PROMIS_Physical_Function_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-promis-social-roles-response-scale.html">MII_VS_PRO_PROMIS_Social_Roles_Response_Scale</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-frequency.html">MII_VS_PRO_PRO_CTCAE_Frequency</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-frequency-sexual.html">MII_VS_PRO_PRO_CTCAE_Frequency_Sexual</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-interference.html">MII_VS_PRO_PRO_CTCAE_Interference</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence.html">MII_VS_PRO_PRO_CTCAE_Presence</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence-na.html">MII_VS_PRO_PRO_CTCAE_Presence_NA</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-presence-sexual.html">MII_VS_PRO_PRO_CTCAE_Presence_Sexual</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity.html">MII_VS_PRO_PRO_CTCAE_Severity</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity-radiation.html">MII_VS_PRO_PRO_CTCAE_Severity_Radiation</a>, <a href="ValueSet-mii-vs-pro-pro-ctcae-severity-sexual.html">MII_VS_PRO_PRO_CTCAE_Severity_Sexual</a>, <a href="ValueSet-mii-vs-pro-ssd-12-answers.html">MII_VS_PRO_SSD_12_Answers</a>, <a href="ValueSet-mii-vs-pro-trigger-event-type.html">MII_VS_PRO_Trigger_Event_Type</a>, <a href="ValueSet-mii-vs-pro-whodas-12-answer-list.html">MII_VS_PRO_WHODAS_12_Answer_List</a>, <a href="TestScript-promis29-terminology.html">PROMIS-29 Scoring — Terminologie der Antwortoptionen</a>, <a href="TestScript-promis29-scoring.html">PROMIS-29 Scoring — Validierung und Persistenz</a>, <a href="Questionnaire-mii-qst-pro-bdi-bdi2.html">Questionnaire/mii-qst-pro-bdi-bdi2</a>, <a href="Questionnaire-mii-qst-pro-ces-d.html">Questionnaire/mii-qst-pro-ces-d</a>, <a href="Questionnaire-mii-qst-pro-dass-dass21.html">Questionnaire/mii-qst-pro-dass-dass21</a>, <a href="Questionnaire-mii-qst-pro-eortc-qlq-c30.html">Questionnaire/mii-qst-pro-eortc-qlq-c30</a>, <a href="Questionnaire-mii-qst-pro-epds.html">Questionnaire/mii-qst-pro-epds</a>, <a href="Questionnaire-mii-qst-pro-euronet-soma.html">Questionnaire/mii-qst-pro-euronet-soma</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-displayable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-minimal.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal</a>, <a href="Questionnaire-mii-qst-pro-gad-7.html">Questionnaire/mii-qst-pro-gad-7</a>, <a href="Questionnaire-mii-qst-pro-hads.html">Questionnaire/mii-qst-pro-hads</a>, <a href="Questionnaire-mii-qst-pro-isr-z.html">Questionnaire/mii-qst-pro-isr-z</a>, <a href="Questionnaire-mii-qst-pro-k6.html">Questionnaire/mii-qst-pro-k6</a>, <a href="Questionnaire-mii-qst-pro-pc-ptsd.html">Questionnaire/mii-qst-pro-pc-ptsd</a>, <a href="Questionnaire-mii-qst-pro-phq-15.html">Questionnaire/mii-qst-pro-phq-15</a>, <a href="Questionnaire-mii-qst-pro-phq-9.html">Questionnaire/mii-qst-pro-phq-9</a>, <a href="Questionnaire-mii-qst-pro-promis-16.html">Questionnaire/mii-qst-pro-promis-16</a>, <a href="Questionnaire-mii-qst-pro-promis-29.html">Questionnaire/mii-qst-pro-promis-29</a>, <a href="Questionnaire-mii-qst-pro-promis-29-de.html">Questionnaire/mii-qst-pro-promis-29-de</a>, <a href="Questionnaire-mii-qst-pro-promis-29-minimal.html">Questionnaire/mii-qst-pro-promis-29-minimal</a>, <a href="Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a.html">Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-depression-sf4a.html">Questionnaire/mii-qst-pro-promis-depression-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-global-health.html">Questionnaire/mii-qst-pro-promis-global-health</a>, <a href="Questionnaire-mii-qst-pro-scoff.html">Questionnaire/mii-qst-pro-scoff</a>, <a href="Questionnaire-mii-qst-pro-ssd-12.html">Questionnaire/mii-qst-pro-ssd-12</a>, <a href="Questionnaire-mii-qst-pro-whodas-whodas12.html">Questionnaire/mii-qst-pro-whodas-whodas12</a>, <a href="Questionnaire-mii-qst-pro-wi-7.html">Questionnaire/mii-qst-pro-wi-7</a> and <a href="Library-mii-lib-pro-promis-29.html">mii-lib-pro-promis-29</a>                </span>
               </li>
@@ -1105,8 +1707,8 @@ ISO maintains the copyright on the country codes, and controls its use carefully
         </td>
         <td>
 The UCUM codes, UCUM table (regardless of format), and UCUM Specification are copyright 1999-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved.           <a href="https://ucum.org/trac/wiki/TermsOfUse">https://ucum.org/trac/wiki/TermsOfUse</a>
-          <div onclick="if (document.getElementById('ipp2_4').innerHTML != '') {document.getElementById('ipp_4').innerHTML = document.getElementById('ipp2_4').innerHTML; document.getElementById('ipp2_4').innerHTML = ''}" id="ipp_4" data-fhir="generated">
-             <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show Usage</span>
+          <div id="ipp_4" data-fhir="generated">
+             <button onclick="var t = document.getElementById('ipp_4'); var s = document.getElementById('ipp2_4'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_4">
 
@@ -1116,8 +1718,8 @@ The UCUM codes, UCUM table (regardless of format), and UCUM Specification are co
                 <a href="http://hl7.org/fhir/uv/xver-r5.r4/0.1.0/CodeSystem-v3-ucum.html">Unified Code for Units of Measure (UCUM)</a>
 :                 <a href="Bundle-mii-exa-pro-bdi-ii-bundle.html">Bundle/mii-exa-pro-bdi-ii-bundle</a>
 ,                 <a href="Bundle-mii-exa-pro-eortc-qlq-c30-bundle.html">Bundle/mii-exa-pro-eortc-qlq-c30-bundle</a>
-                <span onclick="document.getElementById('ips_4').innerHTML = document.getElementById('ips2_4').innerHTML" id="ips_4">
-... <span style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding-left: 3px; padding-right: 3px; color: black">Show 109 more</span>                </span>
+                <span id="ips_4">
+... <button onclick="var s = document.getElementById('ips_4'); s.innerHTML = document.getElementById('ips2_4').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 109 more</button>                </span>
                 <span style="display: none" id="ips2_4">
 , <a href="Bundle-mii-exa-pro-phq-9-bundle.html">Bundle/mii-exa-pro-phq-9-bundle</a>, <a href="Bundle-mii-exa-pro-promis-29-bundle.html">Bundle/mii-exa-pro-promis-29-bundle</a>, <a href="Bundle-mii-exa-pro-promis-depression-sf4a-bundle.html">Bundle/mii-exa-pro-promis-depression-sf4a-bundle</a>, <a href="Questionnaire-mii-qst-pro-midos-midos2.html">MII_QST_PRO_MIDOS_MIDOS2</a>, <a href="Observation-mii-exa-pro-bdi-ii-observation.html">Observation/mii-exa-pro-bdi-ii-observation</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-anxiety-equiv.html">Observation/mii-exa-pro-dass-dass21-score-anxiety-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-anxiety-raw.html">Observation/mii-exa-pro-dass-dass21-score-anxiety-raw</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-depression-equiv.html">Observation/mii-exa-pro-dass-dass21-score-depression-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-depression-raw.html">Observation/mii-exa-pro-dass-dass21-score-depression-raw</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-stress-equiv.html">Observation/mii-exa-pro-dass-dass21-score-stress-equiv</a>, <a href="Observation-mii-exa-pro-dass-dass21-score-stress-raw.html">Observation/mii-exa-pro-dass-dass21-score-stress-raw</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ap.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ap</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-cf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-cf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-co.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-co</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-di.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-di</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-dy.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-dy</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ef.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ef</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-fa.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-fa</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-fi.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-fi</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-nv.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-nv</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-pa.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-pa</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-pf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-pf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-ql.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-ql</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-rf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-rf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-sf.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-sf</a>, <a href="Observation-mii-exa-pro-eortc-qlq-c30-observation-sl.html">Observation/mii-exa-pro-eortc-qlq-c30-observation-sl</a>, <a href="Observation-mii-exa-pro-gad-7-score.html">Observation/mii-exa-pro-gad-7-score</a>, <a href="Observation-mii-exa-pro-isr-z-score.html">Observation/mii-exa-pro-isr-z-score</a>, <a href="Observation-mii-exa-pro-pc-ptsd-score.html">Observation/mii-exa-pro-pc-ptsd-score</a>, <a href="Observation-mii-exa-pro-phq-15-observation.html">Observation/mii-exa-pro-phq-15-observation</a>, <a href="Observation-mii-exa-pro-phq-9-observation.html">Observation/mii-exa-pro-phq-9-observation</a>, <a href="Observation-mii-exa-pro-phq-9-observation-discharge.html">Observation/mii-exa-pro-phq-9-observation-discharge</a>, <a href="Observation-mii-exa-pro-phq-9-observation-follow-up-3m.html">Observation/mii-exa-pro-phq-9-observation-follow-up-3m</a>, <a href="Observation-mii-exa-pro-promis-depression-sf4a-raw-score.html">Observation/mii-exa-pro-promis-depression-sf4a-raw-score</a>, <a href="Observation-mii-exa-pro-promis-depression-sf4a-tscore.html">Observation/mii-exa-pro-promis-depression-sf4a-tscore</a>, <a href="Observation-mii-exa-pro-promis-depression-tscore-from-bdi-ii-observation.html">Observation/mii-exa-pro-promis-depression-tscore-from-bdi-ii-observation</a>, <a href="Observation-mii-exa-pro-promis-global-health-mental-raw.html">Observation/mii-exa-pro-promis-global-health-mental-raw</a>, <a href="Observation-mii-exa-pro-promis-global-health-physical-raw.html">Observation/mii-exa-pro-promis-global-health-physical-raw</a>, <a href="Observation-mii-exa-pro-scoff-score.html">Observation/mii-exa-pro-scoff-score</a>, <a href="Observation-mii-exa-pro-ssd-12-score.html">Observation/mii-exa-pro-ssd-12-score</a>, <a href="Observation-mii-exa-pro-whodas12-score-simple-sum.html">Observation/mii-exa-pro-whodas12-score-simple-sum</a>, <a href="Observation-mii-exa-pro-wi-7-score.html">Observation/mii-exa-pro-wi-7-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-depression-t-score.html">ObservationDefinition/mii-obsdef-pro-depression-t-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ap.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ap</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-cf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-cf</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-co.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-co</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-di.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-di</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-dy.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-dy</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ef.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ef</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-fa.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-fa</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-fi.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-fi</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-nv.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-nv</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-pa.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pa</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-pf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pf</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ql.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ql</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-rf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-rf</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-sf.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-sf</a>, <a href="ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-sl.html">ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-sl</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-anxiety-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-depression-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-fatigue-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-fatigue-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-intensity.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-pain-interference-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-pain-interference-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-physical-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-physical-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-sleep-disturbance-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-sleep-disturbance-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-29-social-function-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-29-social-function-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-tscore.html">ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-tscore</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-raw.html">ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-bdi-ii.html">ObservationDefinition/mii-obsdef-pro-score-bdi-ii</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-depression-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-depression-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-equiv.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-equiv</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-dass21-stress-raw.html">ObservationDefinition/mii-obsdef-pro-score-dass21-stress-raw</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-index.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-index</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-eq5d5l-vas.html">ObservationDefinition/mii-obsdef-pro-score-eq5d5l-vas</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-gad-7.html">ObservationDefinition/mii-obsdef-pro-score-gad-7</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-isr-z.html">ObservationDefinition/mii-obsdef-pro-score-isr-z</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-pc-ptsd.html">ObservationDefinition/mii-obsdef-pro-score-pc-ptsd</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-15.html">ObservationDefinition/mii-obsdef-pro-score-phq-15</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-phq-9.html">ObservationDefinition/mii-obsdef-pro-score-phq-9</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-proctcae-acs.html">ObservationDefinition/mii-obsdef-pro-score-proctcae-acs</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-proctcae-composite-grade.html">ObservationDefinition/mii-obsdef-pro-score-proctcae-composite-grade</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-scoff.html">ObservationDefinition/mii-obsdef-pro-score-scoff</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-ssd-12.html">ObservationDefinition/mii-obsdef-pro-score-ssd-12</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-whodas12-simple-sum.html">ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum</a>, <a href="ObservationDefinition-mii-obsdef-pro-score-wi-7.html">ObservationDefinition/mii-obsdef-pro-score-wi-7</a>, <a href="Questionnaire-mii-qst-pro-bdi-bdi2.html">Questionnaire/mii-qst-pro-bdi-bdi2</a>, <a href="Questionnaire-mii-qst-pro-dass-dass21.html">Questionnaire/mii-qst-pro-dass-dass21</a>, <a href="Questionnaire-mii-qst-pro-euronet-soma.html">Questionnaire/mii-qst-pro-euronet-soma</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-displayable.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable</a>, <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-minimal.html">Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal</a>, <a href="Questionnaire-mii-qst-pro-gad-7.html">Questionnaire/mii-qst-pro-gad-7</a>, <a href="Questionnaire-mii-qst-pro-isr-z.html">Questionnaire/mii-qst-pro-isr-z</a>, <a href="Questionnaire-mii-qst-pro-pc-ptsd.html">Questionnaire/mii-qst-pro-pc-ptsd</a>, <a href="Questionnaire-mii-qst-pro-phq-15.html">Questionnaire/mii-qst-pro-phq-15</a>, <a href="Questionnaire-mii-qst-pro-phq-9.html">Questionnaire/mii-qst-pro-phq-9</a>, <a href="Questionnaire-mii-qst-pro-promis-29.html">Questionnaire/mii-qst-pro-promis-29</a>, <a href="Questionnaire-mii-qst-pro-promis-depression-sf4a.html">Questionnaire/mii-qst-pro-promis-depression-sf4a</a>, <a href="Questionnaire-mii-qst-pro-promis-global-health.html">Questionnaire/mii-qst-pro-promis-global-health</a>, <a href="Questionnaire-mii-qst-pro-scoff.html">Questionnaire/mii-qst-pro-scoff</a>, <a href="Questionnaire-mii-qst-pro-ssd-12.html">Questionnaire/mii-qst-pro-ssd-12</a>, <a href="Questionnaire-mii-qst-pro-whodas-whodas12.html">Questionnaire/mii-qst-pro-whodas-whodas12</a> and <a href="Questionnaire-mii-qst-pro-wi-7.html">Questionnaire/mii-qst-pro-wi-7</a>                </span>
               </li>
@@ -1230,10 +1832,50 @@ behält).
           <a href="de/Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">web</a>
         </td>
         <td>
+          <a href="https://browser.ihtsdotools.org/">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+Value Set:           <br/>
+Question Code:           <a href="https://browser.ihtsdotools.org/" title="http://snomed.info/sct">SNOMED CT</a>
+#405157008 "Personal health status"
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+Value Set:           <br/>
+Initial Value: integer = 999          <br/>
+Question Code:           <a href="https://browser.ihtsdotools.org/" title="http://snomed.info/sct">SNOMED CT</a>
+#446515003 "Health assessment questionnaire score"
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html">web</a>
+        </td>
+        <td>
           <a href="http://hl7.me/lhcformviewer/?lfv=latest&amp;s=default&amp;qCanonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding&amp;pID=de.medizininformatikinitiative.kerndatensatz.pros&amp;pVersion=2027.0.0-ballot.2">hl7.me</a>
         </td>
         <td>
           <a href="http://hl7.me/lhcformviewer/?lfv=latest&amp;s=default&amp;qCanonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding&amp;pID=de.medizininformatikinitiative.kerndatensatz.pros&amp;pVersion=2027.0.0-ballot.2">NLM Forms Library</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+Value Set:           <br/>
+Question Code:           <a href="https://browser.ihtsdotools.org/" title="http://snomed.info/sct">SNOMED CT</a>
+#406222005 "Population health status"
         </td>
       </tr>
       <tr>
@@ -1256,6 +1898,19 @@ behält).
         </td>
         <td>
           <a href="http://hl7.me/lhcformviewer/?lfv=latest&amp;s=default&amp;qCanonical=https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable&amp;pID=de.medizininformatikinitiative.kerndatensatz.pros&amp;pVersion=2027.0.0-ballot.2">NLM Forms Library</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/Questionnaire-mii-qst-pro-euroqol-eq5d5l-minimal.html">web</a>
+        </td>
+        <td>
+          <a href="https://browser.ihtsdotools.org/">browser.ihtsdotools.org</a>
+        </td>
+        <td>
+Value Set:           <br/>
+Question Code:           <a href="https://browser.ihtsdotools.org/" title="http://snomed.info/sct">SNOMED CT</a>
+#446515003 "Health assessment questionnaire score"
         </td>
       </tr>
       <tr>
@@ -1502,13 +2157,39 @@ behält).
       </tr>
       <tr>
         <td>
+          <a href="de/StructureDefinition-mii-pr-pro-depression-t-score-definitions.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/conceptdomain">snomed.info</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/conceptdomain">SNOMED CT Concept Domain Binding</a>
+ (sct-concept)
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="de/StructureDefinition-mii-pr-pro-depression-t-score-mappings.html">web</a>
         </td>
         <td>
           <a href="http://snomed.info/conceptdomain">snomed.info</a>
         </td>
         <td>
-          <a href="http://snomed.info/conceptdomain" title="http://snomed.info/conceptdomain">SNOMED CT Concept Domain Binding</a>
+          <a href="http://snomed.info/conceptdomain" title="SNOMED CT Concept Domain Binding">SNOMED CT Concept Domain Binding</a>
+          <a name="sct-concept"> </a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/TestScript-promis29-scoring.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.medizininformatik-initiative.de">www.medizininformatik-initiative.de</a>
+        </td>
+        <td>
+          <b>contact</b>
+: Medizininformatik-Initiative:           <a href="https://www.medizininformatik-initiative.de">https://www.medizininformatik-initiative.de</a>
+,          <a href="mailto:office@medizininformatik-initiative.de">office@medizininformatik-initiative.de</a>
         </td>
       </tr>
       <tr>
@@ -2146,6 +2827,87 @@ Dieses MII KDS-Modul bezieht sich auf die Verwendung von PROs und PROMs im Forsc
       </tr>
       <tr>
         <td>
+          <a href="de/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest">github.com</a>
+        </td>
+        <td>
+          <code>validator_cli.jar</code>
+ aus den
+          <a rel="noopener" href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest" target="_blank">HL7-FHIR-Core-Releases</a>
+
+herunterladen (Java 11 oder neuer), dann:
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/mii-fhir-validator/">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Dokumentation:
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/mii-fhir-validator/" target="_blank">der Leitfaden des Validators</a>
+
+sowie seine
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">Seite in der Data-Node-Dokumentation</a>
+.
+Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
+          <code>IG_PARAMS</code>
+ gesetzt - dort           <code>-ig de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2</code>
+ ergänzen oder
+auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Dokumentation:
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/mii-fhir-validator/" target="_blank">der Leitfaden des Validators</a>
+
+sowie seine
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">Seite in der Data-Node-Dokumentation</a>
+.
+Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
+          <code>IG_PARAMS</code>
+ gesetzt - dort           <code>-ig de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2</code>
+ ergänzen oder
+auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/mii-fhir-validator/releases">github.com</a>
+        </td>
+        <td>
+          <strong>Seine Schnittstelle ist nicht die aus Weg C.</strong>
+ Er beantwortet
+          <code>POST /validateResource</code>
+ mit der Ressource als Rumpf, den Optionen
+als Query-Parametern und einem           <code>OperationOutcome</code>
+ als Ergebnis. Er
+passt damit in eine Pipeline oder ein Skript, kann die Live-Box unten aber
+nicht bedienen - eine Browser-Seite benötigt           <code>POST /validate</code>
+ des
+Wrappers. Er erscheint zudem bislang als Vorabversion
+          <a rel="noopener" href="https://github.com/medizininformatik-initiative/mii-fhir-validator/releases" target="_blank">
+(derzeit <code>0.0.1-alpha</code>)
+          </a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="de/value-sets.html">web</a>
         </td>
         <td>
@@ -2280,13 +3042,13 @@ Conformance<b class="caret"> </b>          </a>
 .  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Generated           <span title="Mon, Nov 30, 2026 16:54+0000">2026-11-30</span>
+          Generated           <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
 
                     <br/>
 
                     <span style="color: var(--footer-highlight-text-color)">
 
-                        <!-- Branding override for the fhir2.base.template footer fragment.
+            <!-- Branding override for the fhir2.base.template footer fragment.
      Unlike header/css, the base footer fragment is NOT an empty placeholder: it
      renders "Links: Table of Contents | QA Report [| feedback dashboards]".
      The base uses site.data.stringsBase[include.lang][...] for the labels. The
@@ -2306,16 +3068,29 @@ Conformance<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/" target="_blank">medizininformatik-initiative.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/en/legal-notice" target="_blank">Legal notice</a>
                  <br/>
-                             <!-- HL7 trademark attribution (required wherever the FHIR flame
+                 <!-- HL7 trademark attribution (required wherever the FHIR flame
                       renders - the header shows it on every page; see HL7's
                       trademark guidelines; permission request tracked in issue #109). The sentence is
                       HL7's prescribed formula and stays in English on every
@@ -2357,12 +3132,26 @@ Conformance<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -2414,12 +3203,26 @@ Conformance<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -2471,12 +3274,26 @@ Conformance<b class="caret"> </b>          </a>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
 
           Links:           <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a>
  |
                            <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+ |
+                           <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
 
                  
                  |           <a style="color: var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de/" target="_blank">netzwerk-universitaetsmedizin.de</a>
@@ -3004,6 +3821,87 @@ The complete information model can be viewed in the           <a href="https://g
         </td>
         <td>
 This MII Core Data Set module relates to the use of PROs and PROMs in the research context. We are glad to provide groundwork with our specifications for the collection and exchange of PROM data in broad clinical practice. However, it should be noted that the calculation of scores in software may be subject to the           <a href="https://www.gesetze-im-internet.de/mpg/BJNR196300994.html">German Medical Devices Act (MPG)</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest">github.com</a>
+        </td>
+        <td>
+Download           <code>validator_cli.jar</code>
+ from the
+          <a rel="noopener" href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest" target="_blank">HL7 FHIR core releases</a>
+
+(Java 11 or newer), then:
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/mii-fhir-validator/">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Documentation:
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/mii-fhir-validator/" target="_blank">the validator's own guide</a>
+
+and its
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">page in the data-node documentation</a>
+.
+Which guides it loads is fixed when the container starts, through
+          <code>IG_PARAMS</code>
+ - add           <code>-ig de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2</code>
+, or point it at a
+package file for a version that is not on the registry.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Documentation:
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/mii-fhir-validator/" target="_blank">the validator's own guide</a>
+
+and its
+          <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">page in the data-node documentation</a>
+.
+Which guides it loads is fixed when the container starts, through
+          <code>IG_PARAMS</code>
+ - add           <code>-ig de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2</code>
+, or point it at a
+package file for a version that is not on the registry.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/validate.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/mii-fhir-validator/releases">github.com</a>
+        </td>
+        <td>
+          <strong>Its interface is not the one route C describes.</strong>
+ It answers
+          <code>POST /validateResource</code>
+ with the bare resource as the body, the
+options as query parameters, and an           <code>OperationOutcome</code>
+ as the
+result. So it fits a pipeline or a script, and it cannot serve the live box
+below - a browser page needs the wrapper's           <code>POST /validate</code>
+. Note
+also that it is published as a pre-release
+          <a rel="noopener" href="https://github.com/medizininformatik-initiative/mii-fhir-validator/releases" target="_blank">
+(<code>0.0.1-alpha</code> at the time of writing)
+          </a>
 .
         </td>
       </tr>

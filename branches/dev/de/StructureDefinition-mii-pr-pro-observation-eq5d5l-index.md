@@ -16,8 +16,8 @@ Profile for EQ-5D-5L Index Score Observations with German value set reference ra
 
 **Usages:**
 
-* CapabilityStatements using this Profile: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
-* This Profile is not used by any profiles in this Specification
+* CapabilityStatements using this Profil: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.pros|current/StructureDefinition/StructureDefinition-mii-pr-pro-observation-eq5d5l-index.json)
 
@@ -43,18 +43,6 @@ Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinitio
 
 Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinition-mii-pr-pro-score-instance.md) 
 
-** Summary **
-
-Mandatory: 0 element(1 nested mandatory element)
- Must-Support: 2 elements
- Fixed: 3 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.note
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -72,18 +60,6 @@ Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinitio
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinition-mii-pr-pro-score-instance.md) 
-
-** Summary **
-
-Mandatory: 0 element(1 nested mandatory element)
- Must-Support: 2 elements
- Fixed: 3 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.note
 
  
 
@@ -103,7 +79,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-o
   "title" : "MII PR PRO Observation EQ-5D-5L Index",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T16:54:17+00:00",
+  "date" : "2026-11-30T18:15:58+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

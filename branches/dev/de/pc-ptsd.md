@@ -6,6 +6,8 @@
 
 ## PC-PTSD
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Der **PC-PTSD (Primary Care PTSD Screen)** ist ein Kurzscreening auf eine **posttraumatische Belastungsstörung** für die Primärversorgung. Vier Ja/Nein-Fragen erfassen die Kernbereiche Wiedererleben, Vermeidung, Übererregung und emotionale Taubheit — bezogen auf ein zuvor erlebtes belastendes Ereignis.

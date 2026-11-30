@@ -6,6 +6,8 @@
 
 ## Derived Metrics
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Abgeleitete Metriken sind der Schritt **nach** dem Scoring: Ein berechneter Score wird erst dann klinisch handlungsleitend, wenn etwas ihn gegen Referenzwissen vergleicht und eine Schlussfolgerung zieht — Schweregradeinstufung, Schwellenwert-Alarm, Verlaufsänderung, Versorgungsempfehlung. Diese Seite beschreibt das Konzept, auf das das Modul hinarbeitet; die Bausteine folgen dem Datenfluss.
 
 > **Status:** Konzept (Roadmap 2027). Heute ausgeliefert: die Score-Observations und die ObservationDefinitions mit dokumentierten Referenzbereichen. Der Interpretationsschritt selbst ist bewusst noch **keine** ausführbare Logik — siehe die [MDR-Abgrenzung auf der Scoring-Seite](scoring.md).

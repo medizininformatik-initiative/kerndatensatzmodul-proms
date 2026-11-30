@@ -6,6 +6,8 @@
 
 ## Whiteley-7
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Der **Whiteley-7 (WI-7)** ist eine Kurzform des Whiteley Index zur Erfassung von **Krankheitsangst und Somatisierung**. Fink et al. leiteten ihn 1999 aus der längeren Fassung ab: Von den ursprünglichen Items blieben die sieben mit den höchsten Faktorladungen übrig, die restlichen wurden wegen Ladungen unter 0,5 verworfen.

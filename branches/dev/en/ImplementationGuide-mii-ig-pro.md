@@ -38,6 +38,7 @@ This IG contains the following dependencies on other IGs.
 
 
 
+
 > **Where the versions come from.** Every package in the table is pinned directly in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-proms/blob/main/sushi-config.yaml) (`dependencies:`) — including `hl7.terminology.r4` (THO) and `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG Publisher's [automatic-packages rule](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) consults only this guide's **own** dependency list, so without a direct pin every build would silently inject the latest THO/extensions release — a version pinned by the MII meta package alone cannot control the build (verified in the publisher source at the pinned release). A weekly check warns when these two pins drift from what the pinned meta package ships, and the exact versions a concrete build used are recorded in its `qa-versions.json` output.
 
 ### Global Profiles
@@ -308,490 +309,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2025+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ci-build"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludemap"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "init"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "progress"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "context"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "tx"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-all"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-expansion-params"
-      },
-      {
-        "url" : "value",
-        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-manifest"
-      },
-      {
-        "url" : "value",
-        "valueString" : "mii-param-pro-manifest"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3/cda"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
       "valueReference" : {
         "reference" : "Parameters/expansion-parameters"
@@ -799,7 +316,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.0"
     },
     {
       "extension" : [{
@@ -1340,6 +857,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-raw.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-raw"
@@ -1372,6 +893,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-equiv.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-equiv"
@@ -1404,6 +929,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-dass21-depression-raw.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-dass21-depression-raw"
@@ -1436,6 +965,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-dass21-depression-equiv.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-dass21-depression-equiv"
@@ -1468,6 +1001,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-dass21-stress-raw.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-dass21-stress-raw"
@@ -1500,6 +1037,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-dass21-stress-equiv.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-dass21-stress-equiv"
@@ -1531,6 +1072,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ap.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ap"
@@ -1562,6 +1107,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-cf.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-cf"
@@ -1593,6 +1142,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-co.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-co"
@@ -1624,6 +1177,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-di.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-di"
@@ -1655,6 +1212,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-dy.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-dy"
@@ -1686,6 +1247,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ef.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ef"
@@ -1717,6 +1282,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-fa.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-fa"
@@ -1748,6 +1317,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-fi.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-fi"
@@ -1779,6 +1352,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-ql.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ql"
@@ -1810,6 +1387,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-sl.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-sl"
@@ -1841,6 +1422,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-nv.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-nv"
@@ -1872,6 +1457,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-pa.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pa"
@@ -1904,6 +1493,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-pf.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pf"
@@ -1935,6 +1528,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-rf.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-rf"
@@ -1966,6 +1563,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-eortc-qlq-c30-sf.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-sf"
@@ -2682,6 +2283,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-depression-t-score.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-depression-t-score"
@@ -2698,6 +2303,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score"
@@ -2714,6 +2323,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-tscore.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-tscore"
@@ -2730,6 +2343,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-raw.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-raw"
@@ -2746,6 +2363,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-raw.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw"
@@ -2762,6 +2383,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-29-anxiety-tscore.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore"
@@ -2778,6 +2403,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-29-depression-tscore.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore"
@@ -2794,6 +2423,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-29-fatigue-tscore.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-29-fatigue-tscore"
@@ -2810,6 +2443,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-29-pain-intensity.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity"
@@ -2826,6 +2463,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-29-pain-interference-tscore.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-29-pain-interference-tscore"
@@ -2842,6 +2483,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-29-physical-function-tscore.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-29-physical-function-tscore"
@@ -2858,6 +2503,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-29-sleep-disturbance-tscore.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-29-sleep-disturbance-tscore"
@@ -2874,6 +2523,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-promis-29-social-function-tscore.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-29-social-function-tscore"
@@ -2890,6 +2543,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-bdi-ii.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-bdi-ii"
@@ -2906,6 +2563,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-eq5d5l-index.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-eq5d5l-index"
@@ -2922,6 +2583,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-eq5d5l-profile.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-eq5d5l-profile"
@@ -2938,6 +2603,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-eq5d5l-vas.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-eq5d5l-vas"
@@ -2954,6 +2623,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-gad-7.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-gad-7"
@@ -2970,6 +2643,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-isr-z.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-isr-z"
@@ -2986,6 +2663,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-pc-ptsd.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-pc-ptsd"
@@ -3002,6 +2683,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-phq-15.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-phq-15"
@@ -3018,6 +2703,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-phq-9.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-phq-9"
@@ -3034,6 +2723,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-scoff.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-scoff"
@@ -3050,6 +2743,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-ssd-12.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-ssd-12"
@@ -3066,6 +2763,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-wi-7.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-wi-7"
@@ -3466,6 +3167,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-bdi-bdi2.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-bdi-bdi2"
@@ -3482,6 +3187,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-ces-d.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-ces-d"
@@ -3498,6 +3207,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-dass-dass21.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-dass-dass21"
@@ -3514,6 +3227,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-eortc-qlq-c30.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-eortc-qlq-c30"
@@ -3530,6 +3247,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-epds.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-epds"
@@ -3546,6 +3267,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-euroqol-eq5d5l-answer-coding.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding"
@@ -3562,6 +3287,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-euroqol-eq5d5l-minimal.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal"
@@ -3578,6 +3307,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-euroqol-eq5d5l-displayable.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable"
@@ -3594,6 +3327,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable"
@@ -3610,6 +3347,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-euronet-soma.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-euronet-soma"
@@ -3626,6 +3367,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-gad-7.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-gad-7"
@@ -3642,6 +3387,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-hads.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-hads"
@@ -3658,6 +3407,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-isr-z.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-isr-z"
@@ -3674,6 +3427,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-k6.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-k6"
@@ -3690,6 +3447,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-midos-midos2.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-midos-midos2"
@@ -3706,6 +3467,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-pc-ptsd.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-pc-ptsd"
@@ -3722,6 +3487,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-phq-15.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-phq-15"
@@ -3738,6 +3507,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-phq-9.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-phq-9"
@@ -3754,6 +3527,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-pro-ctcae-onkologisches-basisscreening.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-pro-ctcae-onkologisches-basisscreening"
@@ -3770,6 +3547,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a"
@@ -3786,6 +3567,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-promis-depression-sf4a.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-promis-depression-sf4a"
@@ -3802,6 +3587,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-promis-global-health.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-promis-global-health"
@@ -3818,6 +3607,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-promis-16.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-promis-16"
@@ -3834,6 +3627,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-promis-29.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-promis-29"
@@ -3850,6 +3647,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-promis-29-de.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-promis-29-de"
@@ -3866,6 +3667,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-promis-29-minimal.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-promis-29-minimal"
@@ -3882,6 +3687,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-scoff.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-scoff"
@@ -3898,6 +3707,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-ssd-12.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-ssd-12"
@@ -3914,6 +3727,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-whodas-whodas12.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-whodas-whodas12"
@@ -3930,6 +3747,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-wi-7.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-wi-7"
@@ -4676,6 +4497,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-proctcae-acs.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-proctcae-acs"
@@ -4692,6 +4517,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-proctcae-composite-grade.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-proctcae-composite-grade"
@@ -4708,6 +4537,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Questionnaire-mii-qst-pro-pro-ctcae-breast-de.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "Questionnaire/mii-qst-pro-pro-ctcae-breast-de"
@@ -5232,6 +5065,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ObservationDefinition-mii-obsdef-pro-score-whodas12-simple-sum.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum"
@@ -5288,603 +5125,335 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance"
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "researcher-guidance.html"
-          }],
           "nameUrl" : "researcher-guidance.html",
           "title" : "Guidance for Researchers",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "use-cases.html"
-          }],
           "nameUrl" : "use-cases.html",
           "title" : "Use Cases",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "module-description.html"
-          }],
           "nameUrl" : "module-description.html",
           "title" : "Module Description",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "project-context.html"
-          }],
           "nameUrl" : "project-context.html",
           "title" : "Context within the MII",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "datasets-and-descriptions.html"
-          }],
           "nameUrl" : "datasets-and-descriptions.html",
           "title" : "Datasets and Descriptions",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "technical-implementation.html"
-          }],
           "nameUrl" : "technical-implementation.html",
           "title" : "Technical Implementation",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "workflows.html"
-          }],
           "nameUrl" : "workflows.html",
           "title" : "Workflows",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "id-systematics.html"
-          }],
           "nameUrl" : "id-systematics.html",
           "title" : "ID Systematics",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "terminology-strategies.html"
-          }],
           "nameUrl" : "terminology-strategies.html",
           "title" : "Terminology Strategies",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "questionnaire-capabilities.html"
-          }],
           "nameUrl" : "questionnaire-capabilities.html",
           "title" : "Questionnaire Capabilities",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "domains.html"
-          }],
           "nameUrl" : "domains.html",
           "title" : "Domains",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "cat.html"
-          }],
           "nameUrl" : "cat.html",
           "title" : "Computer-Adaptive Testing (CAT)",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "national-questionnaire-server.html"
-          }],
           "nameUrl" : "national-questionnaire-server.html",
           "title" : "National Questionnaire Server (Concept 2027)",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "validation.html"
-          }],
           "nameUrl" : "validation.html",
           "title" : "Validation",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "references.html"
-          }],
           "nameUrl" : "references.html",
           "title" : "References",
           "generation" : "markdown"
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security-and-privacy.html"
-        }],
         "nameUrl" : "security-and-privacy.html",
         "title" : "Security and Privacy",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "pro-library.html"
-        }],
         "nameUrl" : "pro-library.html",
         "title" : "PRO Library",
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "phq-9.html"
-          }],
           "nameUrl" : "phq-9.html",
           "title" : "PHQ-9",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "phq-15.html"
-          }],
           "nameUrl" : "phq-15.html",
           "title" : "PHQ-15",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "gad-7.html"
-          }],
           "nameUrl" : "gad-7.html",
           "title" : "GAD-7",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "bdi-ii.html"
-          }],
           "nameUrl" : "bdi-ii.html",
           "title" : "BDI-II",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "dass-21.html"
-          }],
           "nameUrl" : "dass-21.html",
           "title" : "DASS-21",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "eq-5d-5l.html"
-          }],
           "nameUrl" : "eq-5d-5l.html",
           "title" : "EQ-5D-5L",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "eq-5d-5l-scores.html"
-          }],
           "nameUrl" : "eq-5d-5l-scores.html",
           "title" : "EQ-5D-5L Scores",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "promis.html"
-          }],
           "nameUrl" : "promis.html",
           "title" : "PROMIS",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "promis-29.html"
-          }],
           "nameUrl" : "promis-29.html",
           "title" : "PROMIS-29",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "promis-16.html"
-          }],
           "nameUrl" : "promis-16.html",
           "title" : "PROMIS-16",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "promis-depression.html"
-          }],
           "nameUrl" : "promis-depression.html",
           "title" : "PROMIS Depression SF 4a",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "promis-cognitive-function.html"
-          }],
           "nameUrl" : "promis-cognitive-function.html",
           "title" : "PROMIS Cognitive Function SF 4a",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "promis-global-health.html"
-          }],
           "nameUrl" : "promis-global-health.html",
           "title" : "PROMIS Global Health v1.2",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "eortc-qlq-c30.html"
-          }],
           "nameUrl" : "eortc-qlq-c30.html",
           "title" : "EORTC QLQ-C30",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "eortc-qlq-c30-scoring.html"
-          }],
           "nameUrl" : "eortc-qlq-c30-scoring.html",
           "title" : "EORTC QLQ-C30 Scoring",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "pro-ctcae.html"
-          }],
           "nameUrl" : "pro-ctcae.html",
           "title" : "PRO-CTCAE",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "proms-onkologisches-basisscreening.html"
-          }],
           "nameUrl" : "proms-onkologisches-basisscreening.html",
           "title" : "Oncology Base Screening",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "midos2.html"
-          }],
           "nameUrl" : "midos2.html",
           "title" : "MIDOS2",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "whodas.html"
-          }],
           "nameUrl" : "whodas.html",
           "title" : "WHODAS 2.0",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "scoff.html"
-          }],
           "nameUrl" : "scoff.html",
           "title" : "SCOFF",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "wi-7.html"
-          }],
           "nameUrl" : "wi-7.html",
           "title" : "Whiteley-7",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "pc-ptsd.html"
-          }],
           "nameUrl" : "pc-ptsd.html",
           "title" : "PC-PTSD",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "ssd-12.html"
-          }],
           "nameUrl" : "ssd-12.html",
           "title" : "SSD-12",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "isr-z.html"
-          }],
           "nameUrl" : "isr-z.html",
           "title" : "ISR-Z",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "euronet-soma.html"
-          }],
           "nameUrl" : "euronet-soma.html",
           "title" : "EURONET-SOMA",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "minimal-reference-questionnaires.html"
-          }],
           "nameUrl" : "minimal-reference-questionnaires.html",
           "title" : "Minimal Reference Questionnaires",
           "generation" : "markdown"
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "scoring.html"
-        }],
         "nameUrl" : "scoring.html",
         "title" : "Scoring",
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "domain-based-scoring.html"
-          }],
           "nameUrl" : "domain-based-scoring.html",
           "title" : "Domain-based Scoring",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "cross-instrument-mappings.html"
-          }],
           "nameUrl" : "cross-instrument-mappings.html",
           "title" : "Cross-Instrument Mappings",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "derived-metrics.html"
-          }],
           "nameUrl" : "derived-metrics.html",
           "title" : "Derived Metrics",
           "generation" : "markdown"
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "extensions.html"
-        }],
         "nameUrl" : "extensions.html",
         "title" : "Extensions",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "scoring-tests.html"
-        }],
         "nameUrl" : "scoring-tests.html",
         "title" : "Scoring Tests",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "search-parameters.html"
-        }],
         "nameUrl" : "search-parameters.html",
         "title" : "Search Parameters",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Models",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "value-sets.html"
-        }],
         "nameUrl" : "value-sets.html",
         "title" : "Value Sets",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "code-systems.html"
-        }],
         "nameUrl" : "code-systems.html",
         "title" : "Code Systems",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "metadata.html"
-        }],
         "nameUrl" : "metadata.html",
         "title" : "Metadata Overview",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-pro.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-pro.html",
         "title" : "MII ImplementationGuide Resource",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "generation" : "markdown"

@@ -6,6 +6,8 @@
 
 ## MIDOS2
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Überblick
 
 Das **Minimale Dokumentationssystem für Palliativpatienten (MIDOS2)** ist ein etabliertes deutsches Symptom-Screening-Instrument für die Palliativmedizin. Es wurde von der **Deutschen Gesellschaft für Palliativmedizin (DGP)** als deutsche Adaption des Edmonton Symptom Assessment System (ESAS, Bruera et al. 1991) entwickelt und durch Stiel et al. (2010, 2012) validiert und weiterentwickelt.

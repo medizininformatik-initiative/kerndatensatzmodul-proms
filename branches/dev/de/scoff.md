@@ -6,6 +6,8 @@
 
 ## SCOFF
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Der SCOFF ist ein **Screening-Instrument für Essstörungen** mit fünf Ja/Nein-Fragen. Er wurde bewusst so knapp und einprägsam gehalten, dass er ohne Spezialkenntnisse im Erstkontakt eingesetzt werden kann — der Name ist ein Akronym der englischen Schlüsselwörter: **S**ick, **C**ontrol, **O**ne stone, **F**at, **F**ood.

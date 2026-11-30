@@ -10,7 +10,7 @@ A consistent identifier system is essential for the standardized representation 
 
 **Important distinction**: Identifiers are explicitly intended as MII-internal business identifiers and should not be confused with semantic codes (LOINC, SNOMED CT) of questionnaires and questionnaire items, which serve terminological annotation in open standards.
 
-## Scope of Identifier Usage
+### Scope of Identifier Usage
 
 Identifiers are needed in the following contexts:
 
@@ -21,11 +21,11 @@ Identifiers are needed in the following contexts:
 1. **Score Identification**: Unique designation of score definitions (e.g., EQ-5D-VAS-Score)
 1. **Domain Identification**: Designation of health-related domains (e.g., Depression, Anxiety)
 
-## FHIR Resource and File Naming Conventions
+### FHIR Resource and File Naming Conventions
 
 The MII PRO module follows the established MII naming scheme:
 
-### Basic Structure
+#### Basic Structure
 
 ```
 mii-[type]-[module]-[specification]
@@ -36,9 +36,9 @@ mii-[type]-[module]-[specification]
 * **[module]**: `pro` (Patient-Reported Outcomes)
 * **[specification]**: Detailed description of the artifact
 
-### Resource Type Abbreviations
+#### Resource Type Abbreviations
 
-#### General MII Conventions
+##### General MII Conventions
 
 These abbreviations are used MII-wide across all modules:
 
@@ -52,7 +52,7 @@ These abbreviations are used MII-wide across all modules:
 | `exa` | Example | Any resource | `mii-exa-pro-phq-9-response` |
 | `lm` | LogicalModel | StructureDefinition (LogicalModel) | `mii-lm-pro` |
 
-#### PRO Module-Specific Additions
+##### PRO Module-Specific Additions
 
 These abbreviations have been developed specifically for the PRO module:
 
@@ -71,22 +71,22 @@ depending on their intended purpose.
 
 **Important**: File names and resource IDs are identical and consistently use lowercase with hyphens.
 
-## Namespace System for Questionnaires
+### Namespace System for Questionnaires
 
-### Fundamental Principles
+#### Fundamental Principles
 
 * **Human readability**: Use of descriptive, understandable names instead of hashed strings
 * **Consistency**: Uniform spelling and structure within the namespace
 * **Uniqueness**: Clear differentiation of various instruments and versions
 
-### Namespace Structure for Questionnaires
+#### Namespace Structure for Questionnaires
 
 ```
 mii-qst-pro-[organization]-[instrument]-[variant]
 
 ```
 
-#### Challenges in Namespace Definition
+##### Challenges in Namespace Definition
 
 **Problem**: PROM instrument abbreviations are not unique and may have identical names in different specialties.
 
@@ -100,9 +100,9 @@ mii-qst-pro-[organization]-[instrument]-[variant]
 
 **Important note**: These different questionnaires may produce identical or comparable scores, which must be considered in score assignment.
 
-### Established Namespaces (Current Status)
+#### Established Namespaces (Current Status)
 
-#### Structured by organization:
+##### Structured by organization:
 
 ```
 # EuroQol Organization
@@ -126,18 +126,18 @@ mii-qst-pro-beck-bdi2         # Beck Depression Inventory-II
 
 **Note**: The namespace system is continuously expanded and refined based on the requirements of new instruments.
 
-## LinkId Conventions for Questionnaire Items
+### LinkId Conventions for Questionnaire Items
 
-### Basic Structure for linkIds
+#### Basic Structure for linkIds
 
 ```
 [instrument-prefix]-[item-type]-[identifier]
 
 ```
 
-### Currently Implemented Patterns
+#### Currently Implemented Patterns
 
-#### 1. Question Abbreviation + Numbering (with Leading Zeros)
+##### 1. Question Abbreviation + Numbering (with Leading Zeros)
 
 **Pattern**: `{instrument}-q{number}` (number always two digits with leading zero)
 
@@ -156,7 +156,7 @@ bdi-bdi2-score-total # Total score
 
 ```
 
-#### 2. EuroQol Domain-Based IDs
+##### 2. EuroQol Domain-Based IDs
 
 **Pattern**: `{instrument}-q{number}-{domain-code}` (number two digits)
 
@@ -171,7 +171,7 @@ euroqol-eq5d5l-vas       # Visual Analog Scale
 
 ```
 
-#### 3. PROMIS Item Bank IDs
+##### 3. PROMIS Item Bank IDs
 
 **Pattern**: `{instrument}-{item-bank-id}` (based on official PROMIS codes)
 
@@ -190,7 +190,7 @@ promis-pfa53             # Physical Function Item
 
 ```
 
-### Score Item Conventions
+#### Score Item Conventions
 
 **Pattern**: `{instrument}-{score-type}-{variant}`
 
@@ -205,9 +205,9 @@ promis-pfa53             # Physical Function Item
 
 ```
 
-### Special Item Types
+#### Special Item Types
 
-#### Display Items (Instructions, Descriptions)
+##### Display Items (Instructions, Descriptions)
 
 ```
 {instrument}.Description        # Main description/instruction
@@ -223,7 +223,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 
 ```
 
-### Decision Matrix for linkId Patterns
+#### Decision Matrix for linkId Patterns
 
 | | | |
 | :--- | :--- | :--- |
@@ -233,7 +233,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 | **Score items** | score-type suffix | `phq-phq9-score-total` |
 | **Display items** | .Description pattern | `PHQ-9.Description` |
 
-### Consistency Rules
+#### Consistency Rules
 
 1. **Lowercase**: All linkIds consistently use lowercase
 1. **Hyphens**: Components separated by hyphens (no underscores)
@@ -242,7 +242,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 1. **Uniqueness**: LinkIds must be unique within a questionnaire
 1. **Human readability**: IDs should be understandable for developers and clinicians
 
-### Handling International Standards
+#### Handling International Standards
 
 **LOINC Integration**: Where available, LOINC is used as the code element, while linkId follows the MII internal system:
 
@@ -262,9 +262,9 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 
 ```
 
-### Challenges and Solutions
+#### Challenges and Solutions
 
-#### Problem: Multiple Use of Items
+##### Problem: Multiple Use of Items
 
 **Situation**: PROMIS items can appear in different questionnaires (e.g., EDDEP04 in PROMIS-29 and PROMIS Depression SF 4a)
 
@@ -274,7 +274,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 * Reusability of validation logic
 * Consistent data evaluation
 
-#### Problem: Missing Official Item IDs
+##### Problem: Missing Official Item IDs
 
 **Situation**: Not all instruments have standardized item codes
 
@@ -286,7 +286,7 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 
 ```
 
-### Best Practices for New Instruments
+#### Best Practices for New Instruments
 
 1. **Check for official item IDs**: Use established codes (PROMIS, LOINC) where available
 1. **Consistent prefixes**: Follow existing namespace conventions
@@ -294,13 +294,13 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 1. **Domain codes**: Add domain abbreviations for structured instruments
 1. **Score suffix**: Use clear score designations (-score-total, -score-raw, etc.)
 
-## Terminology Strategies for Answer Options
+### Terminology Strategies for Answer Options
 
-### Strategic Decision: answerOption vs answerValueSet
+#### Strategic Decision: answerOption vs answerValueSet
 
 The choice between inline `answerOption` and external `answerValueSet` definitions is a fundamental architectural decision that significantly impacts maintainability, reusability, and interoperability.
 
-### Decision Matrix
+#### Decision Matrix
 
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
@@ -308,9 +308,9 @@ The choice between inline `answerOption` and external `answerValueSet` definitio
 | **Inline answerOption + Simple Codes** | Simple, static lists (5 or fewer options) + displayable | EQ-5D-5L | Minimal complexity, direct code | No reusability |
 | **answerValueSet + MII CodeSystem** | Capability-based: displayable=false, calculatable=true | BDI-II | Optimized for score-only, no display overhead, German specifics | Not for interactive forms |
 
-### Implementation Examples
+#### Implementation Examples
 
-#### Pattern 1: LOINC + itemWeight Extensions (PHQ-9)
+##### Pattern 1: LOINC + itemWeight Extensions (PHQ-9)
 
 ```
 //FSH
@@ -322,7 +322,7 @@ The choice between inline `answerOption` and external `answerValueSet` definitio
 
 ```
 
-#### Pattern 2: MII CodeSystem + ValueSet (BDI-II)
+##### Pattern 2: MII CodeSystem + ValueSet (BDI-II)
 
 ```
 //FSH
@@ -335,7 +335,7 @@ The choice between inline `answerOption` and external `answerValueSet` definitio
 
 ```
 
-#### Pattern 3: Simple Inline Codes (EQ-5D-5L)
+##### Pattern 3: Simple Inline Codes (EQ-5D-5L)
 
 ```
 //FSH
@@ -344,7 +344,7 @@ The choice between inline `answerOption` and external `answerValueSet` definitio
 
 ```
 
-### Decision Guide
+#### Decision Guide
 
 **First check the Questionnaire Capabilities:**
 

@@ -6,6 +6,8 @@
 
 ## SSD-12
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Die **SSD-12 (Somatic Symptom Disorder – B Criteria Scale)** erfasst die **psychologischen Merkmale** der somatischen Belastungsstörung nach DSM-5 — also nicht die körperlichen Beschwerden selbst, sondern den Umgang damit: übermäßige Gedanken, Gefühle und Verhaltensweisen in Bezug auf die eigenen Symptome.

@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR PRO Observation PHQ-15](StructureDefinition-mii-pr-pro-observation-phq-15.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Observation PHQ-15](StructureDefinition-mii-pr-pro-observation-phq-15.md) version: 2027.0.0-ballot.2
 
 **status**: Final
 

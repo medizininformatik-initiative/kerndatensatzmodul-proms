@@ -8,9 +8,9 @@
 
 This page documents known validation errors that occur during FHIR validation but do not represent actual problems with the resources.
 
-## Known Errors
+### Known Errors
 
-### 1. Language Code System Inference (UNABLE_TO_INFER_CODESYSTEM)
+#### 1. Language Code System Inference (UNABLE_TO_INFER_CODESYSTEM)
 
 **Error message:**
 
@@ -33,7 +33,7 @@ The System URI could not be determined for the code 'en' in the ValueSet 'http:/
 * [HL7 Translation Extension](https://build.fhir.org/ig/HL7/fhir-extensions/StructureDefinition-translation.html)
 * [all-languages ValueSet](https://hl7.org/fhir/R4/valueset-all-languages.html)
 
-### 2. LOINC Display Names (Wrong Display Name)
+#### 2. LOINC Display Names (Wrong Display Name)
 
 **Error message:**
 
@@ -50,7 +50,7 @@ Wrong Display Name 'Ueberhaupt nicht' for http://loinc.org#LA6568-5 - should be 
 
 **Assessment:** The English original labels are provided via translation extensions. The use of German displays as primary display values is a deliberate design decision for the German implementation.
 
-### 3. Terminology Validation (Terminology_TX_NoValid_16)
+#### 3. Terminology Validation (Terminology_TX_NoValid_16)
 
 **Error message:**
 
@@ -63,7 +63,7 @@ No valid coding for 'en' from http://hl7.org/fhir/ValueSet/all-languages
 
 **Assessment:** Will be resolved by fixing the language code system inference.
 
-## Suppressed Errors (advisor.json)
+### Suppressed Errors (advisor.json)
 
 The following error codes are suppressed in CI validation:
 
@@ -75,7 +75,7 @@ The following error codes are suppressed in CI validation:
 | `MSG_DRAFT` | Warnings about draft status of resources |
 | `dom-6` | DomainResource invariant |
 
-## Configuration
+### Configuration
 
 Error suppression is configured via the `advisor.json` file in the project directory:
 
@@ -90,11 +90,11 @@ Error suppression is configured via the `advisor.json` file in the project direc
 
 ```
 
-## Setting Up Local Validation
+### Setting Up Local Validation
 
 To perform FHIR validation locally, you need the following components:
 
-### Prerequisites
+#### Prerequisites
 
 1. **Java 17+**: OpenJDK 17 or higher
 
@@ -127,7 +127,7 @@ npm install -g fsh-sushi
 ```
 
 
-### Running Validation
+#### Running Validation
 
 **Option 1: Use the validation script (recommended)**
 
@@ -150,7 +150,7 @@ java -jar ~/.fhir/validators/validator_cli.jar \
 
 ```
 
-### Pre-Commit Hook (optional)
+#### Pre-Commit Hook (optional)
 
 The project includes a pre-commit hook that automatically runs SUSHI and validation before each commit:
 
@@ -162,7 +162,7 @@ chmod +x .git/hooks/pre-commit
 
 The hook automatically skips validation if no local terminology server is available.
 
-### Validator Exit Codes
+#### Validator Exit Codes
 
 | | | |
 | :--- | :--- | :--- |
@@ -170,7 +170,7 @@ The hook automatically skips validation if no local terminology server is availa
 | 1 | Warnings only | Acceptable for development |
 | 2+ | Errors | Must be resolved |
 
-## Recommendations for Implementers
+### Recommendations for Implementers
 
 1. **Language codes**: In your own implementations,`valueCoding`with an explicit system can alternatively be used:
 

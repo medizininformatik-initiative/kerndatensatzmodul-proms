@@ -5,6 +5,8 @@
 
 ## Scoring
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Überblick
 
 Das MII PRO-Modul unterstützt drei Scoring-Kanäle entlang des Workflows **Questionnaire → QuestionnaireResponse → Observation**. Alle drei Kanäle führen zum selben Ergebnis: einer Score-Observation, die gegen die Score-Profile dieses Moduls valide ist. Sie unterscheiden sich darin, **wo gerechnet wird** und **was als autoritative Quelle des Algorithmus gilt**.

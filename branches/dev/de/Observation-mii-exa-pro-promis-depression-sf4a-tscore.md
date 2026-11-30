@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR PRO Depression Domain T-Score](StructureDefinition-mii-pr-pro-depression-t-score.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Depression Domain T-Score](StructureDefinition-mii-pr-pro-depression-t-score.md) version: 2027.0.0-ballot.2
 
 **status**: Final
 

@@ -6,13 +6,15 @@
 
 ## Questionnaire Capabilities
 
-## Questionnaire-Varianten-Architektur: Trennung der Verantwortlichkeiten
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-### Die architektonische Erkenntnis
+### Questionnaire-Varianten-Architektur: Trennung der Verantwortlichkeiten
+
+#### Die architektonische Erkenntnis
 
 Das MII PRO-Modul implementiert ein ausgeklügeltes Muster zur Trennung der Verantwortlichkeiten ("Separation of Concerns") für Fragebögen, bei dem verschiedene Varianten desselben Fragebogens unterschiedliche Zwecke im Workflow von Gesundheitsdaten erfüllen. Diese Architektur ermöglicht maximale Flexibilität bei gleichzeitiger Wahrung der semantischen Konsistenz über verschiedene Anwendungsfälle hinweg.
 
-#### Basis-Capabilities (Baukasten-Prinzip)
+##### Basis-Capabilities (Baukasten-Prinzip)
 
 1. **Collectable**(Erfassbar): Wie Daten VON Nutzern EINGEGEBEN werden
 1. **Populatable**(Vorausfüllbar): Wie existierende Daten GELADEN werden
@@ -22,9 +24,9 @@ Das MII PRO-Modul implementiert ein ausgeklügeltes Muster zur Trennung der Vera
 
 Die entscheidende Erkenntnis ist, dass ein konkreter Einsatz oft **weder einzelne noch alle Capabilities benötigt, sondern deren Kombinationen**, die spezifische Anwendungsfälle definieren.
 
-#### Use-Case-basierte Capability-Kombinationen
+##### Use-Case-basierte Capability-Kombinationen
 
-##### Use Case 1: Interaktive Datenerfassung mit Echtzeit-Scoring
+###### Use Case 1: Interaktive Datenerfassung mit Echtzeit-Scoring
 
 **Capabilities**: `[collectable, calculatable, displayable]`
 
@@ -33,7 +35,7 @@ Die entscheidende Erkenntnis ist, dass ein konkreter Einsatz oft **weder einzeln
 * Ergebnisse werden Patienten sofort angezeigt
 * **Beispiel**: DiGA-Smartphone-App mit Live-Score-Updates
 
-##### Use Case 2: Mobile Datenerfassung -> Server-Berechnung
+###### Use Case 2: Mobile Datenerfassung -> Server-Berechnung
 
 **Capabilities Client**: `[collectable]` **Capabilities Server**: `[populatable, calculatable, extractable]`
 
@@ -42,7 +44,7 @@ Die entscheidende Erkenntnis ist, dass ein konkreter Einsatz oft **weder einzeln
 * Server berechnet Scores
 * **Beispiel**: Leichtgewichtige mobile PRO-App
 
-##### Use Case 3: Historische Daten-Neuberechnung
+###### Use Case 3: Historische Daten-Neuberechnung
 
 **Capabilities**: `[populatable, calculatable, extractable]`
 
@@ -51,7 +53,7 @@ Die entscheidende Erkenntnis ist, dass ein konkreter Einsatz oft **weder einzeln
 * Wendet neue Berechnungslogik an
 * **Beispiel**: Migration auf neue Scoring-Algorithmen oder Datenharmonisierung
 
-##### Use Case 4: Klinische Ergebnisansicht
+###### Use Case 4: Klinische Ergebnisansicht
 
 **Capabilities**: `[populatable, displayable]`
 
@@ -60,7 +62,7 @@ Die entscheidende Erkenntnis ist, dass ein konkreter Einsatz oft **weder einzeln
 * Keine Berechnung oder Eingabe
 * **Beispiel**: Arzt-Dashboard im KIS
 
-##### Use Case 5: Reine Datenerfassung
+###### Use Case 5: Reine Datenerfassung
 
 **Capabilities**: `[collectable, extractable]`
 
@@ -69,9 +71,9 @@ Die entscheidende Erkenntnis ist, dass ein konkreter Einsatz oft **weder einzeln
 * Scoring erfolgt extern
 * **Beispiel**: Papier-zu-Digital-Erfassung
 
-### Der architektonische Durchbruch
+#### Der architektonische Durchbruch
 
-#### Vorausfüllungs-Workflow-Muster
+##### Vorausfüllungs-Workflow-Muster
 
 ```
 Collectable Fragebogen -> QuestionnaireResponse -> Calculatable Fragebogen -> Berechnete Scores -> Observation Ressourcen
@@ -90,7 +92,7 @@ Dieses Muster ermöglicht:
 1. **Wiederverwendbarkeit**: Dieselben erfassten Daten können mehrere Berechnungsvarianten speisen
 1. **Evolution**: Berechnungslogik kann sich unabhängig von der Erfassung entwickeln
 
-### Implementierungsbeispiel: EQ-5D-5L
+#### Implementierungsbeispiel: EQ-5D-5L
 
 Der EQ-5D-5L-Fragebogen demonstriert diese Architektur perfekt:
 
@@ -119,9 +121,9 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
 
 ```
 
-### Erweiterte Workflow-Szenarien
+#### Erweiterte Workflow-Szenarien
 
-#### Szenario 1: Mobile Erfassung -> Server-Berechnung
+##### Szenario 1: Mobile Erfassung -> Server-Berechnung
 
 1. Patient nutzt mobile App mit**Collectable**-Variante
 1. QuestionnaireResponse wird an Server gesendet
@@ -129,7 +131,7 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
 1. Berechnete Scores werden als Observations gespeichert
 1. Kliniker sieht Ergebnisse über**Displayable**-Variante
 
-#### Szenario 2: Forschungsdatenerfassung -> Multiple Scoring-Algorithmen
+##### Szenario 2: Forschungsdatenerfassung -> Multiple Scoring-Algorithmen
 
 1. Eine einzige**Collectable**-Variante über alle Studienzentren
 1. Mehrere**Calculatable**-Varianten für verschiedene Scoring-Ansätze:
@@ -139,15 +141,15 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
 
 1. Alle Berechnungen nutzen dieselben Quelldaten
 
-#### Szenario 3: Historische Datenmigration
+##### Szenario 3: Historische Datenmigration
 
 1. Legacy-Daten als QuestionnaireResponses importiert
 1. **Calculatable**-Varianten nachträglich angewendet
 1. Standardisierte Scores für historische Vergleiche generiert
 
-### Technische Implementierungsdetails
+#### Technische Implementierungsdetails
 
-#### Capability-Extensions
+##### Capability-Extensions
 
 Die Questionnaire-Capabilities werden als separate boolesche Sub-Extensions implementiert:
 
@@ -172,7 +174,7 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
 
 Diese boolesche Struktur ermöglicht flexible Capability-Kombinationen, da mehrere Capabilities gleichzeitig aktiv sein können.
 
-#### Vorausfüllungs-Mechanismus
+##### Vorausfüllungs-Mechanismus
 
 Nutzung der SDC-Vorausfüllungsfähigkeiten:
 
@@ -183,7 +185,7 @@ Nutzung der SDC-Vorausfüllungsfähigkeiten:
 
 ```
 
-### Vorteile der Separation-of-Concerns Architektur
+#### Vorteile der Separation-of-Concerns Architektur
 
 1. **Wartbarkeit**: Änderungen der Berechnungslogik beeinflussen nicht die Erfassung
 1. **Versionierung**: Verschiedene Versionen von Fragebögen und Berechnungen können koexistieren
@@ -205,7 +207,7 @@ Weitere erweiterte Capabilities in Betracht:
 
 Diese erweiterten Capabilities werden die Integration von PROs in klinische Entscheidungsprozesse und Qualitätssicherung weiter verbessern.
 
-### Fazit
+#### Fazit
 
 Die Trennung von Displayable-, Collectable- und Calculatable-Fragebogen-Capabilities bietet einen strukturierten Ansatz für die PRO-Implementierung. Diese Aufteilung in grundlegend verschiedene Verantwortlichkeiten, die je nach Bedarf kombiniert werden können, unterstützt die Entwicklung flexibler und wartbarer Systeme für Patient-Reported Outcomes und deren Instrumente.
 

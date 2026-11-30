@@ -5,6 +5,8 @@
 
 ## Scoring Tests
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Das Scoring des PROMIS-29-Profils ist durch eine ausführbare, geschichtete Testsuite abgedeckt. Alle Schichten speisen sich aus **einer Szenario-Quelle**: `scripts/data/scoring-cases/promis29-cases.json` — 22 Fälle (Boden, Decke und eine asymmetrische Mitte je Domäne, dazu eine Teilantwort für den Vollständigkeits-Guard). Antworten stehen als **Code+Label-Paar**; das Label wirkt als Checksumme und wird vor jedem Testlauf gegen die vendorte Gewichts-Fixture geprüft. Erwartete Raw- und T-Scores sind Literale, verankert in den offiziellen Quellen (LOINC-Antwortlisten, HealthMeasures Adult Profile Scoring Manual, v2.1-Appendix) — nie aus den getesteten Artefakten abgeleitet.
 
 ### Schichten

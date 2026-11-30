@@ -6,6 +6,8 @@
 
 ## PROMIS Cognitive Function SF 4a
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Die **PROMIS Cognitive Function Short Form 4a** misst die selbstberichtete kognitive Funktion — wahrgenommene geistige Klarheit, Gedächtnis und die Fähigkeit, Tätigkeiten zu verfolgen und zwischen ihnen zu wechseln — mit vier Items über einen Sieben-Tage-Zeitraum. Sie stammt aus der PROMIS-Cognitive-Function-Itembank; die Scores werden auf der gemeinsamen **T-Score-Metrik** berichtet (Mittel 50, SD 10, US-Referenzpopulation).

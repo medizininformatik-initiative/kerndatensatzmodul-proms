@@ -6,6 +6,8 @@
 
 ## Guidance for Implementers
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Technische Hinweise für **Softwarehersteller und DIZ-Implementierende**: Formular-Renderer, KIS-Integrationen, ePRO-Apps und ETL-Strecken, die Ressourcen des PRO-Moduls erzeugen oder konsumieren.
 
 ### Was zu implementieren ist, nach Rolle

@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -248,6 +249,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
@@ -260,6 +262,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -312,34 +315,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#overview-of-terminology-approaches" id="markdown-toc-overview-of-terminology-approaches">Overview of Terminology Approaches</a></li>
-  <li><a href="#strategic-decision-criteria" id="markdown-toc-strategic-decision-criteria">Strategic Decision Criteria</a>    <ul>
-      <li><a href="#using-inline-answeroption" id="markdown-toc-using-inline-answeroption">Using Inline answerOption</a></li>
-      <li><a href="#using-answervalueset-with-mii-codesystem" id="markdown-toc-using-answervalueset-with-mii-codesystem">Using answerValueSet with MII CodeSystem</a></li>
-    </ul>
-  </li>
+  <li><a href="#strategic-decision-criteria" id="markdown-toc-strategic-decision-criteria">Strategic Decision Criteria</a></li>
   <li><a href="#decision-matrix" id="markdown-toc-decision-matrix">Decision Matrix</a></li>
   <li><a href="#visual-overview" id="markdown-toc-visual-overview">Visual Overview</a></li>
-  <li><a href="#implementation-examples" id="markdown-toc-implementation-examples">Implementation Examples</a>    <ul>
-      <li><a href="#example-1-phq-9-loinc--inline" id="markdown-toc-example-1-phq-9-loinc--inline">Example 1: PHQ-9 (LOINC + Inline)</a></li>
-      <li><a href="#example-2-bdi-ii-mii-codesystem--valueset" id="markdown-toc-example-2-bdi-ii-mii-codesystem--valueset">Example 2: BDI-II (MII CodeSystem + ValueSet)</a></li>
-      <li><a href="#example-3-eq-5d-5l-simple-inline" id="markdown-toc-example-3-eq-5d-5l-simple-inline">Example 3: EQ-5D-5L (Simple Inline)</a></li>
-    </ul>
-  </li>
-  <li><a href="#calculated-expressions-and-weight-functions" id="markdown-toc-calculated-expressions-and-weight-functions">Calculated Expressions and .weight() Functions</a>    <ul>
-      <li><a href="#with-inline-answeroption" id="markdown-toc-with-inline-answeroption">With Inline answerOption:</a></li>
-      <li><a href="#with-codesystem--valueset" id="markdown-toc-with-codesystem--valueset">With CodeSystem + ValueSet:</a></li>
-    </ul>
-  </li>
-  <li><a href="#governance-and-lifecycle-management" id="markdown-toc-governance-and-lifecycle-management">Governance and Lifecycle Management</a>    <ul>
-      <li><a href="#mii-terminology" id="markdown-toc-mii-terminology">MII Terminology</a></li>
-      <li><a href="#international-standards-integration" id="markdown-toc-international-standards-integration">International Standards Integration</a></li>
-    </ul>
-  </li>
+  <li><a href="#implementation-examples" id="markdown-toc-implementation-examples">Implementation Examples</a></li>
+  <li><a href="#calculated-expressions-and-weight-functions" id="markdown-toc-calculated-expressions-and-weight-functions">Calculated Expressions and .weight() Functions</a></li>
+  <li><a href="#governance-and-lifecycle-management" id="markdown-toc-governance-and-lifecycle-management">Governance and Lifecycle Management</a></li>
   <li><a href="#conclusion" id="markdown-toc-conclusion">Conclusion</a></li>
 </ul>
 
 </div>
-<h2 id="overview-of-terminology-approaches">Overview of Terminology Approaches</h2>
+
+<h3 id="overview-of-terminology-approaches">Overview of Terminology Approaches</h3>
 
 <p>The MII PRO module supports three fundamental approaches for defining answer options in questionnaire items:</p>
 
@@ -349,11 +336,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>MII CodeSystems</strong>: Full control over the terminology lifecycle</li>
 </ol>
 
-<h2 id="strategic-decision-criteria">Strategic Decision Criteria</h2>
+<h3 id="strategic-decision-criteria">Strategic Decision Criteria</h3>
 
-<h3 id="using-inline-answeroption">Using Inline answerOption</h3>
+<h4 id="using-inline-answeroption">Using Inline answerOption</h4>
 
-<h4 id="available-international-standards">Available International Standards</h4>
+<h5 id="available-international-standards">Available International Standards</h5>
 <p><strong>Scope</strong>: LOINC codes for answer lists with reliable coverage available</p>
 
 <p><strong>Implementation pattern</strong>:</p>
@@ -372,7 +359,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Established coding standards</li>
 </ul>
 
-<h4 id="simple-static-answer-lists">Simple, Static Answer Lists</h4>
+<h5 id="simple-static-answer-lists">Simple, Static Answer Lists</h5>
 <p><strong>Scope</strong>: Few answer options (maximum 5 options), low likelihood of change, no reuse required</p>
 
 <p><strong>Implementation pattern</strong>:</p>
@@ -391,14 +378,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Low maintenance effort</li>
 </ul>
 
-<h4 id="extensive-metadata-per-answer-option">Extensive Metadata per Answer Option</h4>
+<h5 id="extensive-metadata-per-answer-option">Extensive Metadata per Answer Option</h5>
 <p><strong>Scope</strong>: Multi-language support, score weights, complex presentation requirements</p>
 
 <p><strong>Example</strong>: PHQ-9 with German translations and weighting extensions</p>
 
-<h3 id="using-answervalueset-with-mii-codesystem">Using answerValueSet with MII CodeSystem</h3>
+<h4 id="using-answervalueset-with-mii-codesystem">Using answerValueSet with MII CodeSystem</h4>
 
-<h4 id="multiple-answer-format-variants">Multiple Answer Format Variants</h4>
+<h5 id="multiple-answer-format-variants">Multiple Answer Format Variants</h5>
 <p><strong>Scope</strong>: Identical conceptual answers in different text variants (short form/long form/detailed)</p>
 
 <p><strong>Implementation example</strong>: BDI-II</p>
@@ -425,7 +412,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
   <li>Concept reusability</li>
 </ul>
 
-<h4 id="reuse-across-questionnaires">Reuse Across Questionnaires</h4>
+<h5 id="reuse-across-questionnaires">Reuse Across Questionnaires</h5>
 <p><strong>Criterion</strong>: Same answer patterns in multiple instruments</p>
 
 <p><strong>Use case</strong>: Generic PRO severity scales (none/mild/moderate/severe)
@@ -436,13 +423,13 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
   <li>Harmonized data models</li>
 </ul>
 
-<h4 id="complex-scoring-requirements">Complex Scoring Requirements</h4>
+<h5 id="complex-scoring-requirements">Complex Scoring Requirements</h5>
 <p><strong>Criterion</strong>: Multiple score weights per concept, complex scoring rules</p>
 
 <p><strong>Example</strong>: BDI-II with variant answer weights (1a vs 1b)
 <strong>Implementation</strong>: CodeSystem properties for itemWeight management</p>
 
-<h4 id="questionnaire-capabilities-based-decisions">Questionnaire Capabilities-Based Decisions</h4>
+<h5 id="questionnaire-capabilities-based-decisions">Questionnaire Capabilities-Based Decisions</h5>
 <p><strong>Criterion</strong>: Capability profiles require specific terminology approaches</p>
 
 <p><strong>Capabilities and terminology implications</strong>:</p>
@@ -459,7 +446,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * item[=].answerValueSet = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short" // Scores without display dependency
 </code></pre></div></div>
 
-<h4 id="mii-terminology-strategy">MII Terminology Strategy</h4>
+<h5 id="mii-terminology-strategy">MII Terminology Strategy</h5>
 <p><strong>Criterion</strong>: No reliable international standards available, German specifics required</p>
 
 <p><strong>Strategic considerations</strong>:</p>
@@ -470,7 +457,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
   <li>Normative authority over PRO definitions</li>
 </ul>
 
-<h2 id="decision-matrix">Decision Matrix</h2>
+<h3 id="decision-matrix">Decision Matrix</h3>
 
 <table>
   <thead>
@@ -534,13 +521,13 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
   </tbody>
 </table>
 
-<h2 id="visual-overview">Visual Overview</h2>
+<h3 id="visual-overview">Visual Overview</h3>
 
 <p><img src="MII-PRO-Terminologie-Vergleichsmatrix.png" alt="Terminology Strategies Comparison Matrix" /></p>
 
-<h2 id="implementation-examples">Implementation Examples</h2>
+<h3 id="implementation-examples">Implementation Examples</h3>
 
-<h3 id="example-1-phq-9-loinc--inline">Example 1: PHQ-9 (LOINC + Inline)</h3>
+<h4 id="example-1-phq-9-loinc--inline">Example 1: PHQ-9 (LOINC + Inline)</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* item[1].answerOption[0].valueCoding.system = $LNC
 * item[1].answerOption[0].valueCoding.code = #LA6568-5
 * item[1].answerOption[0].valueCoding.display = "Not at all"
@@ -553,7 +540,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * item[1].answerOption[0].extension.valueDecimal = 0
 </code></pre></div></div>
 
-<h3 id="example-2-bdi-ii-mii-codesystem--valueset">Example 2: BDI-II (MII CodeSystem + ValueSet)</h3>
+<h4 id="example-2-bdi-ii-mii-codesystem--valueset">Example 2: BDI-II (MII CodeSystem + ValueSet)</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>// Questionnaire Item
 * item[=].answerValueSet = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short"
 
@@ -570,23 +557,23 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 * include #bdi-bdi2-answer-1 from system MII_CS_PRO_BDI_BDI2_AnswerList
 </code></pre></div></div>
 
-<h3 id="example-3-eq-5d-5l-simple-inline">Example 3: EQ-5D-5L (Simple Inline)</h3>
+<h4 id="example-3-eq-5d-5l-simple-inline">Example 3: EQ-5D-5L (Simple Inline)</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* item[=].answerOption[+].valueCoding.display = "I have no problems in walking about"
 * item[=].answerOption[=].valueCoding.code = #1
 * item[=].answerOption[+].valueCoding.display = "I have slight problems in walking about"
 * item[=].answerOption[=].valueCoding.code = #2
 </code></pre></div></div>
 
-<h2 id="calculated-expressions-and-weight-functions">Calculated Expressions and .weight() Functions</h2>
+<h3 id="calculated-expressions-and-weight-functions">Calculated Expressions and .weight() Functions</h3>
 
 <p><strong>Critical implementation requirement</strong>: FHIRPath <code class="language-plaintext highlighter-rouge">.weight()</code> functions require correct itemWeight definitions:</p>
 
-<h3 id="with-inline-answeroption">With Inline answerOption:</h3>
+<h4 id="with-inline-answeroption">With Inline answerOption:</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* item[=].answerOption[0].extension.url = "http://hl7.org/fhir/StructureDefinition/itemWeight"
 * item[=].answerOption[0].extension.valueDecimal = 0
 </code></pre></div></div>
 
-<h3 id="with-codesystem--valueset">With CodeSystem + ValueSet:</h3>
+<h4 id="with-codesystem--valueset">With CodeSystem + ValueSet:</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>CodeSystem: MyCodeSystem
 * ^property[+].code = #itemWeight
 * ^property[=].type = #decimal
@@ -594,9 +581,9 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 * #answer-code ^property[=].valueDecimal = 0
 </code></pre></div></div>
 
-<h2 id="governance-and-lifecycle-management">Governance and Lifecycle Management</h2>
+<h3 id="governance-and-lifecycle-management">Governance and Lifecycle Management</h3>
 
-<h3 id="mii-terminology">MII Terminology</h3>
+<h4 id="mii-terminology">MII Terminology</h4>
 <p><strong>Advantages</strong>:</p>
 <ul>
   <li>Full control over definitions</li>
@@ -612,12 +599,12 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
   <li>MII Terminology Service: Distribution and maintenance</li>
 </ul>
 
-<h3 id="international-standards-integration">International Standards Integration</h3>
+<h4 id="international-standards-integration">International Standards Integration</h4>
 <p><strong>LOINC priority</strong>: Prefer LOINC where available and suitable
 <strong>Mapping strategies</strong>: ConceptMaps for MII to LOINC harmonization
 <strong>Future strategy</strong>: Gradual migration to international standards as they become available</p>
 
-<h2 id="conclusion">Conclusion</h2>
+<h3 id="conclusion">Conclusion</h3>
 
 <p>The choice of terminology strategy is a <strong>strategic architectural decision</strong> that significantly impacts the long-term maintainability, interoperability, and scalability of PRO implementations.</p>
 
@@ -650,7 +637,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 16:54+0000">2026-11-30</span>
+          Generated <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -673,10 +660,23 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

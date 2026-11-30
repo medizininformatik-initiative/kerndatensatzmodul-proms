@@ -6,6 +6,8 @@
 
 ## Oncology Base Screening
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Überblick
 
 Das **Onkologische Basisscreening** ist ein PRO-CTCAE-basiertes Symptom-Screening-Instrument für die allgemeine onkologische Versorgung. Es bildet die gleichen Symptome ab wie das palliativmedizinische [MIDOS2](midos2.md), nutzt jedoch die differenzierteren PRO-CTCAE-Antwortskalen.

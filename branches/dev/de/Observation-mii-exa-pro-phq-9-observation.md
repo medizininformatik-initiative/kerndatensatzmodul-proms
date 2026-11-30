@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0-ballot.2
 
 > **MII EX PRO Collection Context**
 * triggerType: Baseline / admission

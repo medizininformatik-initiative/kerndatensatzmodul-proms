@@ -6,13 +6,13 @@
 
 ## Questionnaire Capabilities
 
-## Questionnaire Variant Architecture: Separation of Concerns
+### Questionnaire Variant Architecture: Separation of Concerns
 
-### The Architectural Insight
+#### The Architectural Insight
 
 The MII PRO module implements a sophisticated pattern for separation of concerns for questionnaires, where different variants of the same questionnaire serve different purposes within the healthcare data workflow. This architecture enables maximum flexibility while maintaining semantic consistency across different use cases.
 
-#### Base Capabilities (Building Block Principle)
+##### Base Capabilities (Building Block Principle)
 
 1. **Collectable**: How data is ENTERED by users
 1. **Populatable**: How existing data is LOADED
@@ -22,9 +22,9 @@ The MII PRO module implements a sophisticated pattern for separation of concerns
 
 The crucial insight is that a concrete deployment often requires **neither single nor all capabilities, but combinations** that define specific use cases.
 
-#### Use Case-Based Capability Combinations
+##### Use Case-Based Capability Combinations
 
-##### Use Case 1: Interactive Data Collection with Real-Time Scoring
+###### Use Case 1: Interactive Data Collection with Real-Time Scoring
 
 **Capabilities**: `[collectable, calculatable, displayable]`
 
@@ -33,7 +33,7 @@ The crucial insight is that a concrete deployment often requires **neither singl
 * Results are displayed to the patient immediately
 * **Example**: DiGA smartphone app with live score updates
 
-##### Use Case 2: Mobile Data Collection -> Server-Side Calculation
+###### Use Case 2: Mobile Data Collection -> Server-Side Calculation
 
 **Capabilities Client**: `[collectable]` **Capabilities Server**: `[populatable, calculatable, extractable]`
 
@@ -42,7 +42,7 @@ The crucial insight is that a concrete deployment often requires **neither singl
 * Server calculates scores
 * **Example**: Lightweight mobile PRO app
 
-##### Use Case 3: Historical Data Recalculation
+###### Use Case 3: Historical Data Recalculation
 
 **Capabilities**: `[populatable, calculatable, extractable]`
 
@@ -51,7 +51,7 @@ The crucial insight is that a concrete deployment often requires **neither singl
 * Applies new calculation logic
 * **Example**: Migration to new scoring algorithms or data harmonization
 
-##### Use Case 4: Clinical Results View
+###### Use Case 4: Clinical Results View
 
 **Capabilities**: `[populatable, displayable]`
 
@@ -60,7 +60,7 @@ The crucial insight is that a concrete deployment often requires **neither singl
 * No calculation or input
 * **Example**: Physician dashboard in the HIS
 
-##### Use Case 5: Pure Data Collection
+###### Use Case 5: Pure Data Collection
 
 **Capabilities**: `[collectable, extractable]`
 
@@ -69,9 +69,9 @@ The crucial insight is that a concrete deployment often requires **neither singl
 * Scoring performed externally
 * **Example**: Paper-to-digital capture
 
-### The Architectural Breakthrough
+#### The Architectural Breakthrough
 
-#### Pre-Population Workflow Pattern
+##### Pre-Population Workflow Pattern
 
 ```
 Collectable Questionnaire -> QuestionnaireResponse -> Calculatable Questionnaire -> Calculated Scores -> Observation Resources
@@ -90,7 +90,7 @@ This pattern enables:
 1. **Reusability**: The same collected data can feed multiple calculation variants
 1. **Evolution**: Calculation logic can evolve independently from collection
 
-### Implementation Example: EQ-5D-5L
+#### Implementation Example: EQ-5D-5L
 
 The EQ-5D-5L questionnaire demonstrates this architecture perfectly:
 
@@ -119,9 +119,9 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
 
 ```
 
-### Advanced Workflow Scenarios
+#### Advanced Workflow Scenarios
 
-#### Scenario 1: Mobile Collection -> Server-Side Calculation
+##### Scenario 1: Mobile Collection -> Server-Side Calculation
 
 1. Patient uses mobile app with**Collectable**variant
 1. QuestionnaireResponse is sent to the server
@@ -129,7 +129,7 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
 1. Calculated scores are stored as Observations
 1. Clinician views results via**Displayable**variant
 
-#### Scenario 2: Research Data Collection -> Multiple Scoring Algorithms
+##### Scenario 2: Research Data Collection -> Multiple Scoring Algorithms
 
 1. A single**Collectable**variant across all study centers
 1. Multiple**Calculatable**variants for different scoring approaches:
@@ -139,15 +139,15 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
 
 1. All calculations use the same source data
 
-#### Scenario 3: Historical Data Migration
+##### Scenario 3: Historical Data Migration
 
 1. Legacy data imported as QuestionnaireResponses
 1. **Calculatable**variants applied retrospectively
 1. Standardized scores generated for historical comparisons
 
-### Technical Implementation Details
+#### Technical Implementation Details
 
-#### Capability Extensions
+##### Capability Extensions
 
 The questionnaire capabilities are implemented as separate boolean sub-extensions:
 
@@ -172,7 +172,7 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
 
 This boolean structure enables flexible capability combinations, as multiple capabilities can be active simultaneously.
 
-#### Pre-Population Mechanism
+##### Pre-Population Mechanism
 
 Utilization of SDC pre-population capabilities:
 
@@ -183,7 +183,7 @@ Utilization of SDC pre-population capabilities:
 
 ```
 
-### Advantages of the Separation-of-Concerns Architecture
+#### Advantages of the Separation-of-Concerns Architecture
 
 1. **Maintainability**: Changes to calculation logic do not affect collection
 1. **Versioning**: Different versions of questionnaires and calculations can coexist
@@ -205,7 +205,7 @@ Additional advanced capabilities under consideration:
 
 These advanced capabilities will further improve the integration of PROs into clinical decision-making processes and quality assurance.
 
-### Conclusion
+#### Conclusion
 
 The separation of displayable, collectable, and calculatable questionnaire capabilities provides a structured approach for PRO implementation. This division into fundamentally different responsibilities, which can be combined as needed, supports the development of flexible and maintainable systems for Patient-Reported Outcomes and their instruments.
 

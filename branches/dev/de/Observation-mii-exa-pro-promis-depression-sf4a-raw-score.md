@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR PRO PROMIS Depression SF 4a Raw Score](StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO PROMIS Depression SF 4a Raw Score](StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score.md) version: 2027.0.0-ballot.2
 
 **status**: Final
 

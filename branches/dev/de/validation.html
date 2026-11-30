@@ -1,4 +1,5 @@
 
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 
@@ -248,6 +249,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
@@ -260,6 +262,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -311,30 +314,26 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#bekannte-fehler" id="markdown-toc-bekannte-fehler">Bekannte Fehler</a>    <ul>
-      <li><a href="#1-sprachcode-systeminferenz-unable_to_infer_codesystem" id="markdown-toc-1-sprachcode-systeminferenz-unable_to_infer_codesystem">1. Sprachcode-Systeminferenz (UNABLE_TO_INFER_CODESYSTEM)</a></li>
-      <li><a href="#2-loinc-display-namen-wrong-display-name" id="markdown-toc-2-loinc-display-namen-wrong-display-name">2. LOINC Display-Namen (Wrong Display Name)</a></li>
-      <li><a href="#3-terminologie-validierung-terminology_tx_novalid_16" id="markdown-toc-3-terminologie-validierung-terminology_tx_novalid_16">3. Terminologie-Validierung (Terminology_TX_NoValid_16)</a></li>
-    </ul>
-  </li>
+  <li><a href="#bekannte-fehler" id="markdown-toc-bekannte-fehler">Bekannte Fehler</a></li>
   <li><a href="#unterdrückte-fehler-advisorjson" id="markdown-toc-unterdrückte-fehler-advisorjson">Unterdrückte Fehler (advisor.json)</a></li>
   <li><a href="#konfiguration" id="markdown-toc-konfiguration">Konfiguration</a></li>
-  <li><a href="#lokale-validierung-einrichten" id="markdown-toc-lokale-validierung-einrichten">Lokale Validierung einrichten</a>    <ul>
-      <li><a href="#voraussetzungen" id="markdown-toc-voraussetzungen">Voraussetzungen</a></li>
-      <li><a href="#validierung-ausführen" id="markdown-toc-validierung-ausführen">Validierung ausführen</a></li>
-      <li><a href="#pre-commit-hook-optional" id="markdown-toc-pre-commit-hook-optional">Pre-Commit Hook (optional)</a></li>
-      <li><a href="#validator-exit-codes" id="markdown-toc-validator-exit-codes">Validator Exit-Codes</a></li>
-    </ul>
-  </li>
+  <li><a href="#lokale-validierung-einrichten" id="markdown-toc-lokale-validierung-einrichten">Lokale Validierung einrichten</a></li>
   <li><a href="#empfehlungen-für-implementierer" id="markdown-toc-empfehlungen-für-implementierer">Empfehlungen für Implementierer</a></li>
 </ul>
 
 </div>
+
+<div class="ig-highlight ig-highlight-grey">
+
+  <p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+</div>
+
 <p>Diese Seite dokumentiert bekannte Validierungsfehler, die bei der FHIR-Validierung auftreten, jedoch keine tatsächlichen Probleme mit den Ressourcen darstellen.</p>
 
-<h2 id="bekannte-fehler">Bekannte Fehler</h2>
+<h3 id="bekannte-fehler">Bekannte Fehler</h3>
 
-<h3 id="1-sprachcode-systeminferenz-unable_to_infer_codesystem">1. Sprachcode-Systeminferenz (UNABLE_TO_INFER_CODESYSTEM)</h3>
+<h4 id="1-sprachcode-systeminferenz-unable_to_infer_codesystem">1. Sprachcode-Systeminferenz (UNABLE_TO_INFER_CODESYSTEM)</h4>
 
 <p><strong>Fehlermeldung:</strong></p>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The System URI could not be determined for the code 'en' in the ValueSet 'http://hl7.org/fhir/ValueSet/all-languages'
@@ -358,7 +357,7 @@ Dies ist ein Validator-/Terminologieserver-Konfigurationsproblem, kein Datenfehl
   <li><a href="https://hl7.org/fhir/R4/valueset-all-languages.html">all-languages ValueSet</a></li>
 </ul>
 
-<h3 id="2-loinc-display-namen-wrong-display-name">2. LOINC Display-Namen (Wrong Display Name)</h3>
+<h4 id="2-loinc-display-namen-wrong-display-name">2. LOINC Display-Namen (Wrong Display Name)</h4>
 
 <p><strong>Fehlermeldung:</strong></p>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Wrong Display Name 'Überhaupt nicht' for http://loinc.org#LA6568-5 - should be 'Not at all'
@@ -375,7 +374,7 @@ Die MII PRO-Implementierung verwendet deutsche Display-Namen für LOINC-Antwortc
 <p><strong>Bewertung:</strong>
 Die englischen Originalbezeichnungen werden über Translation-Extensions bereitgestellt. Die deutschen Displays als primäre Anzeigewerte sind eine bewusste Designentscheidung für die deutsche Implementierung.</p>
 
-<h3 id="3-terminologie-validierung-terminology_tx_novalid_16">3. Terminologie-Validierung (Terminology_TX_NoValid_16)</h3>
+<h4 id="3-terminologie-validierung-terminology_tx_novalid_16">3. Terminologie-Validierung (Terminology_TX_NoValid_16)</h4>
 
 <p><strong>Fehlermeldung:</strong></p>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>No valid coding for 'en' from http://hl7.org/fhir/ValueSet/all-languages
@@ -387,7 +386,7 @@ Zusammenhängend mit Problem #1 – der Validator kann den Sprachcode nicht gege
 <p><strong>Bewertung:</strong>
 Wird durch die Behebung der Sprachcode-Systeminferenz gelöst.</p>
 
-<h2 id="unterdrückte-fehler-advisorjson">Unterdrückte Fehler (advisor.json)</h2>
+<h3 id="unterdrückte-fehler-advisorjson">Unterdrückte Fehler (advisor.json)</h3>
 
 <p>Die folgenden Fehlercodes werden in der CI-Validierung unterdrückt:</p>
 
@@ -422,7 +421,7 @@ Wird durch die Behebung der Sprachcode-Systeminferenz gelöst.</p>
   </tbody>
 </table>
 
-<h2 id="konfiguration">Konfiguration</h2>
+<h3 id="konfiguration">Konfiguration</h3>
 
 <p>Die Fehlerunterdrückung wird über die Datei <code class="language-plaintext highlighter-rouge">advisor.json</code> im Projektverzeichnis konfiguriert:</p>
 
@@ -435,11 +434,11 @@ Wird durch die Behebung der Sprachcode-Systeminferenz gelöst.</p>
 </span><span class="p">}</span><span class="w">
 </span></code></pre></div></div>
 
-<h2 id="lokale-validierung-einrichten">Lokale Validierung einrichten</h2>
+<h3 id="lokale-validierung-einrichten">Lokale Validierung einrichten</h3>
 
 <p>Um die FHIR-Validierung lokal durchzuführen, benötigen Sie folgende Komponenten:</p>
 
-<h3 id="voraussetzungen">Voraussetzungen</h3>
+<h4 id="voraussetzungen">Voraussetzungen</h4>
 
 <ol>
   <li><strong>Java 17+</strong>: OpenJDK 17 oder höher
@@ -465,7 +464,7 @@ curl <span class="nt">-L</span> <span class="nt">-o</span> ~/.fhir/validators/va
   </li>
 </ol>
 
-<h3 id="validierung-ausführen">Validierung ausführen</h3>
+<h4 id="validierung-ausführen">Validierung ausführen</h4>
 
 <p><strong>Option 1: Validierungsskript verwenden (empfohlen)</strong></p>
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Kompilierung und Validierung</span>
@@ -482,7 +481,7 @@ sushi <span class="nb">.</span> <span class="nt">--snapshot</span>
   fsh-generated/resources/<span class="k">*</span>.json
 </code></pre></div></div>
 
-<h3 id="pre-commit-hook-optional">Pre-Commit Hook (optional)</h3>
+<h4 id="pre-commit-hook-optional">Pre-Commit Hook (optional)</h4>
 
 <p>Das Projekt enthält einen Pre-Commit Hook, der automatisch SUSHI und Validierung vor jedem Commit ausführt:</p>
 
@@ -492,7 +491,7 @@ sushi <span class="nb">.</span> <span class="nt">--snapshot</span>
 
 <p>Der Hook überspringt die Validierung automatisch, wenn kein lokaler Terminologie-Server verfügbar ist.</p>
 
-<h3 id="validator-exit-codes">Validator Exit-Codes</h3>
+<h4 id="validator-exit-codes">Validator Exit-Codes</h4>
 
 <table>
   <thead>
@@ -521,7 +520,7 @@ sushi <span class="nb">.</span> <span class="nt">--snapshot</span>
   </tbody>
 </table>
 
-<h2 id="empfehlungen-für-implementierer">Empfehlungen für Implementierer</h2>
+<h3 id="empfehlungen-für-implementierer">Empfehlungen für Implementierer</h3>
 
 <ol>
   <li><strong>Sprachcodes</strong>: Bei eigenen Implementierungen kann alternativ <code class="language-plaintext highlighter-rouge">valueCoding</code> mit explizitem System verwendet werden:
@@ -582,7 +581,7 @@ sushi <span class="nb">.</span> <span class="nt">--snapshot</span>
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 16:54+0000">2026-11-30</span>
+          Erstellt <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -605,10 +604,23 @@ sushi <span class="nb">.</span> <span class="nt">--snapshot</span>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

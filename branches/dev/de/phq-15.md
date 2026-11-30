@@ -6,6 +6,8 @@
 
 ## PHQ-15
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Der PHQ-15 ist ein validiertes Screening-Instrument für die Schwere **somatischer Symptome**. Das Instrument erfasst die Beeinträchtigung durch 15 körperliche Beschwerden über einen Zeitraum von vier Wochen auf einer dreistufigen Skala (0 = nicht, 1 = wenig, 2 = stark beeinträchtigt).

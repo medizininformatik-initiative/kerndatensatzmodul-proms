@@ -6,6 +6,8 @@
 
 ## PROMIS Global Health v1.2
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Die **PROMIS Scale v1.2 – Global Health** (PROMIS-GH, „PROMIS-10") erfasst mit zehn Items die **globale körperliche und psychische Gesundheit** sowie Lebensqualität, soziale Teilhabe, Schmerz und Erschöpfung. Aus je vier Items werden zwei Summenwerte gebildet: **Global Physical Health (GPH)** und **Global Mental Health (GMH)**; Global01 (allgemeiner Gesundheitszustand) und Global09 (soziale Rollen) sind Einzelindikatoren.

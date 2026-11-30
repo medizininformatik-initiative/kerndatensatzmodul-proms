@@ -6,6 +6,8 @@
 
 ## ISR-Z
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Klinischer Kontext
 
 Das **ISR (ICD-10-Symptom-Rating)** ist ein deutschsprachiges Selbstbeurteilungsinstrument, das psychische Symptomatik entlang der ICD-10-Systematik erfasst. Das vollständige Instrument umfasst 29 Items und sechs Syndromskalen (Depression, Angst, Zwang, Somatoform, Essstörungen sowie eine Zusatzskala) plus einen Gesamtwert.
