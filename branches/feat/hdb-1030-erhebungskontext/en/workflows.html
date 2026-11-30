@@ -541,13 +541,18 @@ on every score Observation derived from it.</p>
   <tbody>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">triggerType</code></td>
-      <td><a href="ValueSet-mii-vs-pro-trigger-event-type.html">Trigger event type</a>: baseline, pre-/post-intervention, discharge, follow-up, clinician- or patient-initiated, screening, diagnostic assessment, monitoring, study endpoint …</td>
+      <td><a href="ValueSet-mii-vs-pro-trigger-event-type.html">Trigger event type</a>: baseline, pre-/post-intervention, discharge, follow-up, clinician- or patient-initiated …</td>
       <td>routine</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">triggerDate</code></td>
       <td>Date of the triggering event (surgery, discharge), <strong>not</strong> the completion date; follow-ups refer to the reference event</td>
       <td>routine</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">purpose</code></td>
+      <td><a href="ValueSet-mii-vs-pro-collection-purpose.html">Collection purpose</a>: screening, diagnostic assessment, monitoring, study endpoint</td>
+      <td>routine, optional</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">protocol</code></td>
@@ -562,8 +567,11 @@ on every score Observation derived from it.</p>
   </tbody>
 </table>
 
-<p>At least <code class="language-plaintext highlighter-rouge">triggerType</code> or <code class="language-plaintext highlighter-rouge">protocol</code> is required (invariant <code class="language-plaintext highlighter-rouge">mii-pro-cc-1</code>); both
-modes can be combined, e.g. when discharge is also the reference event of a study.</p>
+<p>At least <code class="language-plaintext highlighter-rouge">triggerType</code>, <code class="language-plaintext highlighter-rouge">purpose</code> or <code class="language-plaintext highlighter-rouge">protocol</code> is required (invariant <code class="language-plaintext highlighter-rouge">mii-pro-cc-1</code>); both
+modes can be combined, e.g. when discharge is also the reference event of a study.
+Event and purpose are independent: a PHQ-9 at admission is <code class="language-plaintext highlighter-rouge">baseline</code> with purpose
+<code class="language-plaintext highlighter-rouge">screening</code>, the same instrument at discharge <code class="language-plaintext highlighter-rouge">discharge</code> with purpose <code class="language-plaintext highlighter-rouge">monitoring</code>.
+Measurement series are formed on the event; the purpose explains why it was collected.</p>
 
 <p>Rules:</p>
 
@@ -583,8 +591,9 @@ collection plan; both are must-support on both profiles.</li>
 
 <p>The trigger event types extend the NHS Wales PROMs Trigger Event Type by
 measurement-series positions, purpose concepts and study endpoints; the property
-<code class="language-plaintext highlighter-rouge">axis</code> marks event versus purpose. The
-<a href="ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html">ConceptMap</a> maps to Wales.
+<code class="language-plaintext highlighter-rouge">axis</code> assigns each concept to event or purpose, and two value sets select them for
+<code class="language-plaintext highlighter-rouge">triggerType</code> and <code class="language-plaintext highlighter-rouge">purpose</code>. The
+<a href="ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html">ConceptMap</a> maps the events to Wales.
 A fully modelled study example (protocol as PlanDefinition, participant plan as
 CarePlan) is in the repository under <code class="language-plaintext highlighter-rouge">docs/discussion/hdb-1030-erhebungskontext/</code>.</p>
 
@@ -684,7 +693,7 @@ iif(%sourceResponse.exists(), %sourceResponse.item.where(linkId='q1').answer.val
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Nov 26, 2026 18:28+0000">2026-11-26</span>
+          Generated <span title="Mon, Nov 30, 2026 10:28+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

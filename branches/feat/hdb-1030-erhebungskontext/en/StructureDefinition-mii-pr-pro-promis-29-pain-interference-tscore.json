@@ -12,7 +12,7 @@
   "title" : "MII PR PRO PROMIS-29 Pain Interference T-Score",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-26T18:28:27+00:00",
+  "date" : "2026-11-30T10:28:20+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -399,7 +399,7 @@
       "path" : "Observation.extension",
       "sliceName" : "collectionContext",
       "short" : "Collection context, copied from the source QuestionnaireResponse",
-      "definition" : "Collection context of a QuestionnaireResponse or score Observation: which point in the course of care or of a study triggered the collection (baseline, discharge, follow-up, pre-/post-intervention, on demand, screening …). Two modes, combinable: (a) routine: triggerType + triggerDate; (b) protocol: protocol + protocolPosition, with index date and target intervals in the study protocol (PlanDefinition) and ResearchSubject.period.start. Filled by the form filler or the ordering system from the launch context or from QuestionnaireResponse.basedOn, never by patient input. A score Observation carries the same value as the QuestionnaireResponse it is derived from. Not to be confused with the recall period reported inside an instrument (\"over the last two weeks\").",
+      "definition" : "Collection context of a QuestionnaireResponse or score Observation: which point in the course of care or of a study triggered the collection (baseline, discharge, follow-up, pre-/post-intervention, on demand …) and for which purpose (screening, diagnostic assessment, monitoring, study endpoint). Two modes, combinable: (a) routine: triggerType + triggerDate, optionally purpose; (b) protocol: protocol + protocolPosition, with index date and target intervals in the study protocol (PlanDefinition) and ResearchSubject.period.start. Filled by the form filler or the ordering system from the launch context or from QuestionnaireResponse.basedOn, never by patient input. A score Observation carries the same value as the QuestionnaireResponse it is derived from. Not to be confused with the recall period reported inside an instrument (\"over the last two weeks\").",
       "min" : 0,
       "max" : "1",
       "base" : {
@@ -431,8 +431,8 @@
       {
         "key" : "mii-pro-cc-1",
         "severity" : "error",
-        "human" : "At least one of trigger event type (routine mode) or protocol reference (protocol mode) must be present.",
-        "expression" : "extension.where(url = 'triggerType').exists() or extension.where(url = 'protocol').exists()",
+        "human" : "At least one of trigger event type or collection purpose (routine mode) or protocol reference (protocol mode) must be present.",
+        "expression" : "extension.where(url = 'triggerType').exists() or extension.where(url = 'purpose').exists() or extension.where(url = 'protocol').exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
       }],
       "mustSupport" : true,

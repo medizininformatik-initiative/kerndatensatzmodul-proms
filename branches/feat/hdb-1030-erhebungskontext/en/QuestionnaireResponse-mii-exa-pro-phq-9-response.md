@@ -92,6 +92,16 @@ Profile: [MII PR PRO QuestionnaireResponse](StructureDefinition-mii-pr-pro-quest
     {
       "url" : "triggerDate",
       "valueDate" : "2023-10-01"
+    },
+    {
+      "url" : "purpose",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+          "code" : "screening",
+          "display" : "Screening"
+        }]
+      }
     }],
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
   }],

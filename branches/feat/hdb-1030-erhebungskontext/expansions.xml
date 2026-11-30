@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="01e959ed-c49a-462c-b532-b853b76d7ee0"/>
+  <id value="16ca40d1-99d1-488f-a857-192ec480d10b"/>
   <meta>
-    <lastUpdated value="2026-11-26T18:28:27.635+00:00"/>
+    <lastUpdated value="2026-11-30T10:28:20.014+00:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -188,7 +188,7 @@
         <title value="MII VS PRO BDI-II"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -197,8 +197,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c316f00e-13ca-4362-9cf3-f666358ea095"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:33294a1b-337c-4297-b568-2a028841dd3f"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -518,7 +518,7 @@
         <title value="MII VS PRO BDI-II"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -527,8 +527,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c316f00e-13ca-4362-9cf3-f666358ea095"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:33294a1b-337c-4297-b568-2a028841dd3f"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -848,7 +848,7 @@
         <title value="MII VS PRO BDI-II"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -857,8 +857,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7eafefd8-be37-4896-8c12-decc11fd66bf"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:c39e5532-67fa-4147-8d54-561b25785731"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -1111,7 +1111,7 @@
         <title value="MII VS PRO BDI-II"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1120,8 +1120,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9bd0f4cc-76d5-4b1d-87a7-bd4a6a61416f"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:dcf13b35-b9f9-4a6d-89d5-ad40b2d4a92b"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -1366,7 +1366,7 @@
         <title value="MII VS PRO BDI-II"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1375,8 +1375,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9bd0f4cc-76d5-4b1d-87a7-bd4a6a61416f"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:dcf13b35-b9f9-4a6d-89d5-ad40b2d4a92b"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -1621,7 +1621,7 @@
         <title value="MII VS PRO BDI-II"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1630,8 +1630,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:1f033787-e8ce-4e4b-8d3e-6eac8e7c0a04"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:978b4234-d1e8-4954-8716-e57cfd80eac1"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -1745,6 +1745,951 @@
           <contains>
             <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-bdi-bdi2"/>
             <code value="bdi-bdi2-answer-3"/>
+          </contains>
+        </expansion>
+      </ValueSet>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose"/>
+    <resource>
+      <ValueSet>
+        <language value="en"/>
+        <text>
+          <status value="generated"/>
+          <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-fhir="generated">
+            <p class="res-header-id"/>
+            <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
+              <a href="CodeSystem-mii-cs-pro-trigger-event-type.html">codesystem MII CS PRO Trigger Event Type v2027.0.0-ballot.2 (CodeSystem)</a>
+              <span class="copy-text-inline">
+                <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2" title="Click to Copy URL" class="btn-copy"> </button>
+              </span>
+            </p>
+            <p>This value set contains 6 concepts</p>
+            <table class="codes" data-fhir="generated">
+              <tr>
+                <td>
+                  <b>System</b>
+                </td>
+                <td style="white-space:nowrap">
+                  <b>Code</b>
+                </td>
+                <td>
+                  <b>Display (en)</b>
+                </td>
+                <td>
+                  <b>Definition</b>
+                </td>
+                <td>
+                  <b>JSON</b>
+                </td>
+                <td>
+                  <b>XML</b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-screening"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-screening">screening</a>
+                </td>
+                <td>Screening</td>
+                <td>Routine collection in a non-preselected population to identify conspicuous cases, e.g. PHQ-9 depression screening of all patients at admission.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;screening&quot;, &quot;display&quot;: &quot;Screening&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;screening&quot;&gt;&lt;display value=&quot;Screening&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-diagnostic"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-diagnostic">diagnostic</a>
+                </td>
+                <td>Diagnostic assessment</td>
+                <td>Occasion-related assessment on suspicion or symptoms, as part of diagnostic classification or severity grading before a treatment decision.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;diagnostic&quot;, &quot;display&quot;: &quot;Diagnostic assessment&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;diagnostic&quot;&gt;&lt;display value=&quot;Diagnostic assessment&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-monitoring"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-monitoring">monitoring</a>
+                </td>
+                <td>Monitoring</td>
+                <td>Repeated collection during ongoing treatment for steering or observation, e.g. symptom monitoring during chemotherapy. Unlike follow-up, monitoring takes place within the treatment episode.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;monitoring&quot;, &quot;display&quot;: &quot;Monitoring&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;monitoring&quot;&gt;&lt;display value=&quot;Monitoring&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-study-endpoint"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-study-endpoint">study-endpoint</a>
+                </td>
+                <td>Study endpoint</td>
+                <td>Collection to determine a primary, secondary or further endpoint defined in a study protocol; the protocol position names the endpoint.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;study-endpoint&quot;, &quot;display&quot;: &quot;Study endpoint&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;study-endpoint&quot;&gt;&lt;display value=&quot;Study endpoint&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-other"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-other">other</a>
+                </td>
+                <td>Other</td>
+                <td>None of the concepts of the respective axis applies.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;other&quot;, &quot;display&quot;: &quot;Other&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;other&quot;&gt;&lt;display value=&quot;Other&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-unknown"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-unknown">unknown</a>
+                </td>
+                <td>Unknown</td>
+                <td>Not known.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;unknown&quot;, &quot;display&quot;: &quot;Unknown&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;unknown&quot;&gt;&lt;display value=&quot;Unknown&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </text>
+        <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose"/>
+        <version value="2027.0.0-ballot.2"/>
+        <name value="MII_VS_PRO_Collection_Purpose"/>
+        <title value="MII VS PRO Collection Purpose"/>
+        <status value="draft"/>
+        <experimental value="false"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
+        <jurisdiction>
+          <coding>
+            <system value="urn:iso:std:iso:3166"/>
+            <code value="DE"/>
+            <display value="Germany"/>
+          </coding>
+        </jurisdiction>
+        <expansion>
+          <identifier value="urn:uuid:232dead1-7877-4048-b836-a0b14cc18189"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
+          <total value="6"/>
+          <offset value="0"/>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-long|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-4pt|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-7pt|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-isr-z-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-midos2-severity|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-midos2-wellbeing|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-phq-15-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-severity|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-interference|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-frequency|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-presence|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-physical-function-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-frequency-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-intensity-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-whodas-12-answer-list|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="displayLanguage"/>
+            <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="count"/>
+            <valueInteger value="1000"/>
+          </parameter>
+          <parameter>
+            <name value="offset"/>
+            <valueInteger value="0"/>
+          </parameter>
+          <parameter>
+            <name value="excludeNested"/>
+            <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="used-codesystem"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="screening"/>
+            <display value="Screening"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="diagnostic"/>
+            <display value="Diagnostic assessment"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="monitoring"/>
+            <display value="Monitoring"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="study-endpoint"/>
+            <display value="Study endpoint"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="other"/>
+            <display value="Other"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="unknown"/>
+            <display value="Unknown"/>
+          </contains>
+        </expansion>
+      </ValueSet>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose"/>
+    <resource>
+      <ValueSet>
+        <language value="en"/>
+        <text>
+          <status value="generated"/>
+          <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-fhir="generated">
+            <p class="res-header-id"/>
+            <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
+              <a href="CodeSystem-mii-cs-pro-trigger-event-type.html">codesystem MII CS PRO Trigger Event Type v2027.0.0-ballot.2 (CodeSystem)</a>
+              <span class="copy-text-inline">
+                <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2" title="Click to Copy URL" class="btn-copy"> </button>
+              </span>
+            </p>
+            <p>This value set contains 6 concepts</p>
+            <table class="codes" data-fhir="generated">
+              <tr>
+                <td>
+                  <b>System</b>
+                </td>
+                <td style="white-space:nowrap">
+                  <b>Code</b>
+                </td>
+                <td>
+                  <b>Display (en)</b>
+                </td>
+                <td>
+                  <b>Definition</b>
+                </td>
+                <td>
+                  <b>JSON</b>
+                </td>
+                <td>
+                  <b>XML</b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-screening"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-screening">screening</a>
+                </td>
+                <td>Screening</td>
+                <td>Routine collection in a non-preselected population to identify conspicuous cases, e.g. PHQ-9 depression screening of all patients at admission.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;screening&quot;, &quot;display&quot;: &quot;Screening&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;screening&quot;&gt;&lt;display value=&quot;Screening&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-diagnostic"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-diagnostic">diagnostic</a>
+                </td>
+                <td>Diagnostic assessment</td>
+                <td>Occasion-related assessment on suspicion or symptoms, as part of diagnostic classification or severity grading before a treatment decision.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;diagnostic&quot;, &quot;display&quot;: &quot;Diagnostic assessment&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;diagnostic&quot;&gt;&lt;display value=&quot;Diagnostic assessment&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-monitoring"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-monitoring">monitoring</a>
+                </td>
+                <td>Monitoring</td>
+                <td>Repeated collection during ongoing treatment for steering or observation, e.g. symptom monitoring during chemotherapy. Unlike follow-up, monitoring takes place within the treatment episode.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;monitoring&quot;, &quot;display&quot;: &quot;Monitoring&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;monitoring&quot;&gt;&lt;display value=&quot;Monitoring&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-study-endpoint"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-study-endpoint">study-endpoint</a>
+                </td>
+                <td>Study endpoint</td>
+                <td>Collection to determine a primary, secondary or further endpoint defined in a study protocol; the protocol position names the endpoint.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;study-endpoint&quot;, &quot;display&quot;: &quot;Study endpoint&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;study-endpoint&quot;&gt;&lt;display value=&quot;Study endpoint&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-other"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-other">other</a>
+                </td>
+                <td>Other</td>
+                <td>None of the concepts of the respective axis applies.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;other&quot;, &quot;display&quot;: &quot;Other&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;other&quot;&gt;&lt;display value=&quot;Other&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-unknown"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-unknown">unknown</a>
+                </td>
+                <td>Unknown</td>
+                <td>Not known.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;unknown&quot;, &quot;display&quot;: &quot;Unknown&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;unknown&quot;&gt;&lt;display value=&quot;Unknown&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </text>
+        <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose"/>
+        <version value="2027.0.0-ballot.2"/>
+        <name value="MII_VS_PRO_Collection_Purpose"/>
+        <title value="MII VS PRO Collection Purpose"/>
+        <status value="draft"/>
+        <experimental value="false"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
+        <jurisdiction>
+          <coding>
+            <system value="urn:iso:std:iso:3166"/>
+            <code value="DE"/>
+            <display value="Germany"/>
+          </coding>
+        </jurisdiction>
+        <expansion>
+          <identifier value="urn:uuid:232dead1-7877-4048-b836-a0b14cc18189"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
+          <total value="6"/>
+          <offset value="0"/>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-long|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-4pt|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-7pt|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-isr-z-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-midos2-severity|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-midos2-wellbeing|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-phq-15-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-severity|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-interference|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-frequency|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-presence|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-physical-function-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-frequency-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-intensity-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-whodas-12-answer-list|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="displayLanguage"/>
+            <valueCode value="en"/>
+          </parameter>
+          <parameter>
+            <name value="count"/>
+            <valueInteger value="1000"/>
+          </parameter>
+          <parameter>
+            <name value="offset"/>
+            <valueInteger value="0"/>
+          </parameter>
+          <parameter>
+            <name value="excludeNested"/>
+            <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="used-codesystem"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="screening"/>
+            <display value="Screening"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="diagnostic"/>
+            <display value="Diagnostic assessment"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="monitoring"/>
+            <display value="Monitoring"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="study-endpoint"/>
+            <display value="Study endpoint"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="other"/>
+            <display value="Other"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="unknown"/>
+            <display value="Unknown"/>
+          </contains>
+        </expansion>
+      </ValueSet>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose"/>
+    <resource>
+      <ValueSet>
+        <language value="en"/>
+        <text>
+          <status value="generated"/>
+          <div xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-fhir="generated">
+            <p class="res-header-id"/>
+            <p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on 
+              <a href="CodeSystem-mii-cs-pro-trigger-event-type.html">codesystem MII CS PRO Trigger Event Type v2027.0.0-ballot.2 (CodeSystem)</a>
+              <span class="copy-text-inline">
+                <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2" title="Click to Copy URL" class="btn-copy"> </button>
+              </span>
+            </p>
+            <p>This value set contains 6 concepts</p>
+            <table class="codes" data-fhir="generated">
+              <tr>
+                <td>
+                  <b>System</b>
+                </td>
+                <td style="white-space:nowrap">
+                  <b>Code</b>
+                </td>
+                <td>
+                  <b>Display (en)</b>
+                </td>
+                <td>
+                  <b>Definition</b>
+                </td>
+                <td>
+                  <b>JSON</b>
+                </td>
+                <td>
+                  <b>XML</b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-screening"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-screening">screening</a>
+                </td>
+                <td>Screening</td>
+                <td>Routine collection in a non-preselected population to identify conspicuous cases, e.g. PHQ-9 depression screening of all patients at admission.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;screening&quot;, &quot;display&quot;: &quot;Screening&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;screening&quot;&gt;&lt;display value=&quot;Screening&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-diagnostic"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-diagnostic">diagnostic</a>
+                </td>
+                <td>Diagnostik</td>
+                <td>Occasion-related assessment on suspicion or symptoms, as part of diagnostic classification or severity grading before a treatment decision.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;diagnostic&quot;, &quot;display&quot;: &quot;Diagnostik&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;diagnostic&quot;&gt;&lt;display value=&quot;Diagnostik&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-monitoring"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-monitoring">monitoring</a>
+                </td>
+                <td>Monitoring / Verlaufskontrolle</td>
+                <td>Repeated collection during ongoing treatment for steering or observation, e.g. symptom monitoring during chemotherapy. Unlike follow-up, monitoring takes place within the treatment episode.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;monitoring&quot;, &quot;display&quot;: &quot;Monitoring / Verlaufskontrolle&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;monitoring&quot;&gt;&lt;display value=&quot;Monitoring / Verlaufskontrolle&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-study-endpoint"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-study-endpoint">study-endpoint</a>
+                </td>
+                <td>Studienendpunkt</td>
+                <td>Collection to determine a primary, secondary or further endpoint defined in a study protocol; the protocol position names the endpoint.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;study-endpoint&quot;, &quot;display&quot;: &quot;Studienendpunkt&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;study-endpoint&quot;&gt;&lt;display value=&quot;Studienendpunkt&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-other"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-other">other</a>
+                </td>
+                <td>Sonstiges</td>
+                <td>None of the concepts of the respective axis applies.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;other&quot;, &quot;display&quot;: &quot;Sonstiges&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;other&quot;&gt;&lt;display value=&quot;Sonstiges&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-unknown"> </a>
+                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
+                </td>
+                <td style="white-space:nowrap">  
+                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-unknown">unknown</a>
+                </td>
+                <td>Unbekannt</td>
+                <td>Not known.</td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;unknown&quot;, &quot;display&quot;: &quot;Unbekannt&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+                <td>
+                  <span class="copy-text-inline">
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;unknown&quot;&gt;&lt;display value=&quot;Unbekannt&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
+                  </span>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </text>
+        <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose"/>
+        <version value="2027.0.0-ballot.2"/>
+        <name value="MII_VS_PRO_Collection_Purpose"/>
+        <title value="MII VS PRO Collection Purpose"/>
+        <status value="draft"/>
+        <experimental value="false"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
+        <jurisdiction>
+          <coding>
+            <system value="urn:iso:std:iso:3166"/>
+            <code value="DE"/>
+            <display value="Germany"/>
+          </coding>
+        </jurisdiction>
+        <expansion>
+          <identifier value="urn:uuid:85614b60-6a4b-4b36-92d3-730ce7fec952"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
+          <total value="6"/>
+          <offset value="0"/>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-long|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-4pt|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-7pt|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-isr-z-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-midos2-severity|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-midos2-wellbeing|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-phq-15-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-severity|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-interference|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-frequency|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-presence|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-physical-function-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-frequency-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-intensity-response-scale|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="default-valueset-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-whodas-12-answer-list|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="displayLanguage"/>
+            <valueCode value="de"/>
+          </parameter>
+          <parameter>
+            <name value="count"/>
+            <valueInteger value="1000"/>
+          </parameter>
+          <parameter>
+            <name value="offset"/>
+            <valueInteger value="0"/>
+          </parameter>
+          <parameter>
+            <name value="excludeNested"/>
+            <valueBoolean value="false"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="used-codesystem"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="screening"/>
+            <display value="Screening"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="diagnostic"/>
+            <display value="Diagnostik"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="monitoring"/>
+            <display value="Monitoring / Verlaufskontrolle"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="study-endpoint"/>
+            <display value="Studienendpunkt"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="other"/>
+            <display value="Sonstiges"/>
+          </contains>
+          <contains>
+            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+            <code value="unknown"/>
+            <display value="Unbekannt"/>
           </contains>
         </expansion>
       </ValueSet>
@@ -1872,7 +2817,7 @@
         <title value="MII VS PRO DASS-21 Answer List"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -1881,8 +2826,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b5f25473-a600-4758-bd1f-0de1509bd0f5"/>
-          <timestamp value="2026-11-26T18:36:50+00:00"/>
+          <identifier value="urn:uuid:853d7d82-530f-489f-aacd-30d323501c95"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -2127,7 +3072,7 @@
         <title value="MII VS PRO DASS-21 Answer List"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2136,8 +3081,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b5f25473-a600-4758-bd1f-0de1509bd0f5"/>
-          <timestamp value="2026-11-26T18:36:50+00:00"/>
+          <identifier value="urn:uuid:853d7d82-530f-489f-aacd-30d323501c95"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -2382,7 +3327,7 @@
         <title value="MII VS PRO DASS-21 Answer List"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2391,8 +3336,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ab2550eb-30af-4fe5-a3f5-719fc838255b"/>
-          <timestamp value="2026-11-26T18:36:50+00:00"/>
+          <identifier value="urn:uuid:d56b97e1-54fd-4d04-bfd8-2789cc881d78"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -2637,7 +3582,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 4-Point Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2646,8 +3591,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:92736b4a-442f-470a-90ee-ee1aa0a092b2"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:0739fda0-2000-40fb-af0a-54f46aa08f60"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -2892,7 +3837,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 4-Point Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -2901,8 +3846,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:92736b4a-442f-470a-90ee-ee1aa0a092b2"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:0739fda0-2000-40fb-af0a-54f46aa08f60"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -3147,7 +4092,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 4-Point Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3156,8 +4101,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:2b7663c5-d5e0-48d7-b08c-717a00641788"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:6ba85a73-cf96-4b66-bb7f-7849d3c29e1a"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -3462,7 +4407,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 7-Point Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3471,8 +4416,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:024a6b21-f3d9-47f1-b0ae-dfa48c486fb1"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:3ef86231-28aa-4672-8a77-cf210abec2e9"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -3792,7 +4737,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 7-Point Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -3801,8 +4746,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:024a6b21-f3d9-47f1-b0ae-dfa48c486fb1"/>
-          <timestamp value="2026-11-26T18:36:16+00:00"/>
+          <identifier value="urn:uuid:3ef86231-28aa-4672-8a77-cf210abec2e9"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -4122,7 +5067,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 7-Point Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4131,8 +5076,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c5bf363b-7047-4ba9-b07a-9dc3c180cd53"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:c3566e40-1f17-44b2-a13f-bec8df448989"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -4392,7 +5337,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 Role Functioning Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4401,8 +5346,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7a608c09-861c-4cc9-9ddd-38473e287fba"/>
-          <timestamp value="2026-11-26T18:36:50+00:00"/>
+          <identifier value="urn:uuid:8ad61303-4b86-405b-9c74-6257c8b760c9"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -4647,7 +5592,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 Role Functioning Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4656,8 +5601,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7a608c09-861c-4cc9-9ddd-38473e287fba"/>
-          <timestamp value="2026-11-26T18:36:50+00:00"/>
+          <identifier value="urn:uuid:8ad61303-4b86-405b-9c74-6257c8b760c9"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -4902,7 +5847,7 @@
         <title value="MII VS PRO EORTC QLQ-C30 Role Functioning Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4911,8 +5856,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f4123bca-8da0-4e89-a4d6-c3d00325807b"/>
-          <timestamp value="2026-11-26T18:36:50+00:00"/>
+          <identifier value="urn:uuid:02a19737-1103-4edf-9abd-27f60468db6d"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -5176,7 +6121,7 @@
         <name value="MII_VS_PRO_ISR_Z_Answers"/>
         <title value="MII VS PRO ISR-Z Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5185,8 +6130,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b375b218-9b64-434b-a89f-b69c4358e286"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:5d0f6027-c5aa-4343-865a-64d80ab79722"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -5455,7 +6400,7 @@
         <name value="MII_VS_PRO_ISR_Z_Answers"/>
         <title value="MII VS PRO ISR-Z Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5464,8 +6409,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b375b218-9b64-434b-a89f-b69c4358e286"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:5d0f6027-c5aa-4343-865a-64d80ab79722"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -5734,7 +6679,7 @@
         <name value="MII_VS_PRO_ISR_Z_Answers"/>
         <title value="MII VS PRO ISR-Z Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5743,8 +6688,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f261aa12-54e0-439c-b672-a5cdb8742735"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:56b5d193-ea4e-43f7-a283-2c5dba2c9384"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -5994,7 +6939,7 @@
         <title value="MII VS PRO MIDOS2 DGP-Severity-Skala"/>
         <status value="draft"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6003,8 +6948,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c27ac91c-b36c-4425-9094-871445b32258"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:35ef5013-bdb9-4b67-80ed-91e8eba59ad8"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -6249,7 +7194,7 @@
         <title value="MII VS PRO MIDOS2 DGP-Severity-Skala"/>
         <status value="draft"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6258,8 +7203,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c27ac91c-b36c-4425-9094-871445b32258"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:35ef5013-bdb9-4b67-80ed-91e8eba59ad8"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -6504,7 +7449,7 @@
         <title value="MII VS PRO MIDOS2 DGP-Severity-Skala"/>
         <status value="draft"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6513,8 +7458,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:d1d423ff-2209-47d5-a7dd-c99cd4173b58"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:4011e819-f9d2-4090-b5f3-63900aef0bed"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -6759,7 +7704,7 @@
         <title value="MII VS PRO MIDOS2 Wohlbefinden-Skala"/>
         <status value="draft"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -6768,8 +7713,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:11edab2c-b0de-4988-903e-fdb2d7cecc51"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:9e70d0a1-3e44-4657-b8ff-0e7484b643fb"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -7014,7 +7959,7 @@
         <title value="MII VS PRO MIDOS2 Wohlbefinden-Skala"/>
         <status value="draft"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7023,8 +7968,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:11edab2c-b0de-4988-903e-fdb2d7cecc51"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:9e70d0a1-3e44-4657-b8ff-0e7484b643fb"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -7269,7 +8214,7 @@
         <title value="MII VS PRO MIDOS2 Wohlbefinden-Skala"/>
         <status value="draft"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7278,8 +8223,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b43fe4bc-54a2-4245-8b16-8615fe30df8c"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:fcfec778-be4a-49cc-8f83-b8e20c86545b"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -7503,7 +8448,7 @@
         <name value="MII_VS_PRO_PHQ_15_Answers"/>
         <title value="MII VS PRO PHQ-15 Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7512,8 +8457,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6a1d5efe-575b-4f57-927c-a56c48188ee5"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:5fd43488-269a-41ff-9679-e65e420f18a7"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -7732,7 +8677,7 @@
         <name value="MII_VS_PRO_PHQ_15_Answers"/>
         <title value="MII VS PRO PHQ-15 Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7741,8 +8686,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6a1d5efe-575b-4f57-927c-a56c48188ee5"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:5fd43488-269a-41ff-9679-e65e420f18a7"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -7961,7 +8906,7 @@
         <name value="MII_VS_PRO_PHQ_15_Answers"/>
         <title value="MII VS PRO PHQ-15 Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -7970,8 +8915,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:509076e0-556f-4860-823c-a1938fa6fcf8"/>
-          <timestamp value="2026-11-26T18:36:17+00:00"/>
+          <identifier value="urn:uuid:fca9afe2-803a-4035-a401-0e621d0f9fd7"/>
+          <timestamp value="2026-11-30T10:35:58+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -8211,7 +9156,7 @@
         <title value="MII VS PRO PHQ-9 Answer List LL358-3"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -8220,8 +9165,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:378a27a4-25ad-47e3-a249-2cd938c37af3"/>
-          <timestamp value="2026-11-26T18:36:50+00:00"/>
+          <identifier value="urn:uuid:b87551cf-2d24-4bbb-89a5-c5f66e94f069"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -8338,6 +9283,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -8363,10 +9312,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -8518,7 +9463,7 @@
         <title value="MII VS PRO PHQ-9 Answer List LL358-3"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -8527,8 +9472,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:378a27a4-25ad-47e3-a249-2cd938c37af3"/>
-          <timestamp value="2026-11-26T18:36:50+00:00"/>
+          <identifier value="urn:uuid:b87551cf-2d24-4bbb-89a5-c5f66e94f069"/>
+          <timestamp value="2026-11-30T10:36:28+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -8645,6 +9590,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -8670,10 +9619,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -8825,7 +9770,7 @@
         <title value="MII VS PRO PHQ-9 Answer List LL358-3"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -8834,8 +9779,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ea6bb019-ea44-4b52-9a45-f7acc1973a32"/>
-          <timestamp value="2026-11-26T18:36:51+00:00"/>
+          <identifier value="urn:uuid:6c0dde5d-8a24-4afd-ae32-9a573db13d0d"/>
+          <timestamp value="2026-11-30T10:36:29+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -8952,6 +9897,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -8977,10 +9926,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -9128,7 +10073,7 @@
         <title value="MII VS PRO PHQ-9 Answer List LL359-1"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -9137,8 +10082,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:498476bb-64bf-4d8a-86e3-0b05245914d3"/>
-          <timestamp value="2026-11-26T18:36:51+00:00"/>
+          <identifier value="urn:uuid:b68ef660-5fb2-413f-abf2-96fd8ea075d3"/>
+          <timestamp value="2026-11-30T10:36:29+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -9255,6 +10200,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -9280,10 +10229,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -9435,7 +10380,7 @@
         <title value="MII VS PRO PHQ-9 Answer List LL359-1"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -9444,8 +10389,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:498476bb-64bf-4d8a-86e3-0b05245914d3"/>
-          <timestamp value="2026-11-26T18:36:51+00:00"/>
+          <identifier value="urn:uuid:b68ef660-5fb2-413f-abf2-96fd8ea075d3"/>
+          <timestamp value="2026-11-30T10:36:29+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -9562,6 +10507,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -9587,10 +10536,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -9742,7 +10687,7 @@
         <title value="MII VS PRO PHQ-9 Answer List LL359-1"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -9751,8 +10696,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:116430e3-04e8-4c11-ba62-610ec32fc0a2"/>
-          <timestamp value="2026-11-26T18:36:51+00:00"/>
+          <identifier value="urn:uuid:6acb9b35-179b-4bf8-81eb-1689ec55d479"/>
+          <timestamp value="2026-11-30T10:36:29+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -9869,6 +10814,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -9894,10 +10843,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -10105,7 +11050,7 @@
         <title value="MII VS PRO PRO-CTCAE Frequency Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -10114,8 +11059,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:22769066-53da-4bdc-8ee5-6dc31f9ce888"/>
-          <timestamp value="2026-11-26T18:36:51+00:00"/>
+          <identifier value="urn:uuid:974fc391-8ff3-47a6-a602-4895508721e2"/>
+          <timestamp value="2026-11-30T10:36:29+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -10435,7 +11380,7 @@
         <title value="MII VS PRO PRO-CTCAE Frequency Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -10444,8 +11389,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:22769066-53da-4bdc-8ee5-6dc31f9ce888"/>
-          <timestamp value="2026-11-26T18:36:51+00:00"/>
+          <identifier value="urn:uuid:974fc391-8ff3-47a6-a602-4895508721e2"/>
+          <timestamp value="2026-11-30T10:36:29+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -10765,7 +11710,7 @@
         <title value="MII VS PRO PRO-CTCAE Frequency Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -10774,8 +11719,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:459756dd-c832-44f2-9a8f-3ba5008fb6db"/>
-          <timestamp value="2026-11-26T18:36:51+00:00"/>
+          <identifier value="urn:uuid:456f7f59-8e1d-4451-be35-37eba5398cd4"/>
+          <timestamp value="2026-11-30T10:36:29+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -11055,7 +12000,7 @@
         <title value="MII VS PRO PRO-CTCAE Frequency Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -11064,8 +12009,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6a93e892-438b-4651-bd32-5e13ce1abd70"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:03165c72-34e7-429b-af2f-dd66e18d3351"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -11335,7 +12280,7 @@
         <title value="MII VS PRO PRO-CTCAE Frequency Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -11344,8 +12289,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6a93e892-438b-4651-bd32-5e13ce1abd70"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:03165c72-34e7-429b-af2f-dd66e18d3351"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -11615,7 +12560,7 @@
         <title value="MII VS PRO PRO-CTCAE Frequency Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -11624,8 +12569,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:2dbaecbe-a754-484c-b554-bb31cd8ab671"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:49176f80-375d-4c4a-9b7c-2f844cedb035"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -11895,7 +12840,7 @@
         <title value="MII VS PRO PRO-CTCAE Interference Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -11904,8 +12849,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c36bb6ff-3d2b-463e-9000-da2544df6bd1"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:846cfd22-b21b-45f5-833d-66ddf67106c2"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -12175,7 +13120,7 @@
         <title value="MII VS PRO PRO-CTCAE Interference Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -12184,8 +13129,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c36bb6ff-3d2b-463e-9000-da2544df6bd1"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:846cfd22-b21b-45f5-833d-66ddf67106c2"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -12455,7 +13400,7 @@
         <title value="MII VS PRO PRO-CTCAE Interference Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -12464,8 +13409,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a2742a52-978e-4b71-a657-da0f298e22ba"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:6c733e88-4375-41e4-9c3d-8a59f7711317"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -12695,7 +13640,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale (with Not Applicable)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -12704,8 +13649,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e8c33fdc-329f-49a0-8f8f-dc54bf986d8c"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:cead20c7-6659-4ef4-83e7-8658ec294e92"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -12925,7 +13870,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale (with Not Applicable)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -12934,8 +13879,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e8c33fdc-329f-49a0-8f8f-dc54bf986d8c"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:cead20c7-6659-4ef4-83e7-8658ec294e92"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -13155,7 +14100,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale (with Not Applicable)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -13164,8 +14109,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:2028f9fe-3f5d-4bcf-a065-5fe6fedaf587"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:96ad6750-fe99-4d83-9233-2036de023796"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -13405,7 +14350,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -13414,8 +14359,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6c6eb41b-eb84-4933-a644-9bbc7ced613c"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:49e5d33c-cd2e-4ee3-b286-1e07ba341837"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -13660,7 +14605,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -13669,8 +14614,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6c6eb41b-eb84-4933-a644-9bbc7ced613c"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:49e5d33c-cd2e-4ee3-b286-1e07ba341837"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -13915,7 +14860,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -13924,8 +14869,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:0e4aa799-ad23-4fad-9ad3-274475f352e9"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:e6dbb758-cccd-4330-8408-f8bcfb3a08db"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -14130,7 +15075,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14139,8 +15084,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a90e6ec1-ec34-4ae6-ba3b-2749d255f8c8"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:7bb0452c-d35d-4ced-b902-674907648066"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -14335,7 +15280,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14344,8 +15289,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a90e6ec1-ec34-4ae6-ba3b-2749d255f8c8"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:7bb0452c-d35d-4ced-b902-674907648066"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -14540,7 +15485,7 @@
         <title value="MII VS PRO PRO-CTCAE Presence Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14549,8 +15494,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4fe99b68-2aa4-4213-be7d-6c8e2bf50ebb"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:60f0fce1-0928-452d-afe8-0eca01ad0597"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -14825,7 +15770,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale (Radiation)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -14834,8 +15779,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:935a6020-0074-4101-bf89-978c28df7ed4"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:2ccba032-9262-4d06-8f06-9ee4bf254f79"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -15130,7 +16075,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale (Radiation)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -15139,8 +16084,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:935a6020-0074-4101-bf89-978c28df7ed4"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:2ccba032-9262-4d06-8f06-9ee4bf254f79"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -15435,7 +16380,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale (Radiation)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -15444,8 +16389,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:588abeec-39d9-43a2-bc0a-121481d6ddea"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:7e8b9fa1-fa64-4032-9d4a-ac11a0b6da20"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -15760,7 +16705,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -15769,8 +16714,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4dfe12cf-c3ab-4596-947b-a094a88f42a8"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:b5c68438-0cda-4bd3-b415-97801566e02f"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -16090,7 +17035,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -16099,8 +17044,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4dfe12cf-c3ab-4596-947b-a094a88f42a8"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:b5c68438-0cda-4bd3-b415-97801566e02f"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -16420,7 +17365,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale (Sexual Function)"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -16429,8 +17374,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c2146b41-5011-4c54-845c-4ef0ea19c947"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:05775bc9-9490-4533-aed9-a956ca41b147"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -16710,7 +17655,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -16719,8 +17664,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:2eaa93df-f381-4b53-8f95-fce7ff9f03df"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:9ca85159-3b1e-4a9f-8196-c53484c76f82"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -16990,7 +17935,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -16999,8 +17944,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:2eaa93df-f381-4b53-8f95-fce7ff9f03df"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:9ca85159-3b1e-4a9f-8196-c53484c76f82"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -17270,7 +18215,7 @@
         <title value="MII VS PRO PRO-CTCAE Severity Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -17279,8 +18224,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:16164871-5539-43e0-b101-fc9d97210229"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:9c61eaa9-edf5-446a-97fd-c7124b93ef6e"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -17550,7 +18495,7 @@
         <title value="MII VS PRO PROMIS Frequency Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -17559,8 +18504,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8b4a6e33-dd36-47ea-a0f3-dddf850b40d0"/>
-          <timestamp value="2026-11-26T18:36:26+00:00"/>
+          <identifier value="urn:uuid:50bc10e7-78d9-4fe6-9148-f3f36f26723f"/>
+          <timestamp value="2026-11-30T10:36:09+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -17677,6 +18622,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -17702,10 +18651,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -17882,7 +18827,7 @@
         <title value="MII VS PRO PROMIS Frequency Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -17891,8 +18836,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8b4a6e33-dd36-47ea-a0f3-dddf850b40d0"/>
-          <timestamp value="2026-11-26T18:36:26+00:00"/>
+          <identifier value="urn:uuid:50bc10e7-78d9-4fe6-9148-f3f36f26723f"/>
+          <timestamp value="2026-11-30T10:36:09+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -18009,6 +18954,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -18034,10 +18983,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -18214,7 +19159,7 @@
         <title value="MII VS PRO PROMIS Frequency Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -18223,8 +19168,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:093da883-5316-4c66-aac2-e8372f74a5d0"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:2c6ee50a-a366-44f5-8e6d-56c9f923c1cf"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -18341,6 +19286,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -18366,10 +19315,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -18541,7 +19486,7 @@
         <title value="MII VS PRO PROMIS Intensity Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -18550,8 +19495,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e4bd8c54-aec3-4f82-8568-ecad8ea046e8"/>
-          <timestamp value="2026-11-26T18:36:26+00:00"/>
+          <identifier value="urn:uuid:6975ffe9-1d1e-4cb3-9347-bc9550077dba"/>
+          <timestamp value="2026-11-30T10:36:09+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -18668,6 +19613,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -18693,10 +19642,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -18873,7 +19818,7 @@
         <title value="MII VS PRO PROMIS Intensity Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -18882,8 +19827,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e4bd8c54-aec3-4f82-8568-ecad8ea046e8"/>
-          <timestamp value="2026-11-26T18:36:26+00:00"/>
+          <identifier value="urn:uuid:6975ffe9-1d1e-4cb3-9347-bc9550077dba"/>
+          <timestamp value="2026-11-30T10:36:09+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -19000,6 +19945,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -19025,10 +19974,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -19205,7 +20150,7 @@
         <title value="MII VS PRO PROMIS Intensity Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -19214,8 +20159,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6bd6106c-c74f-4100-902b-f82679e12c40"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:a8ae2c99-eb77-4182-941a-6b59335d0587"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -19332,6 +20277,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -19357,10 +20306,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -19532,7 +20477,7 @@
         <title value="MII VS PRO PROMIS Physical Function Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -19541,8 +20486,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6ba6e470-ef9f-43d9-8080-a2d72c2dea3d"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:e2b6e5de-0143-4719-8505-40e5516c966b"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -19659,6 +20604,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -19684,10 +20633,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -19864,7 +20809,7 @@
         <title value="MII VS PRO PROMIS Physical Function Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -19873,8 +20818,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6ba6e470-ef9f-43d9-8080-a2d72c2dea3d"/>
-          <timestamp value="2026-11-26T18:36:25+00:00"/>
+          <identifier value="urn:uuid:e2b6e5de-0143-4719-8505-40e5516c966b"/>
+          <timestamp value="2026-11-30T10:36:08+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -19991,6 +20936,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -20016,10 +20965,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -20196,7 +21141,7 @@
         <title value="MII VS PRO PROMIS Physical Function Response Scale"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -20205,8 +21150,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b519888e-1648-4b74-86dc-c7438eb7b435"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:7827d76a-47ba-4093-a366-690d56fda1ab"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -20323,6 +21268,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -20348,10 +21297,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -20522,7 +21467,7 @@
         <title value="MII VS PRO PROMIS Social Roles Response Scale"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -20531,8 +21476,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6c4827d0-290d-448f-9ce0-7d9fe4af7751"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:cd446622-09c5-4ecf-a7ae-46d0677e7bed"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -20649,6 +21594,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -20674,10 +21623,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -20853,7 +21798,7 @@
         <title value="MII VS PRO PROMIS Social Roles Response Scale"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -20862,8 +21807,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6c4827d0-290d-448f-9ce0-7d9fe4af7751"/>
-          <timestamp value="2026-11-26T18:36:52+00:00"/>
+          <identifier value="urn:uuid:cd446622-09c5-4ecf-a7ae-46d0677e7bed"/>
+          <timestamp value="2026-11-30T10:36:30+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -20980,6 +21925,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -21005,10 +21954,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -21184,7 +22129,7 @@
         <title value="MII VS PRO PROMIS Social Roles Response Scale"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -21193,8 +22138,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9d1e7469-eca9-41b3-acb8-01c02103025c"/>
-          <timestamp value="2026-11-26T18:36:53+00:00"/>
+          <identifier value="urn:uuid:2c8db858-c155-4cb3-a0de-d495f37172d4"/>
+          <timestamp value="2026-11-30T10:36:31+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -21311,6 +22256,10 @@
           </parameter>
           <parameter>
             <name value="system-version"/>
+            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
@@ -21336,10 +22285,6 @@
           <parameter>
             <name value="system-version"/>
             <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-ssd-12-answers|2027.0.0-ballot.2"/>
-          </parameter>
-          <parameter>
-            <name value="system-version"/>
-            <valueUri value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2"/>
           </parameter>
           <parameter>
             <name value="system-version"/>
@@ -21510,7 +22455,7 @@
         <name value="MII_VS_PRO_SSD_12_Answers"/>
         <title value="MII VS PRO SSD-12 Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -21519,8 +22464,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:60a20515-4e1d-4994-9e1a-abd251b2c6c8"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:2913a734-09cf-4e71-9127-149fecece845"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -21789,7 +22734,7 @@
         <name value="MII_VS_PRO_SSD_12_Answers"/>
         <title value="MII VS PRO SSD-12 Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -21798,8 +22743,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:60a20515-4e1d-4994-9e1a-abd251b2c6c8"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:2913a734-09cf-4e71-9127-149fecece845"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -22068,7 +23013,7 @@
         <name value="MII_VS_PRO_SSD_12_Answers"/>
         <title value="MII VS PRO SSD-12 Answers"/>
         <status value="active"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -22077,8 +23022,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:0b9025d4-a726-4e05-a40a-fae5b070645a"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:3a3891d1-78cd-40d1-8bb4-0cf241cce91d"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -22221,7 +23166,7 @@
                 <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set contains 17 concepts</p>
+            <p>This value set contains 13 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -22514,94 +23459,6 @@
               </tr>
               <tr>
                 <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-screening"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-screening">screening</a>
-                </td>
-                <td>Screening</td>
-                <td>Routine collection in a non-preselected population to identify conspicuous cases, e.g. PHQ-9 depression screening of all patients at admission.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;screening&quot;, &quot;display&quot;: &quot;Screening&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;screening&quot;&gt;&lt;display value=&quot;Screening&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-diagnostic"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-diagnostic">diagnostic</a>
-                </td>
-                <td>Diagnostic assessment</td>
-                <td>Occasion-related assessment on suspicion or symptoms, as part of diagnostic classification or severity grading before a treatment decision.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;diagnostic&quot;, &quot;display&quot;: &quot;Diagnostic assessment&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;diagnostic&quot;&gt;&lt;display value=&quot;Diagnostic assessment&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-monitoring"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-monitoring">monitoring</a>
-                </td>
-                <td>Monitoring</td>
-                <td>Repeated collection during ongoing treatment for steering or observation, e.g. symptom monitoring during chemotherapy. Unlike follow-up, monitoring takes place within the treatment episode.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;monitoring&quot;, &quot;display&quot;: &quot;Monitoring&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;monitoring&quot;&gt;&lt;display value=&quot;Monitoring&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-study-endpoint"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-study-endpoint">study-endpoint</a>
-                </td>
-                <td>Study endpoint</td>
-                <td>Collection to determine a primary, secondary or further endpoint defined in a study protocol; the protocol position names the endpoint.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;study-endpoint&quot;, &quot;display&quot;: &quot;Study endpoint&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;study-endpoint&quot;&gt;&lt;display value=&quot;Study endpoint&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
                   <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-other"> </a>
                   <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
                 </td>
@@ -22609,7 +23466,7 @@
                   <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-other">other</a>
                 </td>
                 <td>Other</td>
-                <td>None of the triggers in this list applies.</td>
+                <td>None of the concepts of the respective axis applies.</td>
                 <td>
                   <span title="EQUIVALENT">~</span>71
                 </td>
@@ -22633,7 +23490,7 @@
                   <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-unknown">unknown</a>
                 </td>
                 <td>Unknown</td>
-                <td>Trigger not known.</td>
+                <td>Not known.</td>
                 <td>
                   <span title="EQUIVALENT">~</span>91
                 </td>
@@ -22657,7 +23514,7 @@
         <title value="MII VS PRO Trigger Event Type"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -22666,9 +23523,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7a50aff5-2df7-4571-8f98-04ac859c04a4"/>
-          <timestamp value="2026-11-26T18:36:53+00:00"/>
-          <total value="17"/>
+          <identifier value="urn:uuid:5408cc94-f34c-4b46-820c-4357e93ea8d5"/>
+          <timestamp value="2026-11-30T10:36:31+00:00"/>
+          <total value="13"/>
           <offset value="0"/>
           <parameter>
             <name value="default-valueset-version"/>
@@ -22823,26 +23680,6 @@
           </contains>
           <contains>
             <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="screening"/>
-            <display value="Screening"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="diagnostic"/>
-            <display value="Diagnostic assessment"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="monitoring"/>
-            <display value="Monitoring"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="study-endpoint"/>
-            <display value="Study endpoint"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
             <code value="other"/>
             <display value="Other"/>
           </contains>
@@ -22870,7 +23707,7 @@
                 <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set contains 17 concepts</p>
+            <p>This value set contains 13 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -23163,94 +24000,6 @@
               </tr>
               <tr>
                 <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-screening"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-screening">screening</a>
-                </td>
-                <td>Screening</td>
-                <td>Routine collection in a non-preselected population to identify conspicuous cases, e.g. PHQ-9 depression screening of all patients at admission.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;screening&quot;, &quot;display&quot;: &quot;Screening&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;screening&quot;&gt;&lt;display value=&quot;Screening&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-diagnostic"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-diagnostic">diagnostic</a>
-                </td>
-                <td>Diagnostic assessment</td>
-                <td>Occasion-related assessment on suspicion or symptoms, as part of diagnostic classification or severity grading before a treatment decision.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;diagnostic&quot;, &quot;display&quot;: &quot;Diagnostic assessment&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;diagnostic&quot;&gt;&lt;display value=&quot;Diagnostic assessment&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-monitoring"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-monitoring">monitoring</a>
-                </td>
-                <td>Monitoring</td>
-                <td>Repeated collection during ongoing treatment for steering or observation, e.g. symptom monitoring during chemotherapy. Unlike follow-up, monitoring takes place within the treatment episode.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;monitoring&quot;, &quot;display&quot;: &quot;Monitoring&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;monitoring&quot;&gt;&lt;display value=&quot;Monitoring&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-study-endpoint"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-study-endpoint">study-endpoint</a>
-                </td>
-                <td>Study endpoint</td>
-                <td>Collection to determine a primary, secondary or further endpoint defined in a study protocol; the protocol position names the endpoint.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;study-endpoint&quot;, &quot;display&quot;: &quot;Study endpoint&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;study-endpoint&quot;&gt;&lt;display value=&quot;Study endpoint&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
                   <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-other"> </a>
                   <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
                 </td>
@@ -23258,7 +24007,7 @@
                   <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-other">other</a>
                 </td>
                 <td>Other</td>
-                <td>None of the triggers in this list applies.</td>
+                <td>None of the concepts of the respective axis applies.</td>
                 <td>
                   <span title="EQUIVALENT">~</span>71
                 </td>
@@ -23282,7 +24031,7 @@
                   <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-unknown">unknown</a>
                 </td>
                 <td>Unknown</td>
-                <td>Trigger not known.</td>
+                <td>Not known.</td>
                 <td>
                   <span title="EQUIVALENT">~</span>91
                 </td>
@@ -23306,7 +24055,7 @@
         <title value="MII VS PRO Trigger Event Type"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -23315,9 +24064,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7a50aff5-2df7-4571-8f98-04ac859c04a4"/>
-          <timestamp value="2026-11-26T18:36:53+00:00"/>
-          <total value="17"/>
+          <identifier value="urn:uuid:5408cc94-f34c-4b46-820c-4357e93ea8d5"/>
+          <timestamp value="2026-11-30T10:36:31+00:00"/>
+          <total value="13"/>
           <offset value="0"/>
           <parameter>
             <name value="default-valueset-version"/>
@@ -23472,26 +24221,6 @@
           </contains>
           <contains>
             <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="screening"/>
-            <display value="Screening"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="diagnostic"/>
-            <display value="Diagnostic assessment"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="monitoring"/>
-            <display value="Monitoring"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="study-endpoint"/>
-            <display value="Study endpoint"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
             <code value="other"/>
             <display value="Other"/>
           </contains>
@@ -23519,7 +24248,7 @@
                 <button data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type|2027.0.0-ballot.2" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set contains 17 concepts</p>
+            <p>This value set contains 13 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -23812,94 +24541,6 @@
               </tr>
               <tr>
                 <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-screening"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-screening">screening</a>
-                </td>
-                <td>Screening</td>
-                <td>Routine collection in a non-preselected population to identify conspicuous cases, e.g. PHQ-9 depression screening of all patients at admission.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;screening&quot;, &quot;display&quot;: &quot;Screening&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;screening&quot;&gt;&lt;display value=&quot;Screening&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-diagnostic"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-diagnostic">diagnostic</a>
-                </td>
-                <td>Diagnostik</td>
-                <td>Occasion-related assessment on suspicion or symptoms, as part of diagnostic classification or severity grading before a treatment decision.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;diagnostic&quot;, &quot;display&quot;: &quot;Diagnostik&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;diagnostic&quot;&gt;&lt;display value=&quot;Diagnostik&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-monitoring"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-monitoring">monitoring</a>
-                </td>
-                <td>Monitoring / Verlaufskontrolle</td>
-                <td>Repeated collection during ongoing treatment for steering or observation, e.g. symptom monitoring during chemotherapy. Unlike follow-up, monitoring takes place within the treatment episode.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;monitoring&quot;, &quot;display&quot;: &quot;Monitoring / Verlaufskontrolle&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;monitoring&quot;&gt;&lt;display value=&quot;Monitoring / Verlaufskontrolle&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-study-endpoint"> </a>
-                  <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
-                </td>
-                <td style="white-space:nowrap">  
-                  <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-study-endpoint">study-endpoint</a>
-                </td>
-                <td>Studienendpunkt</td>
-                <td>Collection to determine a primary, secondary or further endpoint defined in a study protocol; the protocol position names the endpoint.</td>
-                <td/>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;, &quot;version&quot;: &quot;2027.0.0-ballot.2&quot;, &quot;code&quot;: &quot;study-endpoint&quot;, &quot;display&quot;: &quot;Studienendpunkt&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-                <td>
-                  <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type&quot;&gt;&lt;version value=&quot;2027.0.0-ballot.2&quot;&gt;&lt;code value=&quot;study-endpoint&quot;&gt;&lt;display value=&quot;Studienendpunkt&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button>
-                  </span>
-                </td>
-              </tr>
-              <tr>
-                <td>
                   <a name="x-https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type-other"> </a>
                   <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code>
                 </td>
@@ -23907,7 +24548,7 @@
                   <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-other">other</a>
                 </td>
                 <td>Sonstiges</td>
-                <td>None of the triggers in this list applies.</td>
+                <td>None of the concepts of the respective axis applies.</td>
                 <td>
                   <span title="EQUIVALENT">~</span>71
                 </td>
@@ -23931,7 +24572,7 @@
                   <a href="CodeSystem-mii-cs-pro-trigger-event-type.html#mii-cs-pro-trigger-event-type-unknown">unknown</a>
                 </td>
                 <td>Unbekannt</td>
-                <td>Trigger not known.</td>
+                <td>Not known.</td>
                 <td>
                   <span title="EQUIVALENT">~</span>91
                 </td>
@@ -23955,7 +24596,7 @@
         <title value="MII VS PRO Trigger Event Type"/>
         <status value="draft"/>
         <experimental value="false"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -23964,9 +24605,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c6dc9e13-8544-494c-a6ec-4e5d31a61d02"/>
-          <timestamp value="2026-11-26T18:36:53+00:00"/>
-          <total value="17"/>
+          <identifier value="urn:uuid:6e981315-42cf-4d22-9bf8-93438a76ee96"/>
+          <timestamp value="2026-11-30T10:36:31+00:00"/>
+          <total value="13"/>
           <offset value="0"/>
           <parameter>
             <name value="default-valueset-version"/>
@@ -24118,26 +24759,6 @@
             <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
             <code value="patient-initiated"/>
             <display value="Patienteninitiiert (on demand)"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="screening"/>
-            <display value="Screening"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="diagnostic"/>
-            <display value="Diagnostik"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="monitoring"/>
-            <display value="Monitoring / Verlaufskontrolle"/>
-          </contains>
-          <contains>
-            <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
-            <code value="study-endpoint"/>
-            <display value="Studienendpunkt"/>
           </contains>
           <contains>
             <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
@@ -24295,7 +24916,7 @@
         <title value="MII VS PRO WHODAS 2.0 12-Item Answer List"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -24304,8 +24925,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3652b61f-56de-47a7-be1e-ca83643cf5f3"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:793fb6f8-43af-47d5-8280-a7cb6b643149"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -24575,7 +25196,7 @@
         <title value="MII VS PRO WHODAS 2.0 12-Item Answer List"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -24584,8 +25205,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3652b61f-56de-47a7-be1e-ca83643cf5f3"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:793fb6f8-43af-47d5-8280-a7cb6b643149"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -24855,7 +25476,7 @@
         <title value="MII VS PRO WHODAS 2.0 12-Item Answer List"/>
         <status value="active"/>
         <experimental value="true"/>
-        <date value="2026-11-26T18:28:27+00:00"/>
+        <date value="2026-11-30T10:28:20+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -24864,8 +25485,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:68890b11-8c87-4f17-940c-f9e6f0045cf7"/>
-          <timestamp value="2026-11-26T18:36:27+00:00"/>
+          <identifier value="urn:uuid:46e6305a-b9cc-452f-8e91-cd862b905149"/>
+          <timestamp value="2026-11-30T10:36:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>

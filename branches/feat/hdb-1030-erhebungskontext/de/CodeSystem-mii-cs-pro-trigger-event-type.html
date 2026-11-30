@@ -68,8 +68,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"21.108"}
-    h3,h4,h5,h6{--heading-prefix:"21.108"}</style>
+    <style type="text/css">h2{--heading-prefix:"21.109"}
+    h3,h4,h5,h6{--heading-prefix:"21.109"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -355,7 +355,7 @@
           
 
             Stand: 
-2026-11-26
+2026-11-30
 
           
         
@@ -372,7 +372,7 @@
   </table>
 
 <p>
-<p>Which event or purpose in the course of care or of a study triggered the collection of a questionnaire or score (collection context, HDB-1030). Based on the value set PROMs Trigger Event Type of the NHS Wales PROMs Information Standard, extended by concepts for measurement series (baseline, follow-up), collection purpose (screening, diagnostic assessment, monitoring) and study endpoints. The property <code class="language-plaintext highlighter-rouge">axis</code> marks whether a concept names a triggering event or the purpose of the collection. The mapping to NHS Wales is the ConceptMap mii-cm-pro-trigger-event-type-to-wales.</p>
+<p>Collection context of a questionnaire or score (HDB-1030) on two axes: which event in the course of care or of a study triggered the collection, and for which purpose it was collected. Based on the value set PROMs Trigger Event Type of the NHS Wales PROMs Information Standard, extended by concepts for measurement series (baseline, follow-up), collection purpose (screening, diagnostic assessment, monitoring) and study endpoints. The property <code class="language-plaintext highlighter-rouge">axis</code> assigns each concept to one axis; the value sets MII VS PRO Trigger Event Type and MII VS PRO Collection Purpose select them. Other and Unknown belong to both. The mapping to NHS Wales is the ConceptMap mii-cm-pro-trigger-event-type-to-wales.</p>
 
 </p>
 
@@ -385,6 +385,7 @@
 
   
 <ul>
+ <li><a href="ValueSet-mii-vs-pro-collection-purpose.html">MII VS PRO Collection Purpose</a></li>
  <li><a href="ValueSet-mii-vs-pro-trigger-event-type.html">MII VS PRO Trigger Event Type</a></li>
 </ul>
 
@@ -396,7 +397,7 @@
 <td>axis</td>
 <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#axis</td>
 <td>string</td>
-<td>Whether the concept names a triggering event in the course of care or study (event) or the purpose of the collection (purpose). While the extension carries a single trigger type, choose the purpose concept when no concrete event triggered the collection.</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code> defines the following codes:</p>
+<td>Whether the concept names a triggering event in the course of care or study (event, used in collectionContext.triggerType) or the purpose of the collection (purpose, used in collectionContext.purpose). Other and Unknown carry no axis; they belong to both value sets.</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type</code> defines the following codes:</p>
 <table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>axis</b></td><td><b>Deutsch (German, de)</b></td></tr>
 <tr><td style="white-space:nowrap">onboarding<a name="mii-cs-pro-trigger-event-type-onboarding"> </a></td>
 <td>Onboarding / registration</td>
@@ -475,13 +476,13 @@
 <td>Studienendpunkt</td></tr>
 <tr><td style="white-space:nowrap">other<a name="mii-cs-pro-trigger-event-type-other"> </a></td>
 <td>Other</td>
-<td>None of the triggers in this list applies.</td>
-<td>event</td>
+<td>None of the concepts of the respective axis applies.</td>
+<td></td>
 <td>Sonstiges</td></tr>
 <tr><td style="white-space:nowrap">unknown<a name="mii-cs-pro-trigger-event-type-unknown"> </a></td>
 <td>Unknown</td>
-<td>Trigger not known.</td>
-<td>event</td>
+<td>Not known.</td>
+<td></td>
 <td>Unbekannt</td></tr></table></div>
 
   <hr/>
@@ -519,7 +520,7 @@
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Nov 26, 2026 18:28+0000">2026-11-26</span>
+          Erstellt <span title="Mon, Nov 30, 2026 10:28+0000">2026-11-30</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

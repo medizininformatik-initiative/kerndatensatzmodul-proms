@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-lm-pro | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_LM_PRO |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_LM_PRO |
 
  
 Logisches Modell für die strukturierte Erfassung und Verarbeitung von Patient-Reported Outcomes (PROs) inklusive Fragebögen, Antworten, Scores und Domain-Mappings. 
@@ -78,7 +78,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-pro.c
   "title" : "MII Logical Model Modul PRO - Patient-Reported Outcomes und abgeleitete Metriken",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-26T18:28:27+00:00",
+  "date" : "2026-11-30T10:28:20+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -859,7 +859,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-pro.c
       "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext",
       "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext",
       "short" : "Erhebungskontext",
-      "definition" : "Zeitpunkt im Behandlungs- oder Studienverlauf, der die Erhebung ausgelöst hat (nicht der Erinnerungszeitraum im Instrument)",
+      "definition" : "Zeitpunkt im Behandlungs- oder Studienverlauf, der die Erhebung ausgelöst hat, und Zweck der Erhebung (nicht der Erinnerungszeitraum im Instrument)",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -874,7 +874,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-pro.c
       "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.AusloesendesEreignis",
       "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.AusloesendesEreignis",
       "short" : "Auslösendes Ereignis",
-      "definition" : "Art des auslösenden Ereignisses (Baseline, Entlassung, Follow-up, prä-/postinterventionell, bei Bedarf, Screening …)",
+      "definition" : "Art des auslösenden Ereignisses (Baseline, Entlassung, Follow-up, prä-/postinterventionell, bei Bedarf …)",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -883,6 +883,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-pro.c
       "mapping" : [{
         "identity" : "FHIR",
         "map" : "QuestionnaireResponse.extension:collectionContext.extension:triggerType"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Erhebungszweck",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Erhebungszweck",
+      "short" : "Erhebungszweck",
+      "definition" : "Zweck der Erhebung (Screening, Diagnostik, Monitoring, Studienendpunkt), unabhängig vom auslösenden Ereignis",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.extension:collectionContext.extension:purpose"
       }]
     },
     {
@@ -1365,7 +1380,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-pro.c
       "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext",
       "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext",
       "short" : "Erhebungskontext",
-      "definition" : "Wie beim zugrundeliegenden ausgefüllten Fragebogen: Zeitpunkt im Behandlungs- oder Studienverlauf, der die Erhebung ausgelöst hat (nicht der Erinnerungszeitraum im Instrument)",
+      "definition" : "Wie beim zugrundeliegenden ausgefüllten Fragebogen: Zeitpunkt im Behandlungs- oder Studienverlauf, der die Erhebung ausgelöst hat, und Zweck der Erhebung (nicht der Erinnerungszeitraum im Instrument)",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -1380,7 +1395,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-pro.c
       "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.AusloesendesEreignis",
       "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.AusloesendesEreignis",
       "short" : "Auslösendes Ereignis",
-      "definition" : "Art des auslösenden Ereignisses (Baseline, Entlassung, Follow-up, prä-/postinterventionell, bei Bedarf, Screening …)",
+      "definition" : "Art des auslösenden Ereignisses (Baseline, Entlassung, Follow-up, prä-/postinterventionell, bei Bedarf …)",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -1389,6 +1404,21 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-pro.c
       "mapping" : [{
         "identity" : "FHIR",
         "map" : "Observation.extension:collectionContext.extension:triggerType"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Erhebungszweck",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Erhebungszweck",
+      "short" : "Erhebungszweck",
+      "definition" : "Zweck der Erhebung (Screening, Diagnostik, Monitoring, Studienendpunkt), unabhängig vom auslösenden Ereignis",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.extension:collectionContext.extension:purpose"
       }]
     },
     {

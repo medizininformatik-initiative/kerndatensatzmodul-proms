@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ConceptMap/mii-cm-pro-trigger-event-type-to-wales | *Version*:2027.0.0-ballot.2 |
-| Draft Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_CM_PRO_Trigger_Event_Type_To_Wales |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_CM_PRO_Trigger_Event_Type_To_Wales |
 
  
-Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Wales knows triggering events only, no purpose concepts and no measurement-series positions; these are unmatched. 
+Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Covers the event axis only (value set MII VS PRO Trigger Event Type); Wales has no purpose concepts. Measurement-series positions without a Wales equivalent are unmatched. 
 
 
 
@@ -37,7 +37,7 @@ Maps the MII trigger event types to the value set PROMs Trigger Event Type of th
   "title" : "MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-26T18:28:27+00:00",
+  "date" : "2026-11-30T10:28:20+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -50,7 +50,7 @@ Maps the MII trigger event types to the value set PROMs Trigger Event Type of th
       "value" : "office@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Wales knows triggering events only, no purpose concepts and no measurement-series positions; these are unmatched.",
+  "description" : "Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Covers the event axis only (value set MII VS PRO Trigger Event Type); Wales has no purpose concepts. Measurement-series positions without a Wales equivalent are unmatched.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -161,38 +161,6 @@ Maps the MII trigger event types to the value set PROMs Trigger Event Type of th
         "code" : "18",
         "display" : "Patient-initiated",
         "equivalence" : "equivalent"
-      }]
-    },
-    {
-      "code" : "screening",
-      "display" : "Screening",
-      "target" : [{
-        "equivalence" : "unmatched",
-        "comment" : "Purpose concept; not part of the Wales value set."
-      }]
-    },
-    {
-      "code" : "diagnostic",
-      "display" : "Diagnostic assessment",
-      "target" : [{
-        "equivalence" : "unmatched",
-        "comment" : "Purpose concept; not part of the Wales value set."
-      }]
-    },
-    {
-      "code" : "monitoring",
-      "display" : "Monitoring",
-      "target" : [{
-        "equivalence" : "unmatched",
-        "comment" : "Purpose concept; not part of the Wales value set."
-      }]
-    },
-    {
-      "code" : "study-endpoint",
-      "display" : "Study endpoint",
-      "target" : [{
-        "equivalence" : "unmatched",
-        "comment" : "Wales covers care pathways only, not study protocols."
       }]
     },
     {

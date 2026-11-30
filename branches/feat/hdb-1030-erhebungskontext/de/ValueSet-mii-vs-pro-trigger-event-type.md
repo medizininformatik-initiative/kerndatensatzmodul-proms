@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type | *Version*:2027.0.0-ballot.2 |
-| Draft Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_VS_PRO_Trigger_Event_Type |
+| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_PRO_Trigger_Event_Type |
 
  
-All concepts of the MII CS PRO Trigger Event Type: the triggering event or purpose of a PRO collection (collection context, HDB-1030). 
+Triggering events of a PRO collection (collection context, HDB-1030): the event-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown. 
 
  **References** 
 
@@ -43,7 +43,7 @@ All concepts of the MII CS PRO Trigger Event Type: the triggering event or purpo
   "title" : "MII VS PRO Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-26T18:28:27+00:00",
+  "date" : "2026-11-30T10:28:20+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -56,7 +56,7 @@ All concepts of the MII CS PRO Trigger Event Type: the triggering event or purpo
       "value" : "office@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "All concepts of the MII CS PRO Trigger Event Type: the triggering event or purpose of a PRO collection (collection context, HDB-1030).",
+  "description" : "Triggering events of a PRO collection (collection context, HDB-1030): the event-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -66,7 +66,46 @@ All concepts of the MII CS PRO Trigger Event Type: the triggering event or purpo
   }],
   "compose" : {
     "include" : [{
-      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+      "concept" : [{
+        "code" : "onboarding"
+      },
+      {
+        "code" : "primary-care"
+      },
+      {
+        "code" : "referral"
+      },
+      {
+        "code" : "outpatient-appointment"
+      },
+      {
+        "code" : "baseline"
+      },
+      {
+        "code" : "pre-intervention"
+      },
+      {
+        "code" : "post-intervention"
+      },
+      {
+        "code" : "discharge"
+      },
+      {
+        "code" : "follow-up"
+      },
+      {
+        "code" : "clinician-initiated"
+      },
+      {
+        "code" : "patient-initiated"
+      },
+      {
+        "code" : "other"
+      },
+      {
+        "code" : "unknown"
+      }]
     }]
   }
 }

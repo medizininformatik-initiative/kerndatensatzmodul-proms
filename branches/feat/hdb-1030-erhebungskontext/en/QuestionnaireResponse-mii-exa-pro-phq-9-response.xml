@@ -34,6 +34,15 @@
     <extension url="triggerDate">
       <valueDate value="2023-10-01"/>
     </extension>
+    <extension url="purpose">
+      <valueCodeableConcept>
+        <coding>
+          <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"/>
+          <code value="screening"/>
+          <display value="Screening"/>
+        </coding>
+      </valueCodeableConcept>
+    </extension>
   </extension>
   <questionnaire value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9|2027.0.0-ballot.2"/>
   <status value="completed"/>
