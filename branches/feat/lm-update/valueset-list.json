@@ -24,6 +24,18 @@
     "Questionnaire-mii-qst-pro-bdi-bdi2.html" : "MII QST PRO BDI-II"
   },
   {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose",
+    "version" : "2027.0.0-ballot.2",
+    "status" : "draft",
+    "name" : "MII_VS_PRO_Collection_Purpose",
+    "title" : "MII VS PRO Collection Purpose",
+    "description" : "Purpose of a PRO collection (collection context, HDB-1030): the purpose-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown.",
+    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-pro-collection-context.html" : "MII EX PRO Collection Context"
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-dass-21-answer-list",
     "version" : "2027.0.0-ballot.2",
     "status" : "active",
@@ -283,6 +295,19 @@
     "uses" : {
     },
     "Questionnaire-mii-qst-pro-ssd-12.html" : "MII QST PRO SSD-12"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type",
+    "version" : "2027.0.0-ballot.2",
+    "status" : "draft",
+    "name" : "MII_VS_PRO_Trigger_Event_Type",
+    "title" : "MII VS PRO Trigger Event Type",
+    "description" : "Triggering events of a PRO collection (collection context, HDB-1030): the event-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown.",
+    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type"],
+    "uses" : {
+    },
+    "ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html" : "MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type",
+    "StructureDefinition-mii-ex-pro-collection-context.html" : "MII EX PRO Collection Context"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-whodas-12-answer-list",

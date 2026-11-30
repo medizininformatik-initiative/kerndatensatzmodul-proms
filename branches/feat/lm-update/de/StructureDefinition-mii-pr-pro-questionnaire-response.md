@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_PRO_QuestionnaireResponse |
+| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_PRO_QuestionnaireResponse |
 
  
 MII PR PRO QuestionnaireResponse, based on the FHIR Structure Data Capture Specification 
@@ -56,12 +56,13 @@ Diese Struktur ist abgeleitet von [SDCQuestionnaireResponse](http://hl7.org/fhir
 
 ** Summary **
 
-Must-Support: 4 elements
+Must-Support: 7 elements
 
 **Extensions**
 
 This structure refers to these extensions:
 
+* [https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context](StructureDefinition-mii-ex-pro-collection-context.md)
 * [http://hl7.org/fhir/StructureDefinition/translation](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-translation.html)
 
 **Slices**
@@ -90,12 +91,13 @@ Diese Struktur ist abgeleitet von [SDCQuestionnaireResponse](http://hl7.org/fhir
 
 ** Summary **
 
-Must-Support: 4 elements
+Must-Support: 7 elements
 
 **Extensions**
 
 This structure refers to these extensions:
 
+* [https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context](StructureDefinition-mii-ex-pro-collection-context.md)
 * [http://hl7.org/fhir/StructureDefinition/translation](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-translation.html)
 
 **Slices**
@@ -121,7 +123,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-q
   "name" : "MII_PR_PRO_QuestionnaireResponse",
   "title" : "MII PR PRO QuestionnaireResponse",
   "status" : "active",
-  "date" : "2026-11-26T18:07:43+00:00",
+  "date" : "2026-11-30T17:11:26+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -167,6 +169,31 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-q
       "id" : "QuestionnaireResponse.language",
       "path" : "QuestionnaireResponse.language",
       "short" : "Sprache der Antwortinhalte",
+      "mustSupport" : true
+    },
+    {
+      "id" : "QuestionnaireResponse.extension:collectionContext",
+      "path" : "QuestionnaireResponse.extension",
+      "sliceName" : "collectionContext",
+      "short" : "Collection context: trigger event / protocol position",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"]
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "QuestionnaireResponse.basedOn",
+      "path" : "QuestionnaireResponse.basedOn",
+      "short" : "Collection plan (CarePlan / ServiceRequest), e.g. the participant plan of a study",
+      "mustSupport" : true
+    },
+    {
+      "id" : "QuestionnaireResponse.encounter",
+      "path" : "QuestionnaireResponse.encounter",
+      "short" : "Encounter / treatment episode during which the collection took place",
       "mustSupport" : true
     },
     {

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-severity | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-26 | *Computable Name*:MII_VS_PRO_PRO_CTCAE_Severity |
+| Active as of 2026-11-30 | *Computable Name*:MII_VS_PRO_PRO_CTCAE_Severity |
 
  
 5-point severity response scale for PRO-CTCAE items (0=None, 4=Very severe) 
@@ -43,7 +43,7 @@
   "title" : "MII VS PRO PRO-CTCAE Severity Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-26T18:07:43+00:00",
+  "date" : "2026-11-30T17:11:26+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
