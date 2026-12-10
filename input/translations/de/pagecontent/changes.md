@@ -2,6 +2,8 @@ Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Modu
 
 ### Unveröffentlicht (dev)
 
+**Logical Model leitet von `Element` ab**: `mii-lm-pro` hatte kein Parent und leitete deshalb von `Base` ab, das es erst ab FHIR R5 gibt.
+
 **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest, gemäß der MII Terminology Version Policy für v2027.
 
 **Abhängigkeiten auf die Pins des Meta-Moduls angehoben**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.2.0 → 5.4.1.
