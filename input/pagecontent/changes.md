@@ -6,6 +6,12 @@ This page documents the changes between versions of the MII PRO module.
 
 ### Unreleased (dev)
 
+**Logical model derives from `Element`**: `mii-lm-pro` had no parent and therefore derived from `Base`, which exists from FHIR R5 on.
+
+**SNOMED CT pin moved to the German Edition 2026-11-15** (`http://snomed.info/sct/11000274103/version/20261115`, based on International 2026-10-01; before: International 2025-07-01) in the expansion manifest, following the MII Terminology Version Policy for v2027.
+
+**Dependencies raised to the pins of the Meta module**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.2.0 → 5.4.1.
+
 **Collection context (HDB-1030)**: new extension [Collection Context](StructureDefinition-mii-ex-pro-collection-context.html) (`mii-ex-pro-collection-context`) on QuestionnaireResponse and score Observation with `triggerType`, `triggerDate`, `purpose`, `protocol` (PlanDefinition) and `protocolPosition`; invariant `mii-pro-cc-1` (trigger type, purpose or protocol). New CodeSystem `mii-cs-pro-trigger-event-type` (17 concepts, English display, German designation, property `axis` event/purpose) with ValueSets `mii-vs-pro-trigger-event-type` (events) and `mii-vs-pro-collection-purpose` (purposes), based on the NHS Wales PROMs Trigger Event Type, with ConceptMap `mii-cm-pro-trigger-event-type-to-wales`. Profiles `MII_PR_PRO_QuestionnaireResponse` and `MII_PR_PRO_Score_Instance`: extension `collectionContext` 0..1 MS, `basedOn` and `encounter` must-support. PHQ-9 examples form a measurement series (baseline, discharge, 3-month follow-up); new section [Workflows › Collection Context](workflows.html#collection-context).
 
 **Logical Model: collection context** (HDB-1030): `AusgefuellterFragebogen.Erhebungskontext` and `Score.ScoreBerechnet.Erhebungskontext` (trigger event, event date, collection purpose, protocol, protocol position, collection plan, encounter) with mappings to the collection-context extension, `basedOn` and `encounter`; shown in the complete UML diagram.
