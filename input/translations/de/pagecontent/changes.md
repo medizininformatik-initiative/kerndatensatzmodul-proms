@@ -2,6 +2,10 @@ Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Modu
 
 ### Unveröffentlicht (dev)
 
+**SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest, gemäß der MII Terminology Version Policy für v2027.
+
+**Abhängigkeiten auf die Pins des Meta-Moduls angehoben**: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.2.0 → 5.4.1.
+
 **Erhebungskontext (HDB-1030)**: neue Extension [Collection Context](StructureDefinition-mii-ex-pro-collection-context.html) (`mii-ex-pro-collection-context`) an QuestionnaireResponse und Score-Observation mit `triggerType`, `triggerDate`, `purpose`, `protocol` (PlanDefinition) und `protocolPosition`; Invariante `mii-pro-cc-1` (Trigger-Typ, Zweck oder Protokoll). Neues CodeSystem `mii-cs-pro-trigger-event-type` (17 Konzepte, englisches Display, deutsche Designation, Property `axis` Ereignis/Zweck) mit den ValueSets `mii-vs-pro-trigger-event-type` (Ereignisse) und `mii-vs-pro-collection-purpose` (Zwecke), angelehnt an den NHS Wales PROMs Trigger Event Type, mit ConceptMap `mii-cm-pro-trigger-event-type-to-wales`. Profile `MII_PR_PRO_QuestionnaireResponse` und `MII_PR_PRO_Score_Instance`: Extension `collectionContext` 0..1 MS, `basedOn` und `encounter` must-support. Die PHQ-9-Beispiele bilden eine Messreihe (Baseline, Entlassung, 3-Monats-Follow-up); neuer Abschnitt [Workflows › Erhebungskontext](workflows.html#collection-context).
 
 **Logical Model: Erhebungskontext** (HDB-1030): `AusgefuellterFragebogen.Erhebungskontext` und `Score.ScoreBerechnet.Erhebungskontext` (auslösendes Ereignis, Ereignisdatum, Erhebungszweck, Protokoll, Position im Protokoll, Erhebungsplan, Behandlungsfall) mit Mapping auf die Collection-Context-Extension, `basedOn` und `encounter`; im vollständigen UML-Diagramm ergänzt.
