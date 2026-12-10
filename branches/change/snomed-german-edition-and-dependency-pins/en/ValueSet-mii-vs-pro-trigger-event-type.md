@@ -43,7 +43,7 @@ Triggering events of a PRO collection (collection context, HDB-1030): the event-
   "title" : "MII VS PRO Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T17:52:06+00:00",
+  "date" : "2026-12-10T18:44:34+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -37,7 +37,7 @@ Maps the MII trigger event types to the value set PROMs Trigger Event Type of th
   "title" : "MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T17:52:06+00:00",
+  "date" : "2026-12-10T18:44:34+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

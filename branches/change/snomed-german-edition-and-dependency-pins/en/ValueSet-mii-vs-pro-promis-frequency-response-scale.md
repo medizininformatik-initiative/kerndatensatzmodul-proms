@@ -43,7 +43,7 @@ PROMIS Frequency response scale based on LOINC LL1016-6
   "title" : "MII VS PRO PROMIS Frequency Response Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-10T17:52:06+00:00",
+  "date" : "2026-12-10T18:44:34+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
