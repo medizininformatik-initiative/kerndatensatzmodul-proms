@@ -2,6 +2,8 @@ Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Modu
 
 ### Unveröffentlicht (dev)
 
+**Logical Model an die Profile angeglichen** (`mii-lm-pro`, Bead ntr): neue Elemente für die Ableitung des Fragebogens (`FragebogenAbgeleitetVon` → `Questionnaire.derivedFrom`) und seine Fähigkeiten (`FragebogenFaehigkeiten` → capabilities-Extension), die Sprache des ausgefüllten Fragebogens (`Sprache` → `QuestionnaireResponse.language`), den präsentierten Wortlaut von Item und Antwort (`Fragetext`, `AntwortAnzeigetext` → `item.text`, `answer.valueCoding.display`, jeweils mit Übersetzungen) sowie die Score-Definition als Canonical (`ScoreBerechnet.ScoreVorlage` → `Observation.extension:instantiatesCanonical`, jetzt 0..1 wie im Profil). Das Scoring-Gewicht ist auf `itemWeight` gemappt. Das vollständige UML-Diagramm zeigt die neuen Elemente und trägt `' lm:`-Verweise auf das Logical Model; `scripts/check-lm-uml.py` meldet Abweichungen zwischen beiden.
+
 **Logical Model leitet von `Element` ab**: `mii-lm-pro` hatte kein Parent und leitete deshalb von `Base` ab, das es erst ab FHIR R5 gibt.
 
 **SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt** (`http://snomed.info/sct/11000274103/version/20261115`, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest, gemäß der MII Terminology Version Policy für v2027.
