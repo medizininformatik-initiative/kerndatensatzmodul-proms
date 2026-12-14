@@ -10,6 +10,7 @@
  */
 
 Logical: MII_LM_PRO
+Parent: Element
 Id: mii-lm-pro
 Title: "MII Logical Model Modul PRO - Patient-Reported Outcomes und abgeleitete Metriken"
 Description: "Logisches Modell für die strukturierte Erfassung und Verarbeitung von Patient-Reported Outcomes (PROs) inklusive Fragebögen, Antworten, Scores und Domain-Mappings."
