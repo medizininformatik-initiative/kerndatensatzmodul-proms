@@ -1,9 +1,5 @@
 # PROMIS-29 Scoring-Fixture — physical-function-asym - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PROMIS-29 Scoring-Fixture — physical-function-asym**
-
 ## Beispiel QuestionnaireResponse: PROMIS-29 Scoring-Fixture — physical-function-asym
 
 -------

@@ -1,9 +1,5 @@
 # PROMIS Global Mental Health Raw Score Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PROMIS Global Mental Health Raw Score Example**
-
 ## Beispiel Observation: PROMIS Global Mental Health Raw Score Example
 
 -------

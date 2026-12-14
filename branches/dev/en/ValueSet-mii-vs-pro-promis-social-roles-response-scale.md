@@ -1,18 +1,6 @@
 # MII VS PRO PROMIS Social Roles Response Scale - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS PRO PROMIS Social Roles Response Scale**
-
 ## ValueSet: MII VS PRO PROMIS Social Roles Response Scale 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-social-roles-response-scale | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_PRO_PROMIS_Social_Roles_Response_Scale |
-
- 
-Response scale of the PROMIS Ability to Participate in Social Roles and Activities items (LOINC answer list LL3003-2): Never, Rarely, Sometimes, Usually, Always. Reverse-scored (Never = 5 … Always = 1). 
 
  **References** 
 
@@ -42,7 +30,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "title" : "MII VS PRO PROMIS Social Roles Response Scale",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

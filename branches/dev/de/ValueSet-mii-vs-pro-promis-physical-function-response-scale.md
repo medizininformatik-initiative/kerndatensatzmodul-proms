@@ -1,18 +1,6 @@
 # MII VS PRO PROMIS Physical Function Response Scale - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO PROMIS Physical Function Response Scale**
-
 ## ValueSet: MII VS PRO PROMIS Physical Function Response Scale (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-physical-function-response-scale | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_PRO_PROMIS_Physical_Function_Response_Scale |
-
- 
-PROMIS Physical Function response scale based on LOINC LL1022-4 
 
  **References** 
 
@@ -43,7 +31,7 @@ PROMIS Physical Function response scale based on LOINC LL1022-4
   "title" : "MII VS PRO PROMIS Physical Function Response Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

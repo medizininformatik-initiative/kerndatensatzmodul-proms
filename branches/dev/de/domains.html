@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.13"}
     h3,h4,h5,h6{--heading-prefix:"2.13"}</style>
@@ -139,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
 
 
 
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -252,13 +254,13 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/domains.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/domains.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
@@ -273,7 +275,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Guidance</b></a></li><li><b>Domains</b></li>
@@ -303,6 +305,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
+
+
 
 
 
@@ -317,25 +327,51 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#überblick-über-gesundheitsdomänen" id="markdown-toc-überblick-über-gesundheitsdomänen">Überblick über Gesundheitsdomänen</a></li>
   <li><a href="#definition-und-bedeutung" id="markdown-toc-definition-und-bedeutung">Definition und Bedeutung</a></li>
   <li><a href="#promis-framework-die-81-kerndomänen" id="markdown-toc-promis-framework-die-81-kerndomänen">PROMIS Framework: Die 8+1 Kerndomänen</a></li>
-  <li><a href="#core-domains-im-mii-pro-modul" id="markdown-toc-core-domains-im-mii-pro-modul">Core Domains im MII PRO Modul</a></li>
-  <li><a href="#spezielle-domänen" id="markdown-toc-spezielle-domänen">Spezielle Domänen</a></li>
+  <li><a href="#core-domains-im-mii-pro-modul" id="markdown-toc-core-domains-im-mii-pro-modul">Core Domains im MII PRO Modul</a>    <ul>
+      <li><a href="#1-depressions-domäne-promis-core-domain" id="markdown-toc-1-depressions-domäne-promis-core-domain">1. Depressions-Domäne (PROMIS Core Domain)</a></li>
+      <li><a href="#2-angst-domäne-promis-core-domain-anxiety" id="markdown-toc-2-angst-domäne-promis-core-domain-anxiety">2. Angst-Domäne (PROMIS Core Domain: Anxiety)</a></li>
+      <li><a href="#3-körperliche-funktion-promis-core-domain-physical-function" id="markdown-toc-3-körperliche-funktion-promis-core-domain-physical-function">3. Körperliche Funktion (PROMIS Core Domain: Physical Function)</a></li>
+      <li><a href="#4-schmerz-domäne-promis-core-domains-pain-interference-und-pain-intensity" id="markdown-toc-4-schmerz-domäne-promis-core-domains-pain-interference-und-pain-intensity">4. Schmerz-Domäne (PROMIS Core Domains: Pain Interference und Pain Intensity)</a></li>
+      <li><a href="#5-fatigueerschöpfung-promis-core-domain-fatigue" id="markdown-toc-5-fatigueerschöpfung-promis-core-domain-fatigue">5. Fatigue/Erschöpfung (PROMIS Core Domain: Fatigue)</a></li>
+      <li><a href="#6-schlafstörungen-promis-core-domain-sleep-disturbance" id="markdown-toc-6-schlafstörungen-promis-core-domain-sleep-disturbance">6. Schlafstörungen (PROMIS Core Domain: Sleep Disturbance)</a></li>
+      <li><a href="#7-soziale-funktion-promis-core-domain-ability-to-participate-in-social-roles" id="markdown-toc-7-soziale-funktion-promis-core-domain-ability-to-participate-in-social-roles">7. Soziale Funktion (PROMIS Core Domain: Ability to Participate in Social Roles)</a></li>
+      <li><a href="#8-kognitive-funktion-promis-cognitive-function-4a" id="markdown-toc-8-kognitive-funktion-promis-cognitive-function-4a">8. Kognitive Funktion (PROMIS Cognitive Function 4a)</a></li>
+    </ul>
+  </li>
+  <li><a href="#spezielle-domänen" id="markdown-toc-spezielle-domänen">Spezielle Domänen</a>    <ul>
+      <li><a href="#onkologie-spezifische-domänen-eortc-qlq-c30-framework" id="markdown-toc-onkologie-spezifische-domänen-eortc-qlq-c30-framework">Onkologie-spezifische Domänen: EORTC QLQ-C30 Framework</a></li>
+      <li><a href="#lebensqualität-domänen" id="markdown-toc-lebensqualität-domänen">Lebensqualität-Domänen</a></li>
+    </ul>
+  </li>
   <li><a href="#domänen-hierarchie-und-beziehungen" id="markdown-toc-domänen-hierarchie-und-beziehungen">Domänen-Hierarchie und Beziehungen</a></li>
   <li><a href="#domänen-alignment-und-questionnaire-capabilities" id="markdown-toc-domänen-alignment-und-questionnaire-capabilities">Domänen-Alignment und Questionnaire Capabilities</a></li>
-  <li><a href="#methodische-grundlagen" id="markdown-toc-methodische-grundlagen">Methodische Grundlagen</a></li>
-  <li><a href="#praktische-anwendung-von-domänen" id="markdown-toc-praktische-anwendung-von-domänen">Praktische Anwendung von Domänen</a></li>
-  <li><a href="#implementierungshinweise" id="markdown-toc-implementierungshinweise">Implementierungshinweise</a></li>
-  <li><a href="#zukünftige-entwicklungen" id="markdown-toc-zukünftige-entwicklungen">Zukünftige Entwicklungen</a></li>
+  <li><a href="#methodische-grundlagen" id="markdown-toc-methodische-grundlagen">Methodische Grundlagen</a>    <ul>
+      <li><a href="#item-response-theory-irt" id="markdown-toc-item-response-theory-irt">Item Response Theory (IRT)</a></li>
+      <li><a href="#classical-test-theory-ctt" id="markdown-toc-classical-test-theory-ctt">Classical Test Theory (CTT)</a></li>
+      <li><a href="#cross-walking-und-harmonisierung" id="markdown-toc-cross-walking-und-harmonisierung">Cross-Walking und Harmonisierung</a></li>
+    </ul>
+  </li>
+  <li><a href="#praktische-anwendung-von-domänen" id="markdown-toc-praktische-anwendung-von-domänen">Praktische Anwendung von Domänen</a>    <ul>
+      <li><a href="#klinische-entscheidungsunterstützung" id="markdown-toc-klinische-entscheidungsunterstützung">Klinische Entscheidungsunterstützung</a></li>
+      <li><a href="#forschung-und-versorgungsqualität" id="markdown-toc-forschung-und-versorgungsqualität">Forschung und Versorgungsqualität</a></li>
+      <li><a href="#personalisierte-medizin" id="markdown-toc-personalisierte-medizin">Personalisierte Medizin</a></li>
+    </ul>
+  </li>
+  <li><a href="#implementierungshinweise" id="markdown-toc-implementierungshinweise">Implementierungshinweise</a>    <ul>
+      <li><a href="#fhir-ressourcen-pro-domäne" id="markdown-toc-fhir-ressourcen-pro-domäne">FHIR-Ressourcen pro Domäne</a></li>
+      <li><a href="#best-practices" id="markdown-toc-best-practices">Best Practices</a></li>
+    </ul>
+  </li>
+  <li><a href="#zukünftige-entwicklungen" id="markdown-toc-zukünftige-entwicklungen">Zukünftige Entwicklungen</a>    <ul>
+      <li><a href="#kurzfristig-2025-2026" id="markdown-toc-kurzfristig-2025-2026">Kurzfristig (2025-2026)</a></li>
+      <li><a href="#mittelfristig-2026-2027" id="markdown-toc-mittelfristig-2026-2027">Mittelfristig (2026-2027)</a></li>
+      <li><a href="#langfristig-2027" id="markdown-toc-langfristig-2027">Langfristig (2027+)</a></li>
+    </ul>
+  </li>
   <li><a href="#zusammenfassung" id="markdown-toc-zusammenfassung">Zusammenfassung</a></li>
 </ul>
 
 </div>
-
-<div class="ig-highlight ig-highlight-grey">
-
-  <p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
-
-</div>
-
 <h3 id="überblick-über-gesundheitsdomänen">Überblick über Gesundheitsdomänen</h3>
 
 <p>Gesundheitsdomänen sind fundamentale Konstrukte, die verschiedene Aspekte der Gesundheit und des Wohlbefindens abbilden. Im Kontext von Patient-Reported Outcomes (PROs) ermöglichen Domänen die systematische Erfassung und Vergleichbarkeit von Gesundheitszuständen über verschiedene Messinstrumente hinweg.</p>
@@ -393,7 +429,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="1-depressions-domäne-promis-core-domain">1. Depressions-Domäne (PROMIS Core Domain)</h4>
 <p><strong>Status</strong>: Vollständig implementiert (2025)
-<strong>LOINC Code</strong>: 77861-3 "PROMIS Depression T-score"
+<strong>LOINC Code</strong>: 77861-3 “PROMIS Depression T-score”
 <strong>Unterstützte Instrumente</strong>:</p>
 <ul>
   <li>PHQ-9 (Patient Health Questionnaire-9) – <a href="phq-9.html">Details</a></li>
@@ -584,7 +620,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="domänen-alignment-und-questionnaire-capabilities">Domänen-Alignment und Questionnaire Capabilities</h3>
 
-<p>Das MII PRO Modul definiert für jedes Instrument die Fähigkeit zum "Domain-Alignment":</p>
+<p>Das MII PRO Modul definiert für jedes Instrument die Fähigkeit zum “Domain-Alignment”:</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* extension[questionnaire-capabilities].extension[domain-aligned].valueBoolean = true
 </code></pre></div></div>
@@ -712,9 +748,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -723,7 +761,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
+          Erstellt 
+  <span title="2026-12-14 20:57:00 +0000">
+    2026-12-14
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -733,9 +775,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -757,7 +798,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

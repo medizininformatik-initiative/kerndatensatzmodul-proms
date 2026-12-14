@@ -1,18 +1,6 @@
 # MII VS PRO Collection Purpose - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO Collection Purpose**
-
 ## ValueSet: MII VS PRO Collection Purpose 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose | *Version*:2027.0.0-ballot.2 |
-| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_PRO_Collection_Purpose |
-
- 
-Purpose of a PRO collection (collection context, HDB-1030): the purpose-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown. 
 
  **References** 
 
@@ -43,7 +31,7 @@ Purpose of a PRO collection (collection context, HDB-1030): the purpose-axis con
   "title" : "MII VS PRO Collection Purpose",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

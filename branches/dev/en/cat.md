@@ -1,14 +1,10 @@
 # Computer-Adaptive Testing (CAT) - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Computer-Adaptive Testing (CAT)**
-
 ## Computer-Adaptive Testing (CAT)
 
 ### What CAT is
 
-**Computer-adaptive testing (CAT)** selects the next question during the assessment, based on the answers already given. An IRT model (item response theory) estimates the respondent's latent trait value after every answer and picks, from an **item bank**, the item that is most informative at the current estimate. The assessment stops once the estimate is precise enough — typically after 4–8 items instead of a fixed 20–30, with comparable measurement precision.
+**Computer-adaptive testing (CAT)** selects the next question during the assessment, based on the answers already given. An IRT model (item response theory) estimates the respondent’s latent trait value after every answer and picks, from an **item bank**, the item that is most informative at the current estimate. The assessment stops once the estimate is precise enough — typically after 4–8 items instead of a fixed 20–30, with comparable measurement precision.
 
 For PRO instruments this matters twice over: the burden on patients drops sharply (a decisive factor for repeated measurement in clinical routine), and the resulting scores stay on the same T-score metric as the fixed short forms — a PROMIS depression CAT and the [PROMIS Depression SF 4a](promis-depression.md) measure the same construct on the same scale.
 

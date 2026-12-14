@@ -1,9 +1,5 @@
 # MII EXA PRO PROMIS Depression SF 4a Raw Score - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA PRO PROMIS Depression SF 4a Raw Score**
-
 ## Beispiel Observation: MII EXA PRO PROMIS Depression SF 4a Raw Score
 
 -------

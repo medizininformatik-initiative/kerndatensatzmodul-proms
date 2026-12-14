@@ -1,10 +1,6 @@
 # MII ObsDef PRO PROMIS Global Health Mental Raw Score - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII ObsDef PRO PROMIS Global Health Mental Raw Score**
-
-## ObservationDefinition: MII ObsDef PRO PROMIS Global Health Mental Raw Score
+## ObservationDefinition: MII ObsDef PRO PROMIS Global Health Mental Raw Score 
 
 -------
 

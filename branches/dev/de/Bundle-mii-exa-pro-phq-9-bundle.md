@@ -1,9 +1,5 @@
 # PHQ-9 Transaction Bundle Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PHQ-9 Transaction Bundle Example**
-
 ## Beispiel Bundle: PHQ-9 Transaction Bundle Example
 
 

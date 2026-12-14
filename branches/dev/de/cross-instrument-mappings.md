@@ -1,9 +1,5 @@
 # Cross-Instrument Mappings - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Scoring**](scoring.md)
-* **Cross-Instrument Mappings**
-
 ## Cross-Instrument Mappings
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -200,8 +196,8 @@ Bei jedem Mapping dokumentieren:
 
 #### Wissenschaftliche Publikationen
 
-* Choi et al. (2014): "Establishing a common metric for depressive symptoms"
-* Schalet et al. (2015): "Linking scores with patient-reported health outcome instruments"
+* Choi et al. (2014): “Establishing a common metric for depressive symptoms”
+* Schalet et al. (2015): “Linking scores with patient-reported health outcome instruments”
 
 #### Verwandte Dokumentation
 

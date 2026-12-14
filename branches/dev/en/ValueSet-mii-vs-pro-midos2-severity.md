@@ -1,18 +1,6 @@
 # MII VS PRO MIDOS2 DGP-Severity-Skala - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS PRO MIDOS2 DGP-Severity-Skala**
-
 ## ValueSet: MII VS PRO MIDOS2 DGP-Severity-Skala (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-midos2-severity | *Version*:2027.0.0-ballot.2 |
-| Draft as of 2026-11-30 | *Computable Name*:MII_VS_PRO_MIDOS2_Severity |
-
- 
-DGP-4-stufige Severity-Skala (keine, leichte, mittlere, starke) — wird für die 11 Symptom-Items des MIDOS2 verwendet. 
 
  **References** 
 
@@ -42,7 +30,7 @@ DGP-4-stufige Severity-Skala (keine, leichte, mittlere, starke) — wird für di
   "title" : "MII VS PRO MIDOS2 DGP-Severity-Skala",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

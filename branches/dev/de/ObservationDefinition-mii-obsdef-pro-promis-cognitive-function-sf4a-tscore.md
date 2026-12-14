@@ -1,10 +1,6 @@
 # MII ObsDef PRO PROMIS Cognitive Function SF 4a T-Score - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII ObsDef PRO PROMIS Cognitive Function SF 4a T-Score**
-
-## ObservationDefinition: MII ObsDef PRO PROMIS Cognitive Function SF 4a T-Score
+## ObservationDefinition: MII ObsDef PRO PROMIS Cognitive Function SF 4a T-Score 
 
 -------
 

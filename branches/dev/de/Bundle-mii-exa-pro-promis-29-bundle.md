@@ -1,9 +1,5 @@
 # MII EXA PRO PROMIS-29 Bundle with Extracted Observations - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA PRO PROMIS-29 Bundle with Extracted Observations**
-
 ## Beispiel Bundle: MII EXA PRO PROMIS-29 Bundle with Extracted Observations
 
 

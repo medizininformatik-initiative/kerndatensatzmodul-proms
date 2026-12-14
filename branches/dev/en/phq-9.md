@@ -1,9 +1,5 @@
 # PHQ-9 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PHQ-9**
-
 ## PHQ-9
 
 ### Clinical Context
@@ -45,7 +41,7 @@ See the [Questionnaire definition](Questionnaire-mii-qst-pro-phq-9.md) for the f
 The PHQ-9 score is represented at multiple levels:
 
 1. **As a calculated item**in the QuestionnaireResponse (linkId:`phq9-total-score`)
-1. **As an Observation**with LOINC code 44261-6 "PHQ-9 total score"
+1. **As an Observation**with LOINC code 44261-6 “PHQ-9 total score”
 1. **As a domain score**mapped to PROMIS Depression T-Score
 
 **ObservationDefinition:** `mii-obsdef-pro-phq9-score`

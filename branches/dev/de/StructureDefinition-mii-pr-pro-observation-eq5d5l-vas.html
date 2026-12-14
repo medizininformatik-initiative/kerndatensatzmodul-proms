@@ -4,6 +4,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -21,9 +22,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +49,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +65,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"21.46"}
     h3,h4,h5,h6{--heading-prefix:"21.46"}</style>
@@ -139,10 +142,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
 
 
 
@@ -155,7 +158,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -252,13 +255,13 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
@@ -273,7 +276,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artefaktübersicht</b></a></li><li><b>MII PR PRO Observation EQ-5D-5L VAS</b></li>
@@ -360,13 +363,20 @@ Experimentell
 )
   </h2>
 
-  <table class="colsi">
+  <table class="colsi" data-fhir="generated">
 
     <tr>
       <td colspan="4"><i>Offizielle URL</i>: <span class="copy-text">https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-eq5d5l-vas<button title="Klicken zum Kopieren der URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-eq5d5l-vas"/></span>
       </td>
       <td><i>Version</i>:
       <span class="copy-text">2027.0.0-ballot.2<button title="Klicken zum Kopieren der versionierten URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-eq5d5l-vas|2027.0.0-ballot.2"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Aktivieren Sie dies, um Änderungen seit der letzten offiziellen Veröffentlichung zu sehen">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Textänderungen hervorheben?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
       </td>
     </tr>
 
@@ -378,13 +388,13 @@ Experimentell
 
 
 
-      <td colspan="4">
+      <td colspan="5">
         
           Active
           
 
             Stand: 
-2026-11-30
+2026-12-14
 
           
         
@@ -400,10 +410,10 @@ Experimentell
 
   </table>
 
-<p>
+<div data-fhir="generated">
 <p>Profile for EQ-5D-5L Visual Analogue Scale Score Observations</p>
 
-</p>
+</div>
 
 
 <!-- insert intro if present -->
@@ -427,9 +437,11 @@ Experimentell
   </p>
   <div id="tabs">
     <ul>
+
       <li>
         <a href="#tabs-key">Schlüsselelemente-Tabelle</a>
       </li>
+
       <li>
         <a href="#tabs-diff">Differential-Tabelle</a>
       </li>
@@ -457,6 +469,7 @@ Experimentell
         <a href="#tabs-all">Alle</a>
       </li>
     </ul>
+
     <a name="tabs-key"> </a>
     <div id="tabs-key">
       <div id="tbl-key">
@@ -491,7 +504,7 @@ Experimentell
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0">(Complex)</td>
-<td style="" class="hierarchy xhtCellBorder0">FHIR protocol or definition<br/><span class="xhtPieceBold">URL: </span><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a><br/></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">FHIR protocol or definition<br/><span class="xhtPieceBold">URL: </span><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a><br/></td></tr>
 <tr fhir="generated-heirarchy" id="k-acba" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1252.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: white; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for extension.:instantiatesCanonical.</span><a no-external="true" href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-definitions.html#Observation.extension:instantiatesCanonical.extension" title="An Extension" data-no-external="true">extension</a><a name="k-Observation.extension:instantiatesCanonical.extension"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">0..0</td>
@@ -652,7 +665,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="http://hl7.org/fhir/R4/documentreference.html">DocumentReference</a> | <a href="http://hl7.org/fhir/R4/imagingstudy.html">ImagingStudy</a> | <a href="http://hl7.org/fhir/R4/media.html">Media</a> | <a href="http://hl7.org/fhir/R4/questionnaireresponse.html">QuestionnaireResponse</a> | <a href="http://hl7.org/fhir/R4/observation.html">Observation</a> | <a href="http://hl7.org/fhir/R4/molecularsequence.html">MolecularSequence</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Related measurements the observation is made from<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 10f7fd70-a5fd-4145-8f57-8e980f9d2ef3
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasK'), 'binding', document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasK-binding').checked, document.getElementById('ppmii-pr-pro-observation-eq5d5l-vasK'));
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -925,6 +938,7 @@ filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasK'), 'oblig
         </div>
       </div>
     </div>
+
     <a name="tabs-diff"> </a>
     <div id="tabs-diff">
       <div id="tbl-diff">
@@ -946,7 +960,7 @@ filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasK'), 'oblig
 <tr fhir="generated-heirarchy" id="aaa" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck125.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end_slicer-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for extension.</span><a no-external="true" href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-definitions.html#Observation.extension:instantiatesCanonical" title="Slice instantiatesCanonical" data-no-external="true">:instantiatesCanonical</a><a name="Observation.extension:instantiatesCanonical"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported" class="xhtPieceDeEmphasized">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">1</span></td>
-<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html" title="Extension" class="xhtPieceDeEmphasized">InstantiatesCanonical(5.3.0)</a></td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-instantiatesCanonical.html" title="Extension" class="xhtPieceDeEmphasized">InstantiatesCanonical(5.4.1)</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">FHIR protocol or definition</span></td></tr>
 <tr fhir="generated-heirarchy" id="aaaa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1240.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Element" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for extension.:instantiatesCanonical.</span><a no-external="true" href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-definitions.html#Observation.extension:instantiatesCanonical.value[x]" data-no-external="true">value[x]</a><a name="Observation.extension:instantiatesCanonical.value_x_"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
@@ -1006,7 +1020,7 @@ filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasK'), 'oblig
     }
   ]
 }</code></pre></div></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 10f7fd70-a5fd-4145-8f57-8e980f9d2ef3
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasD'), 'binding', document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasD-binding').checked, document.getElementById('ppmii-pr-pro-observation-eq5d5l-vasD'));
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1084,7 +1098,7 @@ filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasD'), 'oblig
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0">(Complex)</td>
-<td style="" class="hierarchy xhtCellBorder0">FHIR protocol or definition<br/><span class="xhtPieceBold">URL: </span><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a><br/></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">FHIR protocol or definition<br/><span class="xhtPieceBold">URL: </span><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a><br/></td></tr>
 <tr fhir="generated-heirarchy" id="s-a6.ba" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for extension.:instantiatesCanonical.</span><a no-external="true" href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-definitions.html#Observation.extension:instantiatesCanonical.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces." data-no-external="true">id</a><a name="s-Observation.extension:instantiatesCanonical.id"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="No extension or id">NE</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> No extension or id. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
@@ -1454,7 +1468,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0">See <a href="http://hl7.org/fhir/R4/observation.html#Observation.referenceRange" title="Observation.referenceRange">referenceRange (Observation)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Provides guide for interpretation of component result<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 10f7fd70-a5fd-4145-8f57-8e980f9d2ef3
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasS'), 'binding', document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasS-binding').checked, document.getElementById('ppmii-pr-pro-observation-eq5d5l-vasS'));
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2000,7 +2014,7 @@ Codes specifying why the result (          <code>Observation.value[x]</code>
 Not handled yet: complex extension 'Not handled yet: complex extension https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context'
       },
       { // <span style="color: navy; opacity: 0.8"> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children; ext-1: Must have either extensions or value[x], not both"><b>C?</b></span> <span style="color: brown" title="This element is an array in the base standard, but the profile only allows one element"><b>Only One!</b></span> FHIR protocol or definition</span>
-        "url": "<a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a>",
+        "url": "<a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a>",
         "<a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html#Observation.extension.valueCanonical" title="Value of extension - must be one of a constrained set of the data types (see [Extensibility](http://hl7.org/fhir/R4/extensibility.html) for a list)" class="dict"><span style="text-decoration: underline">valueCanonical</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#canonical">canonical</a></span>&gt;" <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children"><b>C?</b></span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Value of extension</span>
       }
     ],
@@ -2102,6 +2116,7 @@ Summary
     </div>
     <a name="tabs-all"> </a>
     <div id="tabs-all">
+
       <div id="all-tbl-key">
         <p>
           <b>Schlüsselelemente-Ansicht</b>
@@ -2137,7 +2152,7 @@ Summary
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0">(Complex)</td>
-<td style="" class="hierarchy xhtCellBorder0">FHIR protocol or definition<br/><span class="xhtPieceBold">URL: </span><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a><br/></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">FHIR protocol or definition<br/><span class="xhtPieceBold">URL: </span><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a><br/></td></tr>
 <tr fhir="generated-heirarchy" id="ka-acba" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1252.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_extension.png" alt="" style="background-color: white; background-color: inherit" title="Extension Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for extension.:instantiatesCanonical.</span><a no-external="true" href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-definitions.html#Observation.extension:instantiatesCanonical.extension" title="An Extension" data-no-external="true">extension</a><a name="ka-Observation.extension:instantiatesCanonical.extension"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">0..0</td>
@@ -2298,7 +2313,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="http://hl7.org/fhir/R4/documentreference.html">DocumentReference</a> | <a href="http://hl7.org/fhir/R4/imagingstudy.html">ImagingStudy</a> | <a href="http://hl7.org/fhir/R4/media.html">Media</a> | <a href="http://hl7.org/fhir/R4/questionnaireresponse.html">QuestionnaireResponse</a> | <a href="http://hl7.org/fhir/R4/observation.html">Observation</a> | <a href="http://hl7.org/fhir/R4/molecularsequence.html">MolecularSequence</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Related measurements the observation is made from<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 10f7fd70-a5fd-4145-8f57-8e980f9d2ef3
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasKA'), 'binding', document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasKA-binding').checked, document.getElementById('ppmii-pr-pro-observation-eq5d5l-vasKA'));
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2569,6 +2584,7 @@ filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasKA'), 'obli
           
         </div>
       </div>
+
       <div id="all-tbl-diff">
         <p>
           <b>Differential-Ansicht</b>
@@ -2591,7 +2607,7 @@ filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasKA'), 'obli
 <tr fhir="generated-heirarchy" id="a-aaa" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck125.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end_slicer-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for extension.</span><a no-external="true" href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-definitions.html#Observation.extension:instantiatesCanonical" title="Slice instantiatesCanonical" data-no-external="true">:instantiatesCanonical</a><a name="a-Observation.extension:instantiatesCanonical"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported" class="xhtPieceDeEmphasized">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">0</span><span class="xhtPieceDeEmphasized">..</span><span class="xhtPieceDeEmphasized">1</span></td>
-<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html" title="Extension" class="xhtPieceDeEmphasized">InstantiatesCanonical(5.3.0)</a></td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-instantiatesCanonical.html" title="Extension" class="xhtPieceDeEmphasized">InstantiatesCanonical(5.4.1)</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">FHIR protocol or definition</span></td></tr>
 <tr fhir="generated-heirarchy" id="a-aaaa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1240.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_element.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Element" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for extension.:instantiatesCanonical.</span><a no-external="true" href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-definitions.html#Observation.extension:instantiatesCanonical.value[x]" data-no-external="true">value[x]</a><a name="a-Observation.extension:instantiatesCanonical.value_x_"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
@@ -2651,7 +2667,7 @@ filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasKA'), 'obli
     }
   ]
 }</code></pre></div></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 10f7fd70-a5fd-4145-8f57-8e980f9d2ef3
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasDA'), 'binding', document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasDA-binding').checked, document.getElementById('ppmii-pr-pro-observation-eq5d5l-vasDA'));
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2726,7 +2742,7 @@ filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasDA'), 'obli
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0">(Complex)</td>
-<td style="" class="hierarchy xhtCellBorder0">FHIR protocol or definition<br/><span class="xhtPieceBold">URL: </span><a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a><br/></td></tr>
+<td style="" class="hierarchy xhtCellBorder0">FHIR protocol or definition<br/><span class="xhtPieceBold">URL: </span><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a><br/></td></tr>
 <tr fhir="generated-heirarchy" id="sa-a6.ba" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.Slices for extension.:instantiatesCanonical.</span><a no-external="true" href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas-definitions.html#Observation.extension:instantiatesCanonical.id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces." data-no-external="true">id</a><a name="sa-Observation.extension:instantiatesCanonical.id"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="No extension or id">NE</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> No extension or id. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
@@ -3096,7 +3112,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0">See <a href="http://hl7.org/fhir/R4/observation.html#Observation.referenceRange" title="Observation.referenceRange">referenceRange (Observation)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Provides guide for interpretation of component result<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // c163828b-cad6-4bab-a7ac-d589121a4bf5
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 10f7fd70-a5fd-4145-8f57-8e980f9d2ef3
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-observation-eq5d5l-vasSA'), 'binding', document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasSA-binding').checked, document.getElementById('ppmii-pr-pro-observation-eq5d5l-vasSA'));
 document.getElementById('cbmii-pr-pro-observation-eq5d5l-vasSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3640,7 +3656,7 @@ Codes specifying why the result (          <code>Observation.value[x]</code>
 Not handled yet: complex extension 'Not handled yet: complex extension https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context'
       },
       { // <span style="color: navy; opacity: 0.8"> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children; ext-1: Must have either extensions or value[x], not both"><b>C?</b></span> <span style="color: brown" title="This element is an array in the base standard, but the profile only allows one element"><b>Only One!</b></span> FHIR protocol or definition</span>
-        "url": "<a href="http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a>",
+        "url": "<a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-workflow-instantiatesCanonical.html">http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical</a>",
         "<a href="StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html#Observation.extension.valueCanonical" title="Value of extension - must be one of a constrained set of the data types (see [Extensibility](http://hl7.org/fhir/R4/extensibility.html) for a list)" class="dict"><span style="text-decoration: underline">valueCanonical</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#canonical">canonical</a></span>&gt;" <span style="color: Gray">//</span> <span style="color: brown" title="ele-1: All FHIR elements must have a @value or children"><b>C?</b></span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Value of extension</span>
       }
     ],
@@ -3727,7 +3743,6 @@ Not handled yet: complex extension 'Not handled yet: complex extension https://w
         <p>Diese Struktur ist abgeleitet von 
   <a href="StructureDefinition-mii-pr-pro-score-instance.html">MII_PR_PRO_Score_Instance</a>
 </p>
-        </p>
         <div id="all-summ-inner">
           <div data-fhir="generated"><a name="a-summary"> </a>
 <p><b>
@@ -3764,9 +3779,11 @@ Summary
   <script type="text/javascript" src="assets/js/tabs.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -3775,7 +3792,11 @@ Summary
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
+          Erstellt 
+  <span title="2026-12-14 20:57:00 +0000">
+    2026-12-14
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -3785,9 +3806,8 @@ Summary
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -3809,7 +3829,9 @@ Summary
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

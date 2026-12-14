@@ -1,10 +1,6 @@
 # WHODAS 2.0 12-Item Simple Sum Score - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **WHODAS 2.0 12-Item Simple Sum Score**
-
-## ObservationDefinition: WHODAS 2.0 12-Item Simple Sum Score
+## ObservationDefinition: WHODAS 2.0 12-Item Simple Sum Score 
 
 -------
 

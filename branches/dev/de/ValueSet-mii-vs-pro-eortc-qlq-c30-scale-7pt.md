@@ -1,18 +1,6 @@
 # MII VS PRO EORTC QLQ-C30 7-Point Scale - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO EORTC QLQ-C30 7-Point Scale**
-
 ## ValueSet: MII VS PRO EORTC QLQ-C30 7-Point Scale (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-7pt | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_PRO_EORTC_QLQ_C30_Scale_7pt |
-
- 
-7-point response scale for EORTC QLQ-C30 global health status and quality of life items 
 
  **References** 
 
@@ -42,7 +30,7 @@
   "title" : "MII VS PRO EORTC QLQ-C30 7-Point Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,18 +1,6 @@
 # MII PR PRO Questionnaire - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR PRO Questionnaire**
-
 ## Resource Profile: MII PR PRO Questionnaire ( Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_PR_PRO_Questionnaire |
-
- 
-MII PR PRO Questionnaire, based on the FHIR Structure Data Capture Specification 
 
 The abstract Questionnaire profile is the basis for all PRO questionnaires. It inherits from the [SDC Questionnaire](https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaire.html) profile and extends it with MII-specific capabilities and extensions. Concrete instrument profiles (PHQ-9, EQ-5D-5L, PROMIS-29 and so on) must inherit from this profile and add instrument-specific constraints.
 
@@ -34,7 +22,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -54,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-questi
   "title" : "MII PR PRO Questionnaire",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

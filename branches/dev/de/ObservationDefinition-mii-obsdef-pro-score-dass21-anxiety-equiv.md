@@ -1,10 +1,6 @@
 # DASS-21 Anxiety Score (DASS-42 Equivalent) - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **DASS-21 Anxiety Score (DASS-42 Equivalent)**
-
-## ObservationDefinition: DASS-21 Anxiety Score (DASS-42 Equivalent)
+## ObservationDefinition: DASS-21 Anxiety Score (DASS-42 Equivalent) 
 
 -------
 

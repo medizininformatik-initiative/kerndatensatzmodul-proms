@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"4.10"}
     h3,h4,h5,h6{--heading-prefix:"4.10"}</style>
@@ -139,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
 
 
 
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -252,7 +254,7 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -273,7 +275,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='pro-library.html'><b>PRO Library</b></a></li><li><b>PROMIS-16</b></li>
@@ -311,12 +313,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
   <li><a href="#domains-covered" id="markdown-toc-domains-covered">Domains Covered</a></li>
-  <li><a href="#technical-details" id="markdown-toc-technical-details">Technical Details</a></li>
+  <li><a href="#technical-details" id="markdown-toc-technical-details">Technical Details</a>    <ul>
+      <li><a href="#questionnaire-resource" id="markdown-toc-questionnaire-resource">Questionnaire Resource</a></li>
+      <li><a href="#score-calculation-not-implemented-in-this-version" id="markdown-toc-score-calculation-not-implemented-in-this-version">Score Calculation (not implemented in this version)</a></li>
+    </ul>
+  </li>
   <li><a href="#language-support" id="markdown-toc-language-support">Language Support</a></li>
   <li><a href="#implementation-status" id="markdown-toc-implementation-status">Implementation Status</a></li>
   <li><a href="#item-overlap-with-promis-29--cog-fn-sf-4a" id="markdown-toc-item-overlap-with-promis-29--cog-fn-sf-4a">Item Overlap with PROMIS-29 / Cog Fn SF 4a</a></li>
@@ -326,7 +333,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-
 <!-- TODO:REVIEW machine translation of source page promis-16.md (de) — template migration, Gate C; the authored text is input/translations/de/pagecontent/promis-16.md -->
 
 <h3 id="overview">Overview</h3>
@@ -411,7 +417,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="score-calculation-not-implemented-in-this-version">Score Calculation (not implemented in this version)</h4>
 
-<p>PROMIS-16 is properly <strong>"PROMIS-16 Profile v2.1 (PROPr)"</strong> and is designed for computing the <strong>PROMIS preference score (PROPr)</strong> — a single utility score (analogous to the EQ-5D index) used in comparative effectiveness and cost-utility analyses. The full score calculation proceeds in three stages:</p>
+<p>PROMIS-16 is properly <strong>“PROMIS-16 Profile v2.1 (PROPr)”</strong> and is designed for computing the <strong>PROMIS preference score (PROPr)</strong> — a single utility score (analogous to the EQ-5D index) used in comparative effectiveness and cost-utility analyses. The full score calculation proceeds in three stages:</p>
 
 <ol>
   <li><strong>8 domain T-scores</strong> — per domain from a 5×5 response-pattern grid (25 combinations, pattern lookup per Edelen et al. 2024 supplement S4)</li>
@@ -432,7 +438,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="implementation-status">Implementation Status</h3>
 
-<p>All 16 items are implemented in <code class="language-plaintext highlighter-rouge">input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh</code> with the official wordings from the PHO PDF "PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024". The wordings were verified automatically against the PCOR-MII Master Item-Level Dictionary (<code class="language-plaintext highlighter-rouge">MATCH=15, DIFF=0</code>).</p>
+<p>All 16 items are implemented in <code class="language-plaintext highlighter-rouge">input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh</code> with the official wordings from the PHO PDF “PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024”. The wordings were verified automatically against the PCOR-MII Master Item-Level Dictionary (<code class="language-plaintext highlighter-rouge">MATCH=15, DIFF=0</code>).</p>
 
 <p>The five PROMIS-16-specific LOINC codes (Sleep25, Sleep90, SRPPER31-CaPS, PC27r, PC-CaPS3r) are marked TODO in the FSH file — they must still be verified against the official LOINC list once the PROMIS-16 panel codes are published in LOINC.</p>
 
@@ -586,9 +592,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -597,7 +605,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
+          Generated 
+  <span title="2026-12-14 20:57:00 +0000">
+    2026-12-14
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -607,9 +619,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -631,7 +642,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

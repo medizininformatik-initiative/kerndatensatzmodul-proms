@@ -1,9 +1,5 @@
 # ID Systematics - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **ID Systematics**
-
 ## ID Systematics
 
 A consistent identifier system is essential for the standardized representation of PRO data in the MII context.
@@ -17,7 +13,7 @@ Identifiers are needed in the following contexts:
 1. **Questionnaire Identification**: Unique designation of individual questionnaires (e.g., PHQ-9, EQ-5D-5L)
 1. **Question Group Identification**: Designation of item blocks/domains (e.g., PROMIS-29 Physical Function 4a)
 1. **Item Identification**: Unique designation of individual questions (e.g., EQ-5D-5L Mobility)
-1. **Answer Option Identification**: Designation of specific answer choices (e.g., "0: No pain")
+1. **Answer Option Identification**: Designation of specific answer choices (e.g., “0: No pain”)
 1. **Score Identification**: Unique designation of score definitions (e.g., EQ-5D-VAS-Score)
 1. **Domain Identification**: Designation of health-related domains (e.g., Depression, Anxiety)
 

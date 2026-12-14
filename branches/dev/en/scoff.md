@@ -1,16 +1,12 @@
 # SCOFF - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **SCOFF**
-
 ## SCOFF
 
 ### Clinical Context
 
 The SCOFF is a **screening instrument for eating disorders** consisting of five yes/no questions. It was deliberately kept short and memorable so that it can be used at first contact without specialist training — the name is an acronym of the English key words: **S**ick, **C**ontrol, **O**ne stone, **F**at, **F**ood.
 
-**Scoring and interpretation** (sum score 0–5, Morgan et al. 1999): each "yes" answer counts one point. A score of **two or more** marks the screening as positive; in the original study this cut-off reached 100 % sensitivity and 87.5 % specificity against the clinical diagnosis of anorexia or bulimia nervosa.
+**Scoring and interpretation** (sum score 0–5, Morgan et al. 1999): each “yes” answer counts one point. A score of **two or more** marks the screening as positive; in the original study this cut-off reached 100 % sensitivity and 87.5 % specificity against the clinical diagnosis of anorexia or bulimia nervosa.
 
 A positive screening is explicitly **not a substitute for a diagnosis**: the instrument is designed to raise a suspicion that warrants careful clinical assessment.
 
@@ -29,7 +25,7 @@ A positive screening is explicitly **not a substitute for a diagnosis**: the ins
 * linkIds `scoff-q01`…`scoff-q05`, score item `scoff-score-total`.
 * Answers as **inline `answerOption` with SNOMED CT** `373067005` (No, weight 0) and `373066001` (Yes, weight 1) — bundled in the shared RuleSet `YesNoAnswerOptions`. A dedicated MII CodeSystem would duplicate standardised terminology; since no `itemWeight` property can be attached to SNOMED concepts, the weights sit inline rather than in an `answerValueSet`.
 * Score calculation via FHIRPath: `%resource.item.where(linkId.matches('^scoff-q0[1-5]$')).answer.value.weight().sum()`.
-* **Divergence between original and translation:** item 3 asks about "One stone" (≈ 6.35 kg) in the original, the German version about "mehr als 6 kg". Both wordings are preserved verbatim; the threshold is not harmonised.
+* **Divergence between original and translation:** item 3 asks about “One stone” (≈ 6.35 kg) in the original, the German version about “mehr als 6 kg”. Both wordings are preserved verbatim; the threshold is not harmonised.
 * Neither a LOINC nor a SNOMED CT code exists for the SCOFF instrument itself (checked against LOINC 2.83 and SNOMED International 2026-05-01); coding is therefore via the MII questionnaire catalogue.
 
 The complete resource: [Questionnaire definition](Questionnaire-mii-qst-pro-scoff.md).

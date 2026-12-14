@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"4.6"}
     h3,h4,h5,h6{--heading-prefix:"4.6"}</style>
@@ -139,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
 
 
 
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -252,7 +254,7 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -273,7 +275,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='pro-library.html'><b>PRO Library</b></a></li><li><b>EQ-5D-5L</b></li>
@@ -311,12 +313,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#architectural-pattern-variant-architecture" id="markdown-toc-architectural-pattern-variant-architecture">Architectural Pattern: Variant Architecture</a></li>
   <li><a href="#clinical-context" id="markdown-toc-clinical-context">Clinical Context</a></li>
-  <li><a href="#fhir-implementation-through-variants" id="markdown-toc-fhir-implementation-through-variants">FHIR Implementation through Variants</a></li>
+  <li><a href="#fhir-implementation-through-variants" id="markdown-toc-fhir-implementation-through-variants">FHIR Implementation through Variants</a>    <ul>
+      <li><a href="#minimal-variant-reference-implementation" id="markdown-toc-minimal-variant-reference-implementation">Minimal Variant (Reference Implementation)</a></li>
+      <li><a href="#displayable-variant-display-only" id="markdown-toc-displayable-variant-display-only">Displayable Variant (Display-Only)</a></li>
+      <li><a href="#collectable-variant-data-collection" id="markdown-toc-collectable-variant-data-collection">Collectable Variant (Data Collection)</a></li>
+      <li><a href="#answer-coding-variant-mii-specific-coding" id="markdown-toc-answer-coding-variant-mii-specific-coding">Answer Coding Variant (MII-Specific Coding)</a></li>
+    </ul>
+  </li>
   <li><a href="#score-calculation-and-interpretation" id="markdown-toc-score-calculation-and-interpretation">Score Calculation and Interpretation</a></li>
   <li><a href="#architectural-advantages-of-variant-separation" id="markdown-toc-architectural-advantages-of-variant-separation">Architectural Advantages of Variant Separation</a></li>
   <li><a href="#implementation-recommendations" id="markdown-toc-implementation-recommendations">Implementation Recommendations</a></li>
@@ -327,19 +336,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-
 <h3 id="architectural-pattern-variant-architecture">Architectural Pattern: Variant Architecture</h3>
 
 <p>The EQ-5D-5L demonstrates the separation of capabilities into specialized variants. While the PHQ-9 combines all capabilities in a single resource, the EQ-5D-5L implements different use cases through separate, specialized Questionnaire instances. This approach enables optimized resources for specific use cases and avoids overloading individual Questionnaire definitions with functionality that is not needed in all scenarios.</p>
 
 <h3 id="clinical-context">Clinical Context</h3>
 
-<p>The EQ-5D-5L is a generic instrument for measuring health-related quality of life. The instrument consists of five dimensions that each capture key aspects of health: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression. Each dimension is rated on a five-level scale from "no problems" to "extreme problems." Additionally, the instrument includes a visual analogue scale (VAS) on which patients rate their current health status from 0 (worst imaginable health state) to 100 (best imaginable health state).</p>
+<p>The EQ-5D-5L is a generic instrument for measuring health-related quality of life. The instrument consists of five dimensions that each capture key aspects of health: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression. Each dimension is rated on a five-level scale from “no problems” to “extreme problems.” Additionally, the instrument includes a visual analogue scale (VAS) on which patients rate their current health status from 0 (worst imaginable health state) to 100 (best imaginable health state).</p>
 
 <p>The EQ-5D-5L is evaluated at three levels:</p>
 <ul>
   <li>The <strong>EQ-5D-5L Index</strong> is a weighted utility score based on population-specific value sets that (based on the German population) can range from -0.661 to 1.0. The index score is primarily used for health economic calculations.</li>
-  <li>The <strong>EQ-5D-5L Profile</strong> is a five-digit code that directly represents the responses (e.g., "11223" for no problems in the first two dimensions and mild to moderate problems in the remaining ones). It is frequently used as a quick summary of overall status across the five health domains.</li>
+  <li>The <strong>EQ-5D-5L Profile</strong> is a five-digit code that directly represents the responses (e.g., “11223” for no problems in the first two dimensions and mild to moderate problems in the remaining ones). It is frequently used as a quick summary of overall status across the five health domains.</li>
   <li>The <strong>EQ VAS</strong> represents the direct self-assessment of individual health status on a scale of 0-100.</li>
 </ul>
 
@@ -361,7 +369,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="collectable-variant-data-collection">Collectable Variant (Data Collection)</h4>
 
-<p>The collectable variant is designed for active data collection by patients. It includes complete validation rules, required markings for all items, and a hidden "no answer" option for situations where patients cannot or do not wish to answer individual questions. This variant is typically deployed in patient portals or mobile apps and ensures that captured data is complete and valid.</p>
+<p>The collectable variant is designed for active data collection by patients. It includes complete validation rules, required markings for all items, and a hidden “no answer” option for situations where patients cannot or do not wish to answer individual questions. This variant is typically deployed in patient portals or mobile apps and ensures that captured data is complete and valid.</p>
 
 <p>See the <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">Questionnaire definition</a> for the full resource.</p>
 
@@ -375,7 +383,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>The calculation of EQ-5D-5L scores takes place at three different levels that capture different aspects of quality of life. The EQ-5D-5L Index is the most complex score and requires population-specific value tables. For the German population, specific coefficients exist that reflect societal preferences for different health states. The calculation is performed through a non-linear transformation of the five dimension responses, taking into account interaction effects between dimensions.</p>
 
-<p>The EQ-5D-5L Profile is a direct representation of the responses as a five-digit code. This code enables quick identification of health status without numerical transformation and is particularly suitable for descriptive presentation of health states in clinical reports. The EQ VAS represents the patient's subjective assessment and is frequently used as a complement to the index score to identify discrepancies between "objective" and subjective health ratings.</p>
+<p>The EQ-5D-5L Profile is a direct representation of the responses as a five-digit code. This code enables quick identification of health status without numerical transformation and is particularly suitable for descriptive presentation of health states in clinical reports. The EQ VAS represents the patient’s subjective assessment and is frequently used as a complement to the index score to identify discrepancies between “objective” and subjective health ratings.</p>
 
 <p>For detailed score definitions, see the <a href="eq-5d-5l-scores.html">EQ-5D-5L Scores</a> page.</p>
 
@@ -424,9 +432,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -435,7 +445,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
+          Generated 
+  <span title="2026-12-14 20:57:00 +0000">
+    2026-12-14
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -445,9 +459,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -469,7 +482,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

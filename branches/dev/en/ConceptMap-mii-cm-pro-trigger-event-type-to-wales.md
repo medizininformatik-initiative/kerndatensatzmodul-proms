@@ -1,18 +1,6 @@
 # MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type**
-
 ## ConceptMap: MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ConceptMap/mii-cm-pro-trigger-event-type-to-wales | *Version*:2027.0.0-ballot.2 |
-| Draft as of 2026-11-30 | *Computable Name*:MII_CM_PRO_Trigger_Event_Type_To_Wales |
-
- 
-Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Covers the event axis only (value set MII VS PRO Trigger Event Type); Wales has no purpose concepts. Measurement-series positions without a Wales equivalent are unmatched. 
 
 
 
@@ -37,7 +25,7 @@ Maps the MII trigger event types to the value set PROMs Trigger Event Type of th
   "title" : "MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

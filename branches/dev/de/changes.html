@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"16"}
     h3,h4,h5,h6{--heading-prefix:"16"}</style>
@@ -139,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
 
 
 
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -252,13 +254,13 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
@@ -273,7 +275,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Changelog</b></li>
@@ -303,6 +305,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
+
+
 
 
 
@@ -317,15 +327,46 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#unveröffentlicht-dev" id="markdown-toc-unveröffentlicht-dev">Unveröffentlicht (dev)</a></li>
   <li><a href="#202700-ballot2--ballot-reconciliation-2-2026-11-10" id="markdown-toc-202700-ballot2--ballot-reconciliation-2-2026-11-10">2027.0.0-ballot.2 — Ballot-Reconciliation 2 (2026-11-10)</a></li>
   <li><a href="#202700-ballot1--manifest-hotfix" id="markdown-toc-202700-ballot1--manifest-hotfix">2027.0.0-ballot.1 — Manifest-Hotfix</a></li>
-  <li><a href="#202700-ballot" id="markdown-toc-202700-ballot">2027.0.0-ballot</a></li>
+  <li><a href="#202700-ballot" id="markdown-toc-202700-ballot">2027.0.0-ballot</a>    <ul>
+      <li><a href="#known-issues" id="markdown-toc-known-issues">Known Issues</a></li>
+    </ul>
+  </li>
   <li><a href="#202700-ballotrc5" id="markdown-toc-202700-ballotrc5">2027.0.0-ballot.rc5</a></li>
-  <li><a href="#202670--2026-09-02-released-tag-v202670-package--github-release" id="markdown-toc-202670--2026-09-02-released-tag-v202670-package--github-release">2026.7.0 — 2026-09-02 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.7.0</code>, Package + GitHub-Release)</a></li>
-  <li><a href="#202660--2026-09-01-released-tag-v202660-package--github-release" id="markdown-toc-202660--2026-09-01-released-tag-v202660-package--github-release">2026.6.0 — 2026-09-01 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.6.0</code>, Package + GitHub-Release)</a></li>
-  <li><a href="#202652--2026-07-27-released-tag-v202652-package" id="markdown-toc-202652--2026-07-27-released-tag-v202652-package">2026.5.2 — 2026-07-27 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.5.2</code>, Package)</a></li>
-  <li><a href="#202651--2026-07-13-released-tag-v202651-github-release--package" id="markdown-toc-202651--2026-07-13-released-tag-v202651-github-release--package">2026.5.1 — 2026-07-13 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.5.1</code>, GitHub-Release + Package)</a></li>
-  <li><a href="#202650--2026-07-13-released-tag-v202650-github-release--package" id="markdown-toc-202650--2026-07-13-released-tag-v202650-github-release--package">2026.5.0 — 2026-07-13 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.5.0</code>, GitHub-Release + Package)</a></li>
+  <li><a href="#202670--2026-09-02-released-tag-v202670-package--github-release" id="markdown-toc-202670--2026-09-02-released-tag-v202670-package--github-release">2026.7.0 — 2026-09-02 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.7.0</code>, Package + GitHub-Release)</a>    <ul>
+      <li><a href="#added-gad-7-generalized-anxiety-disorder-scale-7" id="markdown-toc-added-gad-7-generalized-anxiety-disorder-scale-7">Added: GAD-7 (Generalized Anxiety Disorder Scale-7)</a></li>
+      <li><a href="#added-geteilte-phq-vierpunktskala" id="markdown-toc-added-geteilte-phq-vierpunktskala">Added: geteilte PHQ-Vierpunktskala</a></li>
+      <li><a href="#added-conceptmap-zur-gad-7-item-nummerierung" id="markdown-toc-added-conceptmap-zur-gad-7-item-nummerierung">Added: ConceptMap zur GAD-7-Item-Nummerierung</a></li>
+    </ul>
+  </li>
+  <li><a href="#202660--2026-09-01-released-tag-v202660-package--github-release" id="markdown-toc-202660--2026-09-01-released-tag-v202660-package--github-release">2026.6.0 — 2026-09-01 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.6.0</code>, Package + GitHub-Release)</a>    <ul>
+      <li><a href="#neue-instrumente" id="markdown-toc-neue-instrumente">Neue Instrumente</a></li>
+      <li><a href="#added-geteilte-janein-antwortskala" id="markdown-toc-added-geteilte-janein-antwortskala">Added: geteilte Ja/Nein-Antwortskala</a></li>
+      <li><a href="#präzisiert-display-sprache-in-antwort-codesystems" id="markdown-toc-präzisiert-display-sprache-in-antwort-codesystems">Präzisiert: Display-Sprache in Antwort-CodeSystems</a></li>
+      <li><a href="#hinweise-zur-modellierung" id="markdown-toc-hinweise-zur-modellierung">Hinweise zur Modellierung</a></li>
+    </ul>
+  </li>
+  <li><a href="#202652--2026-07-27-released-tag-v202652-package" id="markdown-toc-202652--2026-07-27-released-tag-v202652-package">2026.5.2 — 2026-07-27 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.5.2</code>, Package)</a>    <ul>
+      <li><a href="#bugfix-import-scheitert-in-hapi-fhir-server-startet-nicht" id="markdown-toc-bugfix-import-scheitert-in-hapi-fhir-server-startet-nicht">Bugfix: Import scheitert in HAPI FHIR (Server startet nicht)</a></li>
+      <li><a href="#package-hygiene-nebenbei-behoben" id="markdown-toc-package-hygiene-nebenbei-behoben">Package-Hygiene (nebenbei behoben)</a></li>
+    </ul>
+  </li>
+  <li><a href="#202651--2026-07-13-released-tag-v202651-github-release--package" id="markdown-toc-202651--2026-07-13-released-tag-v202651-github-release--package">2026.5.1 — 2026-07-13 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.5.1</code>, GitHub-Release + Package)</a>    <ul>
+      <li><a href="#migration--breaking-changes" id="markdown-toc-migration--breaking-changes">Migration &amp; Breaking Changes</a></li>
+    </ul>
+  </li>
+  <li><a href="#202650--2026-07-13-released-tag-v202650-github-release--package" id="markdown-toc-202650--2026-07-13-released-tag-v202650-github-release--package">2026.5.0 — 2026-07-13 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.5.0</code>, GitHub-Release + Package)</a>    <ul>
+      <li><a href="#neue-instrumente-1" id="markdown-toc-neue-instrumente-1">Neue Instrumente</a></li>
+      <li><a href="#architektur-phq-d-itembank" id="markdown-toc-architektur-phq-d-itembank">Architektur: PHQ-D-Itembank</a></li>
+      <li><a href="#scoring--terminologie" id="markdown-toc-scoring--terminologie">Scoring &amp; Terminologie</a></li>
+      <li><a href="#technische-verbesserungen" id="markdown-toc-technische-verbesserungen">Technische Verbesserungen</a></li>
+    </ul>
+  </li>
   <li><a href="#202641--2026-06-15-released-tag-v202641" id="markdown-toc-202641--2026-06-15-released-tag-v202641">2026.4.1 — 2026-06-15 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.4.1</code>)</a></li>
-  <li><a href="#202640--2026-06-14-released-tag-v202640" id="markdown-toc-202640--2026-06-14-released-tag-v202640">2026.4.0 — 2026-06-14 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.4.0</code>)</a></li>
+  <li><a href="#202640--2026-06-14-released-tag-v202640" id="markdown-toc-202640--2026-06-14-released-tag-v202640">2026.4.0 — 2026-06-14 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.4.0</code>)</a>    <ul>
+      <li><a href="#symptom-screening-midos2--pro-ctcae-onkologisches-basisscreening" id="markdown-toc-symptom-screening-midos2--pro-ctcae-onkologisches-basisscreening">Symptom-Screening (MIDOS2 + PRO-CTCAE Onkologisches Basisscreening)</a></li>
+      <li><a href="#promis-konsolidierung" id="markdown-toc-promis-konsolidierung">PROMIS-Konsolidierung</a></li>
+    </ul>
+  </li>
   <li><a href="#202630--2026-05-08-released-tag-v202630-noch-nicht-zurück-in-dev-gemerged" id="markdown-toc-202630--2026-05-08-released-tag-v202630-noch-nicht-zurück-in-dev-gemerged">2026.3.0 — 2026-05-08 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.3.0</code>, noch nicht zurück in dev gemerged)</a></li>
   <li><a href="#202620--2026-03-30-released-tag-v202620-simplifier-package-published" id="markdown-toc-202620--2026-03-30-released-tag-v202620-simplifier-package-published">2026.2.0 — 2026-03-30 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.2.0</code>, Simplifier-Package published)</a></li>
   <li><a href="#202601--26012026" id="markdown-toc-202601--26012026">2026.0.1 — 26.01.2026</a></li>
@@ -334,16 +375,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-
-<div class="ig-highlight ig-highlight-grey">
-
-  <p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
-
-</div>
-
 <p>Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Moduls.</p>
 
 <h3 id="unveröffentlicht-dev">Unveröffentlicht (dev)</h3>
+
+<p><strong>Logical Model leitet von <code class="language-plaintext highlighter-rouge">Element</code> ab</strong>: <code class="language-plaintext highlighter-rouge">mii-lm-pro</code> hatte kein Parent und leitete deshalb von <code class="language-plaintext highlighter-rouge">Base</code> ab, das es erst ab FHIR R5 gibt.</p>
+
+<p><strong>SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt</strong> (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest, gemäß der MII Terminology Version Policy für v2027.</p>
+
+<p><strong>Abhängigkeiten auf die Pins des Meta-Moduls angehoben</strong>: <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code> 2027.0.0-ballot → 2027.0.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0 → 5.4.1.</p>
 
 <p><strong>Erhebungskontext (HDB-1030)</strong>: neue Extension <a href="StructureDefinition-mii-ex-pro-collection-context.html">Collection Context</a> (<code class="language-plaintext highlighter-rouge">mii-ex-pro-collection-context</code>) an QuestionnaireResponse und Score-Observation mit <code class="language-plaintext highlighter-rouge">triggerType</code>, <code class="language-plaintext highlighter-rouge">triggerDate</code>, <code class="language-plaintext highlighter-rouge">purpose</code>, <code class="language-plaintext highlighter-rouge">protocol</code> (PlanDefinition) und <code class="language-plaintext highlighter-rouge">protocolPosition</code>; Invariante <code class="language-plaintext highlighter-rouge">mii-pro-cc-1</code> (Trigger-Typ, Zweck oder Protokoll). Neues CodeSystem <code class="language-plaintext highlighter-rouge">mii-cs-pro-trigger-event-type</code> (17 Konzepte, englisches Display, deutsche Designation, Property <code class="language-plaintext highlighter-rouge">axis</code> Ereignis/Zweck) mit den ValueSets <code class="language-plaintext highlighter-rouge">mii-vs-pro-trigger-event-type</code> (Ereignisse) und <code class="language-plaintext highlighter-rouge">mii-vs-pro-collection-purpose</code> (Zwecke), angelehnt an den NHS Wales PROMs Trigger Event Type, mit ConceptMap <code class="language-plaintext highlighter-rouge">mii-cm-pro-trigger-event-type-to-wales</code>. Profile <code class="language-plaintext highlighter-rouge">MII_PR_PRO_QuestionnaireResponse</code> und <code class="language-plaintext highlighter-rouge">MII_PR_PRO_Score_Instance</code>: Extension <code class="language-plaintext highlighter-rouge">collectionContext</code> 0..1 MS, <code class="language-plaintext highlighter-rouge">basedOn</code> und <code class="language-plaintext highlighter-rouge">encounter</code> must-support. Die PHQ-9-Beispiele bilden eine Messreihe (Baseline, Entlassung, 3-Monats-Follow-up); neuer Abschnitt <a href="workflows.html#collection-context">Workflows › Erhebungskontext</a>.</p>
 
@@ -355,7 +395,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>PROMIS Scale v1.2 – Global Health</strong> (<code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-global-health</code>, Katalogcode <code class="language-plaintext highlighter-rouge">promis-global-health</code>, LOINC-Panel <code class="language-plaintext highlighter-rouge">85524-7</code>; Bead 92b): alle zehn Items mit LOINC-Codes und -Answerlists, Rohwerte Global Physical/Mental Health (4–20) mit den v1.2-Umkodierungen als <code class="language-plaintext highlighter-rouge">itemWeight</code> an den Optionen (Global07 als <code class="language-plaintext highlighter-rouge">integer</code>-Item 0–10, Umkodierung in der Variable <code class="language-plaintext highlighter-rouge">gphRaw</code>), zwei ObservationDefinitions, Beispiel. <code class="language-plaintext highlighter-rouge">status = draft</code>, weil die offizielle deutsche Übersetzung nur für Global01/02/07 vorliegt — die übrigen sieben werden aus dem CPCOR-Dokument nachgetragen, T-Scores folgen als CQL. Kanonische Vollfassung für den lokalen 2-Item-Questionnaire <code class="language-plaintext highlighter-rouge">PROMISGH</code> in PCOR-MII (dort per <code class="language-plaintext highlighter-rouge">derivedFrom</code> abzuleiten).</p>
 
-<p><strong>Befund zu PROMIS Sleep-Related Impairment SF 4a</strong> (Bead py5.1): Das PCOR-MII Item Level Dictionary enthält unter „Sleep-Related Impairment" nur das PROMIS-16-Item Sleep25 (Merged-Cell-Fallstrick); PCOR-MII erhebt kein SRI SF 4a. Der Bedarf ist mit PROMIS-16 gedeckt.</p>
+<p><strong>Befund zu PROMIS Sleep-Related Impairment SF 4a</strong> (Bead py5.1): Das PCOR-MII Item Level Dictionary enthält unter „Sleep-Related Impairment” nur das PROMIS-16-Item Sleep25 (Merged-Cell-Fallstrick); PCOR-MII erhebt kein SRI SF 4a. Der Bedarf ist mit PROMIS-16 gedeckt.</p>
 
 <p><strong>CQL-Scoring-Library PROMIS-29</strong> (<code class="language-plaintext highlighter-rouge">mii-lib-pro-promis-29</code>, Beads 6yu.12): Server-Kanal der Dual-Channel-Architektur, aus denselben Gewichts- und T-Score-Tabellen generiert wie die FHIRPath-Expressions (<code class="language-plaintext highlighter-rouge">scripts/generate-promis29-cql.py</code>), als Library mit CQL und vorkompiliertem ELM gepackt (<code class="language-plaintext highlighter-rouge">scripts/package-cql-library.py</code>, cql-translation-service) und per <code class="language-plaintext highlighter-rouge">cqf-library</code> am Questionnaire gebunden. Define-Namen = Score-linkIds. Differenztest mit cql-execution über alle 22 Szenarien in beiden Aufrufwegen (Parameter und Retrieve).</p>
 
@@ -421,7 +461,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Zweisprachig mit englischem Default.</strong> Englisch ist Standardsprache, Deutsch vollständige Übersetzung — 61 Seiten je Sprache, umschaltbar auf jeder Seite. Zwölf englische Seiten wurden dafür neu aus den deutschen Originalen erstellt (Review läuft).</li>
   <li><strong>TF-KDS-Menüstruktur</strong> mit Artefakt-Notizen: die Beschreibungen der abstrakten Profile und Extensions stehen jetzt direkt auf den generierten Artefaktseiten.</li>
   <li><strong>Formale Publikation vorbereitet:</strong> Release-Workflows des Templates (Tag → Build → Draft-Release → Zulip), gepinnte Toolchain statt <code class="language-plaintext highlighter-rouge">:latest</code>, GitHub-Pages-Deployment über Actions.</li>
-  <li><strong>Jurisdiction</strong> von m49#276 auf <code class="language-plaintext highlighter-rouge">urn:iso:std:iso:3166#DE</code> umgestellt (bedeutungsgleich; das m49-Encoding renderte in jedem Seitenkopf „Unknown region code").</li>
+  <li><strong>Jurisdiction</strong> von m49#276 auf <code class="language-plaintext highlighter-rouge">urn:iso:std:iso:3166#DE</code> umgestellt (bedeutungsgleich; das m49-Encoding renderte in jedem Seitenkopf „Unknown region code”).</li>
   <li>Zwei kleine Datenfixes: die WHODAS-Beispiel-QuestionnaireResponse deklariert <code class="language-plaintext highlighter-rouge">language = #de</code>; das PROMIS-29-Bundle referenziert das Personen-Modul-Patientenprofil nicht mehr mit der PRO-Modulversion.</li>
 </ul>
 
@@ -516,7 +556,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="präzisiert-display-sprache-in-antwort-codesystems">Präzisiert: Display-Sprache in Antwort-CodeSystems</h4>
 
-<p>Der <code class="language-plaintext highlighter-rouge">display</code>-Wert eines Antwortkonzepts steht in der <strong>Sprache des Fragebogens</strong>; weitere Sprachen werden als <code class="language-plaintext highlighter-rouge">designation</code> geführt. Das ist keine Stilfrage: In einer Ressource mit <code class="language-plaintext highlighter-rouge">language = #de</code> verlangt der FHIR-Validator den deutschen Display im <code class="language-plaintext highlighter-rouge">valueCoding</code>. Steht dort der englische, schlägt die gesamte <code class="language-plaintext highlighter-rouge">answerValueSet</code>-Prüfung fehl — mit der irreführenden Folgemeldung <em>"Der angegebene Wert ist nicht in den im Fragebogen gesetzten options value set enthalten"</em>, die auf ein Terminologie-Problem hindeutet, das gar nicht existiert.</p>
+<p>Der <code class="language-plaintext highlighter-rouge">display</code>-Wert eines Antwortkonzepts steht in der <strong>Sprache des Fragebogens</strong>; weitere Sprachen werden als <code class="language-plaintext highlighter-rouge">designation</code> geführt. Das ist keine Stilfrage: In einer Ressource mit <code class="language-plaintext highlighter-rouge">language = #de</code> verlangt der FHIR-Validator den deutschen Display im <code class="language-plaintext highlighter-rouge">valueCoding</code>. Steht dort der englische, schlägt die gesamte <code class="language-plaintext highlighter-rouge">answerValueSet</code>-Prüfung fehl — mit der irreführenden Folgemeldung <em>“Der angegebene Wert ist nicht in den im Fragebogen gesetzten options value set enthalten”</em>, die auf ein Terminologie-Problem hindeutet, das gar nicht existiert.</p>
 
 <h4 id="hinweise-zur-modellierung">Hinweise zur Modellierung</h4>
 
@@ -595,7 +635,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h4 id="technische-verbesserungen">Technische Verbesserungen</h4>
 
 <ul>
-  <li>Changed: <strong>CI</strong> — <code class="language-plaintext highlighter-rouge">expand-valuesets.js</code> läuft jetzt nach SUSHI im IG-Build (<code class="language-plaintext highlighter-rouge">ig-publisher.yml</code>) und schreibt <code class="language-plaintext highlighter-rouge">vs.expansion</code> aus lokalen CodeSystems. Dadurch kann der Validator die MII-kontrollierten <code class="language-plaintext highlighter-rouge">answerValueSet</code>-Antwortskalen auflösen; die zuvor gemeldeten „Wert nicht in den angegebenen Optionen"-Findings auf Beispiel-QuestionnaireResponses entfallen (PHQ-15, WHODAS und künftige answerValueSet-Instrumente).</li>
+  <li>Changed: <strong>CI</strong> — <code class="language-plaintext highlighter-rouge">expand-valuesets.js</code> läuft jetzt nach SUSHI im IG-Build (<code class="language-plaintext highlighter-rouge">ig-publisher.yml</code>) und schreibt <code class="language-plaintext highlighter-rouge">vs.expansion</code> aus lokalen CodeSystems. Dadurch kann der Validator die MII-kontrollierten <code class="language-plaintext highlighter-rouge">answerValueSet</code>-Antwortskalen auflösen; die zuvor gemeldeten „Wert nicht in den angegebenen Optionen”-Findings auf Beispiel-QuestionnaireResponses entfallen (PHQ-15, WHODAS und künftige answerValueSet-Instrumente).</li>
 </ul>
 
 <h3 id="202641--2026-06-15-released-tag-v202641">2026.4.1 — 2026-06-15 (released, Tag <code class="language-plaintext highlighter-rouge">v2026.4.1</code>)</h3>
@@ -672,11 +712,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>PRO-Instrumente:</p>
 <ul>
-  <li>Added: <strong>PROMIS-16 Profile v2.1 (PROPr)</strong> – ultrakurzes Multi-Domain-Instrument mit 16 Items über 8 Domänen (inkl. Cognitive Function); alle Items mit offiziellen deutschen Wordings aus dem PHO PDF "PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024" implementiert. Score-Berechnung (PROPr Utility + 8 Domain T-Scores) bewusst auf spätere Version verschoben (CQL Library <code class="language-plaintext highlighter-rouge">mii-lib-promis-16</code> geplant)</li>
-  <li>Fixed: <strong>PROMIS-29 Wording-Migration</strong> – 25 Item-Texte in <code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-29</code> und <code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-29-de</code> an die offiziellen deutschen Wordings angepasst (vorher: AI-generierte/LOINC-Fragment-Übersetzungen). Quellen-Hierarchie: das PHO PDF "PROMIS-29 Profile v2.1 German, 06 April 2020" ist normativ; das PCOR-MII Master Item-Level Dictionary (DZPG-3-Entities) dient als sekundärer Cross-Check</li>
-  <li>Fixed: <strong>PROMIS-29 Pain Interference Verb-Tempus</strong> – 4 Items (<code class="language-plaintext highlighter-rouge">promis-painin9</code>, <code class="language-plaintext highlighter-rouge">promis-painin22</code>, <code class="language-plaintext highlighter-rouge">promis-painin31</code>, <code class="language-plaintext highlighter-rouge">promis-painin34</code>) von Präsens "beeinträchtigen" auf Präteritum "beeinträchtigten" umgestellt, konform mit PHO PDF und mit der eigenen Section-Description "In den letzten 7 Tagen: Inwieweit beeinträchtigten Schmerzen…" (vorheriger Stand basierte auf PCOR-MII Master Wording, das hier vom PHO-Original abweicht)</li>
+  <li>Added: <strong>PROMIS-16 Profile v2.1 (PROPr)</strong> – ultrakurzes Multi-Domain-Instrument mit 16 Items über 8 Domänen (inkl. Cognitive Function); alle Items mit offiziellen deutschen Wordings aus dem PHO PDF “PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024” implementiert. Score-Berechnung (PROPr Utility + 8 Domain T-Scores) bewusst auf spätere Version verschoben (CQL Library <code class="language-plaintext highlighter-rouge">mii-lib-promis-16</code> geplant)</li>
+  <li>Fixed: <strong>PROMIS-29 Wording-Migration</strong> – 25 Item-Texte in <code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-29</code> und <code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-29-de</code> an die offiziellen deutschen Wordings angepasst (vorher: AI-generierte/LOINC-Fragment-Übersetzungen). Quellen-Hierarchie: das PHO PDF “PROMIS-29 Profile v2.1 German, 06 April 2020” ist normativ; das PCOR-MII Master Item-Level Dictionary (DZPG-3-Entities) dient als sekundärer Cross-Check</li>
+  <li>Fixed: <strong>PROMIS-29 Pain Interference Verb-Tempus</strong> – 4 Items (<code class="language-plaintext highlighter-rouge">promis-painin9</code>, <code class="language-plaintext highlighter-rouge">promis-painin22</code>, <code class="language-plaintext highlighter-rouge">promis-painin31</code>, <code class="language-plaintext highlighter-rouge">promis-painin34</code>) von Präsens “beeinträchtigen” auf Präteritum “beeinträchtigten” umgestellt, konform mit PHO PDF und mit der eigenen Section-Description “In den letzten 7 Tagen: Inwieweit beeinträchtigten Schmerzen…” (vorheriger Stand basierte auf PCOR-MII Master Wording, das hier vom PHO-Original abweicht)</li>
   <li>Fixed: <strong>PROMIS-29 Antwortskalen</strong> – 5 Items (HI7, AN3, Sleep116, Sleep20, Sleep44) von der Frequency-Skala auf die Intensity-Skala umgestellt; LOINC-Code-Tausch LA6270-8/LA10066-1/LA10082-8/LA10044-8/LA9933-8 → LA6568-5/LA13863-8/LA13909-9/LA13902-4/LA13914-9</li>
-  <li>Fixed: <strong>PROMIS-29 SRPPER23-CaPS</strong> – falscher LOINC-Code 62041-9 ("satisfied with work") ersetzt durch 76709-5 ("trouble doing usual work") mit passendem deutschem Text (PCOR-MII Master enthält hier einen Tippfehler "erldige", unsere Version "erledigen" folgt PHO PDF)</li>
+  <li>Fixed: <strong>PROMIS-29 SRPPER23-CaPS</strong> – falscher LOINC-Code 62041-9 (“satisfied with work”) ersetzt durch 76709-5 (“trouble doing usual work”) mit passendem deutschem Text (PCOR-MII Master enthält hier einen Tippfehler “erldige”, unsere Version “erledigen” folgt PHO PDF)</li>
   <li>Changed: <strong>PROMIS Cognitive Function SF 4a</strong> – Copyright-RuleSet eingefügt (Wordings waren bereits PHO-konform und bleiben unverändert)</li>
 </ul>
 
@@ -700,7 +740,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Added: <code class="language-plaintext highlighter-rouge">input/pagecontent/promis-16.md</code> – Übersicht, Capabilities, PROPr-Methodik (3-Stufen), Item-Überlapp mit PROMIS-29, Vergleichstabelle, Lizenzierungs-Abschnitt</li>
   <li>Added: <code class="language-plaintext highlighter-rouge">implementation-guides/.../PROMIS/PROMIS-16.page.md</code> – Simplifier-Seite mit Vorschau/Tree/JSON/XML-Tabs</li>
   <li>Added: PROMIS-16 in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code> Menü und Simplifier-<code class="language-plaintext highlighter-rouge">toc.yaml</code> registriert</li>
-  <li>Added: Zentrale "Lizenzierung &amp; Urheberrecht"-Sektion in <code class="language-plaintext highlighter-rouge">input/pagecontent/promis.md</code> mit 4-Schichten-Tabelle und CPCOR-Nutzungsanfrage-Link</li>
+  <li>Added: Zentrale “Lizenzierung &amp; Urheberrecht”-Sektion in <code class="language-plaintext highlighter-rouge">input/pagecontent/promis.md</code> mit 4-Schichten-Tabelle und CPCOR-Nutzungsanfrage-Link</li>
   <li>Added: Hinweis auf der PROMIS-29-Seite (input + Simplifier), dass die DE-Variante nur zur Darstellung dient und nicht als eigenständige Implementierung gepflegt wird</li>
 </ul>
 
@@ -713,7 +753,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Verifikation:</p>
 <ul>
   <li>PROMIS-29 gegen PHO PDF (normativ): alle 29 Items wortgleich nach den PAININ4-Tempus-Fixes</li>
-  <li>PROMIS-29 gegen PCOR-MII Master (sekundär): MATCH=24, DIFF=5 – 4 davon sind die bewussten PAININ-Präteritum-Fixes nach PHO, 1 ist der bekannte Master-Tippfehler "erldige" bei SRPPER23</li>
+  <li>PROMIS-29 gegen PCOR-MII Master (sekundär): MATCH=24, DIFF=5 – 4 davon sind die bewussten PAININ-Präteritum-Fixes nach PHO, 1 ist der bekannte Master-Tippfehler “erldige” bei SRPPER23</li>
   <li>PROMIS-16 gegen PCOR-MII Master: MATCH=15, DIFF=0</li>
   <li>PROMIS Cognitive Function SF 4a gegen PCOR-MII Master: MATCH=4, DIFF=0</li>
 </ul>
@@ -879,9 +919,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -890,7 +932,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
+          Erstellt 
+  <span title="2026-12-14 20:57:00 +0000">
+    2026-12-14
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -900,9 +946,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -924,7 +969,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

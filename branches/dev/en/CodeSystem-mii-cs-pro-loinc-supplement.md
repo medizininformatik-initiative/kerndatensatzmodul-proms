@@ -1,18 +1,6 @@
 # MII CS PRO LOINC Supplement (validated answer wordings) - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS PRO LOINC Supplement (validated answer wordings)**
-
 ## CodeSystem: MII CS PRO LOINC Supplement (validated answer wordings) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-loinc-supplement | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_CS_PRO_LOINC_Supplement |
-
- 
-Supplement to LOINC adding the validated German answer wordings (PHQ-D; PROMIS German via PHO/CPCOR; EQ-VAS anchors) as designations on the LOINC answer codes used by this module, plus two full PROMIS item wordings in English. Enables display validation of the instrument-validated wordings; claims no translation authority over LOINC. 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -36,7 +24,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS PRO LOINC Supplement (validated answer wordings)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

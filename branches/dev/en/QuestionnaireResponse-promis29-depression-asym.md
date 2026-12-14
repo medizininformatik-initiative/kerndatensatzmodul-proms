@@ -1,9 +1,5 @@
 # PROMIS-29 Scoring-Fixture — depression-asym - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PROMIS-29 Scoring-Fixture — depression-asym**
-
 ## Example QuestionnaireResponse: PROMIS-29 Scoring-Fixture — depression-asym
 
 -------

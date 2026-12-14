@@ -1,9 +1,5 @@
 # ISR-Z Questionnaire Response Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **ISR-Z Questionnaire Response Example**
-
 ## Beispiel QuestionnaireResponse: ISR-Z Questionnaire Response Example
 
 -------

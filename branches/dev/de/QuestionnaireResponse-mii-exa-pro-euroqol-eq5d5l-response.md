@@ -1,9 +1,5 @@
 # EQ-5D-5L Questionnaire Response Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **EQ-5D-5L Questionnaire Response Example**
-
 ## Beispiel QuestionnaireResponse: EQ-5D-5L Questionnaire Response Example
 
 -------

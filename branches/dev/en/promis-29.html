@@ -17,9 +17,9 @@
     <link rel="stylesheet" href="assets/css/pygments-manni.css"/>
     <link rel="stylesheet" href="assets/css/jquery-ui.css"/>
   	<link rel="stylesheet" href="assets/css/prism.css"/>
+    <link rel="stylesheet" href="assets/css/liquid.css"/>
     <link rel="stylesheet" href="assets/css/project.css"/>
-  	<link rel="stylesheet" href="assets/css/cqf.css"/>
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -44,6 +44,7 @@
 
 
     <script src="fhir-table-scripts.js" type="text/javascript"> </script>
+    <script src="fhir-publisher-scripts.js" type="text/javascript"> </script>
     <script src="assets/js/direction-management.js" type="text/javascript"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -59,10 +60,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script src="assets/js/mermaid.js" type="text/javascript"></script>
+	  <script src="assets/js/prism.js" type="text/javascript"></script>
+	  <script src="assets/js/prism-fhirpath.js" type="text/javascript"></script>
+	  <script src="assets/js/prism-cql.js" type="text/javascript"></script>
     <script src="assets/js/mermaid-init.js" type="text/javascript"></script>
     <style type="text/css">h2{--heading-prefix:"4.9"}
     h3,h4,h5,h6{--heading-prefix:"4.9"}</style>
@@ -135,10 +137,10 @@
 <script src="assets/js/back-to-top.js"></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
 
 
 
@@ -151,7 +153,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -248,7 +250,7 @@
 
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;" id="select_flg" class="flaglist">
-    <div><img src="assets/images/lang-en.png" alt="flag en" class="flag"/>English</div>
+    <div><img src="assets/images/lang-en.png" alt="flag English" class="flag"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;" id="flaglist" class="flaglist">
@@ -269,7 +271,7 @@
     </div>  <!-- /segment-navbar -->
     <!-- status-bar -->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href="toc.html"><b>Table of Contents</b></a></li><li><a href="pro-library.html"><b>PRO Library</b></a></li><li><b>PROMIS-29</b></li>
@@ -307,20 +309,33 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
-  <li><a href="#domains-and-short-forms" id="markdown-toc-domains-and-short-forms">Domains and short forms</a></li>
-  <li><a href="#technical-details" id="markdown-toc-technical-details">Technical Details</a></li>
+  <li><a href="#domains-and-short-forms" id="markdown-toc-domains-and-short-forms">Domains and short forms</a>    <ul>
+      <li><a href="#loinc-coding-rule-for-the-scores" id="markdown-toc-loinc-coding-rule-for-the-scores">LOINC coding rule for the scores</a></li>
+    </ul>
+  </li>
+  <li><a href="#technical-details" id="markdown-toc-technical-details">Technical Details</a>    <ul>
+      <li><a href="#questionnaire-resource" id="markdown-toc-questionnaire-resource">Questionnaire Resource</a></li>
+      <li><a href="#score-calculation" id="markdown-toc-score-calculation">Score Calculation</a></li>
+      <li><a href="#two-scoring-channels-fhirpath-and-cql" id="markdown-toc-two-scoring-channels-fhirpath-and-cql">Two scoring channels (FHIRPath and CQL)</a></li>
+    </ul>
+  </li>
   <li><a href="#language-support" id="markdown-toc-language-support">Language Support</a></li>
-  <li><a href="#implementation-notes" id="markdown-toc-implementation-notes">Implementation Notes</a></li>
+  <li><a href="#implementation-notes" id="markdown-toc-implementation-notes">Implementation Notes</a>    <ul>
+      <li><a href="#variable-based-architecture" id="markdown-toc-variable-based-architecture">Variable-based architecture</a></li>
+      <li><a href="#item-identifiers" id="markdown-toc-item-identifiers">Item identifiers</a></li>
+      <li><a href="#known-limitations" id="markdown-toc-known-limitations">Known limitations</a></li>
+    </ul>
+  </li>
   <li><a href="#example-questionnaireresponse" id="markdown-toc-example-questionnaireresponse">Example QuestionnaireResponse</a></li>
   <li><a href="#references" id="markdown-toc-references">References</a></li>
 </ul>
 
 </div>
-
 <h3 id="overview">Overview</h3>
 
 <p><strong>Status</strong>: Fully implemented (items, both scoring channels, review framework)
@@ -466,12 +481,12 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
   <li>Weights are <code class="language-plaintext highlighter-rouge">itemWeight</code> extensions on the <code class="language-plaintext highlighter-rouge">answerOption</code>s (LOINC answer codes); Social Roles and Sleep items are reverse-keyed (e.g. Never = 5 … Always = 1), the official polarity.</li>
   <li>A T-score is produced <strong>only for a fully answered short form</strong> (count guard); a missing item yields no T-score rather than a wrong one.</li>
   <li>The seven T-score tables are <strong>generated</strong> from <code class="language-plaintext highlighter-rouge">scripts/data/promis29-t-score-tables.csv</code> (<code class="language-plaintext highlighter-rouge">scripts/generate-promis29-tscores.py</code>), never typed into the FSH.</li>
-  <li><a name="l934">​</a>22 scoring scenarios (floor, ceiling, asymmetric, partial response per domain) run as unit tests, TestScripts and server end-to-end tests — see the <a href="reviews/promis-29.html">PROM review page</a> for the item-by-item view with expected vs. computed values.</li>
+  <li><a name="l979">​</a>22 scoring scenarios (floor, ceiling, asymmetric, partial response per domain) run as unit tests, TestScripts and server end-to-end tests — see the <a href="reviews/promis-29.html">PROM review page</a> for the item-by-item view with expected vs. computed values.</li>
 </ul>
 
 <h4 id="two-scoring-channels-fhirpath-and-cql">Two scoring channels (FHIRPath and CQL)</h4>
 
-<p>PROMIS-29 is the reference implementation of the module's dual-channel scoring architecture:</p>
+<p>PROMIS-29 is the reference implementation of the module’s dual-channel scoring architecture:</p>
 
 <table>
   <thead>
@@ -498,7 +513,7 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
   </tbody>
 </table>
 
-<p>Both channels are <strong>generated from the same two tables</strong> (<code class="language-plaintext highlighter-rouge">scripts/data/promis29-answer-weights.csv</code>, <code class="language-plaintext highlighter-rouge">scripts/data/promis29-t-score-tables.csv</code>), so they cannot drift. The CQL define names are the score item <code class="language-plaintext highlighter-rouge">linkId</code>s (<code class="language-plaintext highlighter-rouge">promis-29-anxiety-tscore</code> …), which lets a server map item to define without parsing expressions. The library accepts the response either as the <code class="language-plaintext highlighter-rouge">Response</code> parameter or, following the SDC retrieve pattern, as the most recent completed QuestionnaireResponse of the instrument in the patient's data. The 22 scoring scenarios are executed against both channels in CI (<code class="language-plaintext highlighter-rouge">scripts/promis29-scoring.test.mjs</code> with fhirpath.js, <code class="language-plaintext highlighter-rouge">scripts/promis29-cql.test.mjs</code> with cql-execution).</p>
+<p>Both channels are <strong>generated from the same two tables</strong> (<code class="language-plaintext highlighter-rouge">scripts/data/promis29-answer-weights.csv</code>, <code class="language-plaintext highlighter-rouge">scripts/data/promis29-t-score-tables.csv</code>), so they cannot drift. The CQL define names are the score item <code class="language-plaintext highlighter-rouge">linkId</code>s (<code class="language-plaintext highlighter-rouge">promis-29-anxiety-tscore</code> …), which lets a server map item to define without parsing expressions. The library accepts the response either as the <code class="language-plaintext highlighter-rouge">Response</code> parameter or, following the SDC retrieve pattern, as the most recent completed QuestionnaireResponse of the instrument in the patient’s data. The 22 scoring scenarios are executed against both channels in CI (<code class="language-plaintext highlighter-rouge">scripts/promis29-scoring.test.mjs</code> with fhirpath.js, <code class="language-plaintext highlighter-rouge">scripts/promis29-cql.test.mjs</code> with cql-execution).</p>
 
 <h3 id="language-support">Language Support</h3>
 
@@ -545,7 +560,7 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
 <h4 id="known-limitations">Known limitations</h4>
 
 <ol>
-  <li><strong>Partial responses</strong>: a domain with a missing item yields its raw sum of the answered items but no T-score. PROMIS' pro-rating rules for short forms are intentionally not applied; use the item-bank CAT or the CQL channel for imputation strategies.</li>
+  <li><strong>Partial responses</strong>: a domain with a missing item yields its raw sum of the answered items but no T-score. PROMIS’ pro-rating rules for short forms are intentionally not applied; use the item-bank CAT or the CQL channel for imputation strategies.</li>
   <li><strong>Group nesting is not optional</strong>: QuestionnaireResponses must keep the domain groups (<code class="language-plaintext highlighter-rouge">PROMIS-29.Anxiety</code> → items), because the score expressions address <code class="language-plaintext highlighter-rouge">item.item</code> and the domain headers carry part of the question meaning.</li>
 </ol>
 
@@ -596,9 +611,11 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
   <script src="assets/js/flags.js" type="text/javascript"> </script>
 
   <script src="assets/js/window-hash.js" type="text/javascript"> </script>
+  <script src="assets/js/togglechanges.js" type="text/javascript"> </script>
+  <script src="assets/js/requirements-table.js" type="text/javascript"> </script>
   <a name="bottom"> </a>
   <div igtool="footer" id="segment-footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -607,7 +624,11 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
 
           IG &copy; 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 30, 2026 18:15+0000">2026-11-30</span>
+          Generated 
+  <span title="2026-12-14 20:57:00 +0000">
+    2026-12-14
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -617,9 +638,8 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -641,7 +661,9 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

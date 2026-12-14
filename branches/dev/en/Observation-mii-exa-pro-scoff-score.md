@@ -1,9 +1,5 @@
 # SCOFF Score Observation Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **SCOFF Score Observation Example**
-
 ## Example Observation: SCOFF Score Observation Example
 
 -------

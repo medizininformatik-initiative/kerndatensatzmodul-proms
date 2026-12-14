@@ -1,9 +1,5 @@
 # DASS-21 Anxiety Raw Score Observation - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **DASS-21 Anxiety Raw Score Observation**
-
 ## Beispiel Observation: DASS-21 Anxiety Raw Score Observation
 
 -------

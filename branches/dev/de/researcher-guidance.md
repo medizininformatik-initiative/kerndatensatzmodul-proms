@@ -1,9 +1,5 @@
 # Guidance for Researchers - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Researchers**
-
 ## Guidance for Researchers
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -23,7 +19,7 @@ Die Tabelle der [PRO-Bibliothek](pro-library.md) ist der Ausgangspunkt: Fokus, I
 * **Eine Score-Observation ist per Konstruktion rückverfolgbar:** `derivedFrom` zeigt auf die QuestionnaireResponse, `instantiates` (R5-Backport-Extension) auf die ObservationDefinition mit Einheit, Wertebereich und publizierten Cut-offs. Schweregrade sind dort **dokumentiert** (`qualifiedInterval`), aber bewusst nicht als ausführbare Interpretation ausgeliefert — Interpretation ist Sache der Studie bzw. der Klinik ([Abgeleitete Metriken](derived-metrics.md)).
 * **Item-Daten sind instrumentenübergreifend vergleichbar**, wo Items geteilt sind: Der PHQ-D-Block-Namespace bedeutet, dass ein im GAD-7 eingebetteter GAD-2 überall dieselben linkIds trägt ([ID-Systematik](id-systematics.md)).
 * **Sprache:** Items tragen den validierten Wortlaut ihrer Primärsprache, Übersetzungen als Extensions; die Quelle jedes deutschen Wortlauts ist auf der Instrumentenseite benannt (PHQ-D, CPCOR, PCOR-MII Item Level Dictionary, NCI).
-* **Die Score-Richtung ist maschinenlesbar** über die Health-Correlation-Extension — „höher = schlechter" ist keine sichere Annahme (EORTC-Funktionsskalen invertieren).
+* **Die Score-Richtung ist maschinenlesbar** über die Health-Correlation-Extension — „höher = schlechter” ist keine sichere Annahme (EORTC-Funktionsskalen invertieren).
 
 ### Instrumentenübergreifend und longitudinal
 

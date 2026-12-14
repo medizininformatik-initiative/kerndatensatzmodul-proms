@@ -1,9 +1,5 @@
 # Workflows - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Workflows**
-
 ## Workflows
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -175,7 +171,7 @@ Mindestens `triggerType`, `purpose` oder `protocol` ist Pflicht (Invariante `mii
 
 Regeln:
 
-* Der Formular-Filler oder das anfordernde System setzt den Kontext aus dem Launch-Context bzw. aus `QuestionnaireResponse.basedOn` (CarePlan / ServiceRequest), nie die Patientin oder der Patient. Gemeint ist nicht das Zeitfenster im Instrument („in den letzten zwei Wochen").
+* Der Formular-Filler oder das anfordernde System setzt den Kontext aus dem Launch-Context bzw. aus `QuestionnaireResponse.basedOn` (CarePlan / ServiceRequest), nie die Patientin oder der Patient. Gemeint ist nicht das Zeitfenster im Instrument („in den letzten zwei Wochen”).
 * Score-Observations übernehmen den Wert der QuestionnaireResponse, aus der sie abgeleitet sind (`derivedFrom`); eine Messreihe lässt sich so allein über Observations abfragen.
 * `encounter` bindet die Erhebung an die Behandlungsepisode, `basedOn` an den Erhebungsplan; beide sind in beiden Profilen must-support.
 * Eine Messreihe ist Person + Score-Code + Erhebungskontext. Die [PHQ-9-Beispiele](Observation-mii-exa-pro-phq-9-observation.md) zeigen Baseline, [Entlassung](Observation-mii-exa-pro-phq-9-observation-discharge.md) und [3-Monats-Follow-up](Observation-mii-exa-pro-phq-9-observation-follow-up-3m.md).

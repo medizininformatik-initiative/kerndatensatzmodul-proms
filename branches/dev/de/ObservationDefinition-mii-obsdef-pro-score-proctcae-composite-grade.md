@@ -1,10 +1,6 @@
 # PRO-CTCAE Composite Grade - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PRO-CTCAE Composite Grade**
-
-## ObservationDefinition: PRO-CTCAE Composite Grade
+## ObservationDefinition: PRO-CTCAE Composite Grade 
 
 -------
 

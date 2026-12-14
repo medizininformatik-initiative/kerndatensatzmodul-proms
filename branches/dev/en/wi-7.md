@@ -1,16 +1,12 @@
 # Whiteley-7 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **Whiteley-7**
-
 ## Whiteley-7
 
 ### Clinical Context
 
 The **Whiteley-7 (WI-7)** is a short form of the Whiteley Index for assessing **health anxiety and somatisation**. Fink et al. derived it in 1999 from the longer version: of the original items, the seven with the highest factor loadings were retained, the remainder discarded for loadings below 0.5.
 
-**Scoring and interpretation** (sum score 0–7): seven binary items, each "yes" answer counting one point. The authors note that under the Rasch model the items may be treated as equivalent and therefore simply added up.
+**Scoring and interpretation** (sum score 0–7): seven binary items, each “yes” answer counting one point. The authors note that under the Rasch model the items may be treated as equivalent and therefore simply added up.
 
 The original publication does **not** establish a single binding cut-off. Instead, Fink et al. report two exploratory cut-points (0/1 and 1/2) with differing trade-offs between sensitivity and specificity; both are documented in the ObservationDefinition.
 

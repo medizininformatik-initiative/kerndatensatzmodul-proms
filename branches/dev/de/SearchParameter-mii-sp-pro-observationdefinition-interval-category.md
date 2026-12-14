@@ -1,18 +1,6 @@
 # mii-sp-pro-observationdefinition-interval-category - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-pro-observationdefinition-interval-category**
-
 ## SearchParameter: mii-sp-pro-observationdefinition-interval-category (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-observationdefinition-interval-category | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2025-05-24 | *Maschinenlesbarer Name*:MII_SP_PRO_ObservationDefinition_QualifiedInterval_Category |
-
- 
-SearchParameter for ObservationDefinition.qualifiedInterval.category to filter by reference range category (reference, critical, absolute) 
 
 
 

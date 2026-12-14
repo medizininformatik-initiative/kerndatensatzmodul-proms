@@ -1,9 +1,5 @@
 # PRO-CTCAE - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PRO-CTCAE**
-
 ## PRO-CTCAE
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -139,7 +135,7 @@ define ACSResult:
 
 ### dataAbsentReason bei Opt-Out-Antworten
 
-Einige PRO-CTCAE Items haben Opt-Out-Optionen (z.B. "Nicht sexuell aktiv", "Trifft nicht auf mich zu"). Diese führen zu keinem Score — die resultierende Observation erhält stattdessen `dataAbsentReason`:
+Einige PRO-CTCAE Items haben Opt-Out-Optionen (z.B. “Nicht sexuell aktiv”, “Trifft nicht auf mich zu”). Diese führen zu keinem Score — die resultierende Observation erhält stattdessen `dataAbsentReason`:
 
 | | | |
 | :--- | :--- | :--- |
@@ -153,11 +149,11 @@ Neben den 4 Basis-Skalen gibt es erweiterte Skalen für spezifische Items:
 
 | | | |
 | :--- | :--- | :--- |
-| `severity-radiation` | Radiatio (#36) | + "Trifft nicht auf mich zu" |
-| `severity-sexual` | Erektion, Sexuelles Interesse, Vaginalschmerz (#66, 68, 71) | + "Nicht sexuell aktiv" + "Möchte nicht antworten" |
-| `frequency-sexual` | Ejakulationsprobleme (#67) | + "Nicht sexuell aktiv" + "Möchte nicht antworten" |
-| `presence-na` | Regelblutung, Injektionsstelle (#57, 58, 79) | + "Trifft nicht auf mich zu" |
-| `presence-sexual` | Orgasmus (#69, 70) | + "Nicht sexuell aktiv" + "Möchte nicht antworten" |
+| `severity-radiation` | Radiatio (#36) | + “Trifft nicht auf mich zu” |
+| `severity-sexual` | Erektion, Sexuelles Interesse, Vaginalschmerz (#66, 68, 71) | + “Nicht sexuell aktiv” + “Möchte nicht antworten” |
+| `frequency-sexual` | Ejakulationsprobleme (#67) | + “Nicht sexuell aktiv” + “Möchte nicht antworten” |
+| `presence-na` | Regelblutung, Injektionsstelle (#57, 58, 79) | + “Trifft nicht auf mich zu” |
+| `presence-sexual` | Orgasmus (#69, 70) | + “Nicht sexuell aktiv” + “Möchte nicht antworten” |
 
 ### Brustzentrum-Subset (21 Symptome)
 
@@ -193,8 +189,8 @@ Das erste implementierte Subset basiert auf der Validierungsstudie von Hamacher 
 
 ### Referenzen
 
-1. Basch E, Reeve BB, Mitchell SA, et al. Development of the National Cancer Institute's Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE).**J Natl Cancer Inst.**2014;106(9):dju244.
-1. Basch E, Becker C, Rogak LJ, et al. Composite grading algorithm for the National Cancer Institute's Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE).**Clinical Trials.**2021;18(1):104-114.
+1. Basch E, Reeve BB, Mitchell SA, et al. Development of the National Cancer Institute’s Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE).**J Natl Cancer Inst.**2014;106(9):dju244.
+1. Basch E, Becker C, Rogak LJ, et al. Composite grading algorithm for the National Cancer Institute’s Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE).**Clinical Trials.**2021;18(1):104-114.
 1. Haverkamp C, et al. Validation of the German patient-reported outcomes version of the common terminology criteria for adverse events (PRO-CTCAE).**Ann Oncol.**2016;27(suppl_6):vi369.
 1. Hamacher S, et al. Developing tumor-specific PRO-CTCAE item sets: analysis of a cross-sectional survey in three German outpatient cancer centers.**BMC Cancer.**2023;23:638.
 1. NCI PRO-CTCAE Item Library v1.0 — German. Available at: https://healthcaredelivery.cancer.gov/pro-ctcae/

@@ -1,9 +1,5 @@
 # MII EXA PRO PROMIS-29 Response - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA PRO PROMIS-29 Response**
-
 ## Beispiel QuestionnaireResponse: MII EXA PRO PROMIS-29 Response
 
 -------

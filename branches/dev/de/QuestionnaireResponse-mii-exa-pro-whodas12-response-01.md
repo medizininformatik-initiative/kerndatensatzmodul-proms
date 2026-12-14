@@ -1,9 +1,5 @@
 # MII EXA PRO WHODAS 2.0 12-Item Response - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA PRO WHODAS 2.0 12-Item Response**
-
 ## Beispiel QuestionnaireResponse: MII EXA PRO WHODAS 2.0 12-Item Response
 
 -------

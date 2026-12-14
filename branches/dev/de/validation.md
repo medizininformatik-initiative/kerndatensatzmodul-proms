@@ -1,9 +1,5 @@
 # Validation - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Validation**
-
 ## Validation
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -28,7 +24,7 @@ The System URI could not be determined for the code 'en' in the ValueSet 'http:/
 * PHQ-9 Questionnaire (LOINC-Antwortcodes mit deutschen Übersetzungen)
 * Alle Ressourcen mit Translation-Extensions
 
-**Bewertung:** Dies ist ein Validator-/Terminologieserver-Konfigurationsproblem, kein Datenfehler. Das Binding auf `all-languages` ist "preferred", nicht "required", daher sind die Ressourcen konform zur Spezifikation.
+**Bewertung:** Dies ist ein Validator-/Terminologieserver-Konfigurationsproblem, kein Datenfehler. Das Binding auf `all-languages` ist “preferred”, nicht “required”, daher sind die Ressourcen konform zur Spezifikation.
 
 **Referenzen:**
 

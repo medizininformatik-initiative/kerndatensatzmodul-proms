@@ -1,9 +1,5 @@
 # Workflows - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Workflows**
-
 ## Workflows
 
 * [Capabilities](#capabilities)
@@ -173,7 +169,7 @@ At least `triggerType`, `purpose` or `protocol` is required (invariant `mii-pro-
 
 Rules:
 
-* The form filler or the ordering system sets the context from the launch context or from `QuestionnaireResponse.basedOn` (CarePlan / ServiceRequest), never the patient. It is not the recall period inside an instrument ("over the last two weeks").
+* The form filler or the ordering system sets the context from the launch context or from `QuestionnaireResponse.basedOn` (CarePlan / ServiceRequest), never the patient. It is not the recall period inside an instrument (“over the last two weeks”).
 * Score Observations copy the value of the QuestionnaireResponse they are derived from (`derivedFrom`), so a series can be queried on Observations alone.
 * `encounter` binds the collection to the treatment episode, `basedOn` to the collection plan; both are must-support on both profiles.
 * A measurement series is subject + score code + collection context. The [PHQ-9 examples](Observation-mii-exa-pro-phq-9-observation.md) show baseline, [discharge](Observation-mii-exa-pro-phq-9-observation-discharge.md) and [3-month follow-up](Observation-mii-exa-pro-phq-9-observation-follow-up-3m.md).

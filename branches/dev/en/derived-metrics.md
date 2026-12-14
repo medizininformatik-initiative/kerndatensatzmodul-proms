@@ -1,9 +1,5 @@
 # Derived Metrics - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Scoring**](scoring.md)
-* **Derived Metrics**
-
 ## Derived Metrics
 
 Derived metrics are the step **after** scoring: a computed score becomes clinically actionable only when something compares it against reference knowledge and draws a conclusion — severity staging, a threshold alert, a change over time, a care recommendation. This page describes the concept the module is working towards; the building blocks below are ordered along the data flow.
@@ -33,20 +29,20 @@ Every calculated score lands as an **Observation** conforming to `mii-pr-pro-sco
 
 ### 2. The ObservationDefinition is the comparator
 
-The module's ObservationDefinitions are not documentation ornaments — they are the **machine-readable comparison knowledge**:
+The module’s ObservationDefinitions are not documentation ornaments — they are the **machine-readable comparison knowledge**:
 
 * `quantitativeDetails` fixes unit and value range,
 * `qualifiedInterval` carries the published cut-offs and severity bands (e.g. PHQ-9: 5/10/15/20; GAD-7: 5/10/15), each with `context` (category) and `appliesTo`/`age` (population),
-* the [score health correlation extension](StructureDefinition-mii-ex-pro-score-score-health-correlation.md) tells the service **which direction is bad** — without it, "score rose by 10" is uninterpretable (EORTC function scales rise with health, symptom scales with burden).
+* the [score health correlation extension](StructureDefinition-mii-ex-pro-score-score-health-correlation.md) tells the service **which direction is bad** — without it, “score rose by 10” is uninterpretable (EORTC function scales rise with health, symptom scales with burden).
 
-A CDS service therefore needs no hard-coded instrument knowledge: it resolves the Observation's `instantiates` reference to the ObservationDefinition and evaluates the intervals it finds there. New instrument, same service.
+A CDS service therefore needs no hard-coded instrument knowledge: it resolves the Observation’s `instantiates` reference to the ObservationDefinition and evaluates the intervals it finds there. New instrument, same service.
 
 ### 3. The result is itself a FHIR artefact
 
 The comparison result should not vanish into a proprietary alert. Two complementary forms:
 
-* **CDS Cards** (the CDS Hooks response) for the interactive moment: "PHQ-9 = 18, band **moderately severe**; suggestion: …" — displayed in the EHR at the point of care.
-* **PlanDefinition / ActivityDefinition** for the standing knowledge: the rule "PHQ-9 ≥ 15 → recommend psychiatric assessment" lives as a PlanDefinition; `$apply` instantiates it into a **CarePlan**, **ServiceRequest** or **Task** for the concrete patient. That keeps the recommendation itself versionable, reviewable and — like everything else here — an ordinary FHIR resource.
+* **CDS Cards** (the CDS Hooks response) for the interactive moment: “PHQ-9 = 18, band **moderately severe**; suggestion: …” — displayed in the EHR at the point of care.
+* **PlanDefinition / ActivityDefinition** for the standing knowledge: the rule “PHQ-9 ≥ 15 → recommend psychiatric assessment” lives as a PlanDefinition; `$apply` instantiates it into a **CarePlan**, **ServiceRequest** or **Task** for the concrete patient. That keeps the recommendation itself versionable, reviewable and — like everything else here — an ordinary FHIR resource.
 
 Longitudinal metrics (change scores, reliable change indices, MID/MCID exceedance) follow the same pattern: the comparator knowledge extends the ObservationDefinition side, the computation lives in CQL, the outcome is again an Observation or a card.
 

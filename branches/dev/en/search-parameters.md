@@ -1,8 +1,5 @@
 # Search Parameters - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* **Search Parameters**
-
 ## Search Parameters
 
 ### Search Parameters

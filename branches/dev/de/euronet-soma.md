@@ -1,9 +1,5 @@
 # EURONET-SOMA - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **EURONET-SOMA**
-
 ## EURONET-SOMA
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -35,9 +31,9 @@ Beide werden auf einer numerischen Ratingskala von 0 bis 10 beantwortet. Der Zwe
 * Numerische Modellierung statt kodierter Antworten: `type = #integer` mit `minValue` 0, `maxValue` 10 und `sliderStepValue` 1 — kein CodeSystem, kein `answerValueSet`.
 * Die Ankertexte der Skalenenden stehen als eigene `display`-Kind-Items, damit sie auch in Renderern ohne Slider-Unterstützung sichtbar bleiben.
 * `observation-extract` steht direkt auf den beiden Items (nicht auf einem Score-Item, da keines existiert), sodass jedes Item einzeln als Observation extrahiert wird.
-* Weder LOINC noch SNOMED CT führen passende Codes; die vorhandenen LOINC-Codes zu „somatic symptom" gehören zu anderen Instrumenten und wurden bewusst nicht verwendet.
+* Weder LOINC noch SNOMED CT führen passende Codes; die vorhandenen LOINC-Codes zu „somatic symptom” gehören zu anderen Instrumenten und wurden bewusst nicht verwendet.
 
-> **Bekannte Abweichung in der Quelldatei:** Das PCOR-MII Item Level Dictionary gibt für beide Items denselben deutschen Ankertext an, während das englische Original je Item unterschiedliche Anker verwendet (Intensität: „No symptoms at all"/„Worst possible symptoms"; Beeinträchtigung: „Not at all"/„Interfered completely"). Die Quelle wurde wortgetreu übernommen und nicht angeglichen; die Klärung mit dem PCOR-Team steht aus.
+> **Bekannte Abweichung in der Quelldatei:** Das PCOR-MII Item Level Dictionary gibt für beide Items denselben deutschen Ankertext an, während das englische Original je Item unterschiedliche Anker verwendet (Intensität: „No symptoms at all”/„Worst possible symptoms”; Beeinträchtigung: „Not at all”/„Interfered completely”). Die Quelle wurde wortgetreu übernommen und nicht angeglichen; die Klärung mit dem PCOR-Team steht aus.
 
 Die vollständige Ressource: [Questionnaire-Definition](Questionnaire-mii-qst-pro-euronet-soma.md).
 

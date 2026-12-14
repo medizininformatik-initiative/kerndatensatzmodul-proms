@@ -1,18 +1,6 @@
 # MII VS PRO EORTC QLQ-C30 4-Point Scale - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS PRO EORTC QLQ-C30 4-Point Scale**
-
 ## ValueSet: MII VS PRO EORTC QLQ-C30 4-Point Scale (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-4pt | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_PRO_EORTC_QLQ_C30_Scale_4pt |
-
- 
-Standard 4-point response scale for EORTC QLQ-C30 items 
 
  **References** 
 
@@ -42,7 +30,7 @@ Standard 4-point response scale for EORTC QLQ-C30 items
   "title" : "MII VS PRO EORTC QLQ-C30 4-Point Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T18:15:58+00:00",
+  "date" : "2026-12-14T20:57:47+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,9 +1,5 @@
 # Technical Implementation - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Technical Implementation**
-
 ## Technical Implementation
 
 This section describes the technical implementation details of the MII PRO module, including workflow patterns, scoring strategies, identifier conventions, and terminology approaches.

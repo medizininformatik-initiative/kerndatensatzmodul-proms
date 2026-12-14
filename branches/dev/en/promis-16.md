@@ -1,9 +1,5 @@
 # PROMIS-16 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS-16**
-
 ## PROMIS-16
 
 ### Overview
@@ -46,7 +42,7 @@ Questionnaire/mii-qst-pro-promis-16
 
 #### Score Calculation (not implemented in this version)
 
-PROMIS-16 is properly **"PROMIS-16 Profile v2.1 (PROPr)"** and is designed for computing the **PROMIS preference score (PROPr)** — a single utility score (analogous to the EQ-5D index) used in comparative effectiveness and cost-utility analyses. The full score calculation proceeds in three stages:
+PROMIS-16 is properly **“PROMIS-16 Profile v2.1 (PROPr)”** and is designed for computing the **PROMIS preference score (PROPr)** — a single utility score (analogous to the EQ-5D index) used in comparative effectiveness and cost-utility analyses. The full score calculation proceeds in three stages:
 
 1. **8 domain T-scores**— per domain from a 5×5 response-pattern grid (25 combinations, pattern lookup per Edelen et al. 2024 supplement S4)
 1. **PROMIS theta values**— IRT-based latent constructs per domain
@@ -64,7 +60,7 @@ Score methodology reference: Dewitt B, Feeny D, Fischhoff B, et al. **Estimation
 
 ### Implementation Status
 
-All 16 items are implemented in `input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh` with the official wordings from the PHO PDF "PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024". The wordings were verified automatically against the PCOR-MII Master Item-Level Dictionary (`MATCH=15, DIFF=0`).
+All 16 items are implemented in `input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh` with the official wordings from the PHO PDF “PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024”. The wordings were verified automatically against the PCOR-MII Master Item-Level Dictionary (`MATCH=15, DIFF=0`).
 
 The five PROMIS-16-specific LOINC codes (Sleep25, Sleep90, SRPPER31-CaPS, PC27r, PC-CaPS3r) are marked TODO in the FSH file — they must still be verified against the official LOINC list once the PROMIS-16 panel codes are published in LOINC.
 

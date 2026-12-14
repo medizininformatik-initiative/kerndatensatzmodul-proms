@@ -1,9 +1,5 @@
 # PROMIS - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS**
-
 ## PROMIS
 
 The [Patient-Reported Outcomes Measurement Information System (PROMIS)](https://www.healthmeasures.net/explore-measurement-systems/promis) is an IRT-based measurement system developed by the US National Institutes of Health (NIH) for the standardized assessment of patient-reported outcomes. PROMIS instruments are internationally validated and yield T-Scores (Mean=50, SD=10 of the US general population) that are comparable across instruments and populations.
@@ -42,5 +38,5 @@ Exemplary single-domain instrument for the physical function domain. Planned as 
 
 #### Licensing & Copyright
 
-PROMIS instruments are free to use, but their use requires a usage agreement with the rights holders. Distribution is organised regionally: for projects in the DACH region, the **CPCOR (Charité)** — the PROMIS National Center Germany — distributes the validated German instruments; multinational projects obtain instruments through **HealthMeasures**. The attribution in this module is layered accordingly: the MII owns the FHIR structures, the PROMIS Health Organization owns the item wordings, the German translations come from the PCOR-MII master files, and the LOINC codes follow LOINC's terms of use. The module ships the items with this layered attribution; adopters running PROMIS instruments productively conclude the usage agreement themselves.
+PROMIS instruments are free to use, but their use requires a usage agreement with the rights holders. Distribution is organised regionally: for projects in the DACH region, the **CPCOR (Charité)** — the PROMIS National Center Germany — distributes the validated German instruments; multinational projects obtain instruments through **HealthMeasures**. The attribution in this module is layered accordingly: the MII owns the FHIR structures, the PROMIS Health Organization owns the item wordings, the German translations come from the PCOR-MII master files, and the LOINC codes follow LOINC’s terms of use. The module ships the items with this layered attribution; adopters running PROMIS instruments productively conclude the usage agreement themselves.
 

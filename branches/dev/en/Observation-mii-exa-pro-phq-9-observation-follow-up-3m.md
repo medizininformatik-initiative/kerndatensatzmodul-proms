@@ -1,9 +1,5 @@
 # PHQ-9 Observation Example – 3-Month Follow-up - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PHQ-9 Observation Example – 3-Month Follow-up**
-
 ## Example Observation: PHQ-9 Observation Example – 3-Month Follow-up
 
 -------
