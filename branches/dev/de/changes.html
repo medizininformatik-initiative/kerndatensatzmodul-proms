@@ -379,6 +379,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="unveröffentlicht-dev">Unveröffentlicht (dev)</h3>
 
+<p><strong>Logical Model an die Profile angeglichen</strong> (<code class="language-plaintext highlighter-rouge">mii-lm-pro</code>, Bead ntr): neue Elemente für die Ableitung des Fragebogens (<code class="language-plaintext highlighter-rouge">FragebogenAbgeleitetVon</code> → <code class="language-plaintext highlighter-rouge">Questionnaire.derivedFrom</code>) und seine Fähigkeiten (<code class="language-plaintext highlighter-rouge">FragebogenFaehigkeiten</code> → capabilities-Extension), die Sprache des ausgefüllten Fragebogens (<code class="language-plaintext highlighter-rouge">Sprache</code> → <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.language</code>), den präsentierten Wortlaut von Item und Antwort (<code class="language-plaintext highlighter-rouge">Fragetext</code>, <code class="language-plaintext highlighter-rouge">AntwortAnzeigetext</code> → <code class="language-plaintext highlighter-rouge">item.text</code>, <code class="language-plaintext highlighter-rouge">answer.valueCoding.display</code>, jeweils mit Übersetzungen) sowie die Score-Definition als Canonical (<code class="language-plaintext highlighter-rouge">ScoreBerechnet.ScoreVorlage</code> → <code class="language-plaintext highlighter-rouge">Observation.extension:instantiatesCanonical</code>, jetzt 0..1 wie im Profil). Das Scoring-Gewicht ist auf <code class="language-plaintext highlighter-rouge">itemWeight</code> gemappt. Das vollständige UML-Diagramm zeigt die neuen Elemente und trägt <code class="language-plaintext highlighter-rouge">' lm:</code>-Verweise auf das Logical Model; <code class="language-plaintext highlighter-rouge">scripts/check-lm-uml.py</code> meldet Abweichungen zwischen beiden.</p>
+
 <p><strong>Logical Model leitet von <code class="language-plaintext highlighter-rouge">Element</code> ab</strong>: <code class="language-plaintext highlighter-rouge">mii-lm-pro</code> hatte kein Parent und leitete deshalb von <code class="language-plaintext highlighter-rouge">Base</code> ab, das es erst ab FHIR R5 gibt.</p>
 
 <p><strong>SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt</strong> (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest, gemäß der MII Terminology Version Policy für v2027.</p>
@@ -933,7 +935,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-14 20:57:00 +0000">
+  <span title="2026-12-14 21:15:00 +0000">
     2026-12-14
   </span>
 

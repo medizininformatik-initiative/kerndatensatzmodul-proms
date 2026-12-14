@@ -30,7 +30,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "title" : "MII VS PRO PROMIS Social Roles Response Scale",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-14T20:57:47+00:00",
+  "date" : "2026-12-14T21:15:59+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

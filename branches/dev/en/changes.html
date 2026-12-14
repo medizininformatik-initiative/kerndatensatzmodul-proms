@@ -376,6 +376,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="unreleased-dev">Unreleased (dev)</h3>
 
+<p><strong>Logical Model aligned with the profiles</strong> (<code class="language-plaintext highlighter-rouge">mii-lm-pro</code>, bead ntr): new elements for the questionnaire’s derivation (<code class="language-plaintext highlighter-rouge">FragebogenAbgeleitetVon</code> → <code class="language-plaintext highlighter-rouge">Questionnaire.derivedFrom</code>) and capabilities (<code class="language-plaintext highlighter-rouge">FragebogenFaehigkeiten</code> → capabilities extension), the language of a completed questionnaire (<code class="language-plaintext highlighter-rouge">Sprache</code> → <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.language</code>), the item and answer wording as presented (<code class="language-plaintext highlighter-rouge">Fragetext</code>, <code class="language-plaintext highlighter-rouge">AntwortAnzeigetext</code> → <code class="language-plaintext highlighter-rouge">item.text</code>, <code class="language-plaintext highlighter-rouge">answer.valueCoding.display</code>, each with translations), and the score definition as a canonical (<code class="language-plaintext highlighter-rouge">ScoreBerechnet.ScoreVorlage</code> → <code class="language-plaintext highlighter-rouge">Observation.extension:instantiatesCanonical</code>, now 0..1 like the profile). The scoring weight now maps to <code class="language-plaintext highlighter-rouge">itemWeight</code>. The complete UML diagram shows the new elements and carries <code class="language-plaintext highlighter-rouge">' lm:</code> references to the Logical Model; <code class="language-plaintext highlighter-rouge">scripts/check-lm-uml.py</code> reports drift between the two.</p>
+
 <p><strong>Logical model derives from <code class="language-plaintext highlighter-rouge">Element</code></strong>: <code class="language-plaintext highlighter-rouge">mii-lm-pro</code> had no parent and therefore derived from <code class="language-plaintext highlighter-rouge">Base</code>, which exists from FHIR R5 on.</p>
 
 <p><strong>SNOMED CT pin moved to the German Edition 2026-11-15</strong> (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, based on International 2026-10-01; before: International 2025-07-01) in the expansion manifest, following the MII Terminology Version Policy for v2027.</p>
@@ -830,7 +832,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-14 20:57:00 +0000">
+  <span title="2026-12-14 21:15:00 +0000">
     2026-12-14
   </span>
 
