@@ -1,18 +1,6 @@
 # MII QST PRO K6 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII QST PRO K6**
-
 ## Questionnaire: Kessler Psychological Distress Scale (K6) (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-k6 | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-12-10 | *Computable Name*: |
-
- 
-Kessler Psychological Distress Scale (K6) - Metadata-only reference implementation 
 
 *  [Tree view](#tabs-tree) 
 *  [Sample Rendering](#tabs-sample) 
@@ -72,7 +60,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "title" : "Kessler Psychological Distress Scale (K6)",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,9 +1,5 @@
 # SSD-12 Questionnaire Response Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **SSD-12 Questionnaire Response Example**
-
 ## Beispiel QuestionnaireResponse: SSD-12 Questionnaire Response Example
 
 -------

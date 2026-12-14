@@ -1,9 +1,5 @@
 # EQ-5D-5L - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **EQ-5D-5L**
-
 ## EQ-5D-5L
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -14,12 +10,12 @@ Der EQ-5D-5L demonstriert die Trennung von Capabilities in spezialisierte Varian
 
 ### Klinischer Kontext
 
-Der EQ-5D-5L ist ein generisches Instrument zur Messung der gesundheitsbezogenen Lebensqualität. Das Instrument besteht aus fünf Dimensionen, die jeweils zentrale Aspekte der Gesundheit erfassen: Mobilität, Selbstversorgung, alltägliche Tätigkeiten, Schmerzen/Beschwerden sowie Angst/Depression. Jede Dimension wird auf einer fünfstufigen Skala von "keine Probleme" bis "extreme Probleme" bewertet. Zusätzlich enthält das Instrument eine visuelle Analogskala (VAS), auf der Patienten ihren aktuellen Gesundheitszustand von 0 (schlechtester vorstellbarer Gesundheitszustand) bis 100 (bester vorstellbarer Gesundheitszustand) einschätzen.
+Der EQ-5D-5L ist ein generisches Instrument zur Messung der gesundheitsbezogenen Lebensqualität. Das Instrument besteht aus fünf Dimensionen, die jeweils zentrale Aspekte der Gesundheit erfassen: Mobilität, Selbstversorgung, alltägliche Tätigkeiten, Schmerzen/Beschwerden sowie Angst/Depression. Jede Dimension wird auf einer fünfstufigen Skala von “keine Probleme” bis “extreme Probleme” bewertet. Zusätzlich enthält das Instrument eine visuelle Analogskala (VAS), auf der Patienten ihren aktuellen Gesundheitszustand von 0 (schlechtester vorstellbarer Gesundheitszustand) bis 100 (bester vorstellbarer Gesundheitszustand) einschätzen.
 
 Die Auswertung des EQ-5D-5L erfolgt auf drei Ebenen:
 
 * Der **EQ-5D-5L Index** ist ein gewichteter Utility-Score, der auf populationsspezifischen Wertesets basiert und (basierend auf der deutschen Population) Werte zwischen -0.661 und 1.0 annehmen kann. Der Index-Score wird insbesondere für gesundheitsökonomische Berechnungen genutzt.
-* Das **EQ-5D-5L Profil** ist ein fünfstelliger Code, der die Antworten direkt repräsentiert (beispielsweise "11223" für keine Probleme in den ersten beiden Dimensionen und leichte bis moderate Probleme in den weiteren). Er dient häufig als schnelle Zusammenfassung des Gesamtzustands über die fünf verschiedenen Gesundheitsdomänen.
+* Das **EQ-5D-5L Profil** ist ein fünfstelliger Code, der die Antworten direkt repräsentiert (beispielsweise “11223” für keine Probleme in den ersten beiden Dimensionen und leichte bis moderate Probleme in den weiteren). Er dient häufig als schnelle Zusammenfassung des Gesamtzustands über die fünf verschiedenen Gesundheitsdomänen.
 * Die **EQ VAS** stellt die direkte Selbsteinschätzung des individuellen Gesundheitszustands anhand einer Skala von 0-100 dar.
 
 ### FHIR-Implementierung durch Varianten
@@ -40,7 +36,7 @@ Die vollständige Ressource finden Sie in der [Questionnaire-Definition](Questio
 
 #### Collectable-Variante (Datenerfassung)
 
-Die Collectable-Variante ist für die aktive Datenerfassung durch Patienten konzipiert. Sie enthält vollständige Validierungsregeln, Required-Markierungen für alle Items und eine versteckte "Keine Angabe" Option für Situationen, in denen Patienten einzelne Fragen nicht beantworten können oder möchten. Diese Variante wird typischerweise in Patientenportalen oder mobilen Apps eingesetzt und stellt sicher, dass die erfassten Daten vollständig und valide sind.
+Die Collectable-Variante ist für die aktive Datenerfassung durch Patienten konzipiert. Sie enthält vollständige Validierungsregeln, Required-Markierungen für alle Items und eine versteckte “Keine Angabe” Option für Situationen, in denen Patienten einzelne Fragen nicht beantworten können oder möchten. Diese Variante wird typischerweise in Patientenportalen oder mobilen Apps eingesetzt und stellt sicher, dass die erfassten Daten vollständig und valide sind.
 
 Die vollständige Ressource finden Sie in der [Questionnaire-Definition](Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.md).
 
@@ -54,7 +50,7 @@ Die vollständige Ressource finden Sie in der [Questionnaire-Definition](Questio
 
 Die Berechnung der EQ-5D-5L Scores erfolgt auf drei verschiedenen Ebenen, die unterschiedliche Aspekte der Lebensqualität erfassen. Der EQ-5D-5L Index ist der komplexeste Score und erfordert populationsspezifische Wertetabellen. Für die deutsche Population existieren spezifische Koeffizienten, die die gesellschaftlichen Präferenzen für verschiedene Gesundheitszustände widerspiegeln. Die Berechnung erfolgt durch eine nicht-lineare Transformation der fünf Dimensionsantworten unter Berücksichtigung von Interaktionseffekten zwischen den Dimensionen.
 
-Das EQ-5D-5L Profil ist eine direkte Repräsentation der Antworten als fünfstelliger Code. Dieser Code ermöglicht eine schnelle Erfassung des Gesundheitszustands ohne numerische Transformation und eignet sich besonders für die deskriptive Darstellung von Gesundheitszuständen in klinischen Berichten. Die EQ VAS repräsentiert die subjektive Einschätzung des Patienten und wird häufig als Ergänzung zum Index-Score verwendet, um Diskrepanzen zwischen "objektiver" und subjektiver Gesundheitsbewertung zu identifizieren.
+Das EQ-5D-5L Profil ist eine direkte Repräsentation der Antworten als fünfstelliger Code. Dieser Code ermöglicht eine schnelle Erfassung des Gesundheitszustands ohne numerische Transformation und eignet sich besonders für die deskriptive Darstellung von Gesundheitszuständen in klinischen Berichten. Die EQ VAS repräsentiert die subjektive Einschätzung des Patienten und wird häufig als Ergänzung zum Index-Score verwendet, um Diskrepanzen zwischen “objektiver” und subjektiver Gesundheitsbewertung zu identifizieren.
 
 Detaillierte Score-Definitionen finden Sie auf der Seite [EQ-5D-5L Scores](eq-5d-5l-scores.md).
 

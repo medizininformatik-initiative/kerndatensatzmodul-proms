@@ -1,9 +1,5 @@
 # PHQ-9 Observation Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PHQ-9 Observation Example**
-
 ## Beispiel Observation: PHQ-9 Observation Example
 
 -------

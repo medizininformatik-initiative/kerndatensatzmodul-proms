@@ -1,24 +1,20 @@
 # WHODAS 2.0 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **WHODAS 2.0**
-
 ## WHODAS 2.0
 
 ### Clinical Context
 
-The **WHODAS 2.0** (WHO Disability Assessment Schedule 2.0) is the WHO's generic instrument for assessing **functioning and disability** across all conditions, methodologically aligned with the ICF (International Classification of Functioning, Disability and Health). This implementation uses the **12-item short form (self-report)**.
+The **WHODAS 2.0** (WHO Disability Assessment Schedule 2.0) is the WHO’s generic instrument for assessing **functioning and disability** across all conditions, methodologically aligned with the ICF (International Classification of Functioning, Disability and Health). This implementation uses the **12-item short form (self-report)**.
 
 The 12 items cover **six ICF domains**: cognition, mobility, self-care, getting along with people, life activities and participation. They capture impairment over the **past 30 days** on a five-point scale (0 = none, 1 = mild, 2 = moderate, 3 = severe, 4 = extreme or cannot do).
 
 **Scoring and interpretation** (sum score 0–48):
 
-* Simple scoring (WHO "simple scoring"): the sum of the 12 item values (0–4 each), range **0–48**.
+* Simple scoring (WHO “simple scoring”): the sum of the 12 item values (0–4 each), range **0–48**.
 * **Higher values = greater impairment** (a limitation score).
 * The complex, IRT-based WHO scoring (0–100) is not yet represented in this version (follow-up work).
 
-**Placement in the MII PRO module:** PCOR-MII lists WHODAS-12 under the domain "Generic Health" / category "Generic Health Status" together with PROMIS Global Health. A planned conversion of the WHODAS sum score onto the PROMIS Generic/Global Health scale (ConceptMap/CQL) is envisaged as follow-up work.
+**Placement in the MII PRO module:** PCOR-MII lists WHODAS-12 under the domain “Generic Health” / category “Generic Health Status” together with PROMIS Global Health. A planned conversion of the WHODAS sum score onto the PROMIS Generic/Global Health scale (ConceptMap/CQL) is envisaged as follow-up work.
 
 ### FHIR Implementation
 
@@ -43,7 +39,7 @@ The 12 items cover **six ICF domains**: cognition, mobility, self-care, getting 
 * The WHO permits **clinicians to reproduce WHODAS 2.0 for use with their own patients — free of charge and without separate permission**.
 * **Any other use — in particular embedding it in electronic data capture systems** (such as this IG) — **requires a WHO licence agreement** via the WHO Classifications licensing process. This is **free for non-commercial users** and requires online acceptance of a usage agreement.
 * **Translations** additionally require WHO approval.
-* Only the **MII's own FHIR content** (profiles, codes, scoring logic) is under **CC0**; the **WHODAS 2.0 item text remains © WHO**.
+* Only the **MII’s own FHIR content** (profiles, codes, scoring logic) is under **CC0**; the **WHODAS 2.0 item text remains © WHO**.
 
 These terms are recorded machine-readably in the `copyright` element of the Questionnaire and CodeSystem resources.
 

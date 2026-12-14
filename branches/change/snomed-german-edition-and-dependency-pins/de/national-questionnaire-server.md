@@ -1,9 +1,5 @@
 # National Questionnaire Server (Concept 2027) - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **National Questionnaire Server (Concept 2027)**
-
 ## National Questionnaire Server (Concept 2027)
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -34,7 +30,7 @@ Clients lösen über **Canonical URL und Version** auf (`Questionnaire?url=…&v
 1. **Lizenzdurchsetzung an der Quelle.**Tier-B/C-Instrumente (metadata-only, lizenzpflichtig) lassen sich zugriffskontrolliert ausliefern: Metadaten öffentlich, Itemtexte hinter einer Autorisierung, die der Lizenzgeber erteilt — einmal zentral durchgesetzt statt an jedem Standort erhofft. Die WHODAS- und BDI-II-Situationen sind die konkreten Treiber.
 1. **Ein Zuhause für den Scoring-Service.**Kanal B (`Library/$evaluate`) will dort leben, wo die Libraries liegen; die Kolokation macht aus dem Server statt einer Dateiablage den**maßgeblichen Scoring-Endpunkt**.
 1. **Die CAT-Perspektive.**[Computer-adaptives Testen](cat.md)braucht einen Server, der Itembanken und IRT-Parameter hält und`$next-question`beantwortet — dieselbe Infrastruktur, eine Fähigkeit weiter.
-1. **Transparenz im Feld.**Versionsaufgelöster Abruf macht „welche Version ist wo im Einsatz" zur beantwortbaren Frage — die Voraussetzung für gesteuerte linkId-Migrationen wie die des PHQ-9.
+1. **Transparenz im Feld.**Versionsaufgelöster Abruf macht „welche Version ist wo im Einsatz” zur beantwortbaren Frage — die Voraussetzung für gesteuerte linkId-Migrationen wie die des PHQ-9.
 
 ### Architekturskizze — und ein funktionierendes Prototypen-Paar
 

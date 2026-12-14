@@ -1,9 +1,5 @@
 # EORTC QLQ-C30 Appetite Loss Score - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **EORTC QLQ-C30 Appetite Loss Score**
-
 ## Beispiel Observation: EORTC QLQ-C30 Appetite Loss Score
 
 -------

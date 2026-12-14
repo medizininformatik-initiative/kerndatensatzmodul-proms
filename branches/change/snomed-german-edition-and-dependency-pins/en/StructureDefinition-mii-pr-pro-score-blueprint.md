@@ -1,18 +1,6 @@
 # MII PR PRO Score Blueprint / Template - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR PRO Score Blueprint / Template**
-
 ## Resource Profile: MII PR PRO Score Blueprint / Template 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-12-10 | *Computable Name*:MII_PR_PRO_Score_Blueprint |
-
- 
-MII PR PRO Questionnaire, based on the FHIR Structure Data Capture Specification 
 
 The abstract Score Blueprint profile defines the structure of ObservationDefinitions that serve as templates for PRO scores. It describes which scores an instrument produces, including value ranges, units and reference intervals. Concrete score definitions (the PHQ-9 total score, the EQ-5D-5L index and so on) must extend this abstract profile.
 
@@ -35,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -54,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-score-
   "name" : "MII_PR_PRO_Score_Blueprint",
   "title" : "MII PR PRO Score Blueprint / Template",
   "status" : "active",
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

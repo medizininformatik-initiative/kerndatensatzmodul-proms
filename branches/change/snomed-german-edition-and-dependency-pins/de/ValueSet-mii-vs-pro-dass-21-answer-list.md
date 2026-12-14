@@ -1,18 +1,6 @@
 # MII VS PRO DASS-21 Answer List - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO DASS-21 Answer List**
-
 ## ValueSet: MII VS PRO DASS-21 Answer List (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-dass-21-answer-list | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_PRO_DASS_21_Answer_List |
-
- 
-4-point Likert response scale for all DASS-21 items (0 = Did not apply to me at all, 3 = Applied to me very much) 
 
  **References** 
 
@@ -42,7 +30,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "title" : "MII VS PRO DASS-21 Answer List",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

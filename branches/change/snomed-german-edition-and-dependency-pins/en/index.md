@@ -1,14 +1,6 @@
 # Home - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* **Home**
-
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ImplementationGuide/mii-ig-pro | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-10 | *Computable Name*:MII_IG_PRO |
 
 ### Introduction
 

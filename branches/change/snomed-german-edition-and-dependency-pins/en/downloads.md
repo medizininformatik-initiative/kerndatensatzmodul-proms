@@ -1,8 +1,5 @@
 # Downloads - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* **Downloads**
-
 ## Downloads
 
 The following resources are available for download:
@@ -86,7 +83,6 @@ This publication includes IP covered under the following statements.
 
 
 ### Dependencies
-
 
 
 

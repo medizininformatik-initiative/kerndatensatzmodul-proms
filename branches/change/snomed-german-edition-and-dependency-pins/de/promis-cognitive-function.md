@@ -1,9 +1,5 @@
 # PROMIS Cognitive Function SF 4a - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS Cognitive Function SF 4a**
-
 ## PROMIS Cognitive Function SF 4a
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -12,7 +8,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 Die **PROMIS Cognitive Function Short Form 4a** misst die selbstberichtete kognitive Funktion — wahrgenommene geistige Klarheit, Gedächtnis und die Fähigkeit, Tätigkeiten zu verfolgen und zwischen ihnen zu wechseln — mit vier Items über einen Sieben-Tage-Zeitraum. Sie stammt aus der PROMIS-Cognitive-Function-Itembank; die Scores werden auf der gemeinsamen **T-Score-Metrik** berichtet (Mittel 50, SD 10, US-Referenzpopulation).
 
-**Richtung:** Anders als die symptomorientierten PROMIS-Domänen bedeuten **höhere Werte bessere kognitive Funktion** (`increase` in der Health-Correlation-Extension). Die vier Items sind als Probleme formuliert („Mein Denken war langsam") und werden auf einer fünfstufigen Häufigkeitsskala beantwortet, deren Gewichte entsprechend invertiert laufen.
+**Richtung:** Anders als die symptomorientierten PROMIS-Domänen bedeuten **höhere Werte bessere kognitive Funktion** (`increase` in der Health-Correlation-Extension). Die vier Items sind als Probleme formuliert („Mein Denken war langsam”) und werden auf einer fünfstufigen Häufigkeitsskala beantwortet, deren Gewichte entsprechend invertiert laufen.
 
 **Scoring:** Rohwert 4–20 (Summe der vier Itemgewichte), Umrechnung in den T-Score (20–80) über die offizielle Konversionstabelle.
 

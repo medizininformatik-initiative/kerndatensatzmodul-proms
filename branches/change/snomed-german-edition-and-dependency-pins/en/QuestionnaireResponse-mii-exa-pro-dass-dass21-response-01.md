@@ -1,9 +1,5 @@
 # MII EXA PRO DASS-21 Response - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA PRO DASS-21 Response**
-
 ## Example QuestionnaireResponse: MII EXA PRO DASS-21 Response
 
 -------

@@ -1,18 +1,6 @@
 # MII VS PRO EORTC QLQ-C30 Role Functioning Scale - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO EORTC QLQ-C30 Role Functioning Scale**
-
 ## ValueSet: MII VS PRO EORTC QLQ-C30 Role Functioning Scale (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-eortc-qlq-c30-scale-role | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_PRO_EORTC_QLQ_C30_Scale_Role |
-
- 
-4-point response scale for EORTC QLQ-C30 role functioning items 
 
  **References** 
 
@@ -42,7 +30,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "title" : "MII VS PRO EORTC QLQ-C30 Role Functioning Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

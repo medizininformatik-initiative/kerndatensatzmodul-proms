@@ -1,9 +1,5 @@
 # PROMIS-16 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS-16**
-
 ## PROMIS-16
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -48,7 +44,7 @@ Questionnaire/mii-qst-pro-promis-16
 
 #### Score-Berechnung (in dieser Version nicht implementiert)
 
-PROMIS-16 ist eigentlich **"PROMIS-16 Profile v2.1 (PROPr)"** und ist auf die Berechnung des **PROMIS-Präferenz-Scores (PROPr)** ausgelegt — eines einzelnen Utility-Scores (analog zum EQ-5D-Index), der für vergleichende Wirksamkeits- und Kosten-Nutzen-Analysen verwendet wird. Die vollständige Score-Berechnung erfolgt in 3 Stufen:
+PROMIS-16 ist eigentlich **“PROMIS-16 Profile v2.1 (PROPr)”** und ist auf die Berechnung des **PROMIS-Präferenz-Scores (PROPr)** ausgelegt — eines einzelnen Utility-Scores (analog zum EQ-5D-Index), der für vergleichende Wirksamkeits- und Kosten-Nutzen-Analysen verwendet wird. Die vollständige Score-Berechnung erfolgt in 3 Stufen:
 
 1. **8 Domänen-T-Scores**— je Domäne aus einem 5×5-Antwortmusterraster (25 Kombinationen, Pattern-Lookup nach Edelen et al. 2024 Supplement S4)
 1. **PROMIS-Theta-Werte**— IRT-basierte latente Konstrukte je Domäne
@@ -66,7 +62,7 @@ Referenz Score-Methodik: Dewitt B, Feeny D, Fischhoff B, et al. **Estimation of 
 
 ### Implementierungsstand
 
-Alle 16 Items sind in `input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh` mit den offiziellen Wordings aus dem PHO PDF "PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024" implementiert. Die Wordings wurden automatisiert gegen das PCOR-MII Master Item-Level Dictionary verifiziert (`MATCH=15, DIFF=0`).
+Alle 16 Items sind in `input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh` mit den offiziellen Wordings aus dem PHO PDF “PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024” implementiert. Die Wordings wurden automatisiert gegen das PCOR-MII Master Item-Level Dictionary verifiziert (`MATCH=15, DIFF=0`).
 
 Die fünf PROMIS-16-spezifischen LOINC-Codes (Sleep25, Sleep90, SRPPER31-CaPS, PC27r, PC-CaPS3r) sind im FSH-File als TODO markiert — sie müssen noch gegen die offizielle LOINC-Liste verifiziert werden, sobald die PROMIS-16 Panel-Codes in LOINC publiziert sind.
 

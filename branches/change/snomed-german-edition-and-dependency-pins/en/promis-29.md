@@ -1,9 +1,5 @@
 # PROMIS-29 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS-29**
-
 ## PROMIS-29
 
 ### Overview
@@ -85,14 +81,14 @@ Rules that matter for implementers:
 
 #### Two scoring channels (FHIRPath and CQL)
 
-PROMIS-29 is the reference implementation of the module's dual-channel scoring architecture:
+PROMIS-29 is the reference implementation of the module’s dual-channel scoring architecture:
 
 | | | | |
 | :--- | :--- | :--- | :--- |
 | Client | `sdc-questionnaire-calculatedExpression`(FHIRPath) on every score item | in the form filler, live | `collectable + calculatable + displayable` |
 | Server | Library[`mii-lib-pro-promis-29`](Library-mii-lib-pro-promis-29.md)(CQL + pre-compiled ELM), bound via`cqf-library` | `Library/$evaluate`on a server with Clinical Reasoning | `populatable + calculatable + extractable` |
 
-Both channels are **generated from the same two tables** (`scripts/data/promis29-answer-weights.csv`, `scripts/data/promis29-t-score-tables.csv`), so they cannot drift. The CQL define names are the score item `linkId`s (`promis-29-anxiety-tscore` …), which lets a server map item to define without parsing expressions. The library accepts the response either as the `Response` parameter or, following the SDC retrieve pattern, as the most recent completed QuestionnaireResponse of the instrument in the patient's data. The 22 scoring scenarios are executed against both channels in CI (`scripts/promis29-scoring.test.mjs` with fhirpath.js, `scripts/promis29-cql.test.mjs` with cql-execution).
+Both channels are **generated from the same two tables** (`scripts/data/promis29-answer-weights.csv`, `scripts/data/promis29-t-score-tables.csv`), so they cannot drift. The CQL define names are the score item `linkId`s (`promis-29-anxiety-tscore` …), which lets a server map item to define without parsing expressions. The library accepts the response either as the `Response` parameter or, following the SDC retrieve pattern, as the most recent completed QuestionnaireResponse of the instrument in the patient’s data. The 22 scoring scenarios are executed against both channels in CI (`scripts/promis29-scoring.test.mjs` with fhirpath.js, `scripts/promis29-cql.test.mjs` with cql-execution).
 
 ### Language Support
 
@@ -141,7 +137,7 @@ Item `linkId`s follow the PROMIS item IDs of the validation studies (`promis-pfa
 
 #### Known limitations
 
-1. **Partial responses**: a domain with a missing item yields its raw sum of the answered items but no T-score. PROMIS' pro-rating rules for short forms are intentionally not applied; use the item-bank CAT or the CQL channel for imputation strategies.
+1. **Partial responses**: a domain with a missing item yields its raw sum of the answered items but no T-score. PROMIS’ pro-rating rules for short forms are intentionally not applied; use the item-bank CAT or the CQL channel for imputation strategies.
 1. **Group nesting is not optional**: QuestionnaireResponses must keep the domain groups (`PROMIS-29.Anxiety`→ items), because the score expressions address`item.item`and the domain headers carry part of the question meaning.
 
 ### Example QuestionnaireResponse

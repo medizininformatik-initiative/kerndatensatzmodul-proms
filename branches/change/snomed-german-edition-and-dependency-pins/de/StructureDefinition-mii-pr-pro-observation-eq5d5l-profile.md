@@ -1,18 +1,6 @@
 # MII PR PRO Observation EQ-5D-5L Profile - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR PRO Observation EQ-5D-5L Profile**
-
 ## Ressourcenprofil: MII PR PRO Observation EQ-5D-5L Profile ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-eq5d5l-profile | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_PR_PRO_Observation_EQ5D5L_Profile |
-
- 
-Profile for EQ-5D-5L Profile String Observations (e.g., '11111') 
 
 **Usages:**
 
@@ -79,7 +67,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-o
   "title" : "MII PR PRO Observation EQ-5D-5L Profile",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

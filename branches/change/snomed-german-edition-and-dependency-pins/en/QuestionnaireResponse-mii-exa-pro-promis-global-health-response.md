@@ -1,9 +1,5 @@
 # PROMIS Global Health Questionnaire Response Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PROMIS Global Health Questionnaire Response Example**
-
 ## Example QuestionnaireResponse: PROMIS Global Health Questionnaire Response Example
 
 -------

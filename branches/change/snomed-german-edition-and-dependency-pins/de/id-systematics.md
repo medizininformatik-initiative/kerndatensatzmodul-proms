@@ -1,9 +1,5 @@
 # ID Systematics - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **ID Systematics**
-
 ## ID Systematics
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
@@ -19,7 +15,7 @@ Identifier werden in folgenden Kontexten benötigt:
 1. **Fragebogen-Identifikation**: Eindeutige Kennzeichnung einzelner Fragebögen (z.B. PHQ-9, EQ-5D-5L)
 1. **Fragengruppen-Identifikation**: Kennzeichnung von Item-Blöcken/Domänen (z.B. PROMIS-29 Physical Function 4a)
 1. **Item-Identifikation**: Eindeutige Kennzeichnung einzelner Fragen (z.B. EQ-5D-5L Mobility)
-1. **Antwortoptionen-Identifikation**: Kennzeichnung spezifischer Auswahlmöglichkeiten (z.B. "0: Keine Schmerzen")
+1. **Antwortoptionen-Identifikation**: Kennzeichnung spezifischer Auswahlmöglichkeiten (z.B. “0: Keine Schmerzen”)
 1. **Score-Identifikation**: Eindeutige Kennzeichnung von Score-Definitionen (z.B. EQ-5D-VAS-Score)
 1. **Domänen-Identifikation**: Kennzeichnung gesundheitsbezogener Domänen (z.B. Depression, Angst)
 

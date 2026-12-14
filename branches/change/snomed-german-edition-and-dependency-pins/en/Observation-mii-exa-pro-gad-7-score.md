@@ -1,9 +1,5 @@
 # GAD-7 Score Observation Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **GAD-7 Score Observation Example**
-
 ## Example Observation: GAD-7 Score Observation Example
 
 -------

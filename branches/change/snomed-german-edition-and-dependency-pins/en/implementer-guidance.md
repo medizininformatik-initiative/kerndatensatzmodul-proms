@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 Technical guidance for **software vendors and DIC implementers**: form renderers, EHR/KIS integrations, ePRO apps and ETL pipelines that produce or consume resources of the PRO module.
@@ -32,6 +28,6 @@ The questionnaires use SDC rendering and behaviour extensions (calculated expres
 ### Getting the artefacts
 
 * **Package (build time, reproducible):** `fhir install de.medizininformatikinitiative.kerndatensatz.pros@<version>`
-* **Rendered artefacts (human review):** this IG's [Artifacts](artifacts.md) pages
+* **Rendered artefacts (human review):** this IG’s [Artifacts](artifacts.md) pages
 * A runtime distribution channel is on the roadmap: [National questionnaire server](national-questionnaire-server.md).
 

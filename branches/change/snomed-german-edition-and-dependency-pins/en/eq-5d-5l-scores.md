@@ -1,9 +1,5 @@
 # EQ-5D-5L Scores - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **EQ-5D-5L Scores**
-
 ## EQ-5D-5L Scores
 
 The EQ-5D-5L generates three different score types that capture different aspects of health-related quality of life. These scores are specified through ObservationDefinitions and can be extracted from QuestionnaireResponse data.
@@ -55,7 +51,7 @@ The Profile is a five-digit numeric combination (e.g., 21234) that represents th
 | **Title** | MII ObsDef PRO Score EQ-5D-5L Profile |
 | **MII Code** | euroqol-eq5d5l-profile |
 | **Data Type** | String |
-| **Format** | 5-digit number (e.g., "21234") |
+| **Format** | 5-digit number (e.g., “21234”) |
 | **Interpretation** | Each digit (1-5) represents severity in one dimension |
 
 ### Calculation Methodology
@@ -104,15 +100,15 @@ The ObservationDefinition resources specify the measurement methodology and refe
 #### Implemented ObservationDefinitions:
 
 * **EQ-5D-5L Index**: `mii-obsdef-pro-score-eq5d5l-index` 
-* SNOMED: 736534008 "EuroQol five dimension five level index value"
+* SNOMED: 736534008 “EuroQol five dimension five level index value”
 * Value range: -0.661 to 1.000
  
 * **EQ-5D-5L VAS**: `mii-obsdef-pro-score-eq5d5l-vas` 
-* SNOMED: 736535009 "EuroQol visual analogue score"
+* SNOMED: 736535009 “EuroQol visual analogue score”
 * Value range: 0 to 100
  
 * **EQ-5D-5L Profile**: `mii-obsdef-pro-score-eq5d5l-profile` 
-* Format: 5-digit number (e.g., "21234")
+* Format: 5-digit number (e.g., “21234”)
  
 
 These ObservationDefinitions are referenced by the Observation profiles via the `instantiates` element.

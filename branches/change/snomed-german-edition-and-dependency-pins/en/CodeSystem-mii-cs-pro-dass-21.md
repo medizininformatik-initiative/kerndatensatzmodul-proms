@@ -1,18 +1,6 @@
 # MII CS PRO DASS-21 Response Scale and Item Codes - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS PRO DASS-21 Response Scale and Item Codes**
-
 ## CodeSystem: MII CS PRO DASS-21 Response Scale and Item Codes (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-dass-21 | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-12-10 | *Computable Name*:MII_CS_PRO_DASS_21 |
-
- 
-CodeSystem for the Depression Anxiety Stress Scales - Short Form (DASS-21) with answer codes, item codes, and multilingual support (English primary, German translations from Nilges & Essau 2015) 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -36,7 +24,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS PRO DASS-21 Response Scale and Item Codes",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,9 +1,5 @@
 # PROMIS Depression T-Score, derived from BDI-II Observation Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PROMIS Depression T-Score, derived from BDI-II Observation Example**
-
 ## Example Observation: PROMIS Depression T-Score, derived from BDI-II Observation Example
 
 -------

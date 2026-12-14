@@ -1,9 +1,5 @@
 # Oncology Base Screening - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **Oncology Base Screening**
-
 ## Oncology Base Screening
 
 ### Overview
@@ -121,7 +117,7 @@ The Oncology Base Screening references the existing [PRO-CTCAE CodeSystem](CodeS
 
 ### Literature
 
-1. **Basch E, Reeve BB, Mitchell SA, et al.** (2014) **Development of the National Cancer Institute's Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE)** Journal of the National Cancer Institute. 106(9):dju244 (DOI 10.1093/jnci/dju244)
+1. **Basch E, Reeve BB, Mitchell SA, et al.** (2014) **Development of the National Cancer Institute’s Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE)** Journal of the National Cancer Institute. 106(9):dju244 (DOI 10.1093/jnci/dju244)
 1. **National Cancer Institute (2025)** **PRO-CTCAE Item Library v1.0 — German translation** healthcaredelivery.cancer.gov/pro-ctcae
 1. **Hamacher S, Hellmich M, Lorenz C, et al.** (2023) **Developing tumor-specific PRO-CTCAE item sets — methodological approach and example for breast cancer patients in Germany** BMC Cancer. 23:638 (DOI 10.1186/s12885-023-11115-7)
 

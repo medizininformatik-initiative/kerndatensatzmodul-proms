@@ -1,10 +1,10 @@
 MII_IG_PRO : Validation Results
 =========================================
 
-err = 75, warn = 1071, info = 5184, broken links = 26
-IG Publisher Version: 3.0.7 Out of date - current version is null
-Generated Thu Dec 10 18:51:45 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro)
- Build Errors : 30 / 87 / 0
+err = 79, warn = 1016, info = 5184, broken links = 26
+IG Publisher Version: 3.0.7 Out of date - current version is 3.0.11
+Generated Mon Dec 14 20:37:10 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro)
+ Build Errors : 32 / 33 / 0
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Bundle-mii-exa-pro-bdi-ii-bundle : 0 / 11 / 75
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Bundle-mii-exa-pro-eortc-qlq-c30-bundle : 0 / 31 / 115
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Bundle-mii-exa-pro-phq-9-bundle : 0 / 3 / 39
@@ -28,8 +28,8 @@ Generated Thu Dec 10 18:51:45 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ConceptMap-mii-cm-pro-gad-7-linkids : 0 / 7 / 2
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ConceptMap-mii-cm-pro-phq-9-linkid-migration : 0 / 7 / 2
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ConceptMap-mii-cm-pro-trigger-event-type-to-wales : 0 / 3 / 8
- /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ImplementationGuide-mii-ig-pro : 0 / 6 / 120
- /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Library-mii-lib-pro-promis-29 : 2 / 5 / 4
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ImplementationGuide-mii-ig-pro : 4 / 6 / 120
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Library-mii-lib-pro-promis-29 : 0 / 5 / 4
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-bdi-ii-observation : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-dass-dass21-score-anxiety-equiv : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-dass-dass21-score-anxiety-raw : 0 / 2 / 3
@@ -257,7 +257,7 @@ Generated Thu Dec 10 18:51:45 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ValueSet-mii-vs-pro-ssd-12-answers : 0 / 3 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ValueSet-mii-vs-pro-trigger-event-type : 0 / 2 / 5
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ValueSet-mii-vs-pro-whodas-12-answer-list : 0 / 2 / 3
- /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/input/resources/Parameters-expansion-manifest : 0 / 1 / 1
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/input/resources/Parameters-expansion-manifest : 0 / 0 / 1
 </table>
 
 == n/a ==
@@ -265,6 +265,8 @@ WARNING: ImplementationGuide: The IG's repository has 69 scripts or programs in 
 ERROR: ImplementationGuide: The IG's repository has 9 scripts or programs in its root folder (/home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, expand-valuesets.js. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /home/runner/work/_temp/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
 ERROR: ImplementationGuide/mii-ig-pro: This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-backport.r4#1.1.0' is for FHIR version 4.0.0
 WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.pros
+ERROR: There are multiple resources with the same title [MII QST PRO EQ-5D-5L].  This is not allowed because it produces duplicate entries in the table of contents.
+ERROR: There are multiple resources with the same title [MII VS PRO BDI-II].  This is not allowed because it produces duplicate entries in the table of contents.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/mii-exa-pro-bdi-ii-observation.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/mii-exa-pro-eortc-qlq-c30-observation-ap.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/mii-exa-pro-eortc-qlq-c30-observation-cf.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
@@ -295,88 +297,34 @@ WARNING: Unable to find ImplementationGuide.definition.resource.description for 
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource QuestionnaireResponse/mii-exa-pro-ssd-12-response.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource QuestionnaireResponse/mii-exa-pro-wi-7-response.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Parameters/mii-param-pro-manifest.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-ex-pro-collection-context.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 1596 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-ex-pro-questionnaire-capabilities.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 1434 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-ex-pro-score-score-health-correlation.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 1018 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-lm-pro.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 7073 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-depression-t-score.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3641 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-observation-bdi-ii.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3796 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-observation-eq5d5l-index.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3887 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-observation-eq5d5l-profile.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3228 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3730 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-observation-phq-15.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3806 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-observation-phq-9.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3806 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-observation-whodas12.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3772 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-29-anxiety-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-29-depression-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-29-fatigue-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-29-pain-intensity.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-29-pain-interference-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-29-physical-function-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-29-sleep-disturbance-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-29-social-function-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-raw-score.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 4064 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3746 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3807 column 13
-ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 552, column 281: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/rendering.html#hidden' for "SDC implementation guide" cannot be resolved
-ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 658, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
-ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 681, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
-ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1072, column 281: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/rendering.html#hidden' for "SDC implementation guide" cannot be resolved
-ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1217, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
-ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1248, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-questionnaire-response.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 4295 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-questionnaire.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 6635 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-score-blueprint.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3713 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/StructureDefinition-mii-pr-pro-score-instance.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3551 column 13
-ERROR: de/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 342, column 8: The link 'full-ig.zip' for "Vollständiger IG (zip)" cannot be resolved
-ERROR: de/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 350, column 8: The link 'package.tgz' for "Paket (tgz)" cannot be resolved
-ERROR: de/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 368, column 12: The link 'definitions.json.zip' for "Definitionen (JSON)" cannot be resolved
-ERROR: de/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 369, column 12: The link 'examples.json.zip' for "Beispiele (JSON)" cannot be resolved
-ERROR: de/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 373, column 12: The link 'definitions.xml.zip' for "Definitionen (XML)" cannot be resolved
-ERROR: de/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 374, column 12: The link 'examples.xml.zip' for "Beispiele (XML)" cannot be resolved
+ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 557, column 281: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/rendering.html#hidden' for "SDC implementation guide" cannot be resolved
+ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 663, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
+ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 686, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
+ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1079, column 281: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/rendering.html#hidden' for "SDC implementation guide" cannot be resolved
+ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1224, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
+ERROR: de/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1255, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 345, column 8: The link 'full-ig.zip' for "Vollständiger IG (zip)" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 353, column 8: The link 'package.tgz' for "Paket (tgz)" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 371, column 12: The link 'definitions.json.zip' for "Definitionen (JSON)" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 372, column 12: The link 'examples.json.zip' for "Beispiele (JSON)" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 376, column 12: The link 'definitions.xml.zip' for "Definitionen (XML)" cannot be resolved
+ERROR: de/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 377, column 12: The link 'examples.xml.zip' for "Beispiele (XML)" cannot be resolved
 ERROR: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/de/index.html: The page skips a heading level: <h5> 'Softwarehersteller und Implementierende' follows <h3> 'Zielgruppen' (id=zielgruppen), so it should be <h4>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: de/promis-29.html#/html/body/div/div/div/div/div/ul/li/a at Line 480, column 157: The link 'reviews/promis-29.html' for "PROM-Review-Seite" cannot be resolved
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-ex-pro-collection-context.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 1588 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-ex-pro-questionnaire-capabilities.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 1426 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-ex-pro-score-score-health-correlation.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 1010 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-lm-pro.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 7065 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-depression-t-score.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3633 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-observation-bdi-ii.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3788 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-observation-eq5d5l-index.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3879 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-observation-eq5d5l-profile.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3220 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-observation-eq5d5l-vas.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3722 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-observation-phq-15.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3798 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-observation-phq-9.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3798 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-observation-whodas12.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3764 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-29-anxiety-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-29-depression-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-29-fatigue-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-29-pain-intensity.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-29-pain-interference-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-29-physical-function-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-29-sleep-disturbance-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-29-social-function-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-raw-score.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 4056 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-cognitive-function-sf4a-tscore.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3738 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-promis-depression-sf4a-raw-score.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3799 column 13
-ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 552, column 281: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/rendering.html#hidden' for "SDC implementation guide" cannot be resolved
-ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 658, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
-ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 681, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
-ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1072, column 281: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/rendering.html#hidden' for "SDC implementation guide" cannot be resolved
-ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1217, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
-ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1248, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-questionnaire-response.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 4287 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-questionnaire.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 6627 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-score-blueprint.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3705 column 13
-WARNING: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/StructureDefinition-mii-pr-pro-score-instance.html: The html source is not well formed: Found "</p>" expecting "</div>" at line 3543 column 13
-ERROR: en/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 336, column 8: The link 'full-ig.zip' for "Full IG (zip)" cannot be resolved
-ERROR: en/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 344, column 8: The link 'package.tgz' for "Package (tgz)" cannot be resolved
-ERROR: en/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 362, column 12: The link 'definitions.json.zip' for "Definitions (JSON)" cannot be resolved
-ERROR: en/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 363, column 12: The link 'examples.json.zip' for "Examples (JSON)" cannot be resolved
-ERROR: en/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 367, column 12: The link 'definitions.xml.zip' for "Definitions (XML)" cannot be resolved
-ERROR: en/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 368, column 12: The link 'examples.xml.zip' for "Examples (XML)" cannot be resolved
+ERROR: de/promis-29.html#/html/body/div/div/div/div/div/ul/li/a at Line 496, column 157: The link 'reviews/promis-29.html' for "PROM-Review-Seite" cannot be resolved
+ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 557, column 281: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/rendering.html#hidden' for "SDC implementation guide" cannot be resolved
+ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 663, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
+ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 686, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
+ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1079, column 281: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/rendering.html#hidden' for "SDC implementation guide" cannot be resolved
+ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1224, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
+ERROR: en/StructureDefinition-mii-pr-pro-questionnaire-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/p/a at Line 1255, column 93: The link 'http://hl7.org/fhir/uv/sdc/2025Jan/behavior.html#itemWeight' for "SDC implementation guide" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 338, column 8: The link 'full-ig.zip' for "Full IG (zip)" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/ul/li/a at Line 346, column 8: The link 'package.tgz' for "Package (tgz)" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 364, column 12: The link 'definitions.json.zip' for "Definitions (JSON)" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 365, column 12: The link 'examples.json.zip' for "Examples (JSON)" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 369, column 12: The link 'definitions.xml.zip' for "Definitions (XML)" cannot be resolved
+ERROR: en/downloads.html#/html/body/div/div/div/div/div/table/tbody/tr/td/a at Line 370, column 12: The link 'examples.xml.zip' for "Examples (XML)" cannot be resolved
 ERROR: /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/output/en/index.html: The page skips a heading level: <h5> 'Software vendors and implementers' follows <h3> 'Target audience' (id=target-audience), so it should be <h4>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: en/promis-29.html#/html/body/div/div/div/div/div/ul/li/a at Line 473, column 156: The link 'reviews/promis-29.html' for "PROM review page" cannot be resolved
+ERROR: en/promis-29.html#/html/body/div/div/div/div/div/ul/li/a at Line 488, column 156: The link 'reviews/promis-29.html' for "PROM review page" cannot be resolved
 WARNING: 5: An HTML fragment from the set [expansion-params.xhtml, expansion-params.xhtml] is not included anywhere in the produced implementation guide
 
 
@@ -1916,6 +1864,10 @@ WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.extension[3].extens
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[0].uri: A definition could not be found for Canonical URL 'http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4'
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[7].uri: A definition could not be found for Canonical URL 'http://fhir.org/packages/de.gematik.isik/ImplementationGuide/de.gematik.isik'
+ERROR: ImplementationGuide/mii-ig-pro: ImplementationGuide.definition.extension[24].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ERROR: ImplementationGuide/mii-ig-pro: ImplementationGuide.definition.extension[24].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
+ERROR: ImplementationGuide/mii-ig-pro: ImplementationGuide.definition.extension[25].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ERROR: ImplementationGuide/mii-ig-pro: ImplementationGuide.definition.extension[25].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[0]: The canonical URL http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4 doesn't point to an actual ImplementationGuide resource
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.dependsOn[7]: The canonical URL http://fhir.org/packages/de.gematik.isik/ImplementationGuide/de.gematik.isik doesn't point to an actual ImplementationGuide resource
 INFORMATION: ImplementationGuide/mii-ig-pro: ImplementationGuide.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -1952,9 +1904,7 @@ INFORMATION: Resource: The resource ImplementationGuide/mii-ig-pro could usefull
 
 == fsh-generated/resources/Library-mii-lib-pro-promis-29.json ==
 INFORMATION: Library.dataRequirement[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse to 4.0.1
-ERROR: Library/mii-lib-pro-promis-29: Library.text.div: The URL is not valid because '(URL is empty)': 
-WARNING: Library/mii-lib-pro-promis-29: Library.text.div: The XHTML  the resource contains more than one node for each of the following node ids and anchor names: cql-content (2x)
-ERROR: Library/mii-lib-pro-promis-29: Library.text.div: Hyperlink at 'div/div/div/table/tr/td/ul/li/a' for '' is empty
+WARNING: Library/mii-lib-pro-promis-29: Library.text.div: The XHTML  the resource contains more than one node for each of the following node ids and anchor names: cql-content (2x), metadata (2x), parameters (2x), related-artifacts (2x)
 INFORMATION: Library/mii-lib-pro-promis-29: Library.extension[4].value.ofType(code): Reference to draft CodeSystem http://hl7.org/fhir/CodeSystem/knowledge-representation-level|5.0.0 from active ValueSet http://hl7.org/fhir/ValueSet/knowledge-representation-level|5.0.0
 WARNING: Library/mii-lib-pro-promis-29: Library.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 WARNING: Library/mii-lib-pro-promis-29: Library.content[0].contentType.code: Unknown Code 'text/cql' in the CodeSystem 'urn:ietf:bcp:13' version '6.0.0' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
@@ -3943,49 +3893,49 @@ INFORMATION: QuestionnaireResponse/promis29-social-teilantwort-guard: Questionna
 
 
 == fsh-generated/resources/SearchParameter-mii-sp-pro-observationdefinition-code.json ==
-INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0-ballot
+INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0
 INFORMATION: SearchParameter/mii-sp-pro-observationdefinition-code: SearchParameter.extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: SearchParameter/mii-sp-pro-observationdefinition-code: SearchParameter.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource SearchParameter/mii-sp-pro-observationdefinition-code could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/SearchParameter-mii-sp-pro-observationdefinition-health-correlation.json ==
-INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0-ballot
+INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0
 INFORMATION: SearchParameter/mii-sp-pro-observationdefinition-health-correlation: SearchParameter.extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: SearchParameter/mii-sp-pro-observationdefinition-health-correlation: SearchParameter.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource SearchParameter/mii-sp-pro-observationdefinition-health-correlation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/SearchParameter-mii-sp-pro-observationdefinition-interval-category.json ==
-INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0-ballot
+INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0
 INFORMATION: SearchParameter/mii-sp-pro-observationdefinition-interval-category: SearchParameter.extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: SearchParameter/mii-sp-pro-observationdefinition-interval-category: SearchParameter.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource SearchParameter/mii-sp-pro-observationdefinition-interval-category could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/SearchParameter-mii-sp-pro-observationdefinition-permitted-datatype.json ==
-INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0-ballot
+INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0
 INFORMATION: SearchParameter/mii-sp-pro-observationdefinition-permitted-datatype: SearchParameter.extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: SearchParameter/mii-sp-pro-observationdefinition-permitted-datatype: SearchParameter.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource SearchParameter/mii-sp-pro-observationdefinition-permitted-datatype could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/SearchParameter-mii-sp-pro-observationdefinition-preferred-report-name.json ==
-INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0-ballot
+INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0
 INFORMATION: SearchParameter/mii-sp-pro-observationdefinition-preferred-report-name: SearchParameter.extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: SearchParameter/mii-sp-pro-observationdefinition-preferred-report-name: SearchParameter.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource SearchParameter/mii-sp-pro-observationdefinition-preferred-report-name could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/SearchParameter-mii-sp-pro-observationdefinition-unit.json ==
-INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0-ballot
+INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0
 INFORMATION: SearchParameter/mii-sp-pro-observationdefinition-unit: SearchParameter.extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: SearchParameter/mii-sp-pro-observationdefinition-unit: SearchParameter.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource SearchParameter/mii-sp-pro-observationdefinition-unit could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/SearchParameter-mii-sp-pro-questionnaire-capabilities.json ==
-INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0-ballot
+INFORMATION: SearchParameter.meta.profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter to 2027.0.0
 INFORMATION: SearchParameter/mii-sp-pro-questionnaire-capabilities: SearchParameter.extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/spdx-license|84728b7
 WARNING: SearchParameter/mii-sp-pro-questionnaire-capabilities: SearchParameter.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource SearchParameter/mii-sp-pro-questionnaire-capabilities could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
@@ -7375,6 +7325,5 @@ WARNING: Resource: The resource ValueSet/mii-vs-pro-whodas-12-answer-list should
 
 
 == input/resources/Parameters-expansion-manifest.json ==
-WARNING: Parameters/mii-param-pro-manifest: Parameters.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0-ballot', found versions: 2.0.0 (from hl7.fhir.uv.crmi#2.0.0), 3.0.0-ballot (from hl7.fhir.uv.crmi#3.0.0-ballot). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters' to 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters|3.0.0-ballot'
 
 

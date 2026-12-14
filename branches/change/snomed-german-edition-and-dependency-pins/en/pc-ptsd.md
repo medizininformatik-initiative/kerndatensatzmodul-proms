@@ -1,16 +1,12 @@
 # PC-PTSD - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PC-PTSD**
-
 ## PC-PTSD
 
 ### Clinical Context
 
 The **PC-PTSD (Primary Care PTSD Screen)** is a brief screen for **post-traumatic stress disorder** in primary care. Four yes/no questions cover the core domains of re-experiencing, avoidance, hyperarousal and emotional numbing — with reference to a distressing event previously experienced.
 
-**Scoring and interpretation** (sum score 0–4): each "yes" answer counts one point. A score of **three or more** is commonly treated as positive and warrants further diagnostic work-up.
+**Scoring and interpretation** (sum score 0–4): each “yes” answer counts one point. A score of **three or more** is commonly treated as positive and warrants further diagnostic work-up.
 
 > **Important distinction:** the **four-item version** is represented here, as collected in PCOR-MII. It must be distinguished from the newer **PC-PTSD-5** for DSM-5 with five items, for which LOINC carries its own codes (`102010-6`, `LP436025-3`). The two are separate instruments and must not be conflated.
 

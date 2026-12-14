@@ -1,9 +1,5 @@
 # Terminology Strategies - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Terminology Strategies**
-
 ## Terminology Strategies
 
 ### Overview of Terminology Approaches
@@ -258,7 +254,7 @@ CodeSystem: MyCodeSystem
 
 The choice of terminology strategy is a **strategic architectural decision** that significantly impacts the long-term maintainability, interoperability, and scalability of PRO implementations.
 
-**Guiding principle**: "International standards first, MII terminology where necessary, simple inline where appropriate"
+**Guiding principle**: “International standards first, MII terminology where necessary, simple inline where appropriate”
 
 This strategy enables leveraging the advantages of international interoperability while simultaneously addressing the specific requirements of the German healthcare system.
 

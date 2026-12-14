@@ -1,9 +1,5 @@
 # Domain-based Scoring - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Scoring**](scoring.md)
-* **Domain-based Scoring**
-
 ## Domain-based Scoring
 
 ### Overview
@@ -110,8 +106,8 @@ Riazy et al. (2025) provide comprehensive reference data from 29 European countr
 
 The figure shows the characteristic curves of Item Response Theory:
 
-* At low trait levels (e.g., low depression), the probability of "Never" is highest
-* With increasing trait levels, probabilities shift toward "Rarely", "Often", and finally "Always"
+* At low trait levels (e.g., low depression), the probability of “Never” is highest
+* With increasing trait levels, probabilities shift toward “Rarely”, “Often”, and finally “Always”
 * The overlap regions indicate uncertainty zones where different responses are equally probable
 
 IRT advantages:
@@ -177,9 +173,9 @@ The item banking concept enables:
 * **Population-specific item selection**: Different items for clinical samples vs. the general population
 * **Adaptive measurement**: Items are selected based on estimated ability
 * **Examples in the figure**: 
-* Easy items (left): "dress yourself?", "get up from a chair?", "brush your teeth?"
-* Medium items (center): "take a short walk?", "carry a shopping bag?"
-* Difficult items (right): "run 5 km?", "climb over an obstacle?", "participate in a triathlon?"
+* Easy items (left): “dress yourself?”, “get up from a chair?”, “brush your teeth?”
+* Medium items (center): “take a short walk?”, “carry a shopping bag?”
+* Difficult items (right): “run 5 km?”, “climb over an obstacle?”, “participate in a triathlon?”
  
 
 This adaptive strategy enables precise measurement across the full ability spectrum with minimal patient burden.

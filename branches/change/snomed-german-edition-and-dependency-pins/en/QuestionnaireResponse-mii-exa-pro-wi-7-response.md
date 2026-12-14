@@ -1,9 +1,5 @@
 # WI-7 Questionnaire Response Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **WI-7 Questionnaire Response Example**
-
 ## Example QuestionnaireResponse: WI-7 Questionnaire Response Example
 
 -------

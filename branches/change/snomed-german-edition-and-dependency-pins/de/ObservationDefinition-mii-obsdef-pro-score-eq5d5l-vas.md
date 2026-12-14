@@ -1,10 +1,6 @@
 # MII ObsDef PRO Score EQ-5D-5L VAS - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII ObsDef PRO Score EQ-5D-5L VAS**
-
-## ObservationDefinition: MII ObsDef PRO Score EQ-5D-5L VAS
+## ObservationDefinition: MII ObsDef PRO Score EQ-5D-5L VAS 
 
 -------
 

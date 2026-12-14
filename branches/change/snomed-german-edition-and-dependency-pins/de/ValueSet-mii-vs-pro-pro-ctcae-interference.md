@@ -1,18 +1,6 @@
 # MII VS PRO PRO-CTCAE Interference Scale - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO PRO-CTCAE Interference Scale**
-
 ## ValueSet: MII VS PRO PRO-CTCAE Interference Scale (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-interference | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_PRO_PRO_CTCAE_Interference |
-
- 
-5-point interference response scale for PRO-CTCAE items (0=Not at all, 4=Very much) 
 
  **References** 
 
@@ -43,7 +31,7 @@
   "title" : "MII VS PRO PRO-CTCAE Interference Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

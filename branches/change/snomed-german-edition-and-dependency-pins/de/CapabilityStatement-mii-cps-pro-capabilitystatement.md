@@ -1,18 +1,6 @@
 # MII CPS PRO CapabilityStatement - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS PRO CapabilityStatement**
-
 ## CapabilityStatement: MII CPS PRO CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CapabilityStatement/mii-cps-pro-capabilitystatement | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-07-07 | *Maschinenlesbarer Name*:MII_CPS_PRO_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul PRO der Medizininformatik Initiative zu implementieren. 
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-pro-capabilitystatement.openapi.json) | [Download](../mii-cps-pro-capabilitystatement.openapi.json) 
 

@@ -1,9 +1,5 @@
 # BDI-II Transaction Bundle Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **BDI-II Transaction Bundle Example**
-
 ## Example Bundle: BDI-II Transaction Bundle Example
 
 

@@ -1,9 +1,5 @@
 # PC-PTSD Score Observation Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PC-PTSD Score Observation Example**
-
 ## Beispiel Observation: PC-PTSD Score Observation Example
 
 -------

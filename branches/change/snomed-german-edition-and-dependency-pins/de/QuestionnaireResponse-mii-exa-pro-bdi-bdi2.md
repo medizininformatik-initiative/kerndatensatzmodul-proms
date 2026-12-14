@@ -1,9 +1,5 @@
 # MII EXA PRO BDI-II - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA PRO BDI-II**
-
 ## Beispiel QuestionnaireResponse: MII EXA PRO BDI-II
 
 -------

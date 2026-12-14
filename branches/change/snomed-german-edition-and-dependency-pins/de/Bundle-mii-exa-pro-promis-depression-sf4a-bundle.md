@@ -1,9 +1,5 @@
 # MII EXA PRO PROMIS Depression SF 4a Bundle - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA PRO PROMIS Depression SF 4a Bundle**
-
 ## Beispiel Bundle: MII EXA PRO PROMIS Depression SF 4a Bundle
 
 

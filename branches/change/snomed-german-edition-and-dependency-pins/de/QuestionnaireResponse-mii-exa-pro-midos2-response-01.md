@@ -1,9 +1,5 @@
 # MII EXA PRO MIDOS2 Response - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA PRO MIDOS2 Response**
-
 ## Beispiel QuestionnaireResponse: MII EXA PRO MIDOS2 Response
 
 -------

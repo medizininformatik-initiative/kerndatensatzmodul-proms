@@ -1,9 +1,5 @@
 # EORTC QLQ-C30 Constipation Score - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **EORTC QLQ-C30 Constipation Score**
-
 ## Beispiel Observation: EORTC QLQ-C30 Constipation Score
 
 -------

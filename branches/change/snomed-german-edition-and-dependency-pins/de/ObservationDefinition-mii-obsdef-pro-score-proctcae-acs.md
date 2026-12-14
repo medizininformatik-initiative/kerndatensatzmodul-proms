@@ -1,10 +1,6 @@
 # PRO-CTCAE Average Composite Score (ACS) - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PRO-CTCAE Average Composite Score (ACS)**
-
-## ObservationDefinition: PRO-CTCAE Average Composite Score (ACS)
+## ObservationDefinition: PRO-CTCAE Average Composite Score (ACS) 
 
 -------
 

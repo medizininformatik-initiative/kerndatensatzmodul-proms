@@ -1,9 +1,5 @@
 # EQ-5D-5L - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **EQ-5D-5L**
-
 ## EQ-5D-5L
 
 ### Architectural Pattern: Variant Architecture
@@ -12,12 +8,12 @@ The EQ-5D-5L demonstrates the separation of capabilities into specialized varian
 
 ### Clinical Context
 
-The EQ-5D-5L is a generic instrument for measuring health-related quality of life. The instrument consists of five dimensions that each capture key aspects of health: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression. Each dimension is rated on a five-level scale from "no problems" to "extreme problems." Additionally, the instrument includes a visual analogue scale (VAS) on which patients rate their current health status from 0 (worst imaginable health state) to 100 (best imaginable health state).
+The EQ-5D-5L is a generic instrument for measuring health-related quality of life. The instrument consists of five dimensions that each capture key aspects of health: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression. Each dimension is rated on a five-level scale from “no problems” to “extreme problems.” Additionally, the instrument includes a visual analogue scale (VAS) on which patients rate their current health status from 0 (worst imaginable health state) to 100 (best imaginable health state).
 
 The EQ-5D-5L is evaluated at three levels:
 
 * The **EQ-5D-5L Index** is a weighted utility score based on population-specific value sets that (based on the German population) can range from -0.661 to 1.0. The index score is primarily used for health economic calculations.
-* The **EQ-5D-5L Profile** is a five-digit code that directly represents the responses (e.g., "11223" for no problems in the first two dimensions and mild to moderate problems in the remaining ones). It is frequently used as a quick summary of overall status across the five health domains.
+* The **EQ-5D-5L Profile** is a five-digit code that directly represents the responses (e.g., “11223” for no problems in the first two dimensions and mild to moderate problems in the remaining ones). It is frequently used as a quick summary of overall status across the five health domains.
 * The **EQ VAS** represents the direct self-assessment of individual health status on a scale of 0-100.
 
 ### FHIR Implementation through Variants
@@ -38,7 +34,7 @@ See the [Questionnaire definition](Questionnaire-mii-qst-pro-euroqol-eq5d5l-disp
 
 #### Collectable Variant (Data Collection)
 
-The collectable variant is designed for active data collection by patients. It includes complete validation rules, required markings for all items, and a hidden "no answer" option for situations where patients cannot or do not wish to answer individual questions. This variant is typically deployed in patient portals or mobile apps and ensures that captured data is complete and valid.
+The collectable variant is designed for active data collection by patients. It includes complete validation rules, required markings for all items, and a hidden “no answer” option for situations where patients cannot or do not wish to answer individual questions. This variant is typically deployed in patient portals or mobile apps and ensures that captured data is complete and valid.
 
 See the [Questionnaire definition](Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.md) for the full resource.
 
@@ -52,7 +48,7 @@ See the [Questionnaire definition](Questionnaire-mii-qst-pro-euroqol-eq5d5l-answ
 
 The calculation of EQ-5D-5L scores takes place at three different levels that capture different aspects of quality of life. The EQ-5D-5L Index is the most complex score and requires population-specific value tables. For the German population, specific coefficients exist that reflect societal preferences for different health states. The calculation is performed through a non-linear transformation of the five dimension responses, taking into account interaction effects between dimensions.
 
-The EQ-5D-5L Profile is a direct representation of the responses as a five-digit code. This code enables quick identification of health status without numerical transformation and is particularly suitable for descriptive presentation of health states in clinical reports. The EQ VAS represents the patient's subjective assessment and is frequently used as a complement to the index score to identify discrepancies between "objective" and subjective health ratings.
+The EQ-5D-5L Profile is a direct representation of the responses as a five-digit code. This code enables quick identification of health status without numerical transformation and is particularly suitable for descriptive presentation of health states in clinical reports. The EQ VAS represents the patient’s subjective assessment and is frequently used as a complement to the index score to identify discrepancies between “objective” and subjective health ratings.
 
 For detailed score definitions, see the [EQ-5D-5L Scores](eq-5d-5l-scores.md) page.
 

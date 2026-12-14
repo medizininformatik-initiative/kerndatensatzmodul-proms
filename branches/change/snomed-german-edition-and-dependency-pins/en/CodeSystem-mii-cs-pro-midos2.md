@@ -1,19 +1,6 @@
 # MII CS PRO MIDOS2 Items and Response Scales - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS PRO MIDOS2 Items and Response Scales**
-
 ## CodeSystem: MII CS PRO MIDOS2 Items and Response Scales (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2 | *Version*:2027.0.0-ballot.2 |
-| Draft as of 2026-12-10 | *Computable Name*:MII_CS_PRO_MIDOS2 |
-| **Copyright/Legal**: MIDOS2 ist ein Instrument der Deutschen Gesellschaft für Palliativmedizin (DGP), frei verwendbar für klinische und Forschungszwecke. | |
-
- 
-CodeSystem for the Minimal Documentation System v2 (MIDOS2) — German palliative care symptom screening instrument. Contains item codes, DGP-4-stufige Severity-Skala, and 4-stufige Wohlbefinden-Skala. German primary language, English translations as designations. 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -38,7 +25,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS PRO MIDOS2 Items and Response Scales",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

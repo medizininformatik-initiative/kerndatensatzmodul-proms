@@ -1,18 +1,6 @@
 # MII VS PRO Trigger Event Type - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO Trigger Event Type**
-
 ## ValueSet: MII VS PRO Trigger Event Type 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type | *Version*:2027.0.0-ballot.2 |
-| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_VS_PRO_Trigger_Event_Type |
-
- 
-Triggering events of a PRO collection (collection context, HDB-1030): the event-axis concepts of MII CS PRO Trigger Event Type plus Other and Unknown. 
 
  **References** 
 
@@ -43,7 +31,7 @@ Triggering events of a PRO collection (collection context, HDB-1030): the event-
   "title" : "MII VS PRO Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

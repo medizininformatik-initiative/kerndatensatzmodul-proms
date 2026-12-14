@@ -1,20 +1,17 @@
 # Guidance - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
 This section collects the domain guidance for implementing and using the **PRO** module.
 
 ### General Implementation Guidance
 
-* **[Datasets and Descriptions](logical-models.md)** — the module's data elements, described as logical models. (This entry shares its target with **Artifacts → Logical Models**; neither Artifacts-Summary anchor is usable as a link target — see [`docs/page-structure.md`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-proms/blob/main/docs/page-structure.md) in this repository.)
+* **[Datasets and Descriptions](logical-models.md)** — the module’s data elements, described as logical models. (This entry shares its target with **Artifacts → Logical Models**; neither Artifacts-Summary anchor is usable as a link target — see [`docs/page-structure.md`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-proms/blob/main/docs/page-structure.md) in this repository.)
 * **[UML Diagrams](uml-diagrams.md)** — visual representation of the data models and their relationships.
 
 ### Audience-Specific Guidance
 
-* **[Guidance for Researchers](researcher-guidance.md)** — for researchers using the module's data.
+* **[Guidance for Researchers](researcher-guidance.md)** — for researchers using the module’s data.
 * **[Guidance for Implementers](implementer-guidance.md)** — technical guidance for DIC implementers.
 
 The PRO module standardises **patient-reported** outcomes: instruments the patients answer themselves. Its delimitations: clinician-reported and observer-rated instruments are out of scope; oncology-specific instruments beyond the PRO-CTCAE base screening belong to the dedicated MII Oncology module; score **interpretation** (cut-offs, MID/MCID, decision support) arrives with the CQL roadmap. Which use case a questionnaire serves is governed by its capability combination — see [Questionnaire-Capabilities](questionnaire-capabilities.md).

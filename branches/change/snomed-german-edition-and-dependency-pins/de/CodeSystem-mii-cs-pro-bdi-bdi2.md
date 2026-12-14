@@ -1,18 +1,6 @@
 # MII CS PRO BDI-II - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS PRO BDI-II**
-
 ## CodeSystem: MII CS PRO BDI-II (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-bdi-bdi2 | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_CS_PRO_BDI_BDI2_AnswerList |
-
- 
-MII CS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -37,7 +25,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS PRO BDI-II",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-10T18:44:34+00:00",
+  "date" : "2026-12-14T20:30:09+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
