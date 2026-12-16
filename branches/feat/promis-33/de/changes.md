@@ -24,6 +24,8 @@ Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Modu
 
 **Scores der PROMIS-29-Beispiele korrigiert**: die gespeicherten Score-Antworten in `mii-exa-pro-promis-29-response`, `mii-exa-pro-promis-29-de-response` sowie in QuestionnaireResponse und Score-Observations von `mii-exa-pro-promis-29-bundle` stimmten nicht mit den Werten überein, die der Fragebogen aus den Antworten des Beispiels berechnet. Korrigiert: Physical Function T-Score 42,6 → 37,9, Anxiety 56,8 → 57,7, Fatigue 64,9 → 62,7, Sleep Disturbance 53,6 → 52,4, Social Roles Rohwert 11 → 13 und T-Score 39,7 → 46,2, Pain Interference 60,9 → 59,9. Item-Antworten, Fragebogen und Scoring-Tabellen sind unverändert.
 
+**Seite „Profile“ korrigiert** (GitHub-Issue #98): Die Seite beschrieb die vier generischen Profile als `abstract = true` und nicht direkt instanziierbar. Sie sind `abstract = false`, und jeder Fragebogen, jede Antwort und jede Score-Definition des Moduls deklariert sie direkt; die Seite sagt das jetzt so, und das Vererbungsdiagramm mit instrumentenspezifischen Questionnaire-Profilen ist entfernt; die Intro-Notes der vier Profilseiten sind entsprechend korrigiert. Die Profile selbst sind unverändert.
+
 ### 2027.0.0-ballot.2 — Ballot-Reconciliation 2 (2026-11-10)
 
 Zweite Ballot-Iteration der 2027er-Linie: löst die Ballot-Kommentare zu 2027.0.0-ballot.1 auf (HDB-1007, HDB-1008, HDB-1009) und nimmt die Folgekorrekturen desselben Zyklus mit. Inhaltliche Änderungen gegenüber 2027.0.0-ballot.1:

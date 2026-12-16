@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII PR PRO Score Instance 
 
-The abstract Score Instance profile defines the structure of concrete score observations. It ensures that all PRO scores are documented consistently, including traceability back to the originating QuestionnaireResponse and to the corresponding ObservationDefinition. Instrument-specific score profiles (PHQ-9 score, PROMIS Depression T-score and so on) must inherit from this abstract profile.
+The Score Instance profile defines the structure of concrete score observations. It ensures that all PRO scores are documented consistently, including traceability back to the originating QuestionnaireResponse and to the corresponding ObservationDefinition. A score Observation can declare this profile directly; where the module defines an instrument-specific score profile (PHQ-9 score, PROMIS Depression T-score and so on), that profile derives from this one and should be declared instead.
 
 **Core elements:**
 
@@ -12,7 +12,7 @@ The abstract Score Instance profile defines the structure of concrete score obse
 * A derivedFrom reference to the QuestionnaireResponse
 * An instantiates reference to the ObservationDefinition (R5 backport)
 
-**Example** — a concrete score observation inheriting from this abstract profile: [PHQ-9 score](Observation-mii-exa-pro-phq-9-observation.md).
+**Example** — a score observation conforming to this profile: [PHQ-9 score](Observation-mii-exa-pro-phq-9-observation.md).
 
 **Usages:**
 
@@ -43,7 +43,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-score-
   "name" : "MII_PR_PRO_Score_Instance",
   "title" : "MII PR PRO Score Instance",
   "status" : "active",
-  "date" : "2026-12-16T10:14:58+00:00",
+  "date" : "2026-12-16T11:09:27+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

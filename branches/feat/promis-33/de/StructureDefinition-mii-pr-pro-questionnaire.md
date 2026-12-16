@@ -2,7 +2,7 @@
 
 ## Ressourcenprofil: MII PR PRO Questionnaire ( Experimentell ) 
 
-Das abstrakte Questionnaire-Profil bildet die Grundlage für alle PRO-Fragebögen. Es erbt vom [SDC Questionnaire](https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaire.html) Profil und erweitert es mit MII-spezifischen Capabilities und Extensions. Konkrete Instrument-Profile (z.B. PHQ-9, EQ-5D-5L, PROMIS-29) müssen von diesem Profil erben und instrument-spezifische Constraints hinzufügen.
+Das Questionnaire-Profil bildet die Grundlage für alle PRO-Fragebögen. Es erbt vom [SDC Questionnaire](https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaire.html) Profil und erweitert es mit MII-spezifischen Capabilities und Extensions. Jeder Fragebogen des Moduls (z.B. PHQ-9, EQ-5D-5L, PROMIS-29) ist eine direkte Instanz dieses Profils; instrumentenspezifische Questionnaire-Profile gibt es nicht.
 
 **Kernelemente:**
 
@@ -11,7 +11,7 @@ Das abstrakte Questionnaire-Profil bildet die Grundlage für alle PRO-Frageböge
 * Capability-Extensions zur Verhaltenssteuerung (displayable, collectable, calculatable, extractable)
 * SDC-Extensions für erweiterte Funktionalität (Rendering, Berechnung, Extraktion)
 
-**Beispiel** — ein konkreter Fragebogen, der von diesem abstrakten Profil erbt: [PHQ-9](Questionnaire-mii-qst-pro-phq-9.md).
+**Beispiel** — ein Fragebogen, der diesem Profil entspricht: [PHQ-9](Questionnaire-mii-qst-pro-phq-9.md).
 
 **Usages:**
 
@@ -78,7 +78,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-q
   "title" : "MII PR PRO Questionnaire",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T10:14:58+00:00",
+  "date" : "2026-12-16T11:09:27+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

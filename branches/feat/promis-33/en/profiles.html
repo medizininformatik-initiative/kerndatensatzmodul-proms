@@ -318,27 +318,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#abstract-profiles" id="markdown-toc-abstract-profiles">Abstract Profiles</a></li>
-  <li><a href="#why-abstract-profiles" id="markdown-toc-why-abstract-profiles">Why Abstract Profiles?</a></li>
+  <li><a href="#base-profiles" id="markdown-toc-base-profiles">Base Profiles</a></li>
   <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
-  <li><a href="#inheritance-hierarchy" id="markdown-toc-inheritance-hierarchy">Inheritance Hierarchy</a></li>
-  <li><a href="#implementation-rules" id="markdown-toc-implementation-rules">Implementation Rules</a></li>
+  <li><a href="#how-the-profiles-are-used" id="markdown-toc-how-the-profiles-are-used">How the Profiles Are Used</a></li>
+  <li><a href="#validation" id="markdown-toc-validation">Validation</a></li>
   <li><a href="#benefits" id="markdown-toc-benefits">Benefits</a></li>
-  <li><a href="#migrating-existing-implementations" id="markdown-toc-migrating-existing-implementations">Migrating Existing Implementations</a></li>
 </ul>
 
 </div>
-<!-- TODO:REVIEW — migrated from the Simplifier tree during the template
-     migration (page-map branch 4). Source:
-     implementation-guides/MII-PRO-v2026-DE/MIIIGModulPRO/Technische-Implementierung/FHIR-Profile/Abstrakte-Profile/Index.page.md -->
+<h3 id="base-profiles">Base Profiles</h3>
 
-<h3 id="abstract-profiles">Abstract Profiles</h3>
-
-<p>The MII PRO module defines abstract profiles that serve as the basis for all PRO implementations. These profiles are marked <code class="language-plaintext highlighter-rouge">abstract = true</code> and are not intended to be instantiated directly. They establish the common structures and behaviours that instrument-specific profiles must extend. The two profiles for Questionnaire and QuestionnaireResponse inherit from the SDC specification, while the two score profiles for Observation and ObservationDefinition inherit directly from the FHIR specification.</p>
-
-<h3 id="why-abstract-profiles">Why Abstract Profiles?</h3>
-
-<p>Abstract profiles ensure that common structures are used consistently across all implementations while preventing the creation of incomplete or generic instances. Every PRO instrument must define a concrete profile that inherits from these abstract profiles and adds the instrument-specific detail.</p>
+<p>The MII PRO module defines four generic base profiles that apply to every PRO instrument. They are regular, directly usable profiles (<code class="language-plaintext highlighter-rouge">abstract = false</code>): a questionnaire, a completed questionnaire or a score declares the base profile in <code class="language-plaintext highlighter-rouge">meta.profile</code> and is validated against it. No instrument-specific profile is needed to use them. The two profiles for Questionnaire and QuestionnaireResponse derive from the SDC specification, the two score profiles for Observation and ObservationDefinition derive directly from the FHIR specification.</p>
 
 <h3 id="overview">Overview</h3>
 
@@ -379,45 +369,27 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h3 id="inheritance-hierarchy">Inheritance Hierarchy</h3>
+<h3 id="how-the-profiles-are-used">How the Profiles Are Used</h3>
 
-<p>The abstract profiles form the basis of a clear inheritance hierarchy:</p>
+<ul>
+  <li><strong>Questionnaire</strong>: every questionnaire of the module is an instance of <code class="language-plaintext highlighter-rouge">MII_PR_PRO_Questionnaire</code>. There are no instrument-specific Questionnaire profiles; the instrument is identified by the canonical URL and <code class="language-plaintext highlighter-rouge">code</code> of the Questionnaire resource.</li>
+  <li><strong>QuestionnaireResponse</strong>: every completed questionnaire is an instance of <code class="language-plaintext highlighter-rouge">MII_PR_PRO_QuestionnaireResponse</code> and names its questionnaire in <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.questionnaire</code>.</li>
+  <li><strong>ObservationDefinition</strong>: every score definition is an instance of <code class="language-plaintext highlighter-rouge">MII_PR_PRO_Score_Blueprint</code>.</li>
+  <li><strong>Observation</strong>: a score is an instance of <code class="language-plaintext highlighter-rouge">MII_PR_PRO_Score_Instance</code>. For some instruments the module additionally defines instrument-specific score profiles that derive from it and fix the score code and value range (for example the PHQ-9 total score or the PROMIS-29 domain T-scores). Where such a profile exists, a score Observation should declare it; otherwise it declares the base profile.</li>
+</ul>
 
-<p><img src="Abstract_Profiles.png" alt="Abstract profiles inheritance hierarchy" /></p>
+<h3 id="validation">Validation</h3>
 
-<h3 id="implementation-rules">Implementation Rules</h3>
-
-<p>Because these profiles are marked abstract, the following rules apply:</p>
-
-<ol>
-  <li><strong>No direct instantiation</strong>: FHIR servers should reject the creation of resources that reference an abstract profile directly</li>
-  <li><strong>Inheritance required</strong>: every PRO instrument must define concrete profiles that inherit from the abstract ones</li>
-  <li><strong>Complete specification</strong>: concrete profiles must give every abstract element a concrete value or constraint</li>
-  <li><strong>Validation</strong>: validators check that instances reference only concrete profiles</li>
-</ol>
+<p>A resource is validated against the profile it declares in <code class="language-plaintext highlighter-rouge">meta.profile</code>; a validator can also be given the profile explicitly. Whether a QuestionnaireResponse matches its questionnaire (linkIds, allowed answers) is checked through <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.questionnaire</code>, not through the profile.</p>
 
 <h3 id="benefits">Benefits</h3>
 
-<p>Using abstract profiles offers several benefits for the MII PRO module:</p>
-
 <ul>
   <li><strong>Consistency</strong>: all PRO implementations follow the same base structure</li>
-  <li><strong>Type safety</strong>: prevents the creation of incomplete generic instances</li>
-  <li><strong>Maintainability</strong>: changes to shared structures happen centrally in the abstract profiles</li>
-  <li><strong>Clarity</strong>: a clear separation between base infrastructure and concrete implementations</li>
-  <li><strong>Interoperability</strong>: generic processing is possible thanks to the shared abstract base</li>
+  <li><strong>Low entry barrier</strong>: a new instrument needs a Questionnaire resource, not a new set of profiles</li>
+  <li><strong>Maintainability</strong>: changes to shared structures happen centrally in the base profiles</li>
+  <li><strong>Interoperability</strong>: generic processing is possible because every instrument uses the same profiles</li>
 </ul>
-
-<h3 id="migrating-existing-implementations">Migrating Existing Implementations</h3>
-
-<p>Existing implementations already using these profiles need adjusting:</p>
-
-<ol>
-  <li>The abstract profiles themselves are marked <code class="language-plaintext highlighter-rouge">abstract = true</code></li>
-  <li>Concrete instrument profiles remain unchanged (they already inherit from the abstract profiles)</li>
-  <li>Instances must reference concrete profiles, not the abstract ones</li>
-  <li>Validation should be updated to check the abstract constraint</li>
-</ol>
 
 
 
@@ -447,7 +419,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 10:14:00 +0000">
+  <span title="2026-12-16 11:09:00 +0000">
     2026-12-16
   </span>
 

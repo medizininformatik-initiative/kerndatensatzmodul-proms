@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII PR PRO QuestionnaireResponse 
 
-The abstract QuestionnaireResponse profile standardises the structure of completed questionnaires. It inherits from the [SDC QuestionnaireResponse](https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaireresponse.html) profile and ensures that all PRO answers can be captured and processed consistently. Concrete implementations must extend this profile and add instrument-specific constraints.
+The QuestionnaireResponse profile standardises the structure of completed questionnaires. It inherits from the [SDC QuestionnaireResponse](https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaireresponse.html) profile and ensures that all PRO answers can be captured and processed consistently. Every completed questionnaire is a direct instance of this profile; which instrument it belongs to follows from `QuestionnaireResponse.questionnaire`.
 
 **Core elements:**
 
@@ -11,7 +11,7 @@ The abstract QuestionnaireResponse profile standardises the structure of complet
 * Structured items carrying the answers
 * An authored timestamp for chronological documentation
 
-**Example** — a concrete response inheriting from this abstract profile: [PHQ-9 response](QuestionnaireResponse-mii-exa-pro-phq-9-response.md).
+**Example** — a response conforming to this profile: [PHQ-9 response](QuestionnaireResponse-mii-exa-pro-phq-9-response.md).
 
 **Usages:**
 
@@ -41,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-questi
   "name" : "MII_PR_PRO_QuestionnaireResponse",
   "title" : "MII PR PRO QuestionnaireResponse",
   "status" : "active",
-  "date" : "2026-12-16T10:14:58+00:00",
+  "date" : "2026-12-16T11:09:27+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
