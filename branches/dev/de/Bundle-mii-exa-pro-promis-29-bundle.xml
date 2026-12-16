@@ -429,7 +429,7 @@
             <linkId value="promis-29-physical-function-tscore"/>
             <text value="PROMIS-29 Körperliche Funktion - T-Score"/>
             <answer>
-              <valueDecimal value="42.6"/>
+              <valueDecimal value="37.9"/>
             </answer>
           </item>
           <item>
@@ -443,7 +443,7 @@
             <linkId value="promis-29-anxiety-tscore"/>
             <text value="PROMIS-29 Angst - T-Score"/>
             <answer>
-              <valueDecimal value="56.8"/>
+              <valueDecimal value="57.7"/>
             </answer>
           </item>
           <item>
@@ -471,7 +471,7 @@
             <linkId value="promis-29-fatigue-tscore"/>
             <text value="PROMIS-29 Erschöpfung - T-Score"/>
             <answer>
-              <valueDecimal value="64.9"/>
+              <valueDecimal value="62.7"/>
             </answer>
           </item>
           <item>
@@ -485,21 +485,21 @@
             <linkId value="promis-29-sleep-tscore"/>
             <text value="PROMIS-29 Schlafstörungen - T-Score"/>
             <answer>
-              <valueDecimal value="53.6"/>
+              <valueDecimal value="52.4"/>
             </answer>
           </item>
           <item>
             <linkId value="promis-29-social-raw"/>
             <text value="PROMIS-29 Soziale Teilhabe - Rohwert"/>
             <answer>
-              <valueDecimal value="11"/>
+              <valueDecimal value="13"/>
             </answer>
           </item>
           <item>
             <linkId value="promis-29-social-tscore"/>
             <text value="PROMIS-29 Soziale Teilhabe - T-Score"/>
             <answer>
-              <valueDecimal value="39.7"/>
+              <valueDecimal value="46.2"/>
             </answer>
           </item>
           <item>
@@ -513,7 +513,7 @@
             <linkId value="promis-29-pain-interference-tscore"/>
             <text value="PROMIS-29 Schmerzbedingte Beeinträchtigung - T-Score"/>
             <answer>
-              <valueDecimal value="60.9"/>
+              <valueDecimal value="59.9"/>
             </answer>
           </item>
         </item>
@@ -548,7 +548,7 @@
         </subject>
         <effectiveDateTime value="2025-01-30T14:30:00Z"/>
         <valueQuantity>
-          <value value="42.6"/>
+          <value value="37.9"/>
           <unit value="{score}"/>
           <system value="http://unitsofmeasure.org"/>
           <code value="{score}"/>
@@ -590,7 +590,7 @@
         </subject>
         <effectiveDateTime value="2025-01-30T14:30:00Z"/>
         <valueQuantity>
-          <value value="56.8"/>
+          <value value="57.7"/>
           <unit value="{score}"/>
           <system value="http://unitsofmeasure.org"/>
           <code value="{score}"/>
@@ -674,7 +674,7 @@
         </subject>
         <effectiveDateTime value="2025-01-30T14:30:00Z"/>
         <valueQuantity>
-          <value value="64.9"/>
+          <value value="62.7"/>
           <unit value="{score}"/>
           <system value="http://unitsofmeasure.org"/>
           <code value="{score}"/>
@@ -716,7 +716,7 @@
         </subject>
         <effectiveDateTime value="2025-01-30T14:30:00Z"/>
         <valueQuantity>
-          <value value="53.6"/>
+          <value value="52.4"/>
           <unit value="{score}"/>
           <system value="http://unitsofmeasure.org"/>
           <code value="{score}"/>
@@ -758,7 +758,7 @@
         </subject>
         <effectiveDateTime value="2025-01-30T14:30:00Z"/>
         <valueQuantity>
-          <value value="39.7"/>
+          <value value="46.2"/>
           <unit value="{score}"/>
           <system value="http://unitsofmeasure.org"/>
           <code value="{score}"/>
@@ -800,7 +800,7 @@
         </subject>
         <effectiveDateTime value="2025-01-30T14:30:00Z"/>
         <valueQuantity>
-          <value value="60.9"/>
+          <value value="59.9"/>
           <unit value="{score}"/>
           <system value="http://unitsofmeasure.org"/>
           <code value="{score}"/>

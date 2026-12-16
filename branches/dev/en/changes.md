@@ -18,6 +18,8 @@ This page documents the changes between versions of the MII PRO module.
 
 **Logical Model: collection context** (HDB-1030): `AusgefuellterFragebogen.Erhebungskontext` and `Score.ScoreBerechnet.Erhebungskontext` (trigger event, event date, collection purpose, protocol, protocol position, collection plan, encounter) with mappings to the collection-context extension, `basedOn` and `encounter`; shown in the complete UML diagram.
 
+**PROMIS-29 example scores corrected**: the stored score answers of `mii-exa-pro-promis-29-response`, `mii-exa-pro-promis-29-de-response` and the QuestionnaireResponse and score Observations in `mii-exa-pro-promis-29-bundle` did not match the values the questionnaire computes from the example’s own answers. Corrected: Physical Function T-score 42.6 → 37.9, Anxiety 56.8 → 57.7, Fatigue 64.9 → 62.7, Sleep Disturbance 53.6 → 52.4, Social Roles raw score 11 → 13 and T-score 39.7 → 46.2, Pain Interference 60.9 → 59.9. Item answers, questionnaire and scoring tables are unchanged.
+
 ### 2027.0.0-ballot.2 — Ballot reconciliation 2 (2026-11-10)
 
 Second ballot iteration of the 2027 line: reconciles the ballot comments on 2027.0.0-ballot.1 (HDB-1007, HDB-1008, HDB-1009) and carries the follow-up fixes of the same cycle. Content changes relative to 2027.0.0-ballot.1:

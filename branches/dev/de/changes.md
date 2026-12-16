@@ -20,6 +20,8 @@ Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Modu
 
 **Logical Model: Erhebungskontext** (HDB-1030): `AusgefuellterFragebogen.Erhebungskontext` und `Score.ScoreBerechnet.Erhebungskontext` (auslösendes Ereignis, Ereignisdatum, Erhebungszweck, Protokoll, Position im Protokoll, Erhebungsplan, Behandlungsfall) mit Mapping auf die Collection-Context-Extension, `basedOn` und `encounter`; im vollständigen UML-Diagramm ergänzt.
 
+**Scores der PROMIS-29-Beispiele korrigiert**: die gespeicherten Score-Antworten in `mii-exa-pro-promis-29-response`, `mii-exa-pro-promis-29-de-response` sowie in QuestionnaireResponse und Score-Observations von `mii-exa-pro-promis-29-bundle` stimmten nicht mit den Werten überein, die der Fragebogen aus den Antworten des Beispiels berechnet. Korrigiert: Physical Function T-Score 42,6 → 37,9, Anxiety 56,8 → 57,7, Fatigue 64,9 → 62,7, Sleep Disturbance 53,6 → 52,4, Social Roles Rohwert 11 → 13 und T-Score 39,7 → 46,2, Pain Interference 60,9 → 59,9. Item-Antworten, Fragebogen und Scoring-Tabellen sind unverändert.
+
 ### 2027.0.0-ballot.2 — Ballot-Reconciliation 2 (2026-11-10)
 
 Zweite Ballot-Iteration der 2027er-Linie: löst die Ballot-Kommentare zu 2027.0.0-ballot.1 auf (HDB-1007, HDB-1008, HDB-1009) und nimmt die Folgekorrekturen desselben Zyklus mit. Inhaltliche Änderungen gegenüber 2027.0.0-ballot.1:
