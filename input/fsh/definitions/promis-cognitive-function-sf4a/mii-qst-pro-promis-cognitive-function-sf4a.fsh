@@ -20,6 +20,12 @@ Usage: #definition
 * extension[capabilities].extension[extractable].valueBoolean = true
 * extension[capabilities].extension[domainAligned].valueBoolean = true
 
+// SDC Modular Forms: usable stand-alone AND safe as a sub-questionnaire
+// (child of mii-qst-pro-promis-33). Without this flag a form "is not
+// necessarily safe for use as a child form" (sdc-questionnaire-assemble-expectation).
+* extension[+].url = "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-assemble-expectation"
+* extension[=].valueCode = #independent-root-or-child
+
 // Define variable for raw score calculation (reverse scored items)
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/variable"
 * extension[=].valueExpression.name = "cognitiveRawScore"
