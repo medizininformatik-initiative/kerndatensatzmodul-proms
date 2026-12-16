@@ -16,6 +16,12 @@ Multi-Domain Instrument zur Erfassung der gesundheitsbezogenen Lebensqualität �
 
 **--> [Detaillierte Dokumentation und Vorschau](promis-29.html)**
 
+#### PROMIS-33 (PROMIS-29 + Cognitive Function SF 4a)
+
+Acht-Domänen-Profil für die PCOR-MII-Standortvariante „PROMIS SF 4a, 8 Domänen“: PROMIS-29 plus die Cognitive Function Short Form 4a. Umgesetzt als erster **modularer Fragebogen** des Moduls (SDC Modular Forms) — eine modulare Wurzel referenziert die beiden vorhandenen Fragebögen, die assemblierte Fassung `mii-qst-pro-promis-33` zieht deren 33 Items ein, ohne Inhalte zu duplizieren.
+
+**--> [Detaillierte Dokumentation](promis-33.html)**
+
 #### PROMIS-16 Profile v1.0
 
 Ultrakurzes Multi-Domain Instrument mit 16 Items über 8 Domänen (je 2 Items). Enthält im Gegensatz zum PROMIS-29 auch die Cognitive-Function-Domäne. Geeignet für wiederholte Messung, Screening und Settings mit hoher Erhebungslast.

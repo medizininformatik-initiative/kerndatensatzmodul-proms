@@ -33,6 +33,10 @@
       "display": "PROMIS-16 Profile Questionnaire (ultra-short 8-domain profile)"
     },
     {
+      "code": "promis-promis33",
+      "display": "PROMIS-33 Questionnaire (PROMIS-29 + Cognitive Function SF 4a)"
+    },
+    {
       "code": "promis-depression-sf4a",
       "display": "PROMIS Depression 4a Short Form Questionnaire"
     },
@@ -118,5 +122,5 @@
     }
   ],
   "version": "2027.0.0-ballot.2",
-  "count": 27
+  "count": 28
 }

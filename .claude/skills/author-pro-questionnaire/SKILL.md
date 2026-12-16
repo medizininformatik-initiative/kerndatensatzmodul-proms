@@ -1,6 +1,6 @@
 ---
 name: author-pro-questionnaire
-description: "Author a new PRO instrument (FHIR Questionnaire + score ObservationDefinition + example) in the MII PRO module, following the repo's settled conventions: naming, canonical item-bank linkIds, answerValueSet + ordinalValue-on-CodeSystem answer modelling, EN-primary + DE-translation, scoring (FHIRPath .ordinal() vs CQL), licensing tiers, and subset/derivedFrom for abbreviated instruments. Use when adding/refactoring a questionnaire instrument (PHQ, GAD, WHODAS, PROMIS, EORTC, etc.). Triggers: 'add a questionnaire', 'implement instrument X', 'build a PRO questionnaire', 'how do we model the answers/scoring/items'."
+description: "Author a new PRO instrument (FHIR Questionnaire + score ObservationDefinition + example) in the MII PRO module, following the repo's settled conventions: naming, canonical item-bank linkIds, answerValueSet + itemWeight-on-CodeSystem answer modelling (SDC 4.0), EN-primary + DE-translation, scoring (FHIRPath .weight() vs CQL), licensing tiers, and subset/derivedFrom for abbreviated instruments. Use when adding/refactoring a questionnaire instrument (PHQ, GAD, WHODAS, PROMIS, EORTC, etc.). Triggers: 'add a questionnaire', 'implement instrument X', 'build a PRO questionnaire', 'how do we model the answers/scoring/items'."
 ---
 
 # author-pro-questionnaire
@@ -160,7 +160,7 @@ einer Umsetzung von sechs Instrumenten, bei der genau die Punkte 5–8 systemati
 13. `sushi . --snapshot` → 0 Errors
 14. **Abgleich gegen die Quelle** — Item-Texte zeichengenau gegen das Item Level Dictionary bzw. die
     Publikation; nicht nur „sieht plausibel aus"
-15. **Score nachrechnen** — den Beispielwert aus den `ordinalValue`-Gewichten unabhängig nachrechnen
+15. **Score nachrechnen** — den Beispielwert aus den `itemWeight`-Gewichten unabhängig nachrechnen
 16. **Validator** — QuestionnaireResponse gegen Questionnaire und Profil, 0 Errors
 17. **Optische Kontrolle** — `render-questionnaire`-Skill
 

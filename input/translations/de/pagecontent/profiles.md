@@ -1,10 +1,6 @@
-### Abstrakte Profile
+### Basisprofile
 
-Das MII PRO Modul definiert abstrakte Profile, die als Basis für alle PRO-Implementierungen dienen. Diese Profile sind als `abstract = true` markiert und sollen nicht direkt instanziiert werden. Sie etablieren die gemeinsamen Strukturen und Verhaltensweisen, die von spezifischen Instrumenten-Profilen erweitert werden müssen. Die beiden Profile für Questionnaire und QuestionnaireResponse erben dabei von der SDC-Spezifikation, während die beiden Score-Profile für Observation und ObservationDefinition direkt von der FHIR-Spezifikation erben.
-
-### Warum abstrakte Profile?
-
-Abstrakte Profile stellen sicher, dass gemeinsame Strukturen konsistent über alle Implementierungen verwendet werden, während sie gleichzeitig verhindern, dass unvollständige oder generische Instanzen erstellt werden. Jedes PRO-Instrument muss ein konkretes Profil definieren, das von diesen abstrakten Profilen erbt und die instrument-spezifischen Details hinzufügt.
+Das MII PRO Modul definiert vier generische Basisprofile, die für jedes PRO-Instrument gelten. Es sind reguläre, direkt verwendbare Profile (`abstract = false`): Ein Fragebogen, ein ausgefüllter Fragebogen oder ein Score deklariert das Basisprofil in `meta.profile` und wird dagegen validiert. Ein instrumentenspezifisches Profil ist dafür nicht nötig. Die beiden Profile für Questionnaire und QuestionnaireResponse leiten von der SDC-Spezifikation ab, die beiden Score-Profile für Observation und ObservationDefinition direkt von der FHIR-Spezifikation.
 
 ### Übersicht
 
@@ -15,36 +11,20 @@ Abstrakte Profile stellen sicher, dass gemeinsame Strukturen konsistent über al
 | [MII_PR_PRO_Score_Blueprint](StructureDefinition-mii-pr-pro-score-blueprint.html) | ObservationDefinition | FHIR R4 | Vorlagen für PRO-Score-Definitionen |
 | [MII_PR_PRO_Score_Instance](StructureDefinition-mii-pr-pro-score-instance.html) | Observation | FHIR R4 | Konkrete Score-Observations |
 
-### Vererbungshierarchie
+### Verwendung der Profile
 
-Die abstrakten Profile bilden die Basis einer klaren Vererbungshierarchie:
+- **Questionnaire**: Jeder Fragebogen des Moduls ist eine Instanz von `MII_PR_PRO_Questionnaire`. Instrumentenspezifische Questionnaire-Profile gibt es nicht; das Instrument wird über die Canonical-URL und `code` der Questionnaire-Ressource identifiziert.
+- **QuestionnaireResponse**: Jeder ausgefüllte Fragebogen ist eine Instanz von `MII_PR_PRO_QuestionnaireResponse` und nennt seinen Fragebogen in `QuestionnaireResponse.questionnaire`.
+- **ObservationDefinition**: Jede Score-Definition ist eine Instanz von `MII_PR_PRO_Score_Blueprint`.
+- **Observation**: Ein Score ist eine Instanz von `MII_PR_PRO_Score_Instance`. Für einige Instrumente definiert das Modul zusätzlich instrumentenspezifische Score-Profile, die davon ableiten und Score-Code und Wertebereich festlegen (zum Beispiel den PHQ-9-Summenscore oder die T-Scores der PROMIS-29-Domänen). Wo es ein solches Profil gibt, sollte die Score-Observation es deklarieren, sonst das Basisprofil.
 
-![Abstrakte Profile Vererbungshierarchie](Abstract_Profiles.png)
+### Validierung
 
-### Implementierungsregeln
+Eine Ressource wird gegen das Profil validiert, das sie in `meta.profile` deklariert; einem Validator kann das Profil auch ausdrücklich mitgegeben werden. Ob eine QuestionnaireResponse zu ihrem Fragebogen passt (linkIds, erlaubte Antworten), wird über `QuestionnaireResponse.questionnaire` geprüft, nicht über das Profil.
 
-Da diese Profile als abstrakt markiert sind, gelten folgende Regeln:
-
-1. **Keine direkte Instanziierung**: FHIR-Server sollten die Erstellung von Ressourcen ablehnen, die direkt auf abstrakte Profile verweisen
-2. **Vererbung erforderlich**: Jedes PRO-Instrument muss konkrete Profile definieren, die von den abstrakten Profilen erben
-3. **Vollständige Spezifikation**: Konkrete Profile müssen alle abstrakten Elemente mit konkreten Werten oder Constraints versehen
-4. **Validierung**: Validatoren prüfen, dass Instanzen nur konkrete Profile referenzieren
-
-### Vorteile der abstrakten Profile
-
-Die Verwendung abstrakter Profile bietet mehrere Vorteile für das MII PRO Modul:
+### Vorteile
 
 - **Konsistenz**: Alle PRO-Implementierungen folgen derselben Grundstruktur
-- **Typsicherheit**: Verhindert die Erstellung unvollständiger generischer Instanzen
-- **Wartbarkeit**: Änderungen an gemeinsamen Strukturen erfolgen zentral in den abstrakten Profilen
-- **Klarheit**: Deutliche Trennung zwischen Basis-Infrastruktur und konkreten Implementierungen
-- **Interoperabilität**: Generische Verarbeitung möglich durch gemeinsame abstrakte Basis
-
-### Migration bestehender Implementierungen
-
-Bestehende Implementierungen, die die Profile bereits nutzen, müssen angepasst werden:
-
-1. Die abstrakten Profile selbst werden mit `abstract = true` markiert
-2. Konkrete Instrument-Profile bleiben unverändert (erben bereits von den abstrakten Profilen)
-3. Instanzen müssen auf konkrete Profile verweisen, nicht auf die abstrakten
-4. Validierung sollte aktualisiert werden, um abstract-Constraint zu prüfen
+- **Niedrige Einstiegshürde**: Ein neues Instrument braucht eine Questionnaire-Ressource, keinen neuen Satz Profile
+- **Wartbarkeit**: Änderungen an gemeinsamen Strukturen erfolgen zentral in den Basisprofilen
+- **Interoperabilität**: Generische Verarbeitung ist möglich, weil jedes Instrument dieselben Profile verwendet

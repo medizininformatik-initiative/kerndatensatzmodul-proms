@@ -1,153 +1,99 @@
-# Agent Instructions
+<!-- agents-md: schema 1 | updated 2026-11-16 | checker: ~/.claude/skills/agent-instructions-check -->
+# AGENTS.md — kerndatensatzmodul-proms
 
-This project uses **bd** (beads) for issue tracking. Run `bd onboard` to get started.
+FHIR R4 Implementation Guide of the Medizininformatik-Initiative for patient-reported outcomes:
+Questionnaire -> QuestionnaireResponse -> score Observation, built on HL7 SDC 4.0 with FSH/SUSHI
+and the HL7 IG Publisher on the MII KDS module template. Before touching an instrument, understand
+that scoring weights are MII-controlled terminology (see Conventions) and that every version string
+comes from one RuleSet file. Default branch is `dev`; `main` holds released state.
 
-## Quick Reference
-
-```bash
-bd ready              # Find available work
-bd show <id>          # View issue details
-bd update <id> --status in_progress  # Claim work
-bd close <id>         # Complete work
-bd sync               # Sync with git
-```
-
-## Landing the Plane (Session Completion)
-
-**When ending a work session**, you MUST complete ALL steps below. Work is NOT complete until `git push` succeeds.
-
-**MANDATORY WORKFLOW:**
-
-1. **File issues for remaining work** - Create issues for anything that needs follow-up
-2. **Run quality gates** (if code changed) - Tests, linters, builds
-3. **Update issue status** - Close finished work, update in-progress items
-4. **PUSH TO REMOTE** - This is MANDATORY:
-   ```bash
-   git pull --rebase
-   bd sync
-   git push
-   git status  # MUST show "up to date with origin"
-   ```
-5. **Clean up** - Clear stashes, prune remote branches
-6. **Verify** - All changes committed AND pushed
-7. **Hand off** - Provide context for next session
-
-**CRITICAL RULES:**
-- Work is NOT complete until `git push` succeeds
-- NEVER stop before pushing - that leaves work stranded locally
-- NEVER say "ready to push when you are" - YOU must push
-- If push fails, resolve and retry until it succeeds
-
-
-<!-- BEGIN BEADS INTEGRATION -->
-## Issue Tracking with bd (beads)
-
-**IMPORTANT**: This project uses **bd (beads)** for ALL issue tracking. Do NOT use markdown TODOs, task lists, or other tracking methods.
-
-### Why bd?
-
-- Dependency-aware: Track blockers and relationships between issues
-- Git-friendly: Dolt-powered version control with native sync
-- Agent-optimized: JSON output, ready work detection, discovered-from links
-- Prevents duplicate tracking systems and confusion
-
-### Quick Start
-
-**Check for ready work:**
+## Build, test, validate
 
 ```bash
-bd ready --json
+sushi .                                            # FSH -> fsh-generated/ (committed)
+./_updatePublisher.sh && ./_genonce.sh             # full IG into output/ (publisher pinned in CI: 2.3.2)
+npm ci --prefix scripts                            # once; test dependencies (fhirpath, cql-execution)
+node --test scripts/*.test.mjs                     # all unit + scoring guards, same as CI (after sushi)
+node --test scripts/scoring-smoke.test.mjs         # one guard: every .weight() expression yields a value
+node scripts/convention-check.mjs                  # MII metadata contract, no floating versions
+bash scripts/language-model-check.sh               # prose follows EN default / DE translation
+python3 scripts/check-questionnaire-languages.py   # translation on every item, PROMIS master drift
+python3 scripts/assemble-questionnaire.py mii-qst-pro-promis-33-modular   # after sushi, after PROMIS-29/CogFn edits
+scripts/validate.sh                                # Java validator, local tx on :3000, needs ~/.fhir/validators/validator_cli.jar
+scripts/check-version-consistency.sh               # all version spots agree before tagging
+scripts/hapi-smoketest.sh                          # release gate: package boots in a fresh HAPI (docker)
 ```
 
-**Create new issues:**
+## Conventions
 
-```bash
-bd create "Issue title" --description="Detailed context" -t bug|feature|task -p 0-4 --json
-bd create "Issue title" --description="What this issue is about" -p 1 --deps discovered-from:bd-123 --json
-```
+- IDs and file names are identical: `mii-{type}-pro-{instrument}-{specific}`, lowercase, hyphens.
+  Types: `pr` profile, `qst` Questionnaire, `obsdef`, `cs`, `vs`, `cm`, `ex` extension, `exa` example,
+  `lm` logical model, `lib` CQL Library. One folder per instrument under `input/fsh/definitions/`.
+- Never hardcode a version. Use the RuleSets in `input/fsh/rulesets/version.fsh`: `Version`
+  (Questionnaire), `PR_CS_VS_Version`, `InstanceVersion`, `ObsDefVersion`, `MetaProfile(c)`,
+  `QuestionnaireRef(c)`, `CqfLibrary(c)`, `SubQuestionnaire(c)`. Versions are MII CalVer `YYYY.n.n`.
+- Weights are SDC 4.0 `itemWeight`, written only through `input/fsh/rulesets/answer-scales.fsh`:
+  MII-owned answer CodeSystem -> `itemWeight` property on the concept (`ItemWeightProperty` +
+  `WeightedConcept[Intl]`); foreign codes (LOINC LA codes, SNOMED yes/no) -> `itemWeight` extension on
+  `answerOption` (`WeightedOption[Intl]`), because LOINC answer lists carry no weights and MII cannot
+  add properties to code systems it does not own. Never on `valueCoding`, never on `ValueSet.compose`,
+  never `ordinalValue` (SDC 3 legacy).
+- FHIRPath scoring uses `.weight()` and selects QuestionnaireResponse items by `linkId`; QR items
+  have no `type`, so `item.where(type = 'choice')` is always empty.
+- Multi-score questionnaires (raw + T-score, subscales): define the base sum once as a root `variable`
+  extension and reference `%name` from every score item. Never read another calculated item's
+  `answer.value` (circular, always empty). Robust server-side scoring goes to CQL in `input/cql/`.
+- linkIds are canonical item-bank ids with instrument prefix (`promis-pfa11`, `phq-phq2a`,
+  `euroqol-eq5d5l-q01-MO`); LOINC goes on `item.code`. Resource ids are canonical URLs: never rename a
+  published id, change linkIds instead.
+- Language: `language = #en`, English primary text, German via the `translation` extension on every
+  item text; CodeSystems carry English `display` and German `designation`. German-only validated
+  instruments (MIDOS2, PRO-CTCAE subsets) are the exception. CI enforces this.
+- Every Questionnaire declares the `capabilities` extension (1..1) and registers a code in
+  `input/fsh/profiles/mii-cs-pro-questionnaire-catalogue.fsh` and
+  `input/fsh/profiles/mii-cs-pro-score-catalogue.fsh`.
+- Each score has an ObservationDefinition plus a profiled Observation; a readOnly score item with
+  `code` and `observationExtract` is the contract between client and server scoring.
+- Modular forms: the root carries the `-modular` canonical, the assembled form the plain one;
+  `input/predefined-resources/` is generated by the assemble script, not hand-edited.
+- Narrative pages: English source in `input/pagecontent/`, German in `input/translations/de/pagecontent/`;
+  the changelog is `input/pagecontent/changes.md`.
+- Release package: built by the IG Publisher in `.github/workflows/go-publish.yml`; Simplifier receives
+  that identical `package.tgz` via `scripts/publish-simplifier.sh`. Firely Bake is for local inspection
+  only (it dropped draft terminology from the package in 2027.0.0-ballot.rc3).
 
-**Claim and update:**
+## Guardrails
 
-```bash
-bd update <id> --claim --json
-bd update bd-42 --priority 1 --json
-```
+- Do not hand-edit `fsh-generated/` or `input/predefined-resources/`; they are regenerated.
+- Do not float a version (`#current`, `#latest`, `#dev`) in `ig.ini` or dependencies; convention-check fails.
+- Do not invent governance metadata (approval dates, topic codes) in `sushi-config.yaml`; leave the
+  `TODO:REVIEW` placeholders until governance supplies the value.
+- Do not add item texts for licence-restricted instruments: HADS, EPDS, CES-D, K6 stay metadata-only,
+  BDI-II ships structure and scoring only. Check the licence tier before making anything displayable.
+- Disclose AI assistance: a commit made with an AI agent ends with a `Co-Authored-By:` or `Assisted-by:` trailer naming tool and model. FSH, pages and generated resources stay free of tool names.
+- Work on `dev` or feature branches with PRs to `dev`; never commit directly to `main`. The only
+  push to `main` is the fast-forward to the release tag after publication (release-finalize, Phase 9).
+- Do not switch branches or rewrite history on behalf of the user without being asked; sibling
+  worktrees of this repo exist next to it.
 
-**Complete work:**
+## Issue tracking
 
-```bash
-bd close bd-42 --reason "Completed" --json
-```
+Issue tracking: **beads** (`.beads/` present; the session hook runs `bd prime`; follow the `beads-workflow` skill).
 
-### Issue Types
+## Where to look
 
-- `bug` - Something broken
-- `feature` - New functionality
-- `task` - Work item (tests, docs, refactoring)
-- `epic` - Large feature with subtasks
-- `chore` - Maintenance (dependencies, tooling)
-
-### Priorities
-
-- `0` - Critical (security, data loss, broken builds)
-- `1` - High (major features, important bugs)
-- `2` - Medium (default, nice-to-have)
-- `3` - Low (polish, optimization)
-- `4` - Backlog (future ideas)
-
-### Workflow for AI Agents
-
-1. **Check ready work**: `bd ready` shows unblocked issues
-2. **Claim your task atomically**: `bd update <id> --claim`
-3. **Work on it**: Implement, test, document
-4. **Discover new work?** Create linked issue:
-   - `bd create "Found bug" --description="Details about what was found" -p 1 --deps discovered-from:<parent-id>`
-5. **Complete**: `bd close <id> --reason "Done"`
-
-### Auto-Sync
-
-bd automatically syncs via Dolt:
-
-- Each write auto-commits to Dolt history
-- Use `bd dolt push`/`bd dolt pull` for remote sync
-- No manual export/import needed!
-
-### Important Rules
-
-- ✅ Use bd for ALL task tracking
-- ✅ Always use `--json` flag for programmatic use
-- ✅ Link discovered work with `discovered-from` dependencies
-- ✅ Check `bd ready` before asking "what should I work on?"
-- ❌ Do NOT create markdown TODO lists
-- ❌ Do NOT use external issue trackers
-- ❌ Do NOT duplicate tracking systems
-
-For more details, see README.md and docs/QUICKSTART.md.
-
-## Landing the Plane (Session Completion)
-
-**When ending a work session**, you MUST complete ALL steps below. Work is NOT complete until `git push` succeeds.
-
-**MANDATORY WORKFLOW:**
-
-1. **File issues for remaining work** - Create issues for anything that needs follow-up
-2. **Run quality gates** (if code changed) - Tests, linters, builds
-3. **Update issue status** - Close finished work, update in-progress items
-4. **PUSH TO REMOTE** - This is MANDATORY:
-   ```bash
-   git pull --rebase
-   bd sync
-   git push
-   git status  # MUST show "up to date with origin"
-   ```
-5. **Clean up** - Clear stashes, prune remote branches
-6. **Verify** - All changes committed AND pushed
-7. **Hand off** - Provide context for next session
-
-**CRITICAL RULES:**
-- Work is NOT complete until `git push` succeeds
-- NEVER stop before pushing - that leaves work stranded locally
-- NEVER say "ready to push when you are" - YOU must push
-- If push fails, resolve and retry until it succeeds
-
-<!-- END BEADS INTEGRATION -->
+- Instrument sources: `input/fsh/definitions/`; copy from `input/fsh/definitions/phq-9/`,
+  `input/fsh/definitions/whodas/` (licensed, derivedFrom) or `input/fsh/definitions/promis-29/`
+  (multi-domain, variables, CQL).
+- Profiles, extensions, catalogue CodeSystems: `input/fsh/profiles/`; RuleSets: `input/fsh/rulesets/`.
+- CQL libraries: `input/cql/`; Library FSH beside its instrument (`input/fsh/definitions/promis-29/`).
+- Normative narrative: `input/pagecontent/id-systematics.md`, `input/pagecontent/scoring.md`,
+  `input/pagecontent/terminology-strategies.md`, `input/pagecontent/questionnaire-capabilities.md`.
+- Agent notes (parked domain knowledge): `docs/agent-notes/instruments.md` (catalogue with codes and
+  licence tiers), `docs/agent-notes/terminology-strategy.md`, `docs/agent-notes/capability-pattern.md`,
+  `docs/agent-notes/architecture-decisions.md`, `docs/agent-notes/status-2025-11-archive.md`
+  (roadmap items to turn into beads issues).
+- Design and discussion records: `docs/design/pcor-pss-instrumente.md`, `docs/discussion/`; planning
+  drafts in `planning/`.
+- Scripts and their purpose: `scripts/README.md`; CI overview table in `README.md`.
+- Publication metadata: `publication-request.json`, `ig.ini`, template vendored in `ig-template/`.
