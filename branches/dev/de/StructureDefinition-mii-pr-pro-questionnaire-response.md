@@ -2,7 +2,7 @@
 
 ## Ressourcenprofil: MII PR PRO QuestionnaireResponse 
 
-Das abstrakte QuestionnaireResponse-Profil standardisiert die Struktur ausgefüllter Fragebögen. Es erbt vom [SDC QuestionnaireResponse](https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaireresponse.html) Profil und stellt sicher, dass alle PRO-Antworten konsistent erfasst und verarbeitet werden können. Konkrete Implementierungen müssen dieses Profil erweitern und instrument-spezifische Constraints hinzufügen.
+Das QuestionnaireResponse-Profil standardisiert die Struktur ausgefüllter Fragebögen. Es erbt vom [SDC QuestionnaireResponse](https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaireresponse.html) Profil und stellt sicher, dass alle PRO-Antworten konsistent erfasst und verarbeitet werden können. Jeder ausgefüllte Fragebogen ist eine direkte Instanz dieses Profils; zu welchem Instrument er gehört, ergibt sich aus `QuestionnaireResponse.questionnaire`.
 
 **Kernelemente:**
 
@@ -11,7 +11,7 @@ Das abstrakte QuestionnaireResponse-Profil standardisiert die Struktur ausgefül
 * Strukturierte Items mit Antworten
 * Authored-Zeitstempel für Verlaufsdokumentation
 
-**Beispiel** — eine konkrete Antwort, die von diesem abstrakten Profil erbt: [PHQ-9-Antwort](QuestionnaireResponse-mii-exa-pro-phq-9-response.md).
+**Beispiel** — eine Antwort, die diesem Profil entspricht: [PHQ-9-Antwort](QuestionnaireResponse-mii-exa-pro-phq-9-response.md).
 
 **Usages:**
 
@@ -77,7 +77,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-q
   "name" : "MII_PR_PRO_QuestionnaireResponse",
   "title" : "MII PR PRO QuestionnaireResponse",
   "status" : "active",
-  "date" : "2026-12-16T09:41:07+00:00",
+  "date" : "2026-12-16T10:51:24+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

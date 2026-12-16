@@ -434,7 +434,7 @@ Experimentell
 
 <div style="display:inline-block" markdown="1">
 
-<p>Das abstrakte Questionnaire-Profil bildet die Grundlage für alle PRO-Fragebögen. Es erbt vom <a href="https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaire.html">SDC Questionnaire</a> Profil und erweitert es mit MII-spezifischen Capabilities und Extensions. Konkrete Instrument-Profile (z.B. PHQ-9, EQ-5D-5L, PROMIS-29) müssen von diesem Profil erben und instrument-spezifische Constraints hinzufügen.</p>
+<p>Das Questionnaire-Profil bildet die Grundlage für alle PRO-Fragebögen. Es erbt vom <a href="https://hl7.org/fhir/uv/sdc/STU3/StructureDefinition-sdc-questionnaire.html">SDC Questionnaire</a> Profil und erweitert es mit MII-spezifischen Capabilities und Extensions. Jeder Fragebogen des Moduls (z.B. PHQ-9, EQ-5D-5L, PROMIS-29) ist eine direkte Instanz dieses Profils; instrumentenspezifische Questionnaire-Profile gibt es nicht.</p>
 
 <p><strong>Kernelemente:</strong></p>
 <ul>
@@ -444,7 +444,7 @@ Experimentell
   <li>SDC-Extensions für erweiterte Funktionalität (Rendering, Berechnung, Extraktion)</li>
 </ul>
 
-<p><strong>Beispiel</strong> — ein konkreter Fragebogen, der von diesem abstrakten Profil erbt: <a href="Questionnaire-mii-qst-pro-phq-9.html">PHQ-9</a>.</p>
+<p><strong>Beispiel</strong> — ein Fragebogen, der diesem Profil entspricht: <a href="Questionnaire-mii-qst-pro-phq-9.html">PHQ-9</a>.</p>
 
 
 </div>
@@ -976,7 +976,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0">See <a href="http://hl7.org/fhir/R4/questionnaire.html#Questionnaire.item" title="Questionnaire.item">item (Questionnaire)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Nested questionnaire items<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b7b20fa-55bd-4496-a8d3-4d3db6bec752
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5dca6100-a838-48f9-ab9d-117427440aee
 document.getElementById('cbmii-pr-pro-questionnaireK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-questionnaireK'), 'binding', document.getElementById('cbmii-pr-pro-questionnaireK-binding').checked, document.getElementById('ppmii-pr-pro-questionnaireK'));
 document.getElementById('cbmii-pr-pro-questionnaireK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1775,7 +1775,7 @@ filterDesc(document.getElementById('mii-pr-pro-questionnaireK'), 'obligation', d
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceStrikeout"></span><span class="xhtPieceStrikeout">0</span><span class="xhtPieceStrikeout">..</span><span class="xhtPieceStrikeout">0</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#decimal" class="xhtPieceStrikeout">decimal</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic">Not allowed here: put itemWeight on the answerOption, not on its Coding</span><br class="xhtPieceStrikeout"/><span class="xhtPieceBold xhtPieceStrikeout">URL: </span><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-itemWeight.html" class="xhtPieceStrikeout">http://hl7.org/fhir/StructureDefinition/itemWeight</a></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b7b20fa-55bd-4496-a8d3-4d3db6bec752
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5dca6100-a838-48f9-ab9d-117427440aee
 document.getElementById('cbmii-pr-pro-questionnaireD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-questionnaireD'), 'binding', document.getElementById('cbmii-pr-pro-questionnaireD-binding').checked, document.getElementById('ppmii-pr-pro-questionnaireD'));
 document.getElementById('cbmii-pr-pro-questionnaireD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2547,7 +2547,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0">See <a href="http://hl7.org/fhir/R4/questionnaire.html#Questionnaire.item" title="Questionnaire.item">item (Questionnaire)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Nested questionnaire items<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b7b20fa-55bd-4496-a8d3-4d3db6bec752
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5dca6100-a838-48f9-ab9d-117427440aee
 document.getElementById('cbmii-pr-pro-questionnaireS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-questionnaireS'), 'binding', document.getElementById('cbmii-pr-pro-questionnaireS-binding').checked, document.getElementById('ppmii-pr-pro-questionnaireS'));
 document.getElementById('cbmii-pr-pro-questionnaireS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -4069,7 +4069,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0">See <a href="http://hl7.org/fhir/R4/questionnaire.html#Questionnaire.item" title="Questionnaire.item">item (Questionnaire)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Nested questionnaire items<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b7b20fa-55bd-4496-a8d3-4d3db6bec752
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5dca6100-a838-48f9-ab9d-117427440aee
 document.getElementById('cbmii-pr-pro-questionnaireKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-questionnaireKA'), 'binding', document.getElementById('cbmii-pr-pro-questionnaireKA-binding').checked, document.getElementById('ppmii-pr-pro-questionnaireKA'));
 document.getElementById('cbmii-pr-pro-questionnaireKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -4867,7 +4867,7 @@ filterDesc(document.getElementById('mii-pr-pro-questionnaireKA'), 'obligation', 
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceStrikeout"></span><span class="xhtPieceStrikeout">0</span><span class="xhtPieceStrikeout">..</span><span class="xhtPieceStrikeout">0</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#decimal" class="xhtPieceStrikeout">decimal</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic">Not allowed here: put itemWeight on the answerOption, not on its Coding</span><br class="xhtPieceStrikeout"/><span class="xhtPieceBold xhtPieceStrikeout">URL: </span><a href="http://hl7.org/fhir/extensions/5.4.1/StructureDefinition-itemWeight.html" class="xhtPieceStrikeout">http://hl7.org/fhir/StructureDefinition/itemWeight</a></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b7b20fa-55bd-4496-a8d3-4d3db6bec752
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5dca6100-a838-48f9-ab9d-117427440aee
 document.getElementById('cbmii-pr-pro-questionnaireDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-questionnaireDA'), 'binding', document.getElementById('cbmii-pr-pro-questionnaireDA-binding').checked, document.getElementById('ppmii-pr-pro-questionnaireDA'));
 document.getElementById('cbmii-pr-pro-questionnaireDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -5636,7 +5636,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0">See <a href="http://hl7.org/fhir/R4/questionnaire.html#Questionnaire.item" title="Questionnaire.item">item (Questionnaire)</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Nested questionnaire items<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 7b7b20fa-55bd-4496-a8d3-4d3db6bec752
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 5dca6100-a838-48f9-ab9d-117427440aee
 document.getElementById('cbmii-pr-pro-questionnaireSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-pro-questionnaireSA'), 'binding', document.getElementById('cbmii-pr-pro-questionnaireSA-binding').checked, document.getElementById('ppmii-pr-pro-questionnaireSA'));
 document.getElementById('cbmii-pr-pro-questionnaireSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -6714,7 +6714,7 @@ Summary
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 09:41:00 +0000">
+  <span title="2026-12-16 10:51:00 +0000">
     2026-12-16
   </span>
 

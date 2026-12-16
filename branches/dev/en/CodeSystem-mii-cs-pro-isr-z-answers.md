@@ -24,7 +24,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "MII_CS_PRO_ISR_Z_Answers",
   "title" : "MII CS PRO ISR-Z Answers",
   "status" : "active",
-  "date" : "2026-12-16T09:41:07+00:00",
+  "date" : "2026-12-16T10:51:24+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -325,23 +325,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#abstrakte-profile" id="markdown-toc-abstrakte-profile">Abstrakte Profile</a></li>
-  <li><a href="#warum-abstrakte-profile" id="markdown-toc-warum-abstrakte-profile">Warum abstrakte Profile?</a></li>
+  <li><a href="#basisprofile" id="markdown-toc-basisprofile">Basisprofile</a></li>
   <li><a href="#übersicht" id="markdown-toc-übersicht">Übersicht</a></li>
-  <li><a href="#vererbungshierarchie" id="markdown-toc-vererbungshierarchie">Vererbungshierarchie</a></li>
-  <li><a href="#implementierungsregeln" id="markdown-toc-implementierungsregeln">Implementierungsregeln</a></li>
-  <li><a href="#vorteile-der-abstrakten-profile" id="markdown-toc-vorteile-der-abstrakten-profile">Vorteile der abstrakten Profile</a></li>
-  <li><a href="#migration-bestehender-implementierungen" id="markdown-toc-migration-bestehender-implementierungen">Migration bestehender Implementierungen</a></li>
+  <li><a href="#verwendung-der-profile" id="markdown-toc-verwendung-der-profile">Verwendung der Profile</a></li>
+  <li><a href="#validierung" id="markdown-toc-validierung">Validierung</a></li>
+  <li><a href="#vorteile" id="markdown-toc-vorteile">Vorteile</a></li>
 </ul>
 
 </div>
-<h3 id="abstrakte-profile">Abstrakte Profile</h3>
+<h3 id="basisprofile">Basisprofile</h3>
 
-<p>Das MII PRO Modul definiert abstrakte Profile, die als Basis für alle PRO-Implementierungen dienen. Diese Profile sind als <code class="language-plaintext highlighter-rouge">abstract = true</code> markiert und sollen nicht direkt instanziiert werden. Sie etablieren die gemeinsamen Strukturen und Verhaltensweisen, die von spezifischen Instrumenten-Profilen erweitert werden müssen. Die beiden Profile für Questionnaire und QuestionnaireResponse erben dabei von der SDC-Spezifikation, während die beiden Score-Profile für Observation und ObservationDefinition direkt von der FHIR-Spezifikation erben.</p>
-
-<h3 id="warum-abstrakte-profile">Warum abstrakte Profile?</h3>
-
-<p>Abstrakte Profile stellen sicher, dass gemeinsame Strukturen konsistent über alle Implementierungen verwendet werden, während sie gleichzeitig verhindern, dass unvollständige oder generische Instanzen erstellt werden. Jedes PRO-Instrument muss ein konkretes Profil definieren, das von diesen abstrakten Profilen erbt und die instrument-spezifischen Details hinzufügt.</p>
+<p>Das MII PRO Modul definiert vier generische Basisprofile, die für jedes PRO-Instrument gelten. Es sind reguläre, direkt verwendbare Profile (<code class="language-plaintext highlighter-rouge">abstract = false</code>): Ein Fragebogen, ein ausgefüllter Fragebogen oder ein Score deklariert das Basisprofil in <code class="language-plaintext highlighter-rouge">meta.profile</code> und wird dagegen validiert. Ein instrumentenspezifisches Profil ist dafür nicht nötig. Die beiden Profile für Questionnaire und QuestionnaireResponse leiten von der SDC-Spezifikation ab, die beiden Score-Profile für Observation und ObservationDefinition direkt von der FHIR-Spezifikation.</p>
 
 <h3 id="übersicht">Übersicht</h3>
 
@@ -382,45 +376,27 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h3 id="vererbungshierarchie">Vererbungshierarchie</h3>
+<h3 id="verwendung-der-profile">Verwendung der Profile</h3>
 
-<p>Die abstrakten Profile bilden die Basis einer klaren Vererbungshierarchie:</p>
+<ul>
+  <li><strong>Questionnaire</strong>: Jeder Fragebogen des Moduls ist eine Instanz von <code class="language-plaintext highlighter-rouge">MII_PR_PRO_Questionnaire</code>. Instrumentenspezifische Questionnaire-Profile gibt es nicht; das Instrument wird über die Canonical-URL und <code class="language-plaintext highlighter-rouge">code</code> der Questionnaire-Ressource identifiziert.</li>
+  <li><strong>QuestionnaireResponse</strong>: Jeder ausgefüllte Fragebogen ist eine Instanz von <code class="language-plaintext highlighter-rouge">MII_PR_PRO_QuestionnaireResponse</code> und nennt seinen Fragebogen in <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.questionnaire</code>.</li>
+  <li><strong>ObservationDefinition</strong>: Jede Score-Definition ist eine Instanz von <code class="language-plaintext highlighter-rouge">MII_PR_PRO_Score_Blueprint</code>.</li>
+  <li><strong>Observation</strong>: Ein Score ist eine Instanz von <code class="language-plaintext highlighter-rouge">MII_PR_PRO_Score_Instance</code>. Für einige Instrumente definiert das Modul zusätzlich instrumentenspezifische Score-Profile, die davon ableiten und Score-Code und Wertebereich festlegen (zum Beispiel den PHQ-9-Summenscore oder die T-Scores der PROMIS-29-Domänen). Wo es ein solches Profil gibt, sollte die Score-Observation es deklarieren, sonst das Basisprofil.</li>
+</ul>
 
-<p><img src="Abstract_Profiles.png" alt="Abstrakte Profile Vererbungshierarchie" /></p>
+<h3 id="validierung">Validierung</h3>
 
-<h3 id="implementierungsregeln">Implementierungsregeln</h3>
+<p>Eine Ressource wird gegen das Profil validiert, das sie in <code class="language-plaintext highlighter-rouge">meta.profile</code> deklariert; einem Validator kann das Profil auch ausdrücklich mitgegeben werden. Ob eine QuestionnaireResponse zu ihrem Fragebogen passt (linkIds, erlaubte Antworten), wird über <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.questionnaire</code> geprüft, nicht über das Profil.</p>
 
-<p>Da diese Profile als abstrakt markiert sind, gelten folgende Regeln:</p>
-
-<ol>
-  <li><strong>Keine direkte Instanziierung</strong>: FHIR-Server sollten die Erstellung von Ressourcen ablehnen, die direkt auf abstrakte Profile verweisen</li>
-  <li><strong>Vererbung erforderlich</strong>: Jedes PRO-Instrument muss konkrete Profile definieren, die von den abstrakten Profilen erben</li>
-  <li><strong>Vollständige Spezifikation</strong>: Konkrete Profile müssen alle abstrakten Elemente mit konkreten Werten oder Constraints versehen</li>
-  <li><strong>Validierung</strong>: Validatoren prüfen, dass Instanzen nur konkrete Profile referenzieren</li>
-</ol>
-
-<h3 id="vorteile-der-abstrakten-profile">Vorteile der abstrakten Profile</h3>
-
-<p>Die Verwendung abstrakter Profile bietet mehrere Vorteile für das MII PRO Modul:</p>
+<h3 id="vorteile">Vorteile</h3>
 
 <ul>
   <li><strong>Konsistenz</strong>: Alle PRO-Implementierungen folgen derselben Grundstruktur</li>
-  <li><strong>Typsicherheit</strong>: Verhindert die Erstellung unvollständiger generischer Instanzen</li>
-  <li><strong>Wartbarkeit</strong>: Änderungen an gemeinsamen Strukturen erfolgen zentral in den abstrakten Profilen</li>
-  <li><strong>Klarheit</strong>: Deutliche Trennung zwischen Basis-Infrastruktur und konkreten Implementierungen</li>
-  <li><strong>Interoperabilität</strong>: Generische Verarbeitung möglich durch gemeinsame abstrakte Basis</li>
+  <li><strong>Niedrige Einstiegshürde</strong>: Ein neues Instrument braucht eine Questionnaire-Ressource, keinen neuen Satz Profile</li>
+  <li><strong>Wartbarkeit</strong>: Änderungen an gemeinsamen Strukturen erfolgen zentral in den Basisprofilen</li>
+  <li><strong>Interoperabilität</strong>: Generische Verarbeitung ist möglich, weil jedes Instrument dieselben Profile verwendet</li>
 </ul>
-
-<h3 id="migration-bestehender-implementierungen">Migration bestehender Implementierungen</h3>
-
-<p>Bestehende Implementierungen, die die Profile bereits nutzen, müssen angepasst werden:</p>
-
-<ol>
-  <li>Die abstrakten Profile selbst werden mit <code class="language-plaintext highlighter-rouge">abstract = true</code> markiert</li>
-  <li>Konkrete Instrument-Profile bleiben unverändert (erben bereits von den abstrakten Profilen)</li>
-  <li>Instanzen müssen auf konkrete Profile verweisen, nicht auf die abstrakten</li>
-  <li>Validierung sollte aktualisiert werden, um abstract-Constraint zu prüfen</li>
-</ol>
 
 
 
@@ -450,7 +426,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 09:41:00 +0000">
+  <span title="2026-12-16 10:51:00 +0000">
     2026-12-16
   </span>
 

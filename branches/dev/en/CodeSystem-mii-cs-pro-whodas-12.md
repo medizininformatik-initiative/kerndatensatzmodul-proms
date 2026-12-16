@@ -25,7 +25,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS PRO WHODAS 2.0 12-Item Response Scale and Item Codes",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T09:41:07+00:00",
+  "date" : "2026-12-16T10:51:24+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

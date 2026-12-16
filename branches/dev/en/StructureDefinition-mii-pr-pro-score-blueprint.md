@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII PR PRO Score Blueprint / Template 
 
-The abstract Score Blueprint profile defines the structure of ObservationDefinitions that serve as templates for PRO scores. It describes which scores an instrument produces, including value ranges, units and reference intervals. Concrete score definitions (the PHQ-9 total score, the EQ-5D-5L index and so on) must extend this abstract profile.
+The Score Blueprint profile defines the structure of ObservationDefinitions that serve as templates for PRO scores. It describes which scores an instrument produces, including value ranges, units and reference intervals. Every score definition (the PHQ-9 total score, the EQ-5D-5L index and so on) is a direct instance of this profile.
 
 **Core elements:**
 
@@ -12,7 +12,7 @@ The abstract Score Blueprint profile defines the structure of ObservationDefinit
 * Population-specific norms
 * The health-correlation extension giving the direction of score interpretation
 
-**Example** — a concrete score definition extending this abstract profile: [BDI-II score definition](ObservationDefinition-mii-obsdef-pro-score-bdi-ii.md).
+**Example** — a score definition conforming to this profile: [BDI-II score definition](ObservationDefinition-mii-obsdef-pro-score-bdi-ii.md).
 
 **Usages:**
 
@@ -42,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-score-
   "name" : "MII_PR_PRO_Score_Blueprint",
   "title" : "MII PR PRO Score Blueprint / Template",
   "status" : "active",
-  "date" : "2026-12-16T09:41:07+00:00",
+  "date" : "2026-12-16T10:51:24+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

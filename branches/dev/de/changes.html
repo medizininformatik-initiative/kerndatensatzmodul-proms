@@ -394,6 +394,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>Scores der PROMIS-29-Beispiele korrigiert</strong>: die gespeicherten Score-Antworten in <code class="language-plaintext highlighter-rouge">mii-exa-pro-promis-29-response</code>, <code class="language-plaintext highlighter-rouge">mii-exa-pro-promis-29-de-response</code> sowie in QuestionnaireResponse und Score-Observations von <code class="language-plaintext highlighter-rouge">mii-exa-pro-promis-29-bundle</code> stimmten nicht mit den Werten überein, die der Fragebogen aus den Antworten des Beispiels berechnet. Korrigiert: Physical Function T-Score 42,6 → 37,9, Anxiety 56,8 → 57,7, Fatigue 64,9 → 62,7, Sleep Disturbance 53,6 → 52,4, Social Roles Rohwert 11 → 13 und T-Score 39,7 → 46,2, Pain Interference 60,9 → 59,9. Item-Antworten, Fragebogen und Scoring-Tabellen sind unverändert.</p>
 
+<p><strong>Seite „Profile“ korrigiert</strong> (GitHub-Issue #98): Die Seite beschrieb die vier generischen Profile als <code class="language-plaintext highlighter-rouge">abstract = true</code> und nicht direkt instanziierbar. Sie sind <code class="language-plaintext highlighter-rouge">abstract = false</code>, und jeder Fragebogen, jede Antwort und jede Score-Definition des Moduls deklariert sie direkt; die Seite sagt das jetzt so, und das Vererbungsdiagramm mit instrumentenspezifischen Questionnaire-Profilen ist entfernt; die Intro-Notes der vier Profilseiten sind entsprechend korrigiert. Die Profile selbst sind unverändert.</p>
+
 <h3 id="202700-ballot2--ballot-reconciliation-2-2026-11-10">2027.0.0-ballot.2 — Ballot-Reconciliation 2 (2026-11-10)</h3>
 
 <p>Zweite Ballot-Iteration der 2027er-Linie: löst die Ballot-Kommentare zu 2027.0.0-ballot.1 auf (HDB-1007, HDB-1008, HDB-1009) und nimmt die Folgekorrekturen desselben Zyklus mit. Inhaltliche Änderungen gegenüber 2027.0.0-ballot.1:</p>
@@ -938,7 +940,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 09:41:00 +0000">
+  <span title="2026-12-16 10:51:00 +0000">
     2026-12-16
   </span>
 
