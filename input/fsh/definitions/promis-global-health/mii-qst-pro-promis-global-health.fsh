@@ -34,15 +34,16 @@
 // severe): 5…1; Global10 (Never…Always): 5…1. Global01 und Global09 gehen in keinen Score ein
 // (Einzelindikatoren). Die Gewichte an den Optionen sind bereits die UMKODIERTEN Werte, so dass
 // `.weight().sum()` den Rohwert liefert; Global07 ist ein Integer-Item 0-10, die Umkodierung steht in der gphRaw-Variable.
-// T-Scores (LOINC 71971-6 GPH, 71969-0 GMH) werden NICHT im Questionnaire berechnet: die
-// Umrechnungstabellen sind hier nicht verifiziert hinterlegt; Umsetzung als CQL-Library analog
-// PROMIS-29 (Bead 6yu), sobald die offizielle Tabelle vorliegt. Rohwert nur bei vollständig
-// beantworteter Vierergruppe (Count-Guard).
+// T-Scores (LOINC 71971-6 GPH, 71969-0 GMH): Rohwert -> T-Score über die Umrechnungstabellen des
+// Scoring Manuals (Appendix 1, "PROMIS Scale v1.0/v1.1/v1.2 - Global Health", Stand 06.03.2017),
+// als FHIRPath-Lookup auf %gphRaw / %gmhRaw. Rohwert und T-Score nur bei vollständig
+// beantworteter Vierergruppe (Count-Guard in den Variablen). Einen Gesamtscore über alle zehn
+// Items gibt es nicht (Hays 2009: Ein-Faktor-Modell verworfen).
 
 Instance: mii-qst-pro-promis-global-health
 InstanceOf: mii-pr-pro-questionnaire
 Title: "MII QST PRO PROMIS Global Health v1.2"
-Description: "PROMIS Scale v1.2 – Global Health: 10 items (Global01–Global10) yielding the Global Physical Health and Global Mental Health raw scores (4–20 each). English primary; German translation only where the official wording is available in the module (Global01, Global02, Global07)."
+Description: "PROMIS Scale v1.2 – Global Health: 10 items (Global01–Global10) yielding the Global Physical Health and Global Mental Health raw scores (4–20 each) and T-scores. English primary; German translation only where the official wording is available in the module (Global01, Global02, Global07)."
 Usage: #definition
 * insert Version
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire)
@@ -267,6 +268,54 @@ Usage: #definition
 * item[=].extension[=].valueExpression.name = "Scoreberechnung"
 * item[=].extension[=].valueExpression.language = #text/fhirpath
 * item[=].extension[=].valueExpression.expression = "%gmhRaw"
+* item[=].extension[+].url = $sdc-questionnaire-observation-extract
+* item[=].extension[=].valueBoolean = true
+* item[=].extension[+].url = $hl7-questionnaire-unit
+* item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].extension[+].url = $sdc-questionnaire-observation-extract-category
+* item[=].extension[=].valueCodeableConcept.coding = $hl7-observation-category#survey
+
+// PROMIS Global Health - Global Physical Health T-Score: raw sum -> T-score, conversion table of the scoring manual (Appendix 1)
+* item[+].linkId = "promis-global-health-score-physical-tscore"
+* item[=].type = #decimal
+* item[=].prefix = "GPH-T"
+* item[=].code[+] = $LNC#71971-6 "PROMIS-10 Global Physical Health (GPH) score T-score"
+* item[=].code[+] = $mii-cs-pro-score-catalogue#promis-global-health-physical-tscore "PROMIS Global Health - Global Physical Health T-Score"
+* item[=].text = "Global Physical Health T-score"
+* item[=].text.extension[+].url = $hl7-translation
+* item[=].text.extension[=].extension[+].url = "lang"
+* item[=].text.extension[=].extension[=].valueCode = #de
+* item[=].text.extension[=].extension[+].url = "content"
+* item[=].text.extension[=].extension[=].valueString = "T-Score Global Physical Health"
+* item[=].readOnly = true
+* item[=].extension[+].url = $sdc-questionnaire-calculated-expression
+* item[=].extension[=].valueExpression.name = "Scoreberechnung"
+* item[=].extension[=].valueExpression.language = #text/fhirpath
+* item[=].extension[=].valueExpression.expression = "iif(%gphRaw=4, 16.2, iif(%gphRaw=5, 19.9, iif(%gphRaw=6, 23.5, iif(%gphRaw=7, 26.7, iif(%gphRaw=8, 29.6, iif(%gphRaw=9, 32.4, iif(%gphRaw=10, 34.9, iif(%gphRaw=11, 37.4, iif(%gphRaw=12, 39.8, iif(%gphRaw=13, 42.3, iif(%gphRaw=14, 44.9, iif(%gphRaw=15, 47.7, iif(%gphRaw=16, 50.8, iif(%gphRaw=17, 54.1, iif(%gphRaw=18, 57.7, iif(%gphRaw=19, 61.9, iif(%gphRaw=20, 67.7, {})))))))))))))))))"
+* item[=].extension[+].url = $sdc-questionnaire-observation-extract
+* item[=].extension[=].valueBoolean = true
+* item[=].extension[+].url = $hl7-questionnaire-unit
+* item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].extension[+].url = $sdc-questionnaire-observation-extract-category
+* item[=].extension[=].valueCodeableConcept.coding = $hl7-observation-category#survey
+
+// PROMIS Global Health - Global Mental Health T-Score: raw sum -> T-score, conversion table of the scoring manual (Appendix 1)
+* item[+].linkId = "promis-global-health-score-mental-tscore"
+* item[=].type = #decimal
+* item[=].prefix = "GMH-T"
+* item[=].code[+] = $LNC#71969-0 "PROMIS-10 Global Mental Health (GMH) score T-score"
+* item[=].code[+] = $mii-cs-pro-score-catalogue#promis-global-health-mental-tscore "PROMIS Global Health - Global Mental Health T-Score"
+* item[=].text = "Global Mental Health T-score"
+* item[=].text.extension[+].url = $hl7-translation
+* item[=].text.extension[=].extension[+].url = "lang"
+* item[=].text.extension[=].extension[=].valueCode = #de
+* item[=].text.extension[=].extension[+].url = "content"
+* item[=].text.extension[=].extension[=].valueString = "T-Score Global Mental Health"
+* item[=].readOnly = true
+* item[=].extension[+].url = $sdc-questionnaire-calculated-expression
+* item[=].extension[=].valueExpression.name = "Scoreberechnung"
+* item[=].extension[=].valueExpression.language = #text/fhirpath
+* item[=].extension[=].valueExpression.expression = "iif(%gmhRaw=4, 21.2, iif(%gmhRaw=5, 25.1, iif(%gmhRaw=6, 28.4, iif(%gmhRaw=7, 31.3, iif(%gmhRaw=8, 33.8, iif(%gmhRaw=9, 36.3, iif(%gmhRaw=10, 38.8, iif(%gmhRaw=11, 41.1, iif(%gmhRaw=12, 43.5, iif(%gmhRaw=13, 45.8, iif(%gmhRaw=14, 48.3, iif(%gmhRaw=15, 50.8, iif(%gmhRaw=16, 53.3, iif(%gmhRaw=17, 56.0, iif(%gmhRaw=18, 59.0, iif(%gmhRaw=19, 62.5, iif(%gmhRaw=20, 67.6, {})))))))))))))))))"
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract
 * item[=].extension[=].valueBoolean = true
 * item[=].extension[+].url = $hl7-questionnaire-unit

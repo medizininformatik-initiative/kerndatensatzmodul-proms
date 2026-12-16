@@ -24,7 +24,7 @@ Single-domain short form for assessing depression symptoms with 4 items from the
 
 #### PROMIS Scale v1.2 – Global Health
 
-Ten items (Global01–Global10) on global physical and mental health yielding the Global Physical Health and Global Mental Health raw scores (4–20 each). Canonical full form for the PCOR-MII subset Global01/Global02/Global07; German translation so far only for these three items (`status = draft`).
+Ten items (Global01–Global10) on global physical and mental health yielding the Global Physical Health and Global Mental Health raw scores (4–20 each) and T-scores. Canonical full form for the PCOR-MII subset Global01/Global02/Global07; German translation so far only for these three items (`status = draft`).
 
 **--> [Detailed documentation](promis-global-health.html)**
 

@@ -20,6 +20,8 @@ This page documents the changes between versions of the MII PRO module.
 
 **PROMIS-29 example scores corrected**: the stored score answers of `mii-exa-pro-promis-29-response`, `mii-exa-pro-promis-29-de-response` and the QuestionnaireResponse and score Observations in `mii-exa-pro-promis-29-bundle` did not match the values the questionnaire computes from the example's own answers. Corrected: Physical Function T-score 42.6 → 37.9, Anxiety 56.8 → 57.7, Fatigue 64.9 → 62.7, Sleep Disturbance 53.6 → 52.4, Social Roles raw score 11 → 13 and T-score 39.7 → 46.2, Pain Interference 60.9 → 59.9. Item answers, questionnaire and scoring tables are unchanged.
 
+**PROMIS Global Health: T-scores added** (`mii-qst-pro-promis-global-health`): two new score items `promis-global-health-score-physical-tscore` (LOINC `71971-6`) and `promis-global-health-score-mental-tscore` (LOINC `71969-0`) convert the raw scores with the conversion tables of the PROMIS Global Health Scoring Manual (Appendix 1); new ObservationDefinitions `mii-obsdef-pro-promis-global-health-physical-tscore` and `-mental-tscore`, score catalogue codes `promis-global-health-physical-tscore` and `-mental-tscore`, example Observations, and the example response now carries both T-scores (44.9 and 43.5). The instrument has no total score over all ten items; the page states this explicitly.
+
 ### 2027.0.0-ballot.2 — Ballot reconciliation 2 (2026-11-10)
 
 Second ballot iteration of the 2027 line: reconciles the ballot comments on 2027.0.0-ballot.1 (HDB-1007, HDB-1008, HDB-1009) and carries the follow-up fixes of the same cycle. Content changes relative to 2027.0.0-ballot.1:
