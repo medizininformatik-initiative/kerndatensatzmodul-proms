@@ -60,7 +60,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "title" : "Hospital Anxiety and Depression Scale (HADS)",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T11:29:23+00:00",
+  "date" : "2026-12-16T12:13:39+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

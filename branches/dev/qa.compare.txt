@@ -1,7 +1,7 @@
 MII_IG_PRO : Validation Results
 =========================================
 
-err = 94, warn = 1046, info = 5228, broken links = 26
+err = 98, warn = 1050, info = 5244, broken links = 26
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.pros#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro)
  Build Errors : 32 / 33 / 0
@@ -28,7 +28,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ConceptMap-mii-cm-pro-gad-7-linkids : 0 / 7 / 2
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ConceptMap-mii-cm-pro-phq-9-linkid-migration : 0 / 7 / 2
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ConceptMap-mii-cm-pro-trigger-event-type-to-wales : 0 / 3 / 8
- /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ImplementationGuide-mii-ig-pro : 4 / 6 / 121
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ImplementationGuide-mii-ig-pro : 4 / 6 / 123
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Library-mii-lib-pro-promis-29 : 0 / 5 / 4
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-bdi-ii-observation : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-dass-dass21-score-anxiety-equiv : 0 / 2 / 3
@@ -63,7 +63,9 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-promis-depression-sf4a-tscore : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-promis-depression-tscore-from-bdi-ii-observation : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-promis-global-health-mental-raw : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-promis-global-health-mental-tscore : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-promis-global-health-physical-raw : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-promis-global-health-physical-tscore : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-scoff-score : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-ssd-12-score : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Observation-mii-exa-pro-whodas12-score-simple-sum : 0 / 3 / 3
@@ -95,7 +97,9 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score : 1 / 0 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-cognitive-function-sf4a-tscore : 1 / 0 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-raw : 1 / 0 / 3
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-tscore : 1 / 0 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-raw : 1 / 0 / 3
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-tscore : 1 / 0 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-score-bdi-ii : 1 / 0 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-equiv : 1 / 0 / 3
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-score-dass21-anxiety-raw : 1 / 0 / 3
@@ -145,7 +149,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Questionnaire-mii-qst-pro-promis-33-modular : 0 / 2 / 11
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a : 0 / 2 / 5
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Questionnaire-mii-qst-pro-promis-depression-sf4a : 1 / 2 / 11
- /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Questionnaire-mii-qst-pro-promis-global-health : 3 / 2 / 20
+ /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Questionnaire-mii-qst-pro-promis-global-health : 5 / 2 / 30
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Questionnaire-mii-qst-pro-scoff : 0 / 2 / 10
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Questionnaire-mii-qst-pro-ssd-12 : 0 / 3 / 22
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Questionnaire-mii-qst-pro-whodas-whodas12 : 0 / 2 / 34
@@ -1821,22 +1825,20 @@ INFORMATION: ImplementationGuide.definition.resource[83].profile[0]: Pinned the 
 INFORMATION: ImplementationGuide.definition.resource[84].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[85].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[86].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[206].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[207].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[208].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[209].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-15 to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[210].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9 to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[211].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9 to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[209].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[210].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[211].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-15 to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[212].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9 to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[213].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[218].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[219].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[213].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9 to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[214].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9 to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[215].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[220].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[221].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[224].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[225].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[226].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[227].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[221].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[222].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[223].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[224].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[225].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[228].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[229].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[230].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
@@ -1855,13 +1857,17 @@ INFORMATION: ImplementationGuide.definition.resource[242].profile[0]: Pinned the
 INFORMATION: ImplementationGuide.definition.resource[243].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[244].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[245].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[246].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[247].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[248].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[248].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[249].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[250].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
-INFORMATION: ImplementationGuide.definition.resource[252].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-whodas12 to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[251].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[252].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[253].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide.definition.resource[254].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[256].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-whodas12 to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[257].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response to 2027.0.0-ballot.2
+INFORMATION: ImplementationGuide.definition.resource[258].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance to 2027.0.0-ballot.2
 INFORMATION: ImplementationGuide/mii-ig-pro: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-pro: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: ImplementationGuide/mii-ig-pro: ImplementationGuide.extension[3].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-pro'
@@ -2121,10 +2127,22 @@ WARNING: Observation/mii-exa-pro-promis-global-health-mental-raw: Observation.va
 WARNING: Observation/mii-exa-pro-promis-global-health-mental-raw: Observation: Best Practice Recommendation: In general, all observations should have a performer
 
 
+== fsh-generated/resources/Observation-mii-exa-pro-promis-global-health-mental-tscore.json ==
+INFORMATION: Observation/mii-exa-pro-promis-global-health-mental-tscore: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: Observation/mii-exa-pro-promis-global-health-mental-tscore: Observation.value.ofType(Quantity): UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Observation/mii-exa-pro-promis-global-health-mental-tscore: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
 == fsh-generated/resources/Observation-mii-exa-pro-promis-global-health-physical-raw.json ==
 INFORMATION: Observation/mii-exa-pro-promis-global-health-physical-raw: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Observation/mii-exa-pro-promis-global-health-physical-raw: Observation.value.ofType(Quantity): UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
 WARNING: Observation/mii-exa-pro-promis-global-health-physical-raw: Observation: Best Practice Recommendation: In general, all observations should have a performer
+
+
+== fsh-generated/resources/Observation-mii-exa-pro-promis-global-health-physical-tscore.json ==
+INFORMATION: Observation/mii-exa-pro-promis-global-health-physical-tscore: Observation.value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: Observation/mii-exa-pro-promis-global-health-physical-tscore: Observation.value.ofType(Quantity): UCUM Codes that contain human readable annotations like {score} can be misleading (e.g. they are ignored when comparing units). Best Practice is not to depend on annotations in the UCUM code, so this usage should be checked
+WARNING: Observation/mii-exa-pro-promis-global-health-physical-tscore: Observation: Best Practice Recommendation: In general, all observations should have a performer
 
 
 == fsh-generated/resources/Observation-mii-exa-pro-scoff-score.json ==
@@ -2287,9 +2305,19 @@ INFORMATION: ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-ra
 ERROR: ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-raw: ObservationDefinition.quantitativeDetails.unit.coding[0].display: Wrong Display Name '{score}' for http://unitsofmeasure.org#{score}. There are no valid display names found for language(s) 'en'. Default display is 'null'
 
 
+== fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-global-health-mental-tscore.json ==
+INFORMATION: ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-tscore: ObservationDefinition.quantitativeDetails.unit: Reference to experimental CodeSystem http://unitsofmeasure.org|
+ERROR: ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-tscore: ObservationDefinition.quantitativeDetails.unit.coding[0].display: Wrong Display Name '{score}' for http://unitsofmeasure.org#{score}. There are no valid display names found for language(s) 'en'. Default display is 'null'
+
+
 == fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-raw.json ==
 INFORMATION: ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw: ObservationDefinition.quantitativeDetails.unit: Reference to experimental CodeSystem http://unitsofmeasure.org|
 ERROR: ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw: ObservationDefinition.quantitativeDetails.unit.coding[0].display: Wrong Display Name '{score}' for http://unitsofmeasure.org#{score}. There are no valid display names found for language(s) 'en'. Default display is 'null'
+
+
+== fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-promis-global-health-physical-tscore.json ==
+INFORMATION: ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-tscore: ObservationDefinition.quantitativeDetails.unit: Reference to experimental CodeSystem http://unitsofmeasure.org|
+ERROR: ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-tscore: ObservationDefinition.quantitativeDetails.unit.coding[0].display: Wrong Display Name '{score}' for http://unitsofmeasure.org#{score}. There are no valid display names found for language(s) 'en'. Default display is 'null'
 
 
 == fsh-generated/resources/ObservationDefinition-mii-obsdef-pro-score-bdi-ii.json ==
@@ -3363,6 +3391,18 @@ INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[
 INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[12].extension[3]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[12].extension[2].value.ofType(Coding): Reference to experimental CodeSystem http://unitsofmeasure.org|
 ERROR: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[12].extension[2].value.ofType(Coding).display: Wrong Display Name '{score}' for http://unitsofmeasure.org#{score}. There are no valid display names found for language(s) 'en'. Default display is 'null'
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[13].extension[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[13].extension[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[13].extension[2]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[13].extension[3]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[13].extension[2].value.ofType(Coding): Reference to experimental CodeSystem http://unitsofmeasure.org|
+ERROR: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[13].extension[2].value.ofType(Coding).display: Wrong Display Name '{score}' for http://unitsofmeasure.org#{score}. There are no valid display names found for language(s) 'en'. Default display is 'null'
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[14].extension[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[14].extension[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[14].extension[2]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[14].extension[3]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2 (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[14].extension[2].value.ofType(Coding): Reference to experimental CodeSystem http://unitsofmeasure.org|
+ERROR: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire.item[14].extension[2].value.ofType(Coding).display: Wrong Display Name '{score}' for http://unitsofmeasure.org#{score}. There are no valid display names found for language(s) 'en'. Default display is 'null'
 WARNING: Questionnaire/mii-qst-pro-promis-global-health: Questionnaire: Constraint failed: sdc-3: 'Semver is the preferred version algorithm - package machinery doesn't work well with artifacts using alternate versioning schemes (extension.where(url='http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm').all(value.ofType(Coding).where(system='http://hl7.org/fhir/version-algorithm' and code='semver').exists()))' (defined in http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnairecommon) (Best Practice Recommendation)
 
 

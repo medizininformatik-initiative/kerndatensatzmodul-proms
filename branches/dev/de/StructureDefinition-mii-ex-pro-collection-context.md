@@ -67,7 +67,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-pro-c
   "name" : "MII_EX_PRO_Collection_Context",
   "title" : "MII EX PRO Collection Context",
   "status" : "draft",
-  "date" : "2026-12-16T11:29:23+00:00",
+  "date" : "2026-12-16T12:13:39+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

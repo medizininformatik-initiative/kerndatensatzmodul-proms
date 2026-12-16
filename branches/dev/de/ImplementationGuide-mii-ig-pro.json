@@ -1928,10 +1928,42 @@
         "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
       }],
       "reference" : {
+        "reference" : "ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-tscore"
+      },
+      "name" : "MII ObsDef PRO PROMIS Global Health Mental T-Score",
+      "description" : "PROMIS Global Mental Health T-score: the mental raw score (4-20) converted with the conversion table of the scoring manual (mean 50, SD 10 in the US general population), range 21.2-67.6",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ObservationDefinition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
+      }],
+      "reference" : {
         "reference" : "ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw"
       },
       "name" : "MII ObsDef PRO PROMIS Global Health Physical Raw Score",
       "description" : "PROMIS Global Physical Health raw score (Global03 + Global06 + Global07 recoded + Global08 recoded), range 4-20",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ObservationDefinition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"
+      }],
+      "reference" : {
+        "reference" : "ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-tscore"
+      },
+      "name" : "MII ObsDef PRO PROMIS Global Health Physical T-Score",
+      "description" : "PROMIS Global Physical Health T-score: the physical raw score (4-20) converted with the conversion table of the scoring manual (mean 50, SD 10 in the US general population), range 16.2-67.7",
       "exampleBoolean" : false
     },
     {
@@ -2891,7 +2923,7 @@
         "reference" : "Questionnaire/mii-qst-pro-promis-global-health"
       },
       "name" : "MII QST PRO PROMIS Global Health v1.2",
-      "description" : "PROMIS Scale v1.2 – Global Health: 10 items (Global01–Global10) yielding the Global Physical Health and Global Mental Health raw scores (4–20 each). English primary; German translation only where the official wording is available in the module (Global01, Global02, Global07).",
+      "description" : "PROMIS Scale v1.2 – Global Health: 10 items (Global01–Global10) yielding the Global Physical Health and Global Mental Health raw scores (4–20 each) and T-scores. English primary; German translation only where the official wording is available in the module (Global01, Global02, Global07).",
       "exampleBoolean" : false
     },
     {
@@ -3672,10 +3704,34 @@
         "valueString" : "Observation"
       }],
       "reference" : {
+        "reference" : "Observation/mii-exa-pro-promis-global-health-mental-tscore"
+      },
+      "name" : "PROMIS Global Mental Health T-Score Example",
+      "description" : "Global Mental Health T-score from the example QuestionnaireResponse (43.5, from raw score 12)",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
         "reference" : "Observation/mii-exa-pro-promis-global-health-physical-raw"
       },
       "name" : "PROMIS Global Physical Health Raw Score Example",
       "description" : "Global Physical Health raw score from the example QuestionnaireResponse (14 of 4-20)",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-pro-promis-global-health-physical-tscore"
+      },
+      "name" : "PROMIS Global Physical Health T-Score Example",
+      "description" : "Global Physical Health T-score from the example QuestionnaireResponse (44.9, from raw score 14)",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance"
     },
     {

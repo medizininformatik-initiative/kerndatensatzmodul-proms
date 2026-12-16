@@ -23,7 +23,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "name" : "MII_CS_PRO_Score_Catalogue",
   "title" : "MII CS PRO Score Catalogue",
   "status" : "active",
-  "date" : "2026-12-16T11:29:23+00:00",
+  "date" : "2026-12-16T12:13:39+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -45,7 +45,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     }]
   }],
   "content" : "complete",
-  "count" : 57,
+  "count" : 59,
   "concept" : [{
     "code" : "euroqol-eq5d5l-index",
     "display" : "EuroQol EQ-5D-5L Index Score"
@@ -273,6 +273,14 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "code" : "promis-global-health-mental-raw",
     "display" : "PROMIS Global Health - Global Mental Health Raw Score (4-20)"
+  },
+  {
+    "code" : "promis-global-health-physical-tscore",
+    "display" : "PROMIS Global Health - Global Physical Health T-Score"
+  },
+  {
+    "code" : "promis-global-health-mental-tscore",
+    "display" : "PROMIS Global Health - Global Mental Health T-Score"
   }]
 }
 

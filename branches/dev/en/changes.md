@@ -24,6 +24,8 @@ This page documents the changes between versions of the MII PRO module.
 
 **Profiles page corrected** (GitHub issue #98): the page described the four generic profiles as `abstract = true` and not directly instantiable. They are `abstract = false` and every questionnaire, response and score definition of the module declares them directly; the page now says so, and the inheritance diagram that showed instrument-specific Questionnaire profiles is removed; the intro notes on the four profile pages are corrected accordingly. The profiles themselves are unchanged.
 
+**PROMIS Global Health: T-scores added** (`mii-qst-pro-promis-global-health`): two new score items `promis-global-health-score-physical-tscore` (LOINC `71971-6`) and `promis-global-health-score-mental-tscore` (LOINC `71969-0`) convert the raw scores with the conversion tables of the PROMIS Global Health Scoring Manual (Appendix 1); new ObservationDefinitions `mii-obsdef-pro-promis-global-health-physical-tscore` and `-mental-tscore`, score catalogue codes `promis-global-health-physical-tscore` and `-mental-tscore`, example Observations, and the example response now carries both T-scores (44.9 and 43.5). The instrument has no total score over all ten items; the page states this explicitly.
+
 ### 2027.0.0-ballot.2 — Ballot reconciliation 2 (2026-11-10)
 
 Second ballot iteration of the 2027 line: reconciles the ballot comments on 2027.0.0-ballot.1 (HDB-1007, HDB-1008, HDB-1009) and carries the follow-up fixes of the same cycle. Content changes relative to 2027.0.0-ballot.1:

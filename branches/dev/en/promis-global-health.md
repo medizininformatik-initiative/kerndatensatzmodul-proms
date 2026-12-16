@@ -13,7 +13,14 @@ The **PROMIS Scale v1.2 – Global Health** (PROMIS-GH, “PROMIS-10”) capture
 | Global Physical Health | Global03, Global06, Global07, Global08 | Global07 (NRS 0–10): 0→5, 1–3→4, 4–6→3, 7–9→2, 10→1; Global08: None=5 … Very severe=1 | 4–20 |
 | Global Mental Health | Global02, Global04, Global05, Global10 | Global10: Never=5 … Always=1 | 4–20 |
 
-Higher scores indicate better health. The conversion of raw scores to **T-scores** (LOINC `71971-6` GPH, `71969-0` GMH; mean 50, SD 10) is **not** included in the Questionnaire; it will follow as a CQL library once the official conversion table is verified and stored.
+Higher scores indicate better health. Each raw score is converted to a **T-score** (LOINC `71971-6` GPH, `71969-0` GMH; mean 50, SD 10 in the US general population) with the conversion table of the scoring manual (Appendix 1); the Questionnaire computes it as a FHIRPath lookup on the raw score. The conversion is valid only when all four items of a scale are answered.
+
+| | | | | | | | | | | | | | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| GPH T-score | 16.2 | 19.9 | 23.5 | 26.7 | 29.6 | 32.4 | 34.9 | 37.4 | 39.8 | 42.3 | 44.9 | 47.7 | 50.8 | 54.1 | 57.7 | 61.9 | 67.7 |
+| GMH T-score | 21.2 | 25.1 | 28.4 | 31.3 | 33.8 | 36.3 | 38.8 | 41.1 | 43.5 | 45.8 | 48.3 | 50.8 | 53.3 | 56.0 | 59.0 | 62.5 | 67.6 |
+
+There is **no total score** over all ten items: the instrument produces exactly these two scores, and Global01 (general health) and Global09 (social roles) are reported as single items.
 
 > **PCOR-MII:** collects Global01, Global02 and Global07 in all three entities and so far maintains the local 2-item Questionnaire `PROMISGH`. This instance is the canonical full form; the PCOR subset is derived in the use-case layer via `derivedFrom`.
 
@@ -32,15 +39,15 @@ Higher scores indicate better health. The conversion of raw scores to **T-scores
 * linkIds `promis-global01`…`promis-global10`; `promis-global07` is the same linkId as the pain intensity item in PROMIS-29 (identical question, item-bank principle). Order as on the form: 01, 02, 03, 04, 05, 09, 06, 10, 08, 07; flat structure, the 7-day stem is a `display` item.
 * Item codes from LOINC panel `85524-7`; answer options as LOINC answer lists (`LL1012-5`, `LL1013-3`, `LL1016-6`, `LL1015-8`) with `itemWeight` on the `answerOption`. The weights are already the **recoded** values of the v1.2 scoring rule.
 * Global07 is an `integer` item 0–10 as in PROMIS-29 (the Questionnaire profile allows only Coding answer options); its v1.2 recoding is applied inside the `gphRaw` variable, not as `itemWeight`.
-* Raw scores as FHIR variables `gphRaw`/`gmhRaw` with a count guard (only for a fully answered quartet), score items `promis-global-health-score-physical-raw` (LOINC `71972-4`) and `promis-global-health-score-mental-raw` (LOINC `71970-8`).
+* Raw scores as FHIR variables `gphRaw`/`gmhRaw` with a count guard (only for a fully answered quartet), score items `promis-global-health-score-physical-raw` (LOINC `71972-4`) and `promis-global-health-score-mental-raw` (LOINC `71970-8`); T-score items `promis-global-health-score-physical-tscore` (LOINC `71971-6`) and `promis-global-health-score-mental-tscore` (LOINC `71969-0`).
 
 The complete resource: [Questionnaire definition](Questionnaire-mii-qst-pro-promis-global-health.md).
 
 #### Score Representation
 
-1. **Calculated items**in the QuestionnaireResponse (`promis-global-health-score-physical-raw`,`promis-global-health-score-mental-raw`)
-1. **Observations**with LOINC`71972-4`/`71970-8`and the MII score codes`promis-global-health-physical-raw`/`promis-global-health-mental-raw`
-1. **ObservationDefinitions:**`mii-obsdef-pro-promis-global-health-physical-raw`,`mii-obsdef-pro-promis-global-health-mental-raw`— range 4–20 each, higher = better
+1. **Calculated items**in the QuestionnaireResponse (`promis-global-health-score-physical-raw`,`promis-global-health-score-mental-raw`,`promis-global-health-score-physical-tscore`,`promis-global-health-score-mental-tscore`)
+1. **Observations**with LOINC`71972-4`/`71970-8`(raw) and`71971-6`/`71969-0`(T-score) and the MII score codes`promis-global-health-physical-raw`/`-mental-raw`and`promis-global-health-physical-tscore`/`-mental-tscore`
+1. **ObservationDefinitions:**`mii-obsdef-pro-promis-global-health-physical-raw`,`mii-obsdef-pro-promis-global-health-mental-raw`— range 4–20 each;`mii-obsdef-pro-promis-global-health-physical-tscore`(16.2–67.7),`mii-obsdef-pro-promis-global-health-mental-tscore`(21.2–67.6); higher = better
 
 ### License
 

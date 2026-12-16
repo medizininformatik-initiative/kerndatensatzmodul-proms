@@ -395,6 +395,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>Profiles page corrected</strong> (GitHub issue #98): the page described the four generic profiles as <code class="language-plaintext highlighter-rouge">abstract = true</code> and not directly instantiable. They are <code class="language-plaintext highlighter-rouge">abstract = false</code> and every questionnaire, response and score definition of the module declares them directly; the page now says so, and the inheritance diagram that showed instrument-specific Questionnaire profiles is removed; the intro notes on the four profile pages are corrected accordingly. The profiles themselves are unchanged.</p>
 
+<p><strong>PROMIS Global Health: T-scores added</strong> (<code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-global-health</code>): two new score items <code class="language-plaintext highlighter-rouge">promis-global-health-score-physical-tscore</code> (LOINC <code class="language-plaintext highlighter-rouge">71971-6</code>) and <code class="language-plaintext highlighter-rouge">promis-global-health-score-mental-tscore</code> (LOINC <code class="language-plaintext highlighter-rouge">71969-0</code>) convert the raw scores with the conversion tables of the PROMIS Global Health Scoring Manual (Appendix 1); new ObservationDefinitions <code class="language-plaintext highlighter-rouge">mii-obsdef-pro-promis-global-health-physical-tscore</code> and <code class="language-plaintext highlighter-rouge">-mental-tscore</code>, score catalogue codes <code class="language-plaintext highlighter-rouge">promis-global-health-physical-tscore</code> and <code class="language-plaintext highlighter-rouge">-mental-tscore</code>, example Observations, and the example response now carries both T-scores (44.9 and 43.5). The instrument has no total score over all ten items; the page states this explicitly.</p>
+
 <h3 id="202700-ballot2--ballot-reconciliation-2-2026-11-10">2027.0.0-ballot.2 — Ballot reconciliation 2 (2026-11-10)</h3>
 
 <p>Second ballot iteration of the 2027 line: reconciles the ballot comments on 2027.0.0-ballot.1 (HDB-1007, HDB-1008, HDB-1009) and carries the follow-up fixes of the same cycle. Content changes relative to 2027.0.0-ballot.1:</p>
@@ -839,7 +841,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 11:29:00 +0000">
+  <span title="2026-12-16 12:13:00 +0000">
     2026-12-16
   </span>
 
