@@ -1,0 +1,3 @@
+Dies ist die **modulare Wurzel** des PROMIS-33, ein Autorenformular: Sie enthält keine eigenen Items, sondern nur zwei Verweise auf die Sub-Questionnaires [PROMIS-29](Questionnaire-mii-qst-pro-promis-29.html) und [PROMIS Cognitive Function SF 4a](Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a.html). Sie lässt sich so weder anzeigen noch ausfüllen, deshalb zeigt die Formularvorschau unten keine Fragen.
+
+Für die Erhebung ist das **assemblierte Formular** [`mii-qst-pro-promis-33`](Questionnaire-mii-qst-pro-promis-33.html) zu verwenden: Es wird in Manifesten gepinnt und aus `QuestionnaireResponse.questionnaire` referenziert. Hintergrund und Assemblierung beschreibt die Seite [PROMIS-33](promis-33.html).

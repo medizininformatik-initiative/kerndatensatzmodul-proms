@@ -1,0 +1,3 @@
+This is the **modular root** of PROMIS-33, an authoring form: it contains no items of its own, only two references to the sub-questionnaires [PROMIS-29](Questionnaire-mii-qst-pro-promis-29.html) and [PROMIS Cognitive Function SF 4a](Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a.html). It cannot be displayed or filled in as is, which is why the form preview below shows no questions.
+
+To collect data, use the **assembled form** [`mii-qst-pro-promis-33`](Questionnaire-mii-qst-pro-promis-33.html): pin it in manifests and reference it from `QuestionnaireResponse.questionnaire`. Background and assembly are described on the [PROMIS-33](promis-33.html) page.
