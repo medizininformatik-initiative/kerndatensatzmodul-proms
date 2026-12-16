@@ -20,7 +20,7 @@ This page documents the changes between versions of the MII PRO module.
 
 **PROMIS-29 example scores corrected**: the stored score answers of `mii-exa-pro-promis-29-response`, `mii-exa-pro-promis-29-de-response` and the QuestionnaireResponse and score Observations in `mii-exa-pro-promis-29-bundle` did not match the values the questionnaire computes from the example's own answers. Corrected: Physical Function T-score 42.6 → 37.9, Anxiety 56.8 → 57.7, Fatigue 64.9 → 62.7, Sleep Disturbance 53.6 → 52.4, Social Roles raw score 11 → 13 and T-score 39.7 → 46.2, Pain Interference 60.9 → 59.9. Item answers, questionnaire and scoring tables are unchanged.
 
-**Profiles page corrected** (GitHub issue #98): the page described the four generic profiles as `abstract = true` and not directly instantiable. They are `abstract = false` and every questionnaire, response and score definition of the module declares them directly; the page now says so, and the inheritance diagram that showed instrument-specific Questionnaire profiles is removed. The profiles themselves are unchanged.
+**Profiles page corrected** (GitHub issue #98): the page described the four generic profiles as `abstract = true` and not directly instantiable. They are `abstract = false` and every questionnaire, response and score definition of the module declares them directly; the page now says so, and the inheritance diagram that showed instrument-specific Questionnaire profiles is removed; the intro notes on the four profile pages are corrected accordingly. The profiles themselves are unchanged.
 
 ### 2027.0.0-ballot.2 — Ballot reconciliation 2 (2026-11-10)
 
