@@ -20,6 +20,12 @@ Multi-domain instrument for assessing health-related quality of life across 7 do
 
 **–> [Detailed documentation and preview](promis-29.md)**
 
+#### PROMIS-33 (PROMIS-29 + Cognitive Function SF 4a)
+
+Eight-domain profile for the PCOR-MII site variant “PROMIS SF 4a, 8 domains”: PROMIS-29 plus the Cognitive Function Short Form 4a. Implemented as the module’s first **modular questionnaire** (SDC Modular Forms) — a modular root references the two existing questionnaires, the assembled form `mii-qst-pro-promis-33` inlines their 33 items without duplicating any content.
+
+**–> [Detailed documentation](promis-33.md)**
+
 #### PROMIS Depression Short Form 4a
 
 Single-domain short form for assessing depression symptoms with 4 items from the PROMIS Depression Item Bank. Serves as an exemplary implementation of single-domain PROMIS instruments.

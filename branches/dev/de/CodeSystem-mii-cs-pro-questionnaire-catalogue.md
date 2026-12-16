@@ -23,7 +23,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "name" : "MII_CS_PRO_Questionnaire_Catalogue",
   "title" : "MII CS PRO Questionnaire Catalogue",
   "status" : "active",
-  "date" : "2026-12-16T10:51:24+00:00",
+  "date" : "2026-12-16T11:29:23+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -45,7 +45,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     }]
   }],
   "content" : "complete",
-  "count" : 27,
+  "count" : 28,
   "concept" : [{
     "code" : "euroqol-eq5d5l",
     "display" : "EuroQol EQ-5D-5L Questionnaire"
@@ -69,6 +69,10 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "code" : "promis-promis16",
     "display" : "PROMIS-16 Profile Questionnaire (ultra-short 8-domain profile)"
+  },
+  {
+    "code" : "promis-promis33",
+    "display" : "PROMIS-33 Questionnaire (PROMIS-29 + Cognitive Function SF 4a)"
   },
   {
     "code" : "promis-depression-sf4a",

@@ -26,7 +26,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS PRO Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-16T10:51:24+00:00",
+  "date" : "2026-12-16T11:29:23+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

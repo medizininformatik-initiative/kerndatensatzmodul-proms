@@ -15,6 +15,7 @@ The PRO Library is the module’s structured collection of Patient-Reported Outc
 | [BDI-II](bdi-ii.md) | Depression inventory | 21 | de | Sum 0–63 | commercial (Pearson) — data + scoring only, not displayable |
 | [EQ-5D-5L](eq-5d-5l.md) | Health-related quality of life | 5 + VAS | de | [Index, VAS, profile](eq-5d-5l-scores.md)(CQL) | registration (EuroQol) |
 | [PROMIS-29](promis-29.md) | Multi-domain HRQoL profile | 29 | en (de: CPCOR) | Domain raw + T-scores | usage request via[CPCOR](promis.md) |
+| [PROMIS-33](promis-33.md) | PROMIS-29 + Cognitive Function SF 4a, modular (SDC sub-questionnaires, assembled form) | 33 | en (de: CPCOR) | as PROMIS-29 and Cognitive Function; no total score | usage request via CPCOR |
 | [PROMIS-16](promis-16.md) | Ultra-short HRQoL profile | 16 | en (de: CPCOR) | data capture only; PROPr planned as CQL | usage request via CPCOR |
 | [PROMIS Depression SF 4a](promis-depression.md) | Depression short form | 4 | en (de: CPCOR) | Raw + T-score | usage request via CPCOR |
 | [PROMIS Cognitive Function SF 4a](promis-cognitive-function.md) | Cognitive function | 4 | en (de: CPCOR) | Raw + T-score | usage request via CPCOR |
