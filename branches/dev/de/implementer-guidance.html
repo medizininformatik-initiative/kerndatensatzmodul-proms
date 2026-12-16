@@ -185,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Leitfaden</a></li>
       <li><a href="implementer-guidance.html">Hinweise für Implementierende</a></li>
+      <li><a href="epro-guidance.html">Hinweise für ePRO-Systeme</a></li>
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
       <li><a href="use-cases.html">Anwendungsfälle</a></li>
@@ -333,7 +334,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <!-- markdownlint-disable MD041 -->
 
-<p>Technische Hinweise für <strong>Softwarehersteller und DIZ-Implementierende</strong>: Formular-Renderer, KIS-Integrationen, ePRO-Apps und ETL-Strecken, die Ressourcen des PRO-Moduls erzeugen oder konsumieren.</p>
+<p>Technische Hinweise für <strong>Datenintegrationszentren (DIZ) und KIS-Integrationen</strong>: ETL-Strecken, Scoring-Services und klinische Systeme, die Ressourcen des PRO-Moduls übernehmen, transformieren oder anzeigen. Hersteller von Patienten-Apps, Portalen, Formular-Renderern und Formularservern beginnen mit den <a href="epro-guidance.html">Hinweisen für ePRO-Systeme</a>.</p>
 
 <h3 id="was-zu-implementieren-ist-nach-rolle">Was zu implementieren ist, nach Rolle</h3>
 
@@ -351,7 +352,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td><strong>Formular-Renderer / ePRO-App</strong></td>
       <td>Questionnaire (mit SDC-Extensions)</td>
       <td>QuestionnaireResponse</td>
-      <td><a href="questionnaire-capabilities.html">Capabilities</a>, <a href="scoring.html">Scoring</a> (Kanal A)</td>
+      <td><a href="epro-guidance.html">Hinweise für ePRO-Systeme</a></td>
     </tr>
     <tr>
       <td><strong>KIS-Integration</strong></td>
@@ -362,7 +363,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td><strong>ETL- / DIZ-Strecke</strong></td>
       <td>Primärsystemdaten, QuestionnaireResponses</td>
-      <td>Observations konform zu den Score-Profilen</td>
+      <td>Observations konform zu den Score-Profilen, mit übernommenem <a href="workflows.html#collection-context">Erhebungskontext</a></td>
       <td><a href="scoring.html">Scoring</a> (Kanäle B/C), <a href="validation.html">Validierung</a></td>
     </tr>
     <tr>
@@ -378,7 +379,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <ol>
   <li><strong>Erst die Capabilities-Extension lesen.</strong> Ein Questionnaire deklariert maschinenlesbar, ob es displayable, collectable, calculatable, extractable, populatable ist — <a href="questionnaire-capabilities.html">Details</a>. Der BDI-II etwa ist <em>nicht</em> displayable (Lizenz); seine Itemtexte zu rendern ist eine Lizenzverletzung, kein Bug.</li>
-  <li><strong>Niemals Antwortkodierungen erfinden.</strong> Antworten tragen die Codes der gebundenen Antwortskala (<code class="language-plaintext highlighter-rouge">answerOption</code> oder <code class="language-plaintext highlighter-rouge">answerValueSet</code>) — mit <code class="language-plaintext highlighter-rouge">system</code> und <code class="language-plaintext highlighter-rouge">code</code>, nie nackte Integer. An diesen Codes hängen die ordinalen Gewichte fürs Scoring (<a href="id-systematics.html">ID-Systematik</a>).</li>
+  <li><strong>Niemals Antwortkodierungen erfinden.</strong> Antworten tragen die Codes der gebundenen Antwortskala (<code class="language-plaintext highlighter-rouge">answerOption</code> oder <code class="language-plaintext highlighter-rouge">answerValueSet</code>) — mit <code class="language-plaintext highlighter-rouge">system</code> und <code class="language-plaintext highlighter-rouge">code</code>, nie nackte Integer. An diesen Codes hängen die Scoring-Gewichte (<code class="language-plaintext highlighter-rouge">itemWeight</code>) (<a href="id-systematics.html">ID-Systematik</a>).</li>
   <li><strong>linkIds sind kanonisch und instrumentenübergreifend.</strong> Dieselbe Frage trägt über Instrumente hinweg denselben linkId (PHQ-D-Block-Namespace: PHQ-9/PHQ-15/GAD-7). Nicht ummappen; Daten aus Fremdnummerierungen werden über die mitgelieferten ConceptMaps überbrückt.</li>
   <li><strong>Clientseitige Scores sind Komfort, serverseitige sind maßgeblich.</strong> Wer Kanal-A-Calculated-Expressions rendert, kennzeichnet das Ergebnis als vorläufig; die maßgebliche Score-Observation kommt aus Kanal B — einschließlich der Medizinprodukte-Abgrenzung auf der <a href="scoring.html">Scoring</a>-Seite.</li>
   <li><strong>Gegen das versionierte Package validieren</strong>, nicht gegen den CI-Build: <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.pros</code> aus der <a href="https://packages.simplifier.net/de.medizininformatikinitiative.kerndatensatz.pros">Package-Registry</a>. Die <a href="validation.html">Validierungs</a>-Seite beschreibt die Terminologieserver-Anforderungen (deutsche Displays!) und bekannte Validator-Fallen.</li>
@@ -424,8 +425,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-14 21:15:00 +0000">
-    2026-12-14
+  <span title="2026-12-16 09:14:00 +0000">
+    2026-12-16
   </span>
 
           <br/>

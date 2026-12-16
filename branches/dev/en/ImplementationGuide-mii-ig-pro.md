@@ -5168,6 +5168,11 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
+          "nameUrl" : "epro-guidance.html",
+          "title" : "Guidance for ePRO Systems",
+          "generation" : "markdown"
+        },
+        {
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "generation" : "markdown"

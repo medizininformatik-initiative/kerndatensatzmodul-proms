@@ -13,6 +13,7 @@ This section collects the domain guidance for implementing and using the **PRO**
 
 * **[Guidance for Researchers](researcher-guidance.md)** — for researchers using the module’s data.
 * **[Guidance for Implementers](implementer-guidance.md)** — technical guidance for DIC implementers.
+* **[Guidance for ePRO Systems](epro-guidance.md)** — for vendors of patient apps, portals, form renderers and form servers: collection lifecycle, collection context and what a QuestionnaireResponse must carry.
 
 The PRO module standardises **patient-reported** outcomes: instruments the patients answer themselves. Its delimitations: clinician-reported and observer-rated instruments are out of scope; oncology-specific instruments beyond the PRO-CTCAE base screening belong to the dedicated MII Oncology module; score **interpretation** (cut-offs, MID/MCID, decision support) arrives with the CQL roadmap. Which use case a questionnaire serves is governed by its capability combination — see [Questionnaire-Capabilities](questionnaire-capabilities.md).
 
@@ -22,7 +23,9 @@ For the KDS-wide conformance requirements see the [Conformance rules of the Meta
 
 ### For Adopters
 
-**Software vendors** — form renderers, KIS integrations, ePRO apps, scoring services: start with the [Implementer Guidance](implementer-guidance.md); it names the five rules every implementation must respect and what each system role consumes and produces.
+**ePRO vendors** — patient apps and portals, form renderers, form servers: start with the [Guidance for ePRO Systems](epro-guidance.md); it describes the collection lifecycle and what a QuestionnaireResponse must carry.
+
+**Data integration centres and KIS integrations** — ETL pipelines, scoring services: start with the [Implementer Guidance](implementer-guidance.md); it names the five rules every implementation must respect and what each system role consumes and produces.
 
 **Studies and research projects** — instrument selection, licensing tiers, and what the collected data means: start with the [Researcher Guidance](researcher-guidance.md).
 

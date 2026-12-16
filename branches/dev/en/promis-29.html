@@ -181,6 +181,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="epro-guidance.html">Guidance for ePRO Systems</a></li>
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
       <li><a href="use-cases.html">Use Cases</a></li>
@@ -481,7 +482,7 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
   <li>Weights are <code class="language-plaintext highlighter-rouge">itemWeight</code> extensions on the <code class="language-plaintext highlighter-rouge">answerOption</code>s (LOINC answer codes); Social Roles and Sleep items are reverse-keyed (e.g. Never = 5 … Always = 1), the official polarity.</li>
   <li>A T-score is produced <strong>only for a fully answered short form</strong> (count guard); a missing item yields no T-score rather than a wrong one.</li>
   <li>The seven T-score tables are <strong>generated</strong> from <code class="language-plaintext highlighter-rouge">scripts/data/promis29-t-score-tables.csv</code> (<code class="language-plaintext highlighter-rouge">scripts/generate-promis29-tscores.py</code>), never typed into the FSH.</li>
-  <li><a name="l979">​</a>22 scoring scenarios (floor, ceiling, asymmetric, partial response per domain) run as unit tests, TestScripts and server end-to-end tests — see the <a href="reviews/promis-29.html">PROM review page</a> for the item-by-item view with expected vs. computed values.</li>
+  <li><a name="l983">​</a>22 scoring scenarios (floor, ceiling, asymmetric, partial response per domain) run as unit tests, TestScripts and server end-to-end tests — see the <a href="reviews/promis-29.html">PROM review page</a> for the item-by-item view with expected vs. computed values.</li>
 </ul>
 
 <h4 id="two-scoring-channels-fhirpath-and-cql">Two scoring channels (FHIRPath and CQL)</h4>
@@ -625,8 +626,8 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
           IG &copy; 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-14 21:15:00 +0000">
-    2026-12-14
+  <span title="2026-12-16 09:14:00 +0000">
+    2026-12-16
   </span>
 
           <br/>
