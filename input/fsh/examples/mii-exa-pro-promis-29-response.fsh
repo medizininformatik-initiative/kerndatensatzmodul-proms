@@ -289,7 +289,7 @@ Usage: #example
 * item[=].text = "Domain Scores"
 * insert TranslationDE(item[=].text, [["Bereichs-Bewertungen"]])
 
-// Physical Function Scores (raw=13 → T-score=42.6)
+// Physical Function Scores (raw=13 → T-score=37.9)
 * item[=].item[+].linkId = "promis-29-physical-function-raw"
 * item[=].item[=].text = "PROMIS-29 Physical Function - Raw Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Körperliche Funktion - Rohwert"]])
@@ -298,9 +298,9 @@ Usage: #example
 * item[=].item[+].linkId = "promis-29-physical-function-tscore"
 * item[=].item[=].text = "PROMIS-29 Physical Function - T-Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Körperliche Funktion - T-Score"]])
-* item[=].item[=].answer.valueDecimal = 42.6
+* item[=].item[=].answer.valueDecimal = 37.9
 
-// Anxiety Scores (raw=9 → T-score=56.8)
+// Anxiety Scores (raw=9 → T-score=57.7)
 * item[=].item[+].linkId = "promis-29-anxiety-raw"
 * item[=].item[=].text = "PROMIS-29 Anxiety - Raw Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Angst - Rohwert"]])
@@ -309,7 +309,7 @@ Usage: #example
 * item[=].item[+].linkId = "promis-29-anxiety-tscore"
 * item[=].item[=].text = "PROMIS-29 Anxiety - T-Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Angst - T-Score"]])
-* item[=].item[=].answer.valueDecimal = 56.8
+* item[=].item[=].answer.valueDecimal = 57.7
 
 // Depression Scores (raw=13 → T-score=63.9)
 * item[=].item[+].linkId = "promis-29-depression-raw"
@@ -322,7 +322,7 @@ Usage: #example
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Depression - T-Score"]])
 * item[=].item[=].answer.valueDecimal = 63.9
 
-// Fatigue Scores (raw=15 → T-score=64.9)
+// Fatigue Scores (raw=15 → T-score=62.7)
 * item[=].item[+].linkId = "promis-29-fatigue-raw"
 * item[=].item[=].text = "PROMIS-29 Fatigue - Raw Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Erschöpfung - Rohwert"]])
@@ -331,9 +331,9 @@ Usage: #example
 * item[=].item[+].linkId = "promis-29-fatigue-tscore"
 * item[=].item[=].text = "PROMIS-29 Fatigue - T-Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Erschöpfung - T-Score"]])
-* item[=].item[=].answer.valueDecimal = 64.9
+* item[=].item[=].answer.valueDecimal = 62.7
 
-// Sleep Disturbance Scores (raw=11 → T-score=53.6)
+// Sleep Disturbance Scores (raw=11 → T-score=52.4)
 * item[=].item[+].linkId = "promis-29-sleep-raw"
 * item[=].item[=].text = "PROMIS-29 Sleep Disturbance - Raw Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Schlafstörungen - Rohwert"]])
@@ -342,20 +342,20 @@ Usage: #example
 * item[=].item[+].linkId = "promis-29-sleep-tscore"
 * item[=].item[=].text = "PROMIS-29 Sleep Disturbance - T-Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Schlafstörungen - T-Score"]])
-* item[=].item[=].answer.valueDecimal = 53.6
+* item[=].item[=].answer.valueDecimal = 52.4
 
-// Social Function Scores (raw=11 → T-score=39.7)
+// Social Function Scores (raw=13 → T-score=46.2)
 * item[=].item[+].linkId = "promis-29-social-raw"
 * item[=].item[=].text = "PROMIS-29 Social Roles and Activities - Raw Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Soziale Teilhabe - Rohwert"]])
-* item[=].item[=].answer.valueDecimal = 11
+* item[=].item[=].answer.valueDecimal = 13
 
 * item[=].item[+].linkId = "promis-29-social-tscore"
 * item[=].item[=].text = "PROMIS-29 Social Roles and Activities - T-Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Soziale Teilhabe - T-Score"]])
-* item[=].item[=].answer.valueDecimal = 39.7
+* item[=].item[=].answer.valueDecimal = 46.2
 
-// Pain Interference Scores (raw=11 → T-score=60.9)
+// Pain Interference Scores (raw=11 → T-score=59.9)
 * item[=].item[+].linkId = "promis-29-pain-interference-raw"
 * item[=].item[=].text = "PROMIS-29 Pain Interference - Raw Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Schmerzbedingte Beeinträchtigung - Rohwert"]])
@@ -364,4 +364,4 @@ Usage: #example
 * item[=].item[+].linkId = "promis-29-pain-interference-tscore"
 * item[=].item[=].text = "PROMIS-29 Pain Interference - T-Score"
 * insert TranslationDE(item[=].item[=].text, [["PROMIS-29 Schmerzbedingte Beeinträchtigung - T-Score"]])
-* item[=].item[=].answer.valueDecimal = 60.9
+* item[=].item[=].answer.valueDecimal = 59.9
