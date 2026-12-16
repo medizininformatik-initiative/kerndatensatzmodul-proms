@@ -1,7 +1,7 @@
 // PROMIS Global Health v1.2 example — all 10 items answered.
 // Expected scores (v1.2 recoding):
-//   GPH = Global03 Good(3) + Global06 Mostly(4) + Global07 pain 5 → recoded 3 + Global08 Mild(→4) = 14
-//   GMH = Global02 Very good(4) + Global04 Good(3) + Global05 Fair(2) + Global10 Sometimes(→3) = 12
+//   GPH = Global03 Good(3) + Global06 Mostly(4) + Global07 pain 5 → recoded 3 + Global08 Mild(→4) = 14 → T-score 44.9
+//   GMH = Global02 Very good(4) + Global04 Good(3) + Global05 Fair(2) + Global10 Sometimes(→3) = 12 → T-score 43.5
 // Global01 (Good) and Global09 (Very good) are single indicators and not scored.
 
 Instance: mii-exa-pro-promis-global-health-response
@@ -38,3 +38,7 @@ Title: "PROMIS Global Health Questionnaire Response Example"
 * item[=].answer[0].valueDecimal = 14
 * item[+].linkId = "promis-global-health-score-mental-raw"
 * item[=].answer[0].valueDecimal = 12
+* item[+].linkId = "promis-global-health-score-physical-tscore"
+* item[=].answer[0].valueDecimal = 44.9
+* item[+].linkId = "promis-global-health-score-mental-tscore"
+* item[=].answer[0].valueDecimal = 43.5

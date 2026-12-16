@@ -235,8 +235,16 @@
     {
       "code": "promis-global-health-mental-raw",
       "display": "PROMIS Global Health - Global Mental Health Raw Score (4-20)"
+    },
+    {
+      "code": "promis-global-health-physical-tscore",
+      "display": "PROMIS Global Health - Global Physical Health T-Score"
+    },
+    {
+      "code": "promis-global-health-mental-tscore",
+      "display": "PROMIS Global Health - Global Mental Health T-Score"
     }
   ],
   "version": "2027.0.0-ballot.2",
-  "count": 57
+  "count": 59
 }

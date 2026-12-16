@@ -30,7 +30,7 @@ Ultrakurzes Multi-Domain Instrument mit 16 Items über 8 Domänen (je 2 Items). 
 
 #### PROMIS Scale v1.2 – Global Health
 
-Zehn Items (Global01–Global10) zur globalen körperlichen und psychischen Gesundheit mit den Rohwerten Global Physical Health und Global Mental Health (je 4–20). Kanonische Vollfassung für den PCOR-MII-Zuschnitt Global01/Global02/Global07; deutsche Übersetzung bislang nur für diese drei Items hinterlegt (`status = draft`).
+Zehn Items (Global01–Global10) zur globalen körperlichen und psychischen Gesundheit mit den Rohwerten Global Physical Health und Global Mental Health (je 4–20) und den zugehörigen T-Scores. Kanonische Vollfassung für den PCOR-MII-Zuschnitt Global01/Global02/Global07; deutsche Übersetzung bislang nur für diese drei Items hinterlegt (`status = draft`).
 
 **--> [Detaillierte Dokumentation](promis-global-health.html)**
 

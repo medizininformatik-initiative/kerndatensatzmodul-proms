@@ -138,6 +138,22 @@
         }
       ],
       "linkId": "promis-global-health-score-mental-raw"
+    },
+    {
+      "answer": [
+        {
+          "valueDecimal": 44.9
+        }
+      ],
+      "linkId": "promis-global-health-score-physical-tscore"
+    },
+    {
+      "answer": [
+        {
+          "valueDecimal": 43.5
+        }
+      ],
+      "linkId": "promis-global-health-score-mental-tscore"
     }
   ],
   "status": "completed",

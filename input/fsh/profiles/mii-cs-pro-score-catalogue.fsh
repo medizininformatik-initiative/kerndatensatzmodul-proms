@@ -98,3 +98,5 @@ Description: "MII CS PRO Score Catalogue for PRO Scores used in the MII PROMs Mo
 * #phq-gad7-total "GAD-7 Total Score (0-21)"
 * #promis-global-health-physical-raw "PROMIS Global Health - Global Physical Health Raw Score (4-20)"
 * #promis-global-health-mental-raw "PROMIS Global Health - Global Mental Health Raw Score (4-20)"
+* #promis-global-health-physical-tscore "PROMIS Global Health - Global Physical Health T-Score"
+* #promis-global-health-mental-tscore "PROMIS Global Health - Global Mental Health T-Score"
