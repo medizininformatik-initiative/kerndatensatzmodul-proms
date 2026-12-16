@@ -37,7 +37,7 @@ Every branch push produces a preview under `branches/<name>/` on the same site.
 
 | Package | Version |
 |---|---|
-| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0-ballot |
+| `de.medizininformatikinitiative.kerndatensatz.meta` | 2027.0.0 |
 | `de.basisprofil.r4` | 1.6.0 |
 | `de.gematik.isik` | 6.0.0 |
 | `hl7.fhir.uv.sdc` | 4.0.0 |

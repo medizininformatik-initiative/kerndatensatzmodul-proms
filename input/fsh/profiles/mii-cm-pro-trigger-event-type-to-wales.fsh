@@ -6,7 +6,7 @@
 Instance: mii-cm-pro-trigger-event-type-to-wales
 InstanceOf: ConceptMap
 Title: "MII CM PRO Trigger Event Type to NHS Wales PROMs Trigger Event Type"
-Description: "Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Wales knows triggering events only, no purpose concepts and no measurement-series positions; these are unmatched."
+Description: "Maps the MII trigger event types to the value set PROMs Trigger Event Type of the NHS Wales PROMs Standard Operating Model (PSOM). Covers the event axis only (value set MII VS PRO Trigger Event Type); Wales has no purpose concepts. Measurement-series positions without a Wales equivalent are unmatched."
 Usage: #definition
 * insert Version
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ConceptMap/mii-cm-pro-trigger-event-type-to-wales"
@@ -74,22 +74,6 @@ Usage: #definition
 * group[=].element[=].target[+].code = #18
 * group[=].element[=].target[=].display = "Patient-initiated"
 * group[=].element[=].target[=].equivalence = #equivalent
-* group[=].element[+].code = #screening
-* group[=].element[=].display = "Screening"
-* group[=].element[=].target[+].equivalence = #unmatched
-* group[=].element[=].target[=].comment = "Purpose concept; not part of the Wales value set."
-* group[=].element[+].code = #diagnostic
-* group[=].element[=].display = "Diagnostic assessment"
-* group[=].element[=].target[+].equivalence = #unmatched
-* group[=].element[=].target[=].comment = "Purpose concept; not part of the Wales value set."
-* group[=].element[+].code = #monitoring
-* group[=].element[=].display = "Monitoring"
-* group[=].element[=].target[+].equivalence = #unmatched
-* group[=].element[=].target[=].comment = "Purpose concept; not part of the Wales value set."
-* group[=].element[+].code = #study-endpoint
-* group[=].element[=].display = "Study endpoint"
-* group[=].element[=].target[+].equivalence = #unmatched
-* group[=].element[=].target[=].comment = "Wales covers care pathways only, not study protocols."
 * group[=].element[+].code = #other
 * group[=].element[=].display = "Other"
 * group[=].element[=].target[+].code = #71

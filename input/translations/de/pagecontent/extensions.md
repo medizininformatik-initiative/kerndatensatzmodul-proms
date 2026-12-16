@@ -24,6 +24,7 @@ Das Modul definiert drei Extensions:
 * **[Collection Context (Erhebungskontext)](StructureDefinition-mii-ex-pro-collection-context.html)**
   — hält fest, welcher Punkt im Versorgungs- oder Studienverlauf eine
   QuestionnaireResponse oder Score-Observation ausgelöst hat (Baseline,
-  Entlassung, Follow-up, on demand, Studienendpunkt …), damit wiederholte
+  Entlassung, Follow-up, on demand, Studienendpunkt …) und zu welchem Zweck
+  (Screening, Monitoring …), damit wiederholte
   Messungen einer Person eine Messreihe bilden. Siehe
   [Workflows › Erhebungskontext](workflows.html#collection-context).

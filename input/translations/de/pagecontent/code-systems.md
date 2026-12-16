@@ -23,7 +23,7 @@ Das Modul publiziert vier Arten von CodeSystemen:
   und [Score-Katalog](CodeSystem-mii-cs-pro-score-catalogue.html): das
   Register der Instrumente und Scores, die dieses Modul verantwortet.
 * **Erhebungskontext** — der [Trigger-Ereignistyp](CodeSystem-mii-cs-pro-trigger-event-type.html)
-  einer Erhebung (Baseline, Entlassung, Follow-up, Screening, Studienendpunkt …),
+  und Zweck einer Erhebung (Baseline, Entlassung, Follow-up; Screening, Monitoring, Studienendpunkt …),
   angelehnt an den NHS Wales PROMs Trigger Event Type und per
   [ConceptMap](ConceptMap-mii-cm-pro-trigger-event-type-to-wales.html) darauf abgebildet.
 * **Instrumenten-Antwortskalen** — je ein CodeSystem pro Instrument, dessen
