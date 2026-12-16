@@ -1,9 +1,5 @@
 # MIDOS2 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **MIDOS2**
-
 ## MIDOS2
 
 ### Overview

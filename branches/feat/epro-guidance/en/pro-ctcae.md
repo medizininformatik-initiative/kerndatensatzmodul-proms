@@ -1,9 +1,5 @@
 # PRO-CTCAE - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PRO-CTCAE**
-
 ## PRO-CTCAE
 
 ### Overview
@@ -137,7 +133,7 @@ define ACSResult:
 
 #### dataAbsentReason on Opt-Out Answers
 
-Some PRO-CTCAE items carry opt-out options (for example "not sexually active", "does not apply to me"). These yield no score — the resulting Observation instead carries a `dataAbsentReason`:
+Some PRO-CTCAE items carry opt-out options (for example “not sexually active”, “does not apply to me”). These yield no score — the resulting Observation instead carries a `dataAbsentReason`:
 
 | | | |
 | :--- | :--- | :--- |
@@ -151,11 +147,11 @@ Beyond the four base scales there are extended scales for specific items:
 
 | | | |
 | :--- | :--- | :--- |
-| `severity-radiation` | Radiation (#36) | + "does not apply to me" |
-| `severity-sexual` | Erection, sexual interest, vaginal pain (#66, 68, 71) | + "not sexually active" + "prefer not to answer" |
-| `frequency-sexual` | Ejaculation problems (#67) | + "not sexually active" + "prefer not to answer" |
-| `presence-na` | Menstruation, injection site (#57, 58, 79) | + "does not apply to me" |
-| `presence-sexual` | Orgasm (#69, 70) | + "not sexually active" + "prefer not to answer" |
+| `severity-radiation` | Radiation (#36) | + “does not apply to me” |
+| `severity-sexual` | Erection, sexual interest, vaginal pain (#66, 68, 71) | + “not sexually active” + “prefer not to answer” |
+| `frequency-sexual` | Ejaculation problems (#67) | + “not sexually active” + “prefer not to answer” |
+| `presence-na` | Menstruation, injection site (#57, 58, 79) | + “does not apply to me” |
+| `presence-sexual` | Orgasm (#69, 70) | + “not sexually active” + “prefer not to answer” |
 
 ### Breast Centre Subset (21 symptoms)
 
@@ -191,8 +187,8 @@ The first implemented subset is based on the validation study by Hamacher et al.
 
 ### References
 
-1. Basch E, Reeve BB, Mitchell SA, et al. Development of the National Cancer Institute's Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE).**J Natl Cancer Inst.**2014;106(9):dju244.
-1. Basch E, Becker C, Rogak LJ, et al. Composite grading algorithm for the National Cancer Institute's Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE).**Clinical Trials.**2021;18(1):104-114.
+1. Basch E, Reeve BB, Mitchell SA, et al. Development of the National Cancer Institute’s Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE).**J Natl Cancer Inst.**2014;106(9):dju244.
+1. Basch E, Becker C, Rogak LJ, et al. Composite grading algorithm for the National Cancer Institute’s Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE).**Clinical Trials.**2021;18(1):104-114.
 1. Haverkamp C, et al. Validation of the German patient-reported outcomes version of the common terminology criteria for adverse events (PRO-CTCAE).**Ann Oncol.**2016;27(suppl_6):vi369.
 1. Hamacher S, et al. Developing tumor-specific PRO-CTCAE item sets: analysis of a cross-sectional survey in three German outpatient cancer centers.**BMC Cancer.**2023;23:638.
 1. NCI PRO-CTCAE Item Library v1.0 — German. Available at: https://healthcaredelivery.cancer.gov/pro-ctcae/

@@ -1,10 +1,8 @@
 # Domains - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Domains**
-
 ## Domains
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Überblick über Gesundheitsdomänen
 
@@ -56,7 +54,7 @@ Die Implementierung im MII PRO Modul folgt der PROMIS-Struktur und erweitert sie
 
 #### 1. Depressions-Domäne (PROMIS Core Domain)
 
-**Status**: Vollständig implementiert (2025) **LOINC Code**: 77861-3 "PROMIS Depression T-score" **Unterstützte Instrumente**:
+**Status**: Vollständig implementiert (2025) **LOINC Code**: 77861-3 “PROMIS Depression T-score” **Unterstützte Instrumente**:
 
 * PHQ-9 (Patient Health Questionnaire-9) – [Details](phq-9.md)
 * BDI-II (Beck Depression Inventory II) – [Details](bdi-ii.md)
@@ -229,7 +227,7 @@ Gesundheit (übergeordnet)
 
 ### Domänen-Alignment und Questionnaire Capabilities
 
-Das MII PRO Modul definiert für jedes Instrument die Fähigkeit zum "Domain-Alignment":
+Das MII PRO Modul definiert für jedes Instrument die Fähigkeit zum “Domain-Alignment”:
 
 ```
 * extension[questionnaire-capabilities].extension[domain-aligned].valueBoolean = true

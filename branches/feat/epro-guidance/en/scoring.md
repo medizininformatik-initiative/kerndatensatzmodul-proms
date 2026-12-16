@@ -1,13 +1,10 @@
 # Scoring - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* **Scoring**
-
 ## Scoring
 
 ### Overview
 
-The MII PRO module supports three scoring channels along the **Questionnaire → QuestionnaireResponse → Observation** workflow. All three channels lead to the same result: a score Observation that is valid against this module's score profiles. They differ in **where the calculation happens** and **what counts as the authoritative source of the algorithm**.
+The MII PRO module supports three scoring channels along the **Questionnaire → QuestionnaireResponse → Observation** workflow. All three channels lead to the same result: a score Observation that is valid against this module’s score profiles. They differ in **where the calculation happens** and **what counts as the authoritative source of the algorithm**.
 
 | | | | |
 | :--- | :--- | :--- | :--- |

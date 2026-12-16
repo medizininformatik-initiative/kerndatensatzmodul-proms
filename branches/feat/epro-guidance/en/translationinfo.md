@@ -1,8 +1,5 @@
 # Translation Information - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* **Translation Information**
-
 ## Translation Information
 
 This Implementation Guide is available in multiple languages:

@@ -1,21 +1,10 @@
 # MII CS PRO Trigger Event Type - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS PRO Trigger Event Type**
-
 ## CodeSystem: MII CS PRO Trigger Event Type 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type | *Version*:2027.0.0-ballot.2 |
-| Draft Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_CS_PRO_Trigger_Event_Type |
-
- 
-Which event or purpose in the course of care or of a study triggered the collection of a questionnaire or score (collection context, HDB-1030). Based on the value set PROMs Trigger Event Type of the NHS Wales PROMs Information Standard, extended by concepts for measurement series (baseline, follow-up), collection purpose (screening, diagnostic assessment, monitoring) and study endpoints. The property `axis` marks whether a concept names a triggering event or the purpose of the collection. The mapping to NHS Wales is the ConceptMap mii-cm-pro-trigger-event-type-to-wales. 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
+* [MII VS PRO Collection Purpose](ValueSet-mii-vs-pro-collection-purpose.md)
 * [MII VS PRO Trigger Event Type](ValueSet-mii-vs-pro-trigger-event-type.md)
 
 -------
@@ -37,7 +26,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS PRO Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -50,7 +39,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       "value" : "office@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Which event or purpose in the course of care or of a study triggered the collection of a questionnaire or score (collection context, HDB-1030). Based on the value set PROMs Trigger Event Type of the NHS Wales PROMs Information Standard, extended by concepts for measurement series (baseline, follow-up), collection purpose (screening, diagnostic assessment, monitoring) and study endpoints. The property `axis` marks whether a concept names a triggering event or the purpose of the collection. The mapping to NHS Wales is the ConceptMap mii-cm-pro-trigger-event-type-to-wales.",
+  "description" : "Collection context of a questionnaire or score (HDB-1030) on two axes: which event in the course of care or of a study triggered the collection, and for which purpose it was collected. Based on the value set PROMs Trigger Event Type of the NHS Wales PROMs Information Standard, extended by concepts for measurement series (baseline, follow-up), collection purpose (screening, diagnostic assessment, monitoring) and study endpoints. The property `axis` assigns each concept to one axis; the value sets MII VS PRO Trigger Event Type and MII VS PRO Collection Purpose select them. Other and Unknown belong to both. The mapping to NHS Wales is the ConceptMap mii-cm-pro-trigger-event-type-to-wales.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -64,7 +53,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "property" : [{
     "code" : "axis",
     "uri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#axis",
-    "description" : "Whether the concept names a triggering event in the course of care or study (event) or the purpose of the collection (purpose). While the extension carries a single trigger type, choose the purpose concept when no concrete event triggered the collection.",
+    "description" : "Whether the concept names a triggering event in the course of care or study (event, used in collectionContext.triggerType) or the purpose of the collection (purpose, used in collectionContext.purpose). Other and Unknown carry no axis; they belong to both value sets.",
     "type" : "string"
   }],
   "concept" : [{
@@ -265,27 +254,19 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "code" : "other",
     "display" : "Other",
-    "definition" : "None of the triggers in this list applies.",
+    "definition" : "None of the concepts of the respective axis applies.",
     "designation" : [{
       "language" : "de",
       "value" : "Sonstiges"
-    }],
-    "property" : [{
-      "code" : "axis",
-      "valueString" : "event"
     }]
   },
   {
     "code" : "unknown",
     "display" : "Unknown",
-    "definition" : "Trigger not known.",
+    "definition" : "Not known.",
     "designation" : [{
       "language" : "de",
       "value" : "Unbekannt"
-    }],
-    "property" : [{
-      "code" : "axis",
-      "valueString" : "event"
     }]
   }]
 }

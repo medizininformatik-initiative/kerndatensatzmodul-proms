@@ -1,23 +1,11 @@
 # MII PR PRO Observation PHQ-9 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR PRO Observation PHQ-9**
-
 ## Ressourcenprofil: MII PR PRO Observation PHQ-9 ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9 | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_PRO_Observation_PHQ_9 |
-
- 
-Profile for Patient Health Questionnaire-9 (PHQ-9) total score Observations (0-27; higher scores indicate more severe depression). 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-pro-phq-9-observation-discharge](Observation-mii-exa-pro-phq-9-observation-discharge.md), [Observation/mii-exa-pro-phq-9-observation-follow-up-3m](Observation-mii-exa-pro-phq-9-observation-follow-up-3m.md) and [Observation/mii-exa-pro-phq-9-observation](Observation-mii-exa-pro-phq-9-observation.md)
-* CapabilityStatements using this Profile: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-pro-phq-9-observation-discharge](Observation-mii-exa-pro-phq-9-observation-discharge.md), [Observation/mii-exa-pro-phq-9-observation-follow-up-3m](Observation-mii-exa-pro-phq-9-observation-follow-up-3m.md) and [Observation/mii-exa-pro-phq-9-observation](Observation-mii-exa-pro-phq-9-observation.md)
+* CapabilityStatements using this Profil: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.pros|current/StructureDefinition/StructureDefinition-mii-pr-pro-observation-phq-9.json)
 
@@ -43,12 +31,6 @@ Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinitio
 
 Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinition-mii-pr-pro-score-instance.md) 
 
-** Summary **
-
-Mandatory: 0 element(1 nested mandatory element)
- Must-Support: 1 element
- Fixed: 3 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -66,12 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinitio
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinition-mii-pr-pro-score-instance.md) 
-
-** Summary **
-
-Mandatory: 0 element(1 nested mandatory element)
- Must-Support: 1 element
- Fixed: 3 elements
 
  
 
@@ -91,7 +67,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-o
   "title" : "MII PR PRO Observation PHQ-9",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

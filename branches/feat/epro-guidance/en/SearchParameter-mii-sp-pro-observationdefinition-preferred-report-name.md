@@ -1,18 +1,6 @@
 # mii-sp-pro-observationdefinition-preferred-report-name - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-pro-observationdefinition-preferred-report-name**
-
 ## SearchParameter: mii-sp-pro-observationdefinition-preferred-report-name (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-observationdefinition-preferred-report-name | *Version*:2027.0.0-ballot.2 |
-| Active as of 2025-05-24 | *Computable Name*:MII_SP_PRO_ObservationDefinition_PreferredReportName |
-
- 
-SearchParameter for ObservationDefinition.preferredReportName to search score definitions by display name 
 
 
 

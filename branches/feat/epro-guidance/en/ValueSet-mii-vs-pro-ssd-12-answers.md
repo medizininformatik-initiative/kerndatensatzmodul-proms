@@ -1,18 +1,6 @@
 # MII VS PRO SSD-12 Answers - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS PRO SSD-12 Answers**
-
 ## ValueSet: MII VS PRO SSD-12 Answers 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-ssd-12-answers | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_PRO_SSD_12_Answers |
-
- 
-SSD-12 frequency answer options (0 = nie, 1 = selten, 2 = manchmal, 3 = oft, 4 = sehr oft). MII-controlled for reliable ordinal() score calculation. 
 
  **References** 
 
@@ -41,7 +29,7 @@ SSD-12 frequency answer options (0 = nie, 1 = selten, 2 = manchmal, 3 = oft, 4 =
   "name" : "MII_VS_PRO_SSD_12_Answers",
   "title" : "MII VS PRO SSD-12 Answers",
   "status" : "active",
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

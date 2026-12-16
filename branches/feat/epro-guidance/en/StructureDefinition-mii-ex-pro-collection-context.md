@@ -1,17 +1,6 @@
 # MII EX PRO Collection Context - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX PRO Collection Context**
-
 ## Extension: MII EX PRO Collection Context 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context | *Version*:2027.0.0-ballot.2 |
-| Draft as of 2026-11-30 | *Computable Name*:MII_EX_PRO_Collection_Context |
-
-Collection context of a QuestionnaireResponse or score Observation: which point in the course of care or of a study triggered the collection (baseline, discharge, follow-up, pre-/post-intervention, on demand, screening …). Two modes, combinable: (a) routine: triggerType + triggerDate; (b) protocol: protocol + protocolPosition, with index date and target intervals in the study protocol (PlanDefinition) and ResearchSubject.period.start. Filled by the form filler or the ordering system from the launch context or from QuestionnaireResponse.basedOn, never by patient input. A score Observation carries the same value as the QuestionnaireResponse it is derived from. Not to be confused with the recall period reported inside an instrument ("over the last two weeks").
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -45,7 +34,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-pro-collec
   "name" : "MII_EX_PRO_Collection_Context",
   "title" : "MII EX PRO Collection Context",
   "status" : "draft",
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -58,7 +47,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-pro-collec
       "value" : "office@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "Collection context of a QuestionnaireResponse or score Observation: which point in the course of care or of a study triggered the collection (baseline, discharge, follow-up, pre-/post-intervention, on demand, screening …). Two modes, combinable: (a) routine: triggerType + triggerDate; (b) protocol: protocol + protocolPosition, with index date and target intervals in the study protocol (PlanDefinition) and ResearchSubject.period.start. Filled by the form filler or the ordering system from the launch context or from QuestionnaireResponse.basedOn, never by patient input. A score Observation carries the same value as the QuestionnaireResponse it is derived from. Not to be confused with the recall period reported inside an instrument (\"over the last two weeks\").",
+  "description" : "Collection context of a QuestionnaireResponse or score Observation: which point in the course of care or of a study triggered the collection (baseline, discharge, follow-up, pre-/post-intervention, on demand …) and for which purpose (screening, diagnostic assessment, monitoring, study endpoint). Two modes, combinable: (a) routine: triggerType + triggerDate, optionally purpose; (b) protocol: protocol + protocolPosition, with index date and target intervals in the study protocol (PlanDefinition) and ResearchSubject.period.start. Filled by the form filler or the ordering system from the launch context or from QuestionnaireResponse.basedOn, never by patient input. A score Observation carries the same value as the QuestionnaireResponse it is derived from. Not to be confused with the recall period reported inside an instrument (\"over the last two weeks\").",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -85,12 +74,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-pro-collec
       "id" : "Extension",
       "path" : "Extension",
       "short" : "MII EX PRO Collection Context",
-      "definition" : "Collection context of a QuestionnaireResponse or score Observation: which point in the course of care or of a study triggered the collection (baseline, discharge, follow-up, pre-/post-intervention, on demand, screening …). Two modes, combinable: (a) routine: triggerType + triggerDate; (b) protocol: protocol + protocolPosition, with index date and target intervals in the study protocol (PlanDefinition) and ResearchSubject.period.start. Filled by the form filler or the ordering system from the launch context or from QuestionnaireResponse.basedOn, never by patient input. A score Observation carries the same value as the QuestionnaireResponse it is derived from. Not to be confused with the recall period reported inside an instrument (\"over the last two weeks\").",
+      "definition" : "Collection context of a QuestionnaireResponse or score Observation: which point in the course of care or of a study triggered the collection (baseline, discharge, follow-up, pre-/post-intervention, on demand …) and for which purpose (screening, diagnostic assessment, monitoring, study endpoint). Two modes, combinable: (a) routine: triggerType + triggerDate, optionally purpose; (b) protocol: protocol + protocolPosition, with index date and target intervals in the study protocol (PlanDefinition) and ResearchSubject.period.start. Filled by the form filler or the ordering system from the launch context or from QuestionnaireResponse.basedOn, never by patient input. A score Observation carries the same value as the QuestionnaireResponse it is derived from. Not to be confused with the recall period reported inside an instrument (\"over the last two weeks\").",
       "constraint" : [{
         "key" : "mii-pro-cc-1",
         "severity" : "error",
-        "human" : "At least one of trigger event type (routine mode) or protocol reference (protocol mode) must be present.",
-        "expression" : "extension.where(url = 'triggerType').exists() or extension.where(url = 'protocol').exists()",
+        "human" : "At least one of trigger event type or collection purpose (routine mode) or protocol reference (protocol mode) must be present.",
+        "expression" : "extension.where(url = 'triggerType').exists() or extension.where(url = 'purpose').exists() or extension.where(url = 'protocol').exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
       }]
     },
@@ -98,7 +87,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-pro-collec
       "id" : "Extension.extension:triggerType",
       "path" : "Extension.extension",
       "sliceName" : "triggerType",
-      "short" : "Trigger event type (baseline, discharge, follow-up, pre-/post-intervention, on demand, screening …)",
+      "short" : "Trigger event type (baseline, discharge, follow-up, pre-/post-intervention, on demand …)",
       "min" : 0,
       "max" : "1",
       "mustSupport" : true
@@ -149,6 +138,36 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-pro-collec
       "type" : [{
         "code" : "date"
       }]
+    },
+    {
+      "id" : "Extension.extension:purpose",
+      "path" : "Extension.extension",
+      "sliceName" : "purpose",
+      "short" : "Purpose of the collection (screening, diagnostic assessment, monitoring, study endpoint)",
+      "min" : 0,
+      "max" : "1",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Extension.extension:purpose.extension",
+      "path" : "Extension.extension.extension",
+      "max" : "0"
+    },
+    {
+      "id" : "Extension.extension:purpose.url",
+      "path" : "Extension.extension.url",
+      "fixedUri" : "purpose"
+    },
+    {
+      "id" : "Extension.extension:purpose.value[x]",
+      "path" : "Extension.extension.value[x]",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "binding" : {
+        "strength" : "extensible",
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-collection-purpose"
+      }
     },
     {
       "id" : "Extension.extension:protocol",

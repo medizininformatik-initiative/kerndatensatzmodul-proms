@@ -1,18 +1,6 @@
 # mii-sp-pro-observationdefinition-code - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-pro-observationdefinition-code**
-
 ## SearchParameter: mii-sp-pro-observationdefinition-code (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-observationdefinition-code | *Version*:2027.0.0-ballot.2 |
-| Active as of 2025-05-24 | *Computable Name*:MII_SP_PRO_ObservationDefinition_Code |
-
- 
-SearchParameter for ObservationDefinition.code to find score definitions by code (LOINC, SNOMED, MII) 
 
 
 

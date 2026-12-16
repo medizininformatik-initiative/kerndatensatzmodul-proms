@@ -1,10 +1,6 @@
 # WHODAS 2.0 12-Item Simple Sum Score - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **WHODAS 2.0 12-Item Simple Sum Score**
-
-## ObservationDefinition: WHODAS 2.0 12-Item Simple Sum Score
+## ObservationDefinition: WHODAS 2.0 12-Item Simple Sum Score 
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
 
 **ArtifactVersion**: 2027.0.0-ballot.2
 

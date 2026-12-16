@@ -1,18 +1,6 @@
 # MII QST PRO CES-D - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII QST PRO CES-D**
-
 ## Questionnaire: Center for Epidemiologic Studies Depression Scale (CES-D) (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-ces-d | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*: |
-
- 
-Center for Epidemiologic Studies Depression Scale (CES-D) - Metadata-only reference implementation 
 
 *  [Baumansicht](#tabs-tree) 
 *  [Beispielanzeige](#tabs-sample) 
@@ -72,7 +60,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
   "title" : "Center for Epidemiologic Studies Depression Scale (CES-D)",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

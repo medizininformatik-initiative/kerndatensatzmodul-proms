@@ -1,9 +1,5 @@
 # PHQ-15 Score Observation Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PHQ-15 Score Observation Example**
-
 ## Example Observation: PHQ-15 Score Observation Example
 
 -------

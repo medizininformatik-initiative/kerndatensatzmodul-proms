@@ -1,9 +1,5 @@
 # Use Cases - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Use Cases**
-
 ## Use Cases
 
 * [General Considerations](#general-considerations)
@@ -82,7 +78,7 @@ Ms. Dirsch from the Data Integration Center harmonizes these heterogeneous data 
 
 ### Use Case 3: Cross-Site Harmonization
 
-Dr. Schmidt leads a collaborative project "Depressive Disorders and Burnout in Home Office". All participating hospitals use the PHQ-9, but with different ePROM systems.
+Dr. Schmidt leads a collaborative project “Depressive Disorders and Burnout in Home Office”. All participating hospitals use the PHQ-9, but with different ePROM systems.
 
 Harmonization is carried out through the Data Integration Centers using standardized FHIR profiles.
 

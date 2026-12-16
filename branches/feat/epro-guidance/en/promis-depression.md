@@ -1,9 +1,5 @@
 # PROMIS Depression SF 4a - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS Depression SF 4a**
-
 ## PROMIS Depression SF 4a
 
 ### PROMIS Depression Short Form 4a – Technical Documentation
@@ -18,7 +14,7 @@ The four items were selected from a comprehensive item bank of over 30 depressio
 
 #### Psychometric Properties
 
-**Reliability**: Internal consistency (Cronbach's alpha) typically ranges between 0.85-0.92 across different populations. Test-retest reliability over 2-4 weeks is r=0.80-0.88.
+**Reliability**: Internal consistency (Cronbach’s alpha) typically ranges between 0.85-0.92 across different populations. Test-retest reliability over 2-4 weeks is r=0.80-0.88.
 
 **Validity**: Convergent validity with established depression scales such as PHQ-9 (r=0.75-0.85) and BDI-II (r=0.78-0.88). Discriminant validity against other PROMIS domains such as anxiety (r=0.65) and physical function (r=-0.45).
 
@@ -47,10 +43,10 @@ Usage: #definition
 
 Each of the four items references the official PROMIS Item Bank nomenclature:
 
-* promis-eddep04: "I felt worthless"
-* promis-eddep06: "I felt helpless"
-* promis-eddep29: "I felt depressed"
-* promis-eddep05: "I felt like a failure"
+* promis-eddep04: “I felt worthless”
+* promis-eddep06: “I felt helpless”
+* promis-eddep29: “I felt depressed”
+* promis-eddep05: “I felt like a failure”
 
 The answer options follow the standardized 5-level PROMIS scale with numeric values 1-5, which are recoded to 0-4 for score calculations.
 

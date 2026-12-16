@@ -1,18 +1,6 @@
 # MII CS PRO EORTC QLQ-C30 Response Scale - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS PRO EORTC QLQ-C30 Response Scale**
-
 ## CodeSystem: MII CS PRO EORTC QLQ-C30 Response Scale (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eortc-qlq-c30 | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_CS_PRO_EORTC_QLQ_C30 |
-
- 
-Response scale for EORTC QLQ-C30 questionnaire items with multilingual support 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -38,7 +26,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS PRO EORTC QLQ-C30 Response Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

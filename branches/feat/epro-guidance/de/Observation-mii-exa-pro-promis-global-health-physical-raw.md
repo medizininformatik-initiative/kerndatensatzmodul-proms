@@ -1,9 +1,5 @@
 # PROMIS Global Physical Health Raw Score Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PROMIS Global Physical Health Raw Score Example**
-
 ## Beispiel Observation: PROMIS Global Physical Health Raw Score Example
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0-ballot.2
 
 **status**: Final
 

@@ -1,23 +1,11 @@
 # MII PR PRO PROMIS-29 Pain Intensity - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR PRO PROMIS-29 Pain Intensity**
-
 ## Ressourcenprofil: MII PR PRO PROMIS-29 Pain Intensity ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-pain-intensity | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_PR_PRO_PROMIS_29_Pain_Intensity |
-
- 
-Profile for PROMIS-29 Pain Intensity single item Observations 
 
 **Usages:**
 
-* CapabilityStatements using this Profile: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
-* This Profile is not used by any profiles in this Specification
+* CapabilityStatements using this Profil: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.pros|current/StructureDefinition/StructureDefinition-mii-pr-pro-promis-29-pain-intensity.json)
 
@@ -43,12 +31,6 @@ Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinitio
 
 Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinition-mii-pr-pro-score-instance.md) 
 
-** Summary **
-
-Mandatory: 0 element(1 nested mandatory element)
- Must-Support: 1 element
- Fixed: 3 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -66,12 +48,6 @@ Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinitio
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_PRO_Score_Instance](StructureDefinition-mii-pr-pro-score-instance.md) 
-
-** Summary **
-
-Mandatory: 0 element(1 nested mandatory element)
- Must-Support: 1 element
- Fixed: 3 elements
 
  
 
@@ -91,7 +67,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-p
   "title" : "MII PR PRO PROMIS-29 Pain Intensity",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

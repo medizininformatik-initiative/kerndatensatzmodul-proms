@@ -1,17 +1,6 @@
 # MII Ex PRO Score Score Health Correlation - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Ex PRO Score Score Health Correlation**
-
 ## Extension: MII Ex PRO Score Score Health Correlation 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-score-score-health-correlation | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_EX_PRO_Score_Score_Health_Correlation |
-
-MII Ex PRO Score Score Health Correlation
 
 **Context of Use**
 
@@ -19,7 +8,7 @@ Extension zur Angabe der Interpretationsrichtung eines Scores — ob höhere Wer
 
 **Beispiele**
 
-Beim PHQ-9 ist das „gesunde" Ende der Skala 0 Punkte, das „pathologische" Ende 27, daher trägt der PHQ-9-Score den Wert `decrease` — ein steigender Punktwert weist auf sinkende Gesundheit bzw. Lebensqualität hin.
+Beim PHQ-9 ist das „gesunde” Ende der Skala 0 Punkte, das „pathologische” Ende 27, daher trägt der PHQ-9-Score den Wert `decrease` — ein steigender Punktwert weist auf sinkende Gesundheit bzw. Lebensqualität hin.
 
 Der EORTC QLQ-C30 besitzt Funktions- und Symptom-Skalen. Bei den Funktions-Skalen entsprechen hohe Werte hoher physiologischer Funktion, daher tragen diese Skalen den Wert `increase` — ein steigender Punktwert weist auf bessere Gesundheit bzw. Funktion hin.
 
@@ -41,7 +30,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
-*  [AlleAll](#tabs-all) 
+*  [Alle](#tabs-all) 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -49,11 +38,7 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
-** Summary **
-
-Simple Extension with the type CodeableConcept: MII Ex PRO Score Score Health Correlation
-
- **Differential-AnsichtDifferential View** 
+ **Differential-Ansicht** 
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
 
@@ -62,10 +47,6 @@ Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibili
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Extension](http://hl7.org/fhir/R4/extensibility.html#Extension) 
-
-** Summary **
-
-Simple Extension with the type CodeableConcept: MII Ex PRO Score Score Health Correlation
 
  
 
@@ -84,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-pro-s
   "name" : "MII_EX_PRO_Score_Score_Health_Correlation",
   "title" : "MII Ex PRO Score Score Health Correlation",
   "status" : "active",
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,9 +1,5 @@
 # PHQ-15 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PHQ-15**
-
 ## PHQ-15
 
 ### Clinical Context
@@ -41,7 +37,7 @@ The complete resource: [Questionnaire definition](Questionnaire-mii-qst-pro-phq-
 #### Score Representation
 
 1. **Calculated item**in the QuestionnaireResponse (linkId:`phq-phq15-score-total`)
-1. **Observation**carrying the LOINC code`70273-8`"Patient Health Questionnaire 15 item (PHQ-15) total score"
+1. **Observation**carrying the LOINC code`70273-8`“Patient Health Questionnaire 15 item (PHQ-15) total score”
 1. **ObservationDefinition:**`mii-obsdef-pro-score-phq-15`— value range 0–30 {score}, higher = greater somatic symptom burden
 
 ### License
@@ -51,7 +47,7 @@ PHQ / PHQ-15 © Pfizer Inc. — **freely available** (public domain); no permiss
 ### Sources
 
 * Kroenke K, Spitzer RL, Williams JBW. The PHQ-15: validity of a new measure for evaluating the severity of somatic symptoms. **Psychosomatic Medicine** 2002;64(2):258–266.
-* Gräfe K, Zipfel S, Herzog W, Löwe B. Screening psychischer Störungen mit dem „Gesundheitsfragebogen für Patienten (PHQ-D)". **Diagnostica** 2004;50(4):171–181. doi:10.1026/0012-1924.50.4.171
+* Gräfe K, Zipfel S, Herzog W, Löwe B. Screening psychischer Störungen mit dem „Gesundheitsfragebogen für Patienten (PHQ-D)”. **Diagnostica** 2004;50(4):171–181. doi:10.1026/0012-1924.50.4.171
 
 **Example response:** [PHQ-15 QuestionnaireResponse](QuestionnaireResponse-mii-exa-pro-phq-15-response.md)
 

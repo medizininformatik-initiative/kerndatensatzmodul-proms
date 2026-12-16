@@ -1,12 +1,8 @@
 # PROMIS Depression SF 4a - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS Depression SF 4a**
-
 ## PROMIS Depression SF 4a
 
- Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md). 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### PROMIS Depression Short Form 4a – Technische Dokumentation
 
@@ -20,7 +16,7 @@ Die vier Items wurden aus einer umfassenden Item Bank von über 30 Depression-It
 
 #### Psychometrische Eigenschaften
 
-**Reliabilität**: Die interne Konsistenz (Cronbach's alpha) liegt typischerweise zwischen 0.85-0.92 für verschiedene Populationen. Die Test-Retest-Reliabilität über 2-4 Wochen beträgt r=0.80-0.88.
+**Reliabilität**: Die interne Konsistenz (Cronbach’s alpha) liegt typischerweise zwischen 0.85-0.92 für verschiedene Populationen. Die Test-Retest-Reliabilität über 2-4 Wochen beträgt r=0.80-0.88.
 
 **Validität**: Konvergente Validität mit etablierten Depressionsskalen wie PHQ-9 (r=0.75-0.85) und BDI-II (r=0.78-0.88). Diskriminante Validität gegenüber anderen PROMIS-Domänen wie Angst (r=0.65) und körperlicher Funktion (r=-0.45).
 
@@ -49,10 +45,10 @@ Usage: #definition
 
 Jedes der vier Items referenziert die offizielle PROMIS Item Bank Nomenklatur:
 
-* promis-eddep04: "I felt worthless"
-* promis-eddep06: "I felt helpless"
-* promis-eddep29: "I felt depressed"
-* promis-eddep05: "I felt like a failure"
+* promis-eddep04: “I felt worthless”
+* promis-eddep06: “I felt helpless”
+* promis-eddep29: “I felt depressed”
+* promis-eddep05: “I felt like a failure”
 
 Die Antwortoptionen folgen der standardisierten 5-stufigen PROMIS-Skala mit numerischen Werten 1-5, die für Score-Berechnungen auf 0-4 umkodiert werden.
 

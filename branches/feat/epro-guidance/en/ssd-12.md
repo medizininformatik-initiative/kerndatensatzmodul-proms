@@ -1,9 +1,5 @@
 # SSD-12 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **SSD-12**
-
 ## SSD-12
 
 ### Clinical Context
@@ -18,7 +14,7 @@ Twelve items cover the three DSM-5 B criteria (cognitive, affective, behavioural
 
 ### FHIR Implementation
 
-> **Language strategy:** German as the primary language — the German version is the one collected in PCOR-MII. Whether German is the instrument's original language is unresolved: in favour are the German development team (Löwe/UKE Hamburg, Henningsen/TU Munich) and the German-language development sample; against are the English-language development publication and a separate 2025 validation study of the German version. Until this is evidenced, no English item text is claimed.
+> **Language strategy:** German as the primary language — the German version is the one collected in PCOR-MII. Whether German is the instrument’s original language is unresolved: in favour are the German development team (Löwe/UKE Hamburg, Henningsen/TU Munich) and the German-language development sample; against are the English-language development publication and a separate 2025 validation study of the German version. Until this is evidenced, no English item text is claimed.
 
 #### Questionnaire
 

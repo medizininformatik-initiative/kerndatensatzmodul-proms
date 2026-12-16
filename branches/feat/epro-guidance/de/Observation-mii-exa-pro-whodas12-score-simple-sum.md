@@ -1,9 +1,5 @@
 # WHODAS 2.0 12-Item Simple Sum Score Observation - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **WHODAS 2.0 12-Item Simple Sum Score Observation**
-
 ## Beispiel Observation: WHODAS 2.0 12-Item Simple Sum Score Observation
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-pro-observation-whodas12.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-pro-observation-whodas12.md) version: 2027.0.0-ballot.2
 
 **status**: Final
 

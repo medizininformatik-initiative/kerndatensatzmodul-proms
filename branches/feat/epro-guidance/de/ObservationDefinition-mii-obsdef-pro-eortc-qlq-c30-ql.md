@@ -1,10 +1,6 @@
 # EORTC QLQ-C30 Global Health Status / Quality of Life Score Definition - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **EORTC QLQ-C30 Global Health Status / Quality of Life Score Definition**
-
-## ObservationDefinition: EORTC QLQ-C30 Global Health Status / Quality of Life Score Definition
+## ObservationDefinition: EORTC QLQ-C30 Global Health Status / Quality of Life Score Definition 
 
 -------
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
 
 **ArtifactVersion**: 2027.0.0-ballot.2
 

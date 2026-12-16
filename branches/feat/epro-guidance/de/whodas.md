@@ -1,10 +1,8 @@
 # WHODAS 2.0 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **WHODAS 2.0**
-
 ## WHODAS 2.0
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Klinischer Kontext
 
@@ -14,11 +12,11 @@ Die 12 Items decken **sechs ICF-Domänen** ab: Kognition, Mobilität, Selbstvers
 
 **Scoring und Interpretation** (Summenwert 0–48):
 
-* Einfaches Scoring (WHO „simple scoring"): Summe der 12 Item-Werte (je 0–4), Wertebereich **0–48**.
+* Einfaches Scoring (WHO „simple scoring”): Summe der 12 Item-Werte (je 0–4), Wertebereich **0–48**.
 * **Höhere Werte = stärkere Beeinträchtigung** (Einschränkungsscore).
 * Die komplexe, IRT-basierte WHO-Bewertung (0–100) ist in dieser Version noch nicht abgebildet (Folgearbeit).
 
-**Einordnung im MII-PRO-Modul:** PCOR-MII führt WHODAS-12 unter der Domäne „Generic Health" / Kategorie „Generic Health Status" gemeinsam mit PROMIS Global Health. Eine geplante Konversion des WHODAS-Summenscores auf die PROMIS Generic/Global Health Scale (ConceptMap/CQL) ist als Folgearbeit vorgesehen.
+**Einordnung im MII-PRO-Modul:** PCOR-MII führt WHODAS-12 unter der Domäne „Generic Health” / Kategorie „Generic Health Status” gemeinsam mit PROMIS Global Health. Eine geplante Konversion des WHODAS-Summenscores auf die PROMIS Generic/Global Health Scale (ConceptMap/CQL) ist als Folgearbeit vorgesehen.
 
 ### FHIR-Implementierung
 

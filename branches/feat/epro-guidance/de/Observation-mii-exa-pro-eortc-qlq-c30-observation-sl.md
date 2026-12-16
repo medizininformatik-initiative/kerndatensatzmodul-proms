@@ -1,9 +1,5 @@
 # EORTC QLQ-C30 Insomnia Score - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **EORTC QLQ-C30 Insomnia Score**
-
 ## Beispiel Observation: EORTC QLQ-C30 Insomnia Score
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0-ballot.2
 
 **status**: Final
 

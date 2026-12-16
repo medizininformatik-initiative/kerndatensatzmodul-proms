@@ -1,18 +1,6 @@
 # MII Logical Model Modul PRO - Patient-Reported Outcomes und abgeleitete Metriken - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Logical Model Modul PRO - Patient-Reported Outcomes und abgeleitete Metriken**
-
 ## Logical Model: MII Logical Model Modul PRO - Patient-Reported Outcomes und abgeleitete Metriken ( Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-lm-pro | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_LM_PRO |
-
- 
-Logisches Modell für die strukturierte Erfassung und Verarbeitung von Patient-Reported Outcomes (PROs) inklusive Fragebögen, Antworten, Scores und Domain-Mappings. 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -42,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
   "title" : "MII Logical Model Modul PRO - Patient-Reported Outcomes und abgeleitete Metriken",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -71,7 +59,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
   "kind" : "logical",
   "abstract" : false,
   "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-lm-pro",
-  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Base",
+  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Element",
   "derivation" : "specialization",
   "differential" : {
     "element" : [{
@@ -206,6 +194,126 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
       "max" : "1",
       "type" : [{
         "code" : "string"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Fragebogen.FragebogenAbgeleitetVon",
+      "path" : "mii-lm-pro.Fragebogen.FragebogenAbgeleitetVon",
+      "short" : "Abgeleitet von",
+      "definition" : "Fragebogen, von dem dieser abgeleitet ist (Kurzform, Subset, lizenzierte Fassung)",
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "canonical"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.derivedFrom"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten",
+      "path" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten",
+      "short" : "Fähigkeiten",
+      "definition" : "Was ein System mit dem Fragebogen tun kann (Anzeige, Erfassung, Scoring …)",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "BackboneElement"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.extension:capabilities"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Anzeigbar",
+      "path" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Anzeigbar",
+      "short" : "Anzeigbar",
+      "definition" : "Itemtexte dürfen angezeigt werden (nicht metadata-only)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "boolean"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.extension:capabilities.extension:displayable"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Erfassbar",
+      "path" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Erfassbar",
+      "short" : "Erfassbar",
+      "definition" : "Antworten können mit dem Fragebogen erfasst werden",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "boolean"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.extension:capabilities.extension:collectable"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Vorbefuellbar",
+      "path" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Vorbefuellbar",
+      "short" : "Vorbefüllbar",
+      "definition" : "Antworten können aus vorhandenen Daten vorbefüllt werden",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "boolean"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.extension:capabilities.extension:populatable"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Extrahierbar",
+      "path" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Extrahierbar",
+      "short" : "Extrahierbar",
+      "definition" : "Antworten oder Scores können als Observation extrahiert werden",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "boolean"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.extension:capabilities.extension:extractable"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Berechenbar",
+      "path" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.Berechenbar",
+      "short" : "Berechenbar",
+      "definition" : "Scores können aus den Antworten berechnet werden",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "boolean"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.extension:capabilities.extension:calculatable"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.DomaenenZugeordnet",
+      "path" : "mii-lm-pro.Fragebogen.FragebogenFaehigkeiten.DomaenenZugeordnet",
+      "short" : "Domänen zugeordnet",
+      "definition" : "Scores sind Gesundheitsdomänen zugeordnet",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "boolean"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.extension:capabilities.extension:domainAligned"
       }]
     },
     {
@@ -600,6 +708,10 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
       "max" : "1",
       "type" : [{
         "code" : "decimal"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Questionnaire.item.answerOption.extension:itemWeight | CodeSystem.concept.property:itemWeight"
       }]
     },
     {
@@ -671,6 +783,21 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
       }]
     },
     {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Sprache",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Sprache",
+      "short" : "Sprache",
+      "definition" : "Sprache, in der der Fragebogen präsentiert und beantwortet wurde (BCP 47)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.language"
+      }]
+    },
+    {
       "id" : "mii-lm-pro.AusgefuellterFragebogen.Antwort",
       "path" : "mii-lm-pro.AusgefuellterFragebogen.Antwort",
       "short" : "Antworten",
@@ -709,6 +836,36 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
       "mapping" : [{
         "identity" : "FHIR",
         "map" : "QuestionnaireResponse.item.linkId"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Antwort.Fragetext",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Antwort.Fragetext",
+      "short" : "Fragetext",
+      "definition" : "Wortlaut des Items, wie er der antwortenden Person präsentiert wurde (mit Übersetzungen)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.item.text (+ extension:translation)"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Antwort.AntwortAnzeigetext",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Antwort.AntwortAnzeigetext",
+      "short" : "Anzeigetext der Antwort",
+      "definition" : "Wortlaut der gewählten Antwortoption (mit Übersetzungen)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.item.answer.valueCoding.display (+ extension:translation)"
       }]
     },
     {
@@ -817,6 +974,126 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
       "max" : "1",
       "type" : [{
         "code" : "string"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext",
+      "short" : "Erhebungskontext",
+      "definition" : "Zeitpunkt im Behandlungs- oder Studienverlauf, der die Erhebung ausgelöst hat, und Zweck der Erhebung (nicht der Erinnerungszeitraum im Instrument)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "BackboneElement"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.extension:collectionContext"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.AusloesendesEreignis",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.AusloesendesEreignis",
+      "short" : "Auslösendes Ereignis",
+      "definition" : "Art des auslösenden Ereignisses (Baseline, Entlassung, Follow-up, prä-/postinterventionell, bei Bedarf …)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.extension:collectionContext.extension:triggerType"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Erhebungszweck",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Erhebungszweck",
+      "short" : "Erhebungszweck",
+      "definition" : "Zweck der Erhebung (Screening, Diagnostik, Monitoring, Studienendpunkt), unabhängig vom auslösenden Ereignis",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.extension:collectionContext.extension:purpose"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Ereignisdatum",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Ereignisdatum",
+      "short" : "Ereignisdatum",
+      "definition" : "Datum des auslösenden Ereignisses (OP, Entlassung …), nicht das Ausfülldatum",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "date"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.extension:collectionContext.extension:triggerDate"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Protokoll",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Protokoll",
+      "short" : "Protokoll",
+      "definition" : "Studien- oder Behandlungspfadprotokoll (PlanDefinition), das den Erhebungszeitpunkt festlegt",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "canonical"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.extension:collectionContext.extension:protocol"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.ProtokollPosition",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.ProtokollPosition",
+      "short" : "Position im Protokoll",
+      "definition" : "Visite bzw. Zeitpunkt im Protokoll (PlanDefinition.action)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Coding"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.extension:collectionContext.extension:protocolPosition"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Erhebungsplan",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Erhebungsplan",
+      "short" : "Erhebungsplan",
+      "definition" : "Plan, aus dem die Erhebung hervorgeht (CarePlan / ServiceRequest, z. B. Probandenplan)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Reference"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.basedOn"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Behandlungsfall",
+      "path" : "mii-lm-pro.AusgefuellterFragebogen.Erhebungskontext.Behandlungsfall",
+      "short" : "Behandlungsfall",
+      "definition" : "Kontakt bzw. Behandlungsepisode, in der erhoben wurde",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Reference"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "QuestionnaireResponse.encounter"
       }]
     },
     {
@@ -1156,12 +1433,16 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
     {
       "id" : "mii-lm-pro.Score.ScoreBerechnet.ScoreVorlage",
       "path" : "mii-lm-pro.Score.ScoreBerechnet.ScoreVorlage",
-      "short" : "Score-Template",
-      "definition" : "Verweis auf Score-Definition",
-      "min" : 1,
+      "short" : "Score-Definition",
+      "definition" : "Canonical der ObservationDefinition, nach der der Score berechnet wurde",
+      "min" : 0,
       "max" : "1",
       "type" : [{
-        "code" : "string"
+        "code" : "canonical"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.extension:instantiatesCanonical"
       }]
     },
     {
@@ -1218,6 +1499,126 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-pro.csv), 
       "mapping" : [{
         "identity" : "FHIR",
         "map" : "Observation.valueQuantity.value"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext",
+      "short" : "Erhebungskontext",
+      "definition" : "Wie beim zugrundeliegenden ausgefüllten Fragebogen: Zeitpunkt im Behandlungs- oder Studienverlauf, der die Erhebung ausgelöst hat, und Zweck der Erhebung (nicht der Erinnerungszeitraum im Instrument)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "BackboneElement"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.extension:collectionContext"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.AusloesendesEreignis",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.AusloesendesEreignis",
+      "short" : "Auslösendes Ereignis",
+      "definition" : "Art des auslösenden Ereignisses (Baseline, Entlassung, Follow-up, prä-/postinterventionell, bei Bedarf …)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.extension:collectionContext.extension:triggerType"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Erhebungszweck",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Erhebungszweck",
+      "short" : "Erhebungszweck",
+      "definition" : "Zweck der Erhebung (Screening, Diagnostik, Monitoring, Studienendpunkt), unabhängig vom auslösenden Ereignis",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "code"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.extension:collectionContext.extension:purpose"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Ereignisdatum",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Ereignisdatum",
+      "short" : "Ereignisdatum",
+      "definition" : "Datum des auslösenden Ereignisses (OP, Entlassung …), nicht das Ausfülldatum",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "date"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.extension:collectionContext.extension:triggerDate"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Protokoll",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Protokoll",
+      "short" : "Protokoll",
+      "definition" : "Studien- oder Behandlungspfadprotokoll (PlanDefinition), das den Erhebungszeitpunkt festlegt",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "canonical"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.extension:collectionContext.extension:protocol"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.ProtokollPosition",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.ProtokollPosition",
+      "short" : "Position im Protokoll",
+      "definition" : "Visite bzw. Zeitpunkt im Protokoll (PlanDefinition.action)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Coding"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.extension:collectionContext.extension:protocolPosition"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Erhebungsplan",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Erhebungsplan",
+      "short" : "Erhebungsplan",
+      "definition" : "Plan, aus dem die Erhebung hervorgeht (CarePlan / ServiceRequest, z. B. Probandenplan)",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Reference"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.basedOn"
+      }]
+    },
+    {
+      "id" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Behandlungsfall",
+      "path" : "mii-lm-pro.Score.ScoreBerechnet.Erhebungskontext.Behandlungsfall",
+      "short" : "Behandlungsfall",
+      "definition" : "Kontakt bzw. Behandlungsepisode, in der erhoben wurde",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Reference"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Observation.encounter"
       }]
     },
     {

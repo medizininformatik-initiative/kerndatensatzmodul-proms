@@ -1,18 +1,6 @@
 # MII VS PRO PRO-CTCAE Severity Scale (Radiation) - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS PRO PRO-CTCAE Severity Scale (Radiation)**
-
 ## ValueSet: MII VS PRO PRO-CTCAE Severity Scale (Radiation) (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-severity-radiation | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-30 | *Computable Name*:MII_VS_PRO_PRO_CTCAE_Severity_Radiation |
-
- 
-6-point severity scale for radiation items: standard 5 options plus 'Not applicable' 
 
  **References** 
 
@@ -42,7 +30,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "title" : "MII VS PRO PRO-CTCAE Severity Scale (Radiation)",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

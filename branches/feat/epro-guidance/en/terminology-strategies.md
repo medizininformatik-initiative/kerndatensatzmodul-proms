@@ -1,12 +1,8 @@
 # Terminology Strategies - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Terminology Strategies**
-
 ## Terminology Strategies
 
-## Overview of Terminology Approaches
+### Overview of Terminology Approaches
 
 The MII PRO module supports three fundamental approaches for defining answer options in questionnaire items:
 
@@ -14,11 +10,11 @@ The MII PRO module supports three fundamental approaches for defining answer opt
 1. **answerValueSet**: Reference to external ValueSets with flexible composition
 1. **MII CodeSystems**: Full control over the terminology lifecycle
 
-## Strategic Decision Criteria
+### Strategic Decision Criteria
 
-### Using Inline answerOption
+#### Using Inline answerOption
 
-#### Available International Standards
+##### Available International Standards
 
 **Scope**: LOINC codes for answer lists with reliable coverage available
 
@@ -39,7 +35,7 @@ The MII PRO module supports three fundamental approaches for defining answer opt
 * Semantic unambiguity
 * Established coding standards
 
-#### Simple, Static Answer Lists
+##### Simple, Static Answer Lists
 
 **Scope**: Few answer options (maximum 5 options), low likelihood of change, no reuse required
 
@@ -59,15 +55,15 @@ The MII PRO module supports three fundamental approaches for defining answer opt
 * Clear implementation
 * Low maintenance effort
 
-#### Extensive Metadata per Answer Option
+##### Extensive Metadata per Answer Option
 
 **Scope**: Multi-language support, score weights, complex presentation requirements
 
 **Example**: PHQ-9 with German translations and weighting extensions
 
-### Using answerValueSet with MII CodeSystem
+#### Using answerValueSet with MII CodeSystem
 
-#### Multiple Answer Format Variants
+##### Multiple Answer Format Variants
 
 **Scope**: Identical conceptual answers in different text variants (short form/long form/detailed)
 
@@ -96,7 +92,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * Multiple ValueSet variants from a single CodeSystem
 * Concept reusability
 
-#### Reuse Across Questionnaires
+##### Reuse Across Questionnaires
 
 **Criterion**: Same answer patterns in multiple instruments
 
@@ -106,13 +102,13 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * Central maintenance
 * Harmonized data models
 
-#### Complex Scoring Requirements
+##### Complex Scoring Requirements
 
 **Criterion**: Multiple score weights per concept, complex scoring rules
 
 **Example**: BDI-II with variant answer weights (1a vs 1b) **Implementation**: CodeSystem properties for itemWeight management
 
-#### Questionnaire Capabilities-Based Decisions
+##### Questionnaire Capabilities-Based Decisions
 
 **Criterion**: Capability profiles require specific terminology approaches
 
@@ -132,7 +128,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 
 ```
 
-#### MII Terminology Strategy
+##### MII Terminology Strategy
 
 **Criterion**: No reliable international standards available, German specifics required
 
@@ -143,7 +139,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * Cultural adaptations of answer options
 * Normative authority over PRO definitions
 
-## Decision Matrix
+### Decision Matrix
 
 | | | |
 | :--- | :--- | :--- |
@@ -158,13 +154,13 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 | **International interop** | Maximum (with LOINC) | Limited |
 | **German specifics** | Via extensions | Native support |
 
-## Visual Overview
+### Visual Overview
 
 ![](MII-PRO-Terminologie-Vergleichsmatrix.png)
 
-## Implementation Examples
+### Implementation Examples
 
-### Example 1: PHQ-9 (LOINC + Inline)
+#### Example 1: PHQ-9 (LOINC + Inline)
 
 ```
 * item[1].answerOption[0].valueCoding.system = $LNC
@@ -180,7 +176,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 
 ```
 
-### Example 2: BDI-II (MII CodeSystem + ValueSet)
+#### Example 2: BDI-II (MII CodeSystem + ValueSet)
 
 ```
 // Questionnaire Item
@@ -200,7 +196,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
 ```
 
-### Example 3: EQ-5D-5L (Simple Inline)
+#### Example 3: EQ-5D-5L (Simple Inline)
 
 ```
 * item[=].answerOption[+].valueCoding.display = "I have no problems in walking about"
@@ -210,11 +206,11 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
 ```
 
-## Calculated Expressions and .weight() Functions
+### Calculated Expressions and .weight() Functions
 
 **Critical implementation requirement**: FHIRPath `.weight()` functions require correct itemWeight definitions:
 
-### With Inline answerOption:
+#### With Inline answerOption:
 
 ```
 * item[=].answerOption[0].extension.url = "http://hl7.org/fhir/StructureDefinition/itemWeight"
@@ -222,7 +218,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
 ```
 
-### With CodeSystem + ValueSet:
+#### With CodeSystem + ValueSet:
 
 ```
 CodeSystem: MyCodeSystem
@@ -233,9 +229,9 @@ CodeSystem: MyCodeSystem
 
 ```
 
-## Governance and Lifecycle Management
+### Governance and Lifecycle Management
 
-### MII Terminology
+#### MII Terminology
 
 **Advantages**:
 
@@ -250,15 +246,15 @@ CodeSystem: MyCodeSystem
 * Implementers: Feedback and requirements
 * MII Terminology Service: Distribution and maintenance
 
-### International Standards Integration
+#### International Standards Integration
 
 **LOINC priority**: Prefer LOINC where available and suitable **Mapping strategies**: ConceptMaps for MII to LOINC harmonization **Future strategy**: Gradual migration to international standards as they become available
 
-## Conclusion
+### Conclusion
 
 The choice of terminology strategy is a **strategic architectural decision** that significantly impacts the long-term maintainability, interoperability, and scalability of PRO implementations.
 
-**Guiding principle**: "International standards first, MII terminology where necessary, simple inline where appropriate"
+**Guiding principle**: “International standards first, MII terminology where necessary, simple inline where appropriate”
 
 This strategy enables leveraging the advantages of international interoperability while simultaneously addressing the specific requirements of the German healthcare system.
 

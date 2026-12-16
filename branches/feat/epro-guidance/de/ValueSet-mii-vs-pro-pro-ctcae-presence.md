@@ -1,18 +1,6 @@
 # MII VS PRO PRO-CTCAE Presence Scale - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO PRO-CTCAE Presence Scale**
-
 ## ValueSet: MII VS PRO PRO-CTCAE Presence Scale (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-pro-ctcae-presence | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-30 | *Maschinenlesbarer Name*:MII_VS_PRO_PRO_CTCAE_Presence |
-
- 
-Binary presence/absence response scale for PRO-CTCAE items 
 
  **References** 
 
@@ -42,7 +30,7 @@ Binary presence/absence response scale for PRO-CTCAE items
   "title" : "MII VS PRO PRO-CTCAE Presence Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-30T10:46:06+00:00",
+  "date" : "2026-12-16T08:39:18+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

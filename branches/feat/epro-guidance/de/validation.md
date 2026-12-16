@@ -1,16 +1,14 @@
 # Validation - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Validation**
-
 ## Validation
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Diese Seite dokumentiert bekannte Validierungsfehler, die bei der FHIR-Validierung auftreten, jedoch keine tatsächlichen Probleme mit den Ressourcen darstellen.
 
-## Bekannte Fehler
+### Bekannte Fehler
 
-### 1. Sprachcode-Systeminferenz (UNABLE_TO_INFER_CODESYSTEM)
+#### 1. Sprachcode-Systeminferenz (UNABLE_TO_INFER_CODESYSTEM)
 
 **Fehlermeldung:**
 
@@ -26,14 +24,14 @@ The System URI could not be determined for the code 'en' in the ValueSet 'http:/
 * PHQ-9 Questionnaire (LOINC-Antwortcodes mit deutschen Übersetzungen)
 * Alle Ressourcen mit Translation-Extensions
 
-**Bewertung:** Dies ist ein Validator-/Terminologieserver-Konfigurationsproblem, kein Datenfehler. Das Binding auf `all-languages` ist "preferred", nicht "required", daher sind die Ressourcen konform zur Spezifikation.
+**Bewertung:** Dies ist ein Validator-/Terminologieserver-Konfigurationsproblem, kein Datenfehler. Das Binding auf `all-languages` ist “preferred”, nicht “required”, daher sind die Ressourcen konform zur Spezifikation.
 
 **Referenzen:**
 
 * [HL7 Translation Extension](https://build.fhir.org/ig/HL7/fhir-extensions/StructureDefinition-translation.html)
 * [all-languages ValueSet](https://hl7.org/fhir/R4/valueset-all-languages.html)
 
-### 2. LOINC Display-Namen (Wrong Display Name)
+#### 2. LOINC Display-Namen (Wrong Display Name)
 
 **Fehlermeldung:**
 
@@ -50,7 +48,7 @@ Wrong Display Name 'Überhaupt nicht' for http://loinc.org#LA6568-5 - should be 
 
 **Bewertung:** Die englischen Originalbezeichnungen werden über Translation-Extensions bereitgestellt. Die deutschen Displays als primäre Anzeigewerte sind eine bewusste Designentscheidung für die deutsche Implementierung.
 
-### 3. Terminologie-Validierung (Terminology_TX_NoValid_16)
+#### 3. Terminologie-Validierung (Terminology_TX_NoValid_16)
 
 **Fehlermeldung:**
 
@@ -63,7 +61,7 @@ No valid coding for 'en' from http://hl7.org/fhir/ValueSet/all-languages
 
 **Bewertung:** Wird durch die Behebung der Sprachcode-Systeminferenz gelöst.
 
-## Unterdrückte Fehler (advisor.json)
+### Unterdrückte Fehler (advisor.json)
 
 Die folgenden Fehlercodes werden in der CI-Validierung unterdrückt:
 
@@ -75,7 +73,7 @@ Die folgenden Fehlercodes werden in der CI-Validierung unterdrückt:
 | `MSG_DRAFT` | Warnungen zu Draft-Status von Ressourcen |
 | `dom-6` | DomainResource-Invariante |
 
-## Konfiguration
+### Konfiguration
 
 Die Fehlerunterdrückung wird über die Datei `advisor.json` im Projektverzeichnis konfiguriert:
 
@@ -90,11 +88,11 @@ Die Fehlerunterdrückung wird über die Datei `advisor.json` im Projektverzeichn
 
 ```
 
-## Lokale Validierung einrichten
+### Lokale Validierung einrichten
 
 Um die FHIR-Validierung lokal durchzuführen, benötigen Sie folgende Komponenten:
 
-### Voraussetzungen
+#### Voraussetzungen
 
 1. **Java 17+**: OpenJDK 17 oder höher
 
@@ -127,7 +125,7 @@ npm install -g fsh-sushi
 ```
 
 
-### Validierung ausführen
+#### Validierung ausführen
 
 **Option 1: Validierungsskript verwenden (empfohlen)**
 
@@ -150,7 +148,7 @@ java -jar ~/.fhir/validators/validator_cli.jar \
 
 ```
 
-### Pre-Commit Hook (optional)
+#### Pre-Commit Hook (optional)
 
 Das Projekt enthält einen Pre-Commit Hook, der automatisch SUSHI und Validierung vor jedem Commit ausführt:
 
@@ -162,7 +160,7 @@ chmod +x .git/hooks/pre-commit
 
 Der Hook überspringt die Validierung automatisch, wenn kein lokaler Terminologie-Server verfügbar ist.
 
-### Validator Exit-Codes
+#### Validator Exit-Codes
 
 | | | |
 | :--- | :--- | :--- |
@@ -170,7 +168,7 @@ Der Hook überspringt die Validierung automatisch, wenn kein lokaler Terminologi
 | 1 | Nur Warnungen | Für Entwicklung akzeptabel |
 | 2+ | Fehler | Muss behoben werden |
 
-## Empfehlungen für Implementierer
+### Empfehlungen für Implementierer
 
 1. **Sprachcodes**: Bei eigenen Implementierungen kann alternativ`valueCoding`mit explizitem System verwendet werden:
 

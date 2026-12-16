@@ -5,220 +5,272 @@
   <language value="en"/>
   <text>
     <status value="extensions"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/>
-<div>
-    <table class="grid dict">
-        
-        
-        <tr>
-            <th scope="row"><b>Title: </b></th>
-            <td style="padding-left: 4px;">MII LIB PRO PROMIS-29 Scoring</td>
-        </tr>
-        
+  <table class="narrative-table">
+    <tbody>
+<tr>
 
-        
-        
-        <tr>
-            <th scope="row"><b>Id: </b></th>
-            <td style="padding-left: 4px;">mii-lib-pro-promis-29</td>
-        </tr>
-        
 
-        
-        
-        <tr>
-            <th scope="row"><b>Version: </b></th>
-            <td style="padding-left: 4px;">2027.0.0-ballot.2</td>
-        </tr>
-        
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
 
-        
-        <tr>
-            <th scope="row"><b>Url: </b></th>
-            <td style="padding-left: 4px;"><a href="Library-mii-lib-pro-promis-29.html">MII LIB PRO PROMIS-29 Scoring</a></td>
-        </tr>
-        
 
-        
+</tr>
 
-        
+<tr>
 
-        
 
-        
+<th scope="row" class="row-header">Title</th>
 
-        
-        <tr>
-            <th scope="row"><b>Type: </b></th>
-            <td style="padding-left: 4px;">
-                
-                    
-                        
-                        <p style="margin-bottom: 5px;">
-                            <b>system: </b> <span><a href="http://terminology.hl7.org/7.3.0/CodeSystem-library-type.html">http://terminology.hl7.org/CodeSystem/library-type</a></span>
-                        </p>
-                        
-                        
-                        <p style="margin-bottom: 5px;">
-                            <b>code: </b> <span>logic-library</span>
-                        </p>
-                        
-                        
-                        <p style="margin-bottom: 5px;">
-                            <b>display: </b> <span>Logic Library</span>
-                        </p>
-                        
-                    
-                
-                
-            </td>
-        </tr>
-        
 
-        
-        <tr>
-            <th scope="row"><b>Subject: </b></th>
-            
-            <td style="padding-left: 4px;">
-                
-                    
-                        
-                        <p style="margin-bottom: 5px;">
-                            <b>system: </b> <span><a href="http://hl7.org/fhir/R4/codesystem-resource-types.html">http://hl7.org/fhir/resource-types</a></span>
-                        </p>
-                        
-                        
-                        <p style="margin-bottom: 5px;">
-                            <b>code: </b> <span>Patient</span>
-                        </p>
-                        
-                        
-                    
-                
-                
-            </td>
-            
-            
-        </tr>
-        
 
-        
-        <tr>
-            <th scope="row"><b>Date: </b></th>
-            <td style="padding-left: 4px;">2026-11-30 10:46:06+0000</td>
-        </tr>
-        
+<td class="content-container">MII LIB PRO PROMIS-29 Scoring</td>
 
-        
-        <tr>
-            <th scope="row"><b>Publisher: </b></th>
-            <td style="padding-left: 4px;">Medizininformatik-Initiative</td>
-        </tr>
-        
 
-        
-        <tr>
-            <th scope="row"><b>Description: </b></th>
-            <td style="padding-left: 4px;"><div><p>CQL scoring library for PROMIS-29 Profile v2.1: raw scores and T-scores of the seven domains plus the pain intensity item. Server channel of the dual-channel scoring architecture (the FHIRPath calculatedExpressions in the Questionnaire are the client channel); both channels are generated from the same weight and T-score tables. Define names equal the score item linkIds. Supports Library/$evaluate with an explicit Response parameter and the SDC retrieve pattern (most recent completed QuestionnaireResponse of the instrument).</p>
+</tr>
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Version</th>
+
+
+
+<td class="content-container">2027.0.0-ballot.2</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Subject Type</th>
+
+
+
+<td class="content-container">
+    <a href="http://hl7.org/fhir/R4/codesystem-resource-types.html">http://hl7.org/fhir/resource-types</a>#Patient
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Jurisdiction</th>
+
+
+
+<td class="content-container">
+    Germany
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Steward (Publisher)</th>
+
+
+
+<td class="content-container">Medizininformatik-Initiative</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Steward Contact</th>
+
+
+
+<td class="content-container">Medizininformatik-Initiative</td>
+
+
+</tr>
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Description</th>
+
+
+
+<td class="content-container"><div><p>CQL scoring library for PROMIS-29 Profile v2.1: raw scores and T-scores of the seven domains plus the pain intensity item. Server channel of the dual-channel scoring architecture (the FHIRPath calculatedExpressions in the Questionnaire are the client channel); both channels are generated from the same weight and T-score tables. Define names equal the score item linkIds. Supports Library/$evaluate with an explicit Response parameter and the SDC retrieve pattern (most recent completed QuestionnaireResponse of the instrument).</p>
 </div></td>
-        </tr>
-        
 
-        
 
-        
+</tr>
 
-        
 
-        
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">
+    Logic Library
+
+
+</td>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+  <th scope="row" class="row-header">Data Requirement</th>
+  <td class="content-container">
+    <em>Type</em>: QuestionnaireResponse
+    <br/>
+  
+    <em>Profile(s)</em>: 
+  
+    <a href="http://hl7.org/fhir/R4/questionnaireresponse.html">QuestionnaireResponse</a>
+    <br/>        
+  
+   
+   
+   
+  </td>
+</tr>
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="parameters"> </a>Parameters</th>
+
+
+</tr>
+
+<tr>
+  
+
+<th scope="row" class="row-header"/>
+
+
+  <td class="content-container">
+    <table>
+      <thead>
         <tr>
-            <th scope="row"><b>Jurisdiction: </b></th>
-            <td style="padding-left: 4px;">DE</td>
+          <td><em>Name</em></td>
+          <td><em>Use</em></td>
+          <td><em>Card.</em></td>
+          <td><em>Type</em></td>
+          <td><em>Documentation</em></td>
         </tr>
-        
-
-        
-
-        
-
-        
-
-        
-
-        
-
-        
-
-        
+      </thead>
+      <tbody>
+      
         <tr>
-            <th scope="row"><b>Related Artifacts: </b></th>
-            <td style="padding-left: 4px;">
-                
-                
-                <p><b>References</b></p>
-                <ul>
-                  
-                    <li><br/><a href="null"/></li>
-                  
-                </ul>
-                
-                
-                <p><b>Dependencies</b></p>
-                <ul>
-                  
-                    <li><a href="Questionnaire-mii-qst-pro-promis-29.html">MII QST PRO PROMIS-29 (Adults)</a> version: 2027.0.0-ballot.2</li>
-                  
-                </ul>
-                
-                
-                
-                
-                
-            </td>
+          <td>Response</td>
+          <td>In</td>
+          <td>0..1</td>
+          <td>QuestionnaireResponse</td>
+          <td/>
         </tr>
-        
+      
+      </tbody>
+    </table>
+  </td>
+</tr>
 
-        
-        <tr>
-          <th scope="row"><b>Parameters: </b></th>
-          <td style="padding-left: 4px;">
-            <table class="grid-dict">
-              <tr><th><b>Name</b></th><th><b>Type</b></th><th><b>Min</b></th><th><b>Max</b></th><th><b>In/Out</b></th></tr>
-              
-                <tr><th>Response</th><th>QuestionnaireResponse</th><th>0</th><th>1</th><th>In</th></tr>
-              
-            </table>
-          </td>
-        </tr>
-        
 
-        
-        <tr>
-          <th scope="row"><b>Data Requirements:</b></th>
-          <td style="padding-left: 4px;">
-            <table class="grid-dict">
-              <tr><th><b>Type</b></th><th><b>Profile</b></th><th><b>MS</b></th><th><b>Code Filter</b></th></tr>
-              
-                <tr>
-                  <th>QuestionnaireResponse</th>
-                  <th>http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse</th>
-                  <th/>
-                  <th>
-                    
-                  </th>
-                </tr>
-              
-            </table>
-          </td>
-        </tr>
-        
 
-        
-        
-        <tr>
-          <td colspan="2">
-            <table>
-              <tr><th><a id="cql-content"><b>Content: </b></a> text/cql</th></tr>
-              <tr><td><pre><code class="language-cql">// GENERIERT von scripts/generate-promis29-cql.py — nicht von Hand editieren.
+
+
+
+
+
+  <tr>
+
+
+<th colspan="2" scope="row" class="row-header">Library Content</th>
+
+
+</tr>
+  
+    
+    <tr>
+      <th scope="row" class="row-header">CQL Content</th>
+      <td>
+        <a name="cql-content"> </a>
+        <pre style="border: none;" class="content-container highlight language-cql"><code class="language-cql">// GENERIERT von scripts/generate-promis29-cql.py — nicht von Hand editieren.
 // Quellen: promis29-answer-weights.csv, promis29-t-score-tables.csv, Questionnaire-JSON.
 //
 // PROMIS-29 Profile v2.1 — Scoring (Server-Kanal, Dual-Channel-Architektur).
@@ -566,27 +618,98 @@ define &quot;promis-global07&quot;:
 // Smoke-Define fuer das Release-Gate (6yu.4): liefert true, sobald die Library laeuft.
 define &quot;LibraryLoaded&quot;:
   true
-</code></pre></td></tr>
-            </table>
-          </td>
-        </tr>
-        
-        
-        
-        
-        
-        <tr>
-          <td colspan="2">
-            <table>
-              <tr><th><b>Content: </b> application/elm+json</th></tr>
-              <tr><td><pre><code>Encoded data (99868 characters)</code></pre></td></tr>
-            </table>
-          </td>
-        </tr>
-        
-        
-    </table>
-</div>
+</code></pre>
+      </td>
+    </tr>
+    
+  
+    
+    <tr>
+      <th scope="row" class="row-header">ELM JSON Content</th>
+      <td>
+        <pre style="border: none;" class="content-container highlight language-cql"><code>Encoded data </code></pre>
+      </td>
+    </tr>
+    
+  
+
+
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="related-artifacts"> </a>Citations and References</th>
+
+
+</tr>
+
+
+<tr>
+  
+  
+  
+  
+  
+
+<th scope="row" class="row-header">Dependency</th>
+
+
+  
+  
+  <td class="content-container">
+    
+    <em>Description</em>: Questionnaire scored by this Library
+    
+    <br/>
+    
+    
+    
+    
+    
+    
+    <em>Resource</em>: <a href="Questionnaire-mii-qst-pro-promis-29.html">MII QST PRO PROMIS-29 (Adults)</a> version: 2027.0.0-ballot.2
+    <br/>
+    <em>Canonical URL</em>: <tt>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-29|2027.0.0-ballot.2</tt>
+    
+    
+    
+  </td>
+</tr>
+
+<tr>
+  
+  
+  
+  
+
+<th scope="row" class="row-header">Citation</th>
+
+
+  
+  
+  
+  <td class="content-container">
+    
+    <em>Description</em>: HealthMeasures. PROMIS Adult Profile Scoring Manual, 15 July 2025 (T-score tables PROMIS-29 Profile v2.1).
+    
+    
+    
+    
+    
+    
+    
+    
+  </td>
+</tr>
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
 </div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
@@ -627,7 +750,7 @@ define &quot;LibraryLoaded&quot;:
       <code value="Patient"/>
     </coding>
   </subjectCodeableConcept>
-  <date value="2026-11-30T10:46:06+00:00"/>
+  <date value="2026-12-16T08:39:18+00:00"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>

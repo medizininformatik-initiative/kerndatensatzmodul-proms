@@ -1,14 +1,12 @@
 # PROMIS Global Health v1.2 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS Global Health v1.2**
-
 ## PROMIS Global Health v1.2
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Klinischer Kontext
 
-Die **PROMIS Scale v1.2 – Global Health** (PROMIS-GH, „PROMIS-10") erfasst mit zehn Items die **globale körperliche und psychische Gesundheit** sowie Lebensqualität, soziale Teilhabe, Schmerz und Erschöpfung. Aus je vier Items werden zwei Summenwerte gebildet: **Global Physical Health (GPH)** und **Global Mental Health (GMH)**; Global01 (allgemeiner Gesundheitszustand) und Global09 (soziale Rollen) sind Einzelindikatoren.
+Die **PROMIS Scale v1.2 – Global Health** (PROMIS-GH, „PROMIS-10”) erfasst mit zehn Items die **globale körperliche und psychische Gesundheit** sowie Lebensqualität, soziale Teilhabe, Schmerz und Erschöpfung. Aus je vier Items werden zwei Summenwerte gebildet: **Global Physical Health (GPH)** und **Global Mental Health (GMH)**; Global01 (allgemeiner Gesundheitszustand) und Global09 (soziale Rollen) sind Einzelindikatoren.
 
 **Scoring (v1.2, Hays et al. 2009; Scoring Manual):**
 
@@ -54,5 +52,5 @@ PROMIS-Instrumente unterliegen dem vierschichtigen Attributionsmodell des Moduls
 
 * Hays RD, Bjorner JB, Revicki DA, Spritzer KL, Cella D. Development of physical and mental health summary scores from the patient-reported outcomes measurement information system (PROMIS) global items. **Qual Life Res** 2009;18(7):873–880. doi:10.1007/s11136-009-9496-9
 * HealthMeasures. PROMIS Scale v1.2 – Global Health: Scoring Manual. https://www.healthmeasures.net
-* LOINC 2.83: Panel `85524-7` „PROMIS short form - global - version 1.2" (Item-Codes `61577-3`, `61578-1`, `61579-9`, `61580-7`, `61581-5`, `61585-6`, `61582-3`, `61586-4`, `61584-9`, `61583-1`)
+* LOINC 2.83: Panel `85524-7` „PROMIS short form - global - version 1.2” (Item-Codes `61577-3`, `61578-1`, `61579-9`, `61580-7`, `61581-5`, `61585-6`, `61582-3`, `61586-4`, `61584-9`, `61583-1`)
 

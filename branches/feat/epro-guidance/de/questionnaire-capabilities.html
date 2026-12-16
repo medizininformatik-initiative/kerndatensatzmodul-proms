@@ -3,6 +3,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.13"}
     h3,h4,h5,h6{--heading-prefix:"2.13"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -249,18 +252,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/questionnaire-capabilities.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/questionnaire-capabilities.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -271,7 +276,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Guidance</b></a></li><li><b>Questionnaire Capabilities</b></li>
@@ -301,6 +306,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
+
+
 
 
 
@@ -310,28 +323,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div class="markdown-toc">
-<ul id="markdown-toc">
-  <li><a href="#questionnaire-varianten-architektur-trennung-der-verantwortlichkeiten" id="markdown-toc-questionnaire-varianten-architektur-trennung-der-verantwortlichkeiten">Questionnaire-Varianten-Architektur: Trennung der Verantwortlichkeiten</a>    <ul>
-      <li><a href="#die-architektonische-erkenntnis" id="markdown-toc-die-architektonische-erkenntnis">Die architektonische Erkenntnis</a></li>
-      <li><a href="#der-architektonische-durchbruch" id="markdown-toc-der-architektonische-durchbruch">Der architektonische Durchbruch</a></li>
-      <li><a href="#implementierungsbeispiel-eq-5d-5l" id="markdown-toc-implementierungsbeispiel-eq-5d-5l">Implementierungsbeispiel: EQ-5D-5L</a></li>
-      <li><a href="#erweiterte-workflow-szenarien" id="markdown-toc-erweiterte-workflow-szenarien">Erweiterte Workflow-Szenarien</a></li>
-      <li><a href="#technische-implementierungsdetails" id="markdown-toc-technische-implementierungsdetails">Technische Implementierungsdetails</a></li>
-      <li><a href="#vorteile-der-separation-of-concerns-architektur" id="markdown-toc-vorteile-der-separation-of-concerns-architektur">Vorteile der Separation-of-Concerns Architektur</a></li>
-      <li><a href="#fazit" id="markdown-toc-fazit">Fazit</a></li>
-    </ul>
-  </li>
-</ul>
-
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<h2 id="questionnaire-varianten-architektur-trennung-der-verantwortlichkeiten">Questionnaire-Varianten-Architektur: Trennung der Verantwortlichkeiten</h2>
+<h3 id="questionnaire-varianten-architektur-trennung-der-verantwortlichkeiten">Questionnaire-Varianten-Architektur: Trennung der Verantwortlichkeiten</h3>
 
-<h3 id="die-architektonische-erkenntnis">Die architektonische Erkenntnis</h3>
+<h4 id="die-architektonische-erkenntnis">Die architektonische Erkenntnis</h4>
 
-<p>Das MII PRO-Modul implementiert ein ausgeklügeltes Muster zur Trennung der Verantwortlichkeiten ("Separation of Concerns") für Fragebögen, bei dem verschiedene Varianten desselben Fragebogens unterschiedliche Zwecke im Workflow von Gesundheitsdaten erfüllen. Diese Architektur ermöglicht maximale Flexibilität bei gleichzeitiger Wahrung der semantischen Konsistenz über verschiedene Anwendungsfälle hinweg.</p>
+<p>Das MII PRO-Modul implementiert ein ausgeklügeltes Muster zur Trennung der Verantwortlichkeiten (“Separation of Concerns”) für Fragebögen, bei dem verschiedene Varianten desselben Fragebogens unterschiedliche Zwecke im Workflow von Gesundheitsdaten erfüllen. Diese Architektur ermöglicht maximale Flexibilität bei gleichzeitiger Wahrung der semantischen Konsistenz über verschiedene Anwendungsfälle hinweg.</p>
 
-<h4 id="basis-capabilities-baukasten-prinzip">Basis-Capabilities (Baukasten-Prinzip)</h4>
+<h5 id="basis-capabilities-baukasten-prinzip">Basis-Capabilities (Baukasten-Prinzip)</h5>
 
 <ol>
   <li><strong>Collectable</strong> (Erfassbar): Wie Daten VON Nutzern EINGEGEBEN werden</li>
@@ -343,9 +344,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Die entscheidende Erkenntnis ist, dass ein konkreter Einsatz oft <strong>weder einzelne noch alle Capabilities benötigt, sondern deren Kombinationen</strong>, die spezifische Anwendungsfälle definieren.</p>
 
-<h4 id="use-case-basierte-capability-kombinationen">Use-Case-basierte Capability-Kombinationen</h4>
+<h5 id="use-case-basierte-capability-kombinationen">Use-Case-basierte Capability-Kombinationen</h5>
 
-<h5 id="use-case-1-interaktive-datenerfassung-mit-echtzeit-scoring">Use Case 1: Interaktive Datenerfassung mit Echtzeit-Scoring</h5>
+<h6 id="use-case-1-interaktive-datenerfassung-mit-echtzeit-scoring">Use Case 1: Interaktive Datenerfassung mit Echtzeit-Scoring</h6>
 <p><strong>Capabilities</strong>: <code class="language-plaintext highlighter-rouge">[collectable, calculatable, displayable]</code></p>
 <ul>
   <li>Patient gibt Daten ein</li>
@@ -354,7 +355,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Beispiel</strong>: DiGA-Smartphone-App mit Live-Score-Updates</li>
 </ul>
 
-<h5 id="use-case-2-mobile-datenerfassung---server-berechnung">Use Case 2: Mobile Datenerfassung -&gt; Server-Berechnung</h5>
+<h6 id="use-case-2-mobile-datenerfassung---server-berechnung">Use Case 2: Mobile Datenerfassung -&gt; Server-Berechnung</h6>
 <p><strong>Capabilities Client</strong>: <code class="language-plaintext highlighter-rouge">[collectable]</code>
 <strong>Capabilities Server</strong>: <code class="language-plaintext highlighter-rouge">[populatable, calculatable, extractable]</code></p>
 <ul>
@@ -364,7 +365,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Beispiel</strong>: Leichtgewichtige mobile PRO-App</li>
 </ul>
 
-<h5 id="use-case-3-historische-daten-neuberechnung">Use Case 3: Historische Daten-Neuberechnung</h5>
+<h6 id="use-case-3-historische-daten-neuberechnung">Use Case 3: Historische Daten-Neuberechnung</h6>
 <p><strong>Capabilities</strong>: <code class="language-plaintext highlighter-rouge">[populatable, calculatable, extractable]</code></p>
 <ul>
   <li>Keine Nutzerinteraktion</li>
@@ -373,7 +374,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Beispiel</strong>: Migration auf neue Scoring-Algorithmen oder Datenharmonisierung</li>
 </ul>
 
-<h5 id="use-case-4-klinische-ergebnisansicht">Use Case 4: Klinische Ergebnisansicht</h5>
+<h6 id="use-case-4-klinische-ergebnisansicht">Use Case 4: Klinische Ergebnisansicht</h6>
 <p><strong>Capabilities</strong>: <code class="language-plaintext highlighter-rouge">[populatable, displayable]</code></p>
 <ul>
   <li>Nur-Lese-Zugriff</li>
@@ -382,7 +383,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Beispiel</strong>: Arzt-Dashboard im KIS</li>
 </ul>
 
-<h5 id="use-case-5-reine-datenerfassung">Use Case 5: Reine Datenerfassung</h5>
+<h6 id="use-case-5-reine-datenerfassung">Use Case 5: Reine Datenerfassung</h6>
 <p><strong>Capabilities</strong>: <code class="language-plaintext highlighter-rouge">[collectable, extractable]</code></p>
 <ul>
   <li>Erfasst Daten ohne Berechnung</li>
@@ -391,9 +392,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Beispiel</strong>: Papier-zu-Digital-Erfassung</li>
 </ul>
 
-<h3 id="der-architektonische-durchbruch">Der architektonische Durchbruch</h3>
+<h4 id="der-architektonische-durchbruch">Der architektonische Durchbruch</h4>
 
-<h4 id="vorausfüllungs-workflow-muster">Vorausfüllungs-Workflow-Muster</h4>
+<h5 id="vorausfüllungs-workflow-muster">Vorausfüllungs-Workflow-Muster</h5>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Collectable Fragebogen -&gt; QuestionnaireResponse -&gt; Calculatable Fragebogen -&gt; Berechnete Scores -&gt; Observation Ressourcen
 </code></pre></div></div>
@@ -413,7 +414,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Evolution</strong>: Berechnungslogik kann sich unabhängig von der Erfassung entwickeln</li>
 </ol>
 
-<h3 id="implementierungsbeispiel-eq-5d-5l">Implementierungsbeispiel: EQ-5D-5L</h3>
+<h4 id="implementierungsbeispiel-eq-5d-5l">Implementierungsbeispiel: EQ-5D-5L</h4>
 
 <p>Der EQ-5D-5L-Fragebogen demonstriert diese Architektur perfekt:</p>
 
@@ -440,9 +441,9 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
 // Enthält FHIRPath-Ausdrücke für Index-, VAS-, Profil-Scores
 </code></pre></div></div>
 
-<h3 id="erweiterte-workflow-szenarien">Erweiterte Workflow-Szenarien</h3>
+<h4 id="erweiterte-workflow-szenarien">Erweiterte Workflow-Szenarien</h4>
 
-<h4 id="szenario-1-mobile-erfassung---server-berechnung">Szenario 1: Mobile Erfassung -&gt; Server-Berechnung</h4>
+<h5 id="szenario-1-mobile-erfassung---server-berechnung">Szenario 1: Mobile Erfassung -&gt; Server-Berechnung</h5>
 <ol>
   <li>Patient nutzt mobile App mit <strong>Collectable</strong>-Variante</li>
   <li>QuestionnaireResponse wird an Server gesendet</li>
@@ -451,7 +452,7 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
   <li>Kliniker sieht Ergebnisse über <strong>Displayable</strong>-Variante</li>
 </ol>
 
-<h4 id="szenario-2-forschungsdatenerfassung---multiple-scoring-algorithmen">Szenario 2: Forschungsdatenerfassung -&gt; Multiple Scoring-Algorithmen</h4>
+<h5 id="szenario-2-forschungsdatenerfassung---multiple-scoring-algorithmen">Szenario 2: Forschungsdatenerfassung -&gt; Multiple Scoring-Algorithmen</h5>
 <ol>
   <li>Eine einzige <strong>Collectable</strong>-Variante über alle Studienzentren</li>
   <li>Mehrere <strong>Calculatable</strong>-Varianten für verschiedene Scoring-Ansätze:
@@ -464,16 +465,16 @@ Instance: mii-qst-pro-euroqol-eq5d5l-calculatable
   <li>Alle Berechnungen nutzen dieselben Quelldaten</li>
 </ol>
 
-<h4 id="szenario-3-historische-datenmigration">Szenario 3: Historische Datenmigration</h4>
+<h5 id="szenario-3-historische-datenmigration">Szenario 3: Historische Datenmigration</h5>
 <ol>
   <li>Legacy-Daten als QuestionnaireResponses importiert</li>
   <li><strong>Calculatable</strong>-Varianten nachträglich angewendet</li>
   <li>Standardisierte Scores für historische Vergleiche generiert</li>
 </ol>
 
-<h3 id="technische-implementierungsdetails">Technische Implementierungsdetails</h3>
+<h4 id="technische-implementierungsdetails">Technische Implementierungsdetails</h4>
 
-<h4 id="capability-extensions">Capability-Extensions</h4>
+<h5 id="capability-extensions">Capability-Extensions</h5>
 <p>Die Questionnaire-Capabilities werden als separate boolesche Sub-Extensions implementiert:</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>//FSH
@@ -495,14 +496,14 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
 
 <p>Diese boolesche Struktur ermöglicht flexible Capability-Kombinationen, da mehrere Capabilities gleichzeitig aktiv sein können.</p>
 
-<h4 id="vorausfüllungs-mechanismus">Vorausfüllungs-Mechanismus</h4>
+<h5 id="vorausfüllungs-mechanismus">Vorausfüllungs-Mechanismus</h5>
 <p>Nutzung der SDC-Vorausfüllungsfähigkeiten:</p>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* extension[sdc-questionnaire-sourceQueries].valueReference = Reference(QuestionnaireResponse/erfasste-daten)
 * extension[sdc-questionnaire-launchContext].extension[name].valueId = "sourceResponse"
 * extension[sdc-questionnaire-launchContext].extension[type].valueCode = #QuestionnaireResponse
 </code></pre></div></div>
 
-<h3 id="vorteile-der-separation-of-concerns-architektur">Vorteile der Separation-of-Concerns Architektur</h3>
+<h4 id="vorteile-der-separation-of-concerns-architektur">Vorteile der Separation-of-Concerns Architektur</h4>
 
 <ol>
   <li><strong>Wartbarkeit</strong>: Änderungen der Berechnungslogik beeinflussen nicht die Erfassung</li>
@@ -529,7 +530,7 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
 
 <p>Diese erweiterten Capabilities werden die Integration von PROs in klinische Entscheidungsprozesse und Qualitätssicherung weiter verbessern.</p>
 
-<h3 id="fazit">Fazit</h3>
+<h4 id="fazit">Fazit</h4>
 
 <p>Die Trennung von Displayable-, Collectable- und Calculatable-Fragebogen-Capabilities bietet einen strukturierten Ansatz für die PRO-Implementierung. Diese Aufteilung in grundlegend verschiedene Verantwortlichkeiten, die je nach Bedarf kombiniert werden können, unterstützt die Entwicklung flexibler und wartbarer Systeme für Patient-Reported Outcomes und deren Instrumente.</p>
 
@@ -549,9 +550,11 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -560,7 +563,11 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 10:46+0000">2026-11-30</span>
+          Erstellt 
+  <span title="2026-12-16 08:39:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -570,9 +577,8 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -583,10 +589,25 @@ Extension: MII_PR_PRO_Questionnaire_Capabilities
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

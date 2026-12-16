@@ -1,14 +1,10 @@
 # PROMIS Global Health v1.2 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS Global Health v1.2**
-
 ## PROMIS Global Health v1.2
 
 ### Clinical Context
 
-The **PROMIS Scale v1.2 – Global Health** (PROMIS-GH, "PROMIS-10") captures **global physical and mental health** together with quality of life, social participation, pain and fatigue in ten items. Two summary scores are built from four items each: **Global Physical Health (GPH)** and **Global Mental Health (GMH)**; Global01 (general health) and Global09 (social roles) are single indicators.
+The **PROMIS Scale v1.2 – Global Health** (PROMIS-GH, “PROMIS-10”) captures **global physical and mental health** together with quality of life, social participation, pain and fatigue in ten items. Two summary scores are built from four items each: **Global Physical Health (GPH)** and **Global Mental Health (GMH)**; Global01 (general health) and Global09 (social roles) are single indicators.
 
 **Scoring (v1.2, Hays et al. 2009; scoring manual):**
 
@@ -48,11 +44,11 @@ The complete resource: [Questionnaire definition](Questionnaire-mii-qst-pro-prom
 
 ### License
 
-PROMIS instruments follow the module's four-layer attribution model (see [PROMIS](promis.md)): FHIR structure © MII (CC-BY 4.0), items © PROMIS Health Organization, German translations via PCOR-MII/CPCOR, LOINC © Regenstrief. Institutional use outside PCOR-MII requires a usage request to CPCOR.
+PROMIS instruments follow the module’s four-layer attribution model (see [PROMIS](promis.md)): FHIR structure © MII (CC-BY 4.0), items © PROMIS Health Organization, German translations via PCOR-MII/CPCOR, LOINC © Regenstrief. Institutional use outside PCOR-MII requires a usage request to CPCOR.
 
 ### Sources
 
 * Hays RD, Bjorner JB, Revicki DA, Spritzer KL, Cella D. Development of physical and mental health summary scores from the patient-reported outcomes measurement information system (PROMIS) global items. **Qual Life Res** 2009;18(7):873–880. doi:10.1007/s11136-009-9496-9
 * HealthMeasures. PROMIS Scale v1.2 – Global Health: Scoring Manual. https://www.healthmeasures.net
-* LOINC 2.83: panel `85524-7` "PROMIS short form - global - version 1.2" (item codes `61577-3`, `61578-1`, `61579-9`, `61580-7`, `61581-5`, `61585-6`, `61582-3`, `61586-4`, `61584-9`, `61583-1`)
+* LOINC 2.83: panel `85524-7` “PROMIS short form - global - version 1.2” (item codes `61577-3`, `61578-1`, `61579-9`, `61580-7`, `61581-5`, `61585-6`, `61582-3`, `61586-4`, `61584-9`, `61583-1`)
 

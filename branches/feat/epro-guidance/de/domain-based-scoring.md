@@ -1,10 +1,8 @@
 # Domain-based Scoring - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Scoring**](scoring.md)
-* **Domain-based Scoring**
-
 ## Domain-based Scoring
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Übersicht
 
@@ -110,8 +108,8 @@ Riazy et al. (2025) liefern umfassende Referenzdaten aus 29 europäischen Lände
 
 Die Abbildung zeigt die charakteristischen Kurven der Item Response Theory:
 
-* Bei niedriger Merkmalsausprägung (z.B. geringe Depression) ist die Wahrscheinlichkeit für "Nie" am höchsten
-* Mit steigender Merkmalsausprägung verschieben sich die Wahrscheinlichkeiten zu "Selten", "Oft" und schließlich "Immer"
+* Bei niedriger Merkmalsausprägung (z.B. geringe Depression) ist die Wahrscheinlichkeit für “Nie” am höchsten
+* Mit steigender Merkmalsausprägung verschieben sich die Wahrscheinlichkeiten zu “Selten”, “Oft” und schließlich “Immer”
 * Die Überlappungsbereiche zeigen Unsicherheitszonen, wo verschiedene Antworten ähnlich wahrscheinlich sind
 
 IRT-Vorteile:
@@ -177,9 +175,9 @@ Das Item Banking Konzept ermöglicht:
 * **Populationsspezifische Item-Auswahl**: Verschiedene Items für klinische Stichproben vs. Normalbevölkerung
 * **Adaptive Messung**: Items werden basierend auf der geschätzten Fähigkeit ausgewählt
 * **Beispiele im Bild**: 
-* Einfache Items (links): "selbst ankleiden?", "vom Stuhl aufstehen?", "Zähne putzen?"
-* Mittlere Items (Mitte): "kurzen Spaziergang machen?", "Einkaufstasche tragen?"
-* Schwierige Items (rechts): "5km laufen?", "über ein Hindernis klettern?", "am Triathlon teilnehmen?"
+* Einfache Items (links): “selbst ankleiden?”, “vom Stuhl aufstehen?”, “Zähne putzen?”
+* Mittlere Items (Mitte): “kurzen Spaziergang machen?”, “Einkaufstasche tragen?”
+* Schwierige Items (rechts): “5km laufen?”, “über ein Hindernis klettern?”, “am Triathlon teilnehmen?”
  
 
 Diese adaptive Strategie ermöglicht präzise Messung über das gesamte Fähigkeitsspektrum mit minimaler Belastung für Patienten.

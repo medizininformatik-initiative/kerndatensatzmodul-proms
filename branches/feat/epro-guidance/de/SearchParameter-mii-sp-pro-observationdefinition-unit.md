@@ -1,18 +1,6 @@
 # mii-sp-pro-observationdefinition-unit - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-pro-observationdefinition-unit**
-
 ## SearchParameter: mii-sp-pro-observationdefinition-unit (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-observationdefinition-unit | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2025-05-24 | *Maschinenlesbarer Name*:MII_SP_PRO_ObservationDefinition_QuantitativeDetails_Unit |
-
- 
-SearchParameter for ObservationDefinition.quantitativeDetails.unit to filter score definitions by measurement unit 
 
 
 

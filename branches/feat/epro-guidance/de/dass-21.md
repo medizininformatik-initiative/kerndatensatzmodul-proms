@@ -1,10 +1,8 @@
 # DASS-21 - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **DASS-21**
-
 ## DASS-21
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Überblick
 
@@ -149,9 +147,9 @@ Automatische Score-Berechnung über FHIR-Variablen und SDC `calculatedExpression
 
 #### Interne Konsistenz
 
-* **Depression**: Cronbach's alpha = 0.88 (deutsche Version, Nilges & Essau 2015)
-* **Angst**: Cronbach's alpha = 0.76
-* **Stress**: Cronbach's alpha = 0.86
+* **Depression**: Cronbach’s alpha = 0.88 (deutsche Version, Nilges & Essau 2015)
+* **Angst**: Cronbach’s alpha = 0.76
+* **Stress**: Cronbach’s alpha = 0.86
 
 #### Faktorenstruktur
 

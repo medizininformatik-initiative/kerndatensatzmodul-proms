@@ -3,6 +3,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.12"}
     h3,h4,h5,h6{--heading-prefix:"2.12"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -249,18 +252,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/terminology-strategies.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/terminology-strategies.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -271,7 +276,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Guidance</b></a></li><li><b>Terminology Strategies</b></li>
@@ -301,6 +306,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
+
+
 
 
 
@@ -314,8 +327,20 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#übersicht-der-terminologieansätze" id="markdown-toc-übersicht-der-terminologieansätze">Übersicht der Terminologieansätze</a></li>
   <li><a href="#strategische-entscheidungskriterien" id="markdown-toc-strategische-entscheidungskriterien">Strategische Entscheidungskriterien</a>    <ul>
-      <li><a href="#verwendung-von-inline-answeroption" id="markdown-toc-verwendung-von-inline-answeroption">Verwendung von Inline answerOption</a></li>
-      <li><a href="#verwendung-von-answervalueset-mit-mii-codesystem" id="markdown-toc-verwendung-von-answervalueset-mit-mii-codesystem">Verwendung von answerValueSet mit MII CodeSystem</a></li>
+      <li><a href="#verwendung-von-inline-answeroption" id="markdown-toc-verwendung-von-inline-answeroption">Verwendung von Inline answerOption</a>        <ul>
+          <li><a href="#verfügbare-internationale-standards" id="markdown-toc-verfügbare-internationale-standards">Verfügbare internationale Standards</a></li>
+          <li><a href="#einfache-statische-antwortlisten" id="markdown-toc-einfache-statische-antwortlisten">Einfache, statische Antwortlisten</a></li>
+          <li><a href="#umfangreiche-metadaten-pro-antwortoption" id="markdown-toc-umfangreiche-metadaten-pro-antwortoption">Umfangreiche Metadaten pro Antwortoption</a></li>
+        </ul>
+      </li>
+      <li><a href="#verwendung-von-answervalueset-mit-mii-codesystem" id="markdown-toc-verwendung-von-answervalueset-mit-mii-codesystem">Verwendung von answerValueSet mit MII CodeSystem</a>        <ul>
+          <li><a href="#multiple-antwortformat-varianten" id="markdown-toc-multiple-antwortformat-varianten">Multiple Antwortformat-Varianten</a></li>
+          <li><a href="#wiederverwendung-über-questionnaires-hinweg" id="markdown-toc-wiederverwendung-über-questionnaires-hinweg">Wiederverwendung über Questionnaires hinweg</a></li>
+          <li><a href="#komplexe-score-anforderungen" id="markdown-toc-komplexe-score-anforderungen">Komplexe Score-Anforderungen</a></li>
+          <li><a href="#questionnaire-capabilities-basierte-entscheidungen" id="markdown-toc-questionnaire-capabilities-basierte-entscheidungen">Questionnaire Capabilities-basierte Entscheidungen</a></li>
+          <li><a href="#mii-terminologiestrategie" id="markdown-toc-mii-terminologiestrategie">MII-Terminologiestrategie</a></li>
+        </ul>
+      </li>
     </ul>
   </li>
   <li><a href="#entscheidungsmatrix" id="markdown-toc-entscheidungsmatrix">Entscheidungsmatrix</a></li>
@@ -340,7 +365,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </ul>
 
 </div>
-<h2 id="übersicht-der-terminologieansätze">Übersicht der Terminologieansätze</h2>
+<h3 id="übersicht-der-terminologieansätze">Übersicht der Terminologieansätze</h3>
 
 <p>Das MII PRO Modul unterstützt drei grundlegende Ansätze für die Definition von Antwortoptionen in Questionnaire-Items:</p>
 
@@ -350,11 +375,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>MII CodeSystems</strong>: Vollständige Kontrolle über Terminologie-Lebenszyklus</li>
 </ol>
 
-<h2 id="strategische-entscheidungskriterien">Strategische Entscheidungskriterien</h2>
+<h3 id="strategische-entscheidungskriterien">Strategische Entscheidungskriterien</h3>
 
-<h3 id="verwendung-von-inline-answeroption">Verwendung von Inline answerOption</h3>
+<h4 id="verwendung-von-inline-answeroption">Verwendung von Inline answerOption</h4>
 
-<h4 id="verfügbare-internationale-standards">Verfügbare internationale Standards</h4>
+<h5 id="verfügbare-internationale-standards">Verfügbare internationale Standards</h5>
 <p><strong>Anwendungsbereich</strong>: LOINC-Codes für Antwortlisten mit verlässlicher Abdeckung vorhanden</p>
 
 <p><strong>Implementierungsmuster</strong>:</p>
@@ -373,7 +398,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Etablierte Kodierungsstandards</li>
 </ul>
 
-<h4 id="einfache-statische-antwortlisten">Einfache, statische Antwortlisten</h4>
+<h5 id="einfache-statische-antwortlisten">Einfache, statische Antwortlisten</h5>
 <p><strong>Anwendungsbereich</strong>: Wenige Antwortoptionen (maximal 5 Optionen), geringe Änderungswahrscheinlichkeit, keine Wiederverwendung erforderlich</p>
 
 <p><strong>Implementierungsmuster</strong>:</p>
@@ -392,14 +417,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Geringer Wartungsaufwand</li>
 </ul>
 
-<h4 id="umfangreiche-metadaten-pro-antwortoption">Umfangreiche Metadaten pro Antwortoption</h4>
+<h5 id="umfangreiche-metadaten-pro-antwortoption">Umfangreiche Metadaten pro Antwortoption</h5>
 <p><strong>Anwendungsbereich</strong>: Mehrsprachige Unterstützung, Score-Gewichtungen, komplexe Darstellungsanforderungen</p>
 
 <p><strong>Beispiel</strong>: PHQ-9 mit deutschen Übersetzungen und Gewichtungs-Extensions</p>
 
-<h3 id="verwendung-von-answervalueset-mit-mii-codesystem">Verwendung von answerValueSet mit MII CodeSystem</h3>
+<h4 id="verwendung-von-answervalueset-mit-mii-codesystem">Verwendung von answerValueSet mit MII CodeSystem</h4>
 
-<h4 id="multiple-antwortformat-varianten">Multiple Antwortformat-Varianten</h4>
+<h5 id="multiple-antwortformat-varianten">Multiple Antwortformat-Varianten</h5>
 <p><strong>Anwendungsbereich</strong>: Identische konzeptuelle Antworten in verschiedenen Textvarianten (Kurzform/Langform/Detail)</p>
 
 <p><strong>Implementierungsbeispiel</strong>: BDI-II</p>
@@ -426,7 +451,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
   <li>Wiederverwendbarkeit der Konzepte</li>
 </ul>
 
-<h4 id="wiederverwendung-über-questionnaires-hinweg">Wiederverwendung über Questionnaires hinweg</h4>
+<h5 id="wiederverwendung-über-questionnaires-hinweg">Wiederverwendung über Questionnaires hinweg</h5>
 <p><strong>Kriterium</strong>: Gleiche Antwortmuster in mehreren Instrumenten</p>
 
 <p><strong>Anwendungsfall</strong>: Generische PRO-Severity-Scales (keine/leicht/mäßig/schwer)
@@ -437,13 +462,13 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
   <li>Harmonisierte Datenmodelle</li>
 </ul>
 
-<h4 id="komplexe-score-anforderungen">Komplexe Score-Anforderungen</h4>
+<h5 id="komplexe-score-anforderungen">Komplexe Score-Anforderungen</h5>
 <p><strong>Kriterium</strong>: Multiple Score-Gewichte pro Konzept, komplexe Scoring-Regeln</p>
 
 <p><strong>Beispiel</strong>: BDI-II mit Varianten-Antwort-Gewichten (1a vs 1b)
 <strong>Implementierung</strong>: CodeSystem-Properties für itemWeight-Management</p>
 
-<h4 id="questionnaire-capabilities-basierte-entscheidungen">Questionnaire Capabilities-basierte Entscheidungen</h4>
+<h5 id="questionnaire-capabilities-basierte-entscheidungen">Questionnaire Capabilities-basierte Entscheidungen</h5>
 <p><strong>Kriterium</strong>: Capability-Profile erfordern spezifische Terminologie-Ansätze</p>
 
 <p><strong>Capabilities und Terminologie-Implikationen</strong>:</p>
@@ -460,7 +485,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * item[=].answerValueSet = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short" // Scores ohne Display-Abhängigkeit
 </code></pre></div></div>
 
-<h4 id="mii-terminologiestrategie">MII-Terminologiestrategie</h4>
+<h5 id="mii-terminologiestrategie">MII-Terminologiestrategie</h5>
 <p><strong>Kriterium</strong>: Keine zuverlässigen internationalen Standards, deutsche Spezifika erforderlich</p>
 
 <p><strong>Strategische Überlegungen</strong>:</p>
@@ -471,7 +496,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
   <li>Normative Autorität über PRO-Definitionen</li>
 </ul>
 
-<h2 id="entscheidungsmatrix">Entscheidungsmatrix</h2>
+<h3 id="entscheidungsmatrix">Entscheidungsmatrix</h3>
 
 <table>
   <thead>
@@ -535,13 +560,13 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
   </tbody>
 </table>
 
-<h2 id="visuelle-übersicht">Visuelle Übersicht</h2>
+<h3 id="visuelle-übersicht">Visuelle Übersicht</h3>
 
 <p><img src="MII-PRO-Terminologie-Vergleichsmatrix.png" alt="Terminologie-Strategien Vergleichsmatrix" /></p>
 
-<h2 id="implementierungsbeispiele">Implementierungsbeispiele</h2>
+<h3 id="implementierungsbeispiele">Implementierungsbeispiele</h3>
 
-<h3 id="beispiel-1-phq-9-loinc--inline">Beispiel 1: PHQ-9 (LOINC + Inline)</h3>
+<h4 id="beispiel-1-phq-9-loinc--inline">Beispiel 1: PHQ-9 (LOINC + Inline)</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* item[1].answerOption[0].valueCoding.system = $LNC
 * item[1].answerOption[0].valueCoding.code = #LA6568-5
 * item[1].answerOption[0].valueCoding.display = "Überhaupt nicht"
@@ -554,7 +579,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListLong
 * item[1].answerOption[0].extension.valueDecimal = 0
 </code></pre></div></div>
 
-<h3 id="beispiel-2-bdi-ii-mii-codesystem--valueset">Beispiel 2: BDI-II (MII CodeSystem + ValueSet)</h3>
+<h4 id="beispiel-2-bdi-ii-mii-codesystem--valueset">Beispiel 2: BDI-II (MII CodeSystem + ValueSet)</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>// Questionnaire Item
 * item[=].answerValueSet = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short"
 
@@ -571,23 +596,23 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 * include #bdi-bdi2-answer-1 from system MII_CS_PRO_BDI_BDI2_AnswerList
 </code></pre></div></div>
 
-<h3 id="beispiel-3-eq-5d-5l-einfache-inline">Beispiel 3: EQ-5D-5L (Einfache Inline)</h3>
+<h4 id="beispiel-3-eq-5d-5l-einfache-inline">Beispiel 3: EQ-5D-5L (Einfache Inline)</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* item[=].answerOption[+].valueCoding.display = "Ich habe keine Probleme herumzugehen"
 * item[=].answerOption[=].valueCoding.code = #1
 * item[=].answerOption[+].valueCoding.display = "Ich habe leichte Probleme herumzugehen"
 * item[=].answerOption[=].valueCoding.code = #2
 </code></pre></div></div>
 
-<h2 id="calculated-expressions-und-weight-funktionen">Calculated Expressions und .weight() Funktionen</h2>
+<h3 id="calculated-expressions-und-weight-funktionen">Calculated Expressions und .weight() Funktionen</h3>
 
 <p><strong>Kritische Implementierungsanforderung</strong>: FHIRPath <code class="language-plaintext highlighter-rouge">.weight()</code> Funktionen benötigen korrekte itemWeight-Definitionen:</p>
 
-<h3 id="bei-inline-answeroption">Bei Inline answerOption:</h3>
+<h4 id="bei-inline-answeroption">Bei Inline answerOption:</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* item[=].answerOption[0].extension.url = "http://hl7.org/fhir/StructureDefinition/itemWeight"
 * item[=].answerOption[0].extension.valueDecimal = 0
 </code></pre></div></div>
 
-<h3 id="bei-codesystem--valueset">Bei CodeSystem + ValueSet:</h3>
+<h4 id="bei-codesystem--valueset">Bei CodeSystem + ValueSet:</h4>
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>CodeSystem: MyCodeSystem
 * ^property[+].code = #itemWeight
 * ^property[=].type = #decimal
@@ -595,9 +620,9 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 * #answer-code ^property[=].valueDecimal = 0
 </code></pre></div></div>
 
-<h2 id="governance-und-lebenszyklus-management">Governance und Lebenszyklus-Management</h2>
+<h3 id="governance-und-lebenszyklus-management">Governance und Lebenszyklus-Management</h3>
 
-<h3 id="mii-terminologie">MII-Terminologie</h3>
+<h4 id="mii-terminologie">MII-Terminologie</h4>
 <p><strong>Vorteile</strong>:</p>
 <ul>
   <li>Vollständige Kontrolle über Definitionen</li>
@@ -613,16 +638,16 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
   <li>MII Terminologieservice: Distribution und Wartung</li>
 </ul>
 
-<h3 id="internationale-standards-integration">Internationale Standards Integration</h3>
+<h4 id="internationale-standards-integration">Internationale Standards Integration</h4>
 <p><strong>LOINC-Priorität</strong>: Bevorzuge LOINC wo verfügbar und geeignet
 <strong>Mapping-Strategien</strong>: ConceptMaps für MII zu LOINC Harmonisierung
 <strong>Zukunftsstrategie</strong>: Graduelle Migration zu internationalen Standards bei Verfügbarkeit</p>
 
-<h2 id="fazit">Fazit</h2>
+<h3 id="fazit">Fazit</h3>
 
 <p>Die Wahl der Terminologiestrategie ist eine <strong>strategische Architekturentscheidung</strong>, die die langfristige Wartbarkeit, Interoperabilität und Skalierbarkeit von PRO-Implementierungen maßgeblich beeinflusst.</p>
 
-<p><strong>Grundprinzip</strong>: "Internationale Standards first, MII-Terminologie where necessary, simple inline where appropriate"</p>
+<p><strong>Grundprinzip</strong>: “Internationale Standards first, MII-Terminologie where necessary, simple inline where appropriate”</p>
 
 <p>Diese Strategie ermöglicht es, die Vorteile internationaler Interoperabilität zu nutzen, während gleichzeitig die spezifischen Anforderungen des deutschen Gesundheitswesens berücksichtigt werden.</p>
 
@@ -640,9 +665,11 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -651,7 +678,11 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Nov 30, 2026 10:46+0000">2026-11-30</span>
+          Erstellt 
+  <span title="2026-12-16 08:39:00 +0000">
+    2026-12-16
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -661,9 +692,8 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -674,10 +704,25 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

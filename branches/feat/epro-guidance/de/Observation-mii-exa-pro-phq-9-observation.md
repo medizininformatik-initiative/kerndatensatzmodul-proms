@@ -1,9 +1,5 @@
 # PHQ-9 Observation Example - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **PHQ-9 Observation Example**
-
 ## Beispiel Observation: PHQ-9 Observation Example
 
 -------
@@ -12,11 +8,12 @@
 
 -------
 
-Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0-ballot.2
 
 > **MII EX PRO Collection Context**
 * triggerType: Baseline / admission
 * triggerDate: 2023-10-01
+* purpose: Screening
 
 **status**: Final
 
@@ -55,6 +52,16 @@ Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observati
     {
       "url" : "triggerDate",
       "valueDate" : "2023-10-01"
+    },
+    {
+      "url" : "purpose",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+          "code" : "screening",
+          "display" : "Screening"
+        }]
+      }
     }],
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
   }],

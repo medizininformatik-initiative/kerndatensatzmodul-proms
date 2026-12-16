@@ -1,10 +1,8 @@
 # Guidance for Implementers - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Technische Hinweise für **Datenintegrationszentren (DIZ) und KIS-Integrationen**: ETL-Strecken, Scoring-Services und klinische Systeme, die Ressourcen des PRO-Moduls übernehmen, transformieren oder anzeigen. Hersteller von Patienten-Apps, Portalen, Formular-Renderern und Formularservern beginnen mit den [Hinweisen für ePRO-Systeme](epro-guidance.md).
 

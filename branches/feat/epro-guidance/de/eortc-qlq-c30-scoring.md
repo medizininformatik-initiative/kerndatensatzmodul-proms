@@ -1,10 +1,8 @@
 # EORTC QLQ-C30 Scoring - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **EORTC QLQ-C30 Scoring**
-
 ## EORTC QLQ-C30 Scoring
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Übersicht
 
@@ -67,20 +65,20 @@ Das **EORTC QLQ-C30** (European Organisation for Research and Treatment of Cance
 
 #### Standard 4-Punkt-Skala (Q1-28)
 
-1. **"Überhaupt nicht"**/**"Not at all"**
-1. **"Wenig"**/**"A little"**
-1. **"Mäßig"**/**"Quite a bit"**
-1. **"Sehr"**/**"Very much"**
+1. **“Überhaupt nicht”**/**“Not at all”**
+1. **“Wenig”**/**“A little”**
+1. **“Mäßig”**/**“Quite a bit”**
+1. **“Sehr”**/**“Very much”**
 
 #### 7-Punkt-Skala (Q29-30)
 
-1. **"Sehr schlecht"**/**"Very poor"**
-1. **"Schlecht"**/**"Poor"**
-1. **"Mittelmäßig"**/**"Fair"**
-1. **"Gut"**/**"Good"**
-1. **"Sehr gut"**/**"Very good"**
-1. **"Ausgezeichnet"**/**"Excellent"**
-1. **"Vollkommen"**/**"Perfect"**
+1. **“Sehr schlecht”**/**“Very poor”**
+1. **“Schlecht”**/**“Poor”**
+1. **“Mittelmäßig”**/**“Fair”**
+1. **“Gut”**/**“Good”**
+1. **“Sehr gut”**/**“Very good”**
+1. **“Ausgezeichnet”**/**“Excellent”**
+1. **“Vollkommen”**/**“Perfect”**
 
 ### Score-Berechnung
 

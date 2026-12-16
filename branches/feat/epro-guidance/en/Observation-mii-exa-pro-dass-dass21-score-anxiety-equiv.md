@@ -1,9 +1,5 @@
 # DASS-21 Anxiety DASS-42 Equivalent Score Observation - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **DASS-21 Anxiety DASS-42 Equivalent Score Observation**
-
 ## Example Observation: DASS-21 Anxiety DASS-42 Equivalent Score Observation
 
 -------

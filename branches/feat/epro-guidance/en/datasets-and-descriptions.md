@@ -1,9 +1,5 @@
 # Datasets and Descriptions - MII IG PRO v2027.0.0-ballot.2
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Datasets and Descriptions**
-
 ## Datasets and Descriptions
 
 The MII PRO module defines a logical data model for the standardized collection and processing of Patient-Reported Outcomes. This information model forms the conceptual foundation for all FHIR profiles and describes the relationships between the various components of the PRO workflow.
