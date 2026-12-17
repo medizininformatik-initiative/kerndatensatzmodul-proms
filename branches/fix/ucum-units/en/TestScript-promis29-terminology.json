@@ -2,21 +2,13 @@
   "resourceType" : "TestScript",
   "id" : "promis29-terminology",
   "language" : "en",
-  "extension" : [{
-    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
-    "valueCoding" : {
-      "system" : "http://hl7.org/fhir/version-algorithm",
-      "code" : "natural",
-      "display" : "Natural"
-    }
-  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/TestScript/promis29-terminology",
   "version" : "2027.0.0-ballot.2",
   "name" : "PROMIS29TerminologyTestScript",
   "title" : "PROMIS-29 Scoring — Terminologie der Antwortoptionen",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-17T12:12:14+00:00",
+  "date" : "2026-12-17T13:25:33+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

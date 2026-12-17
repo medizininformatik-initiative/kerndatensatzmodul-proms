@@ -222,8 +222,7 @@
       "ImplementationGuide",
       "Library",
       "Questionnaire",
-      "SearchParameter",
-      "TestScript"
+      "SearchParameter"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm|5.3.0-ballot-tc1": [
       "Questionnaire"
@@ -344,7 +343,6 @@
       "Bundle.entry.resource.item.item.text",
       "Bundle.entry.resource.item.text",
       "Questionnaire.item.answerOption.valueCoding.display",
-      "Questionnaire.item.answerOption.valueString",
       "Questionnaire.item.item.answerOption.valueCoding.display",
       "Questionnaire.item.item.text",
       "Questionnaire.item.text",
