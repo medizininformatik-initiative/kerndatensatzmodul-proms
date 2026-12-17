@@ -21,7 +21,7 @@ Usage: #definition
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
 * method = $LNC#69737-5 "Generalized anxiety disorder 7 item (GAD-7)"
-* quantitativeDetails.unit = $UCUM#1
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval[0].category = #absolute

@@ -19,7 +19,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#scoff-total "SCOFF Total Score (0-5)"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#1
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 // Messbereich + Scoring-Richtung (höher = größere Wahrscheinlichkeit einer Essstörung)

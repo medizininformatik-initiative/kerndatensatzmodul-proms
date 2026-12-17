@@ -37,7 +37,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#proctcae-composite-grade "PRO-CTCAE Composite Grade (per Adverse Event)"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval.category = #absolute
@@ -67,7 +67,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#proctcae-acs "PRO-CTCAE Average Composite Score (ACS)"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 2
 
 * qualifiedInterval.category = #absolute
