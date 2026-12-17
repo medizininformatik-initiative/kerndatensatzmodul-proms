@@ -2402,9 +2402,9 @@
           ]
         },
         "valueQuantity": {
-          "unit": "1",
+          "unit": "{score}",
           "system": "http://unitsofmeasure.org",
-          "code": "1",
+          "code": "{score}",
           "value": 5
         },
         "method": {

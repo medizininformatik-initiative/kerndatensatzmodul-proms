@@ -14,9 +14,9 @@ Description: "Profile for EQ-5D-5L Visual Analogue Scale Score Observations"
 * value[x] only Quantity
 * valueQuantity MS
 * valueQuantity.value 1..1 MS
-* valueQuantity.unit = "1" (exactly)
+* valueQuantity.unit = "{score}" (exactly)
 * valueQuantity.system = $UCUM (exactly)
-* valueQuantity.code = #1 (exactly)
+* valueQuantity.code = #{score} (exactly)
 
 * method = $SCT#73041000052103 "EuroQoL five dimension five level questionnaire"
 * method MS
