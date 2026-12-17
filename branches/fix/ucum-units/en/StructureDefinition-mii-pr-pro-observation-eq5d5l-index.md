@@ -31,7 +31,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-observ
   "title" : "MII PR PRO Observation EQ-5D-5L Index",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-17T11:54:24+00:00",
+  "date" : "2026-12-17T12:12:14+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -125,7 +125,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-observ
     {
       "id" : "Observation.value[x].unit",
       "path" : "Observation.value[x].unit",
-      "fixedString" : "1"
+      "fixedString" : "{score}"
     },
     {
       "id" : "Observation.value[x].system",
@@ -135,7 +135,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-observ
     {
       "id" : "Observation.value[x].code",
       "path" : "Observation.value[x].code",
-      "fixedCode" : "1"
+      "fixedCode" : "{score}"
     },
     {
       "id" : "Observation.note",

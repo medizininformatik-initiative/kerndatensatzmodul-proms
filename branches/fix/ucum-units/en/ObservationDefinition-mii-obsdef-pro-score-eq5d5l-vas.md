@@ -27,7 +27,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
 | | | |
 | :--- | :--- | :--- |
 | - | **Unit** | **DecimalPrecision** |
-| * | 1 | 0 |
+| * | {score} | 0 |
 
 ### QualifiedIntervals
 
@@ -82,7 +82,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
     "unit" : {
       "coding" : [{
         "system" : "http://unitsofmeasure.org",
-        "code" : "1"
+        "code" : "{score}"
       }]
     },
     "decimalPrecision" : 0

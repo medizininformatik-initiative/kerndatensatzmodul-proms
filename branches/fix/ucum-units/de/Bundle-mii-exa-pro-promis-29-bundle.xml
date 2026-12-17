@@ -843,9 +843,9 @@
         <effectiveDateTime value="2025-01-30T14:30:00Z"/>
         <valueQuantity>
           <value value="5"/>
-          <unit value="1"/>
+          <unit value="{score}"/>
           <system value="http://unitsofmeasure.org"/>
-          <code value="1"/>
+          <code value="{score}"/>
         </valueQuantity>
         <method>
           <text value="PROMIS-29 Profile v2.1 - Pain Intensity single item"/>

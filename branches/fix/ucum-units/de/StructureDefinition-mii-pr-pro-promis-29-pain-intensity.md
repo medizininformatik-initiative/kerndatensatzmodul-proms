@@ -67,7 +67,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-p
   "title" : "MII PR PRO PROMIS-29 Pain Intensity",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-17T11:54:24+00:00",
+  "date" : "2026-12-17T12:12:14+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -161,7 +161,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-p
     {
       "id" : "Observation.value[x].unit",
       "path" : "Observation.value[x].unit",
-      "fixedString" : "1"
+      "fixedString" : "{score}"
     },
     {
       "id" : "Observation.value[x].system",
@@ -171,7 +171,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-p
     {
       "id" : "Observation.value[x].code",
       "path" : "Observation.value[x].code",
-      "fixedCode" : "1"
+      "fixedCode" : "{score}"
     },
     {
       "id" : "Observation.method.text",
