@@ -653,9 +653,9 @@ Usage: #inline
 * effectiveDateTime = "2025-01-30T14:30:00Z"
 
 * valueQuantity.value = 5
-* valueQuantity.unit = "1"
+* valueQuantity.unit = "{score}"
 * valueQuantity.system = $UCUM
-* valueQuantity.code = #1
+* valueQuantity.code = #{score}
 
 * method.text = "PROMIS-29 Profile v2.1 - Pain Intensity single item"
 

@@ -1648,7 +1648,7 @@ Usage: #definition
 * item[=].item[=].text.extension[=].extension[+].url = "content"
 * item[=].item[=].text.extension[=].extension[=].valueString = "Wie würden Sie Ihre Schmerzen im Allgemeinen einschätzen?"
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/minValue"
 * item[=].item[=].extension[=].valueInteger = 0
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/maxValue"
@@ -1675,7 +1675,7 @@ Usage: #definition
 * item[=].item[=].text.extension[=].extension[+].url = "content"
 * item[=].item[=].text.extension[=].extension[=].valueString = "PROMIS-29 Körperliche Funktion - Rohwert"
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].readOnly = true
 * item[=].item[=].extension[+].url = $sdc-questionnaire-calculated-expression
 * item[=].item[=].extension[=].valueExpression.language = #text/fhirpath
@@ -1690,7 +1690,7 @@ Usage: #definition
 // decimal ist kein zulaessiger Typ fuer Observation.value[x]; mit Unit
 // wird eine valueQuantity gebaut — passend zum Score-Profil ({score}).
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].code = $LNC#91721-1 "PROMIS physical function - version 2.0 T-score"
 * item[=].item[=].text = "PROMIS-29 Physical Function - T-Score"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
@@ -1716,7 +1716,7 @@ Usage: #definition
 * item[=].item[=].text.extension[=].extension[+].url = "content"
 * item[=].item[=].text.extension[=].extension[=].valueString = "PROMIS-29 Angst - Rohwert"
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].readOnly = true
 * item[=].item[=].extension[+].url = $sdc-questionnaire-calculated-expression
 * item[=].item[=].extension[=].valueExpression.language = #text/fhirpath
@@ -1731,7 +1731,7 @@ Usage: #definition
 // decimal ist kein zulaessiger Typ fuer Observation.value[x]; mit Unit
 // wird eine valueQuantity gebaut — passend zum Score-Profil ({score}).
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].code = $LNC#77862-1 "PROMIS emotional distress - anxiety - version 1.0 Tscore"
 * item[=].item[=].text = "PROMIS-29 Anxiety - T-Score"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
@@ -1757,7 +1757,7 @@ Usage: #definition
 * item[=].item[=].text.extension[=].extension[+].url = "content"
 * item[=].item[=].text.extension[=].extension[=].valueString = "PROMIS-29 Depression - Rohwert"
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].readOnly = true
 * item[=].item[=].extension[+].url = $sdc-questionnaire-calculated-expression
 * item[=].item[=].extension[=].valueExpression.language = #text/fhirpath
@@ -1772,7 +1772,7 @@ Usage: #definition
 // decimal ist kein zulaessiger Typ fuer Observation.value[x]; mit Unit
 // wird eine valueQuantity gebaut — passend zum Score-Profil ({score}).
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].code = $LNC#77861-3 "PROMIS emotional distress - depression - version 1.0 Tscore"
 * item[=].item[=].text = "PROMIS-29 Depression - T-Score"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
@@ -1798,7 +1798,7 @@ Usage: #definition
 * item[=].item[=].text.extension[=].extension[+].url = "content"
 * item[=].item[=].text.extension[=].extension[=].valueString = "PROMIS-29 Erschöpfung - Rohwert"
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].readOnly = true
 * item[=].item[=].extension[+].url = $sdc-questionnaire-calculated-expression
 * item[=].item[=].extension[=].valueExpression.language = #text/fhirpath
@@ -1813,7 +1813,7 @@ Usage: #definition
 // decimal ist kein zulaessiger Typ fuer Observation.value[x]; mit Unit
 // wird eine valueQuantity gebaut — passend zum Score-Profil ({score}).
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].code = $LNC#77864-7 "PROMIS fatigue - version 1.0 Tscore"
 * item[=].item[=].text = "PROMIS-29 Fatigue - T-Score"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
@@ -1839,7 +1839,7 @@ Usage: #definition
 * item[=].item[=].text.extension[=].extension[+].url = "content"
 * item[=].item[=].text.extension[=].extension[=].valueString = "PROMIS-29 Schlafstörungen - Rohwert"
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].readOnly = true
 * item[=].item[=].extension[+].url = $sdc-questionnaire-calculated-expression
 * item[=].item[=].extension[=].valueExpression.language = #text/fhirpath
@@ -1854,7 +1854,7 @@ Usage: #definition
 // decimal ist kein zulaessiger Typ fuer Observation.value[x]; mit Unit
 // wird eine valueQuantity gebaut — passend zum Score-Profil ({score}).
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].code = $LNC#77860-5 "PROMIS sleep disturbance - version 1.0 Tscore"
 * item[=].item[=].text = "PROMIS-29 Sleep Disturbance - T-Score"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
@@ -1883,7 +1883,7 @@ Usage: #definition
 * item[=].item[=].text.extension[=].extension[+].url = "content"
 * item[=].item[=].text.extension[=].extension[=].valueString = "PROMIS-29 Soziale Teilhabe - Rohwert"
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].readOnly = true
 * item[=].item[=].extension[+].url = $sdc-questionnaire-calculated-expression
 * item[=].item[=].extension[=].valueExpression.language = #text/fhirpath
@@ -1898,7 +1898,7 @@ Usage: #definition
 // decimal ist kein zulaessiger Typ fuer Observation.value[x]; mit Unit
 // wird eine valueQuantity gebaut — passend zum Score-Profil ({score}).
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].code = $LNC#77854-8 "PROMIS ability to participate in social roles and activities - version 2.0 Tscore"
 * item[=].item[=].text = "PROMIS-29 Social Roles and Activities - T-Score"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
@@ -1924,7 +1924,7 @@ Usage: #definition
 * item[=].item[=].text.extension[=].extension[+].url = "content"
 * item[=].item[=].text.extension[=].extension[=].valueString = "PROMIS-29 Schmerzbedingte Beeinträchtigung - Rohwert"
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].readOnly = true
 * item[=].item[=].extension[+].url = $sdc-questionnaire-calculated-expression
 * item[=].item[=].extension[=].valueExpression.language = #text/fhirpath
@@ -1939,7 +1939,7 @@ Usage: #definition
 // decimal ist kein zulaessiger Typ fuer Observation.value[x]; mit Unit
 // wird eine valueQuantity gebaut — passend zum Score-Profil ({score}).
 * item[=].item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].item[=].code = $LNC#77865-4 "PROMIS pain interference - version 1.0 Tscore"
 * item[=].item[=].text = "PROMIS-29 Pain Interference - T-Score"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"

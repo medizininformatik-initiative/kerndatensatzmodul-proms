@@ -57,7 +57,7 @@
       {
         "id": "Observation.value[x].unit",
         "path": "Observation.value[x].unit",
-        "fixedString": "1"
+        "fixedString": "{score}"
       },
       {
         "id": "Observation.value[x].system",
@@ -67,7 +67,7 @@
       {
         "id": "Observation.value[x].code",
         "path": "Observation.value[x].code",
-        "fixedCode": "1"
+        "fixedCode": "{score}"
       },
       {
         "id": "Observation.method",

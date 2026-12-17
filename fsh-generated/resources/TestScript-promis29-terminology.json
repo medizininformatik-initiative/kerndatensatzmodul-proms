@@ -4,16 +4,6 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/TestScript/promis29-terminology",
   "title": "PROMIS-29 Scoring — Terminologie der Antwortoptionen",
   "description": "Validiert jedes in den Szenarien verwendete Coding nativ per CodeSystem/$validate-code (Code UND Display) gegen LOINC. Voraussetzung am Ziel: LOINC-fähige Terminologie. displayLanguage=de folgt mit dem geplanten CodeSystem-Supplement (HDB-1008).",
-  "extension": [
-    {
-      "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
-      "valueCoding": {
-        "code": "natural",
-        "system": "http://hl7.org/fhir/version-algorithm",
-        "display": "Natural"
-      }
-    }
-  ],
   "metadata": {
     "capability": [
       {

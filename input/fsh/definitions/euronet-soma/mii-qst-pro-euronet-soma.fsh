@@ -92,7 +92,7 @@ Usage: #definition
 * item[0].extension[+].url = $hl7-max-value
 * item[0].extension[=].valueInteger = 10
 * item[0].extension[+].url = $hl7-questionnaire-unit
-* item[0].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[0].extension[=].valueCoding = $UCUM#{score}
 * item[0].extension[+].url = $sdc-questionnaire-observation-extract
 * item[0].extension[=].valueBoolean = true
 * item[0].extension[+].url = $sdc-questionnaire-observation-extract-category
@@ -137,7 +137,7 @@ Usage: #definition
 * item[1].extension[+].url = $hl7-max-value
 * item[1].extension[=].valueInteger = 10
 * item[1].extension[+].url = $hl7-questionnaire-unit
-* item[1].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[1].extension[=].valueCoding = $UCUM#{score}
 * item[1].extension[+].url = $sdc-questionnaire-observation-extract
 * item[1].extension[=].valueBoolean = true
 * item[1].extension[+].url = $sdc-questionnaire-observation-extract-category

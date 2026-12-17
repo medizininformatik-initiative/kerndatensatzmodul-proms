@@ -20,7 +20,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#wi-7-total "Whiteley-7 Total Score (0-7)"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#1
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 // Messbereich + Scoring-Richtung (höher = größere Ausprägung von Hypochondrie/Somatisierung)
