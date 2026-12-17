@@ -30,7 +30,7 @@ scripts/hapi-smoketest.sh                          # release gate: package boots
   Types: `pr` profile, `qst` Questionnaire, `obsdef`, `cs`, `vs`, `cm`, `ex` extension, `exa` example,
   `lm` logical model, `lib` CQL Library. One folder per instrument under `input/fsh/definitions/`.
 - Never hardcode a version. Use the RuleSets in `input/fsh/rulesets/version.fsh`: `Version`
-  (Questionnaire), `PR_CS_VS_Version`, `InstanceVersion`, `ObsDefVersion`, `MetaProfile(c)`,
+  (Questionnaire), `VersionOnly` (TestScript and other types that do not allow `versionAlgorithm`), `PR_CS_VS_Version`, `InstanceVersion`, `ObsDefVersion`, `MetaProfile(c)`,
   `QuestionnaireRef(c)`, `CqfLibrary(c)`, `SubQuestionnaire(c)`. Versions are MII CalVer `YYYY.n.n`.
 - Weights are SDC 4.0 `itemWeight`, written only through `input/fsh/rulesets/answer-scales.fsh`:
   MII-owned answer CodeSystem -> `itemWeight` property on the concept (`ItemWeightProperty` +

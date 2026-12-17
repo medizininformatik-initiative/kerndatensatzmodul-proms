@@ -39,53 +39,65 @@ Usage: #definition
 * item[=].text.extension[=].extension[=].valueCode = #en
 * item[=].text.extension[=].extension[+].url = "content"
 * item[=].text.extension[=].extension[=].valueString = "MOBILITY"
-* item[=].answerOption[+].valueString = "Ich habe keine Probleme herumzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have no problems in walking about"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #MO-1
+* item[=].answerOption[=].valueCoding.display = "Ich habe keine Probleme herumzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have no problems in walking about"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 1
-* item[=].answerOption[+].valueString = "Ich habe leichte Probleme herumzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have slight problems in walking about"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #MO-2
+* item[=].answerOption[=].valueCoding.display = "Ich habe leichte Probleme herumzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have slight problems in walking about"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 2
-* item[=].answerOption[+].valueString = "Ich habe mäßige Probleme herumzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have moderate problems in walking about"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #MO-3
+* item[=].answerOption[=].valueCoding.display = "Ich habe mäßige Probleme herumzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have moderate problems in walking about"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 3
-* item[=].answerOption[+].valueString = "Ich habe große Probleme herumzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have severe problems in walking about"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #MO-4
+* item[=].answerOption[=].valueCoding.display = "Ich habe große Probleme herumzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have severe problems in walking about"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 4
-* item[=].answerOption[+].valueString = "Ich bin nicht in der Lage herumzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I am unable to walk about"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #MO-5
+* item[=].answerOption[=].valueCoding.display = "Ich bin nicht in der Lage herumzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I am unable to walk about"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 5
-* item[=].answerOption[+].valueString = "Fehlender Wert"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #9
+* item[=].answerOption[=].valueCoding.display = "Fehlender Wert"
 * item[=].answerOption[=].initialSelected = true
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "Missing value"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "Missing value"
 * item[=].answerOption[=].extension[+].url = $hl7-item-weight
 * item[=].answerOption[=].extension[=].valueDecimal = 9
 * item[=].required = true
@@ -99,53 +111,65 @@ Usage: #definition
 * item[=].text.extension[=].extension[=].valueCode = #en
 * item[=].text.extension[=].extension[+].url = "content"
 * item[=].text.extension[=].extension[=].valueString = "SELF-CARE"
-* item[=].answerOption[+].valueString = "Ich habe keine Probleme, mich selbst zu waschen oder anzuziehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have no problems washing or dressing myself"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #SC-1
+* item[=].answerOption[=].valueCoding.display = "Ich habe keine Probleme, mich selbst zu waschen oder anzuziehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have no problems washing or dressing myself"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 1
-* item[=].answerOption[+].valueString = "Ich habe leichte Probleme, mich selbst zu waschen oder anzuziehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have slight problems washing or dressing myself"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #SC-2
+* item[=].answerOption[=].valueCoding.display = "Ich habe leichte Probleme, mich selbst zu waschen oder anzuziehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have slight problems washing or dressing myself"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 2
-* item[=].answerOption[+].valueString = "Ich habe mäßige Probleme, mich selbst zu waschen oder anzuziehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have moderate problems washing or dressing myself"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #SC-3
+* item[=].answerOption[=].valueCoding.display = "Ich habe mäßige Probleme, mich selbst zu waschen oder anzuziehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have moderate problems washing or dressing myself"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 3
-* item[=].answerOption[+].valueString = "Ich habe große Probleme, mich selbst zu waschen oder anzuziehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have severe problems washing or dressing myself"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #SC-4
+* item[=].answerOption[=].valueCoding.display = "Ich habe große Probleme, mich selbst zu waschen oder anzuziehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have severe problems washing or dressing myself"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 4
-* item[=].answerOption[+].valueString = "Ich bin nicht in der Lage, mich selbst zu waschen oder anzuziehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I am unable to wash or dress myself"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #SC-5
+* item[=].answerOption[=].valueCoding.display = "Ich bin nicht in der Lage, mich selbst zu waschen oder anzuziehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I am unable to wash or dress myself"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 5
-* item[=].answerOption[+].valueString = "Fehlender Wert"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #9
+* item[=].answerOption[=].valueCoding.display = "Fehlender Wert"
 * item[=].answerOption[=].initialSelected = true
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "Missing value"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "Missing value"
 * item[=].answerOption[=].extension[+].url = $hl7-item-weight
 * item[=].answerOption[=].extension[=].valueDecimal = 9
 * item[=].required = true
@@ -159,53 +183,65 @@ Usage: #definition
 * item[=].text.extension[=].extension[=].valueCode = #en
 * item[=].text.extension[=].extension[+].url = "content"
 * item[=].text.extension[=].extension[=].valueString = "USUAL ACTIVITIES (e.g. work, study, housework, family or leisure activities)"
-* item[=].answerOption[+].valueString = "Ich habe keine Probleme, meinen alltäglichen Tätigkeiten nachzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have no problems doing my usual activities"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #UA-1
+* item[=].answerOption[=].valueCoding.display = "Ich habe keine Probleme, meinen alltäglichen Tätigkeiten nachzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have no problems doing my usual activities"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 1
-* item[=].answerOption[+].valueString = "Ich habe leichte Probleme, meinen alltäglichen Tätigkeiten nachzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have slight problems doing my usual activities"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #UA-2
+* item[=].answerOption[=].valueCoding.display = "Ich habe leichte Probleme, meinen alltäglichen Tätigkeiten nachzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have slight problems doing my usual activities"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 2
-* item[=].answerOption[+].valueString = "Ich habe mäßige Probleme, meinen alltäglichen Tätigkeiten nachzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have moderate problems doing my usual activities"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #UA-3
+* item[=].answerOption[=].valueCoding.display = "Ich habe mäßige Probleme, meinen alltäglichen Tätigkeiten nachzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have moderate problems doing my usual activities"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 3
-* item[=].answerOption[+].valueString = "Ich habe große Probleme, meinen alltäglichen Tätigkeiten nachzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have severe problems doing my usual activities"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #UA-4
+* item[=].answerOption[=].valueCoding.display = "Ich habe große Probleme, meinen alltäglichen Tätigkeiten nachzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have severe problems doing my usual activities"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 4
-* item[=].answerOption[+].valueString = "Ich bin nicht in der Lage, meinen alltäglichen Tätigkeiten nachzugehen"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I am unable to do my usual activities"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #UA-5
+* item[=].answerOption[=].valueCoding.display = "Ich bin nicht in der Lage, meinen alltäglichen Tätigkeiten nachzugehen"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I am unable to do my usual activities"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 5
-* item[=].answerOption[+].valueString = "Fehlender Wert"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #9
+* item[=].answerOption[=].valueCoding.display = "Fehlender Wert"
 * item[=].answerOption[=].initialSelected = true
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "Missing value"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "Missing value"
 * item[=].answerOption[=].extension[+].url = $hl7-item-weight
 * item[=].answerOption[=].extension[=].valueDecimal = 9
 * item[=].required = true
@@ -219,53 +255,65 @@ Usage: #definition
 * item[=].text.extension[=].extension[=].valueCode = #en
 * item[=].text.extension[=].extension[+].url = "content"
 * item[=].text.extension[=].extension[=].valueString = "PAIN / DISCOMFORT"
-* item[=].answerOption[+].valueString = "Ich habe keine Schmerzen oder Beschwerden"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have no pain or discomfort"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #PD-1
+* item[=].answerOption[=].valueCoding.display = "Ich habe keine Schmerzen oder Beschwerden"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have no pain or discomfort"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 1
-* item[=].answerOption[+].valueString = "Ich habe leichte Schmerzen oder Beschwerden"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have slight pain or discomfort"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #PD-2
+* item[=].answerOption[=].valueCoding.display = "Ich habe leichte Schmerzen oder Beschwerden"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have slight pain or discomfort"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 2
-* item[=].answerOption[+].valueString = "Ich habe mäßige Schmerzen oder Beschwerden"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have moderate pain or discomfort"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #PD-3
+* item[=].answerOption[=].valueCoding.display = "Ich habe mäßige Schmerzen oder Beschwerden"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have moderate pain or discomfort"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 3
-* item[=].answerOption[+].valueString = "Ich habe starke Schmerzen oder Beschwerden"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have severe pain or discomfort"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #PD-4
+* item[=].answerOption[=].valueCoding.display = "Ich habe starke Schmerzen oder Beschwerden"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have severe pain or discomfort"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 4
-* item[=].answerOption[+].valueString = "Ich habe extreme Schmerzen oder Beschwerden"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I have extreme pain or discomfort"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #PD-5
+* item[=].answerOption[=].valueCoding.display = "Ich habe extreme Schmerzen oder Beschwerden"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I have extreme pain or discomfort"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 5
-* item[=].answerOption[+].valueString = "Fehlender Wert"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #9
+* item[=].answerOption[=].valueCoding.display = "Fehlender Wert"
 * item[=].answerOption[=].initialSelected = true
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "Missing value"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "Missing value"
 * item[=].answerOption[=].extension[+].url = $hl7-item-weight
 * item[=].answerOption[=].extension[=].valueDecimal = 9
 * item[=].required = true
@@ -279,53 +327,65 @@ Usage: #definition
 * item[=].text.extension[=].extension[=].valueCode = #en
 * item[=].text.extension[=].extension[+].url = "content"
 * item[=].text.extension[=].extension[=].valueString = "ANXIETY / DEPRESSION"
-* item[=].answerOption[+].valueString = "Ich bin nicht ängstlich oder deprimiert"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I am not anxious or depressed"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #AD-1
+* item[=].answerOption[=].valueCoding.display = "Ich bin nicht ängstlich oder deprimiert"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I am not anxious or depressed"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 1
-* item[=].answerOption[+].valueString = "Ich bin ein wenig ängstlich oder deprimiert"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I am slightly anxious or depressed"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #AD-2
+* item[=].answerOption[=].valueCoding.display = "Ich bin ein wenig ängstlich oder deprimiert"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I am slightly anxious or depressed"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 2
-* item[=].answerOption[+].valueString = "Ich bin mäßig ängstlich oder deprimiert"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I am moderately anxious or depressed"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #AD-3
+* item[=].answerOption[=].valueCoding.display = "Ich bin mäßig ängstlich oder deprimiert"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I am moderately anxious or depressed"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 3
-* item[=].answerOption[+].valueString = "Ich bin sehr ängstlich oder deprimiert"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I am severely anxious or depressed"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #AD-4
+* item[=].answerOption[=].valueCoding.display = "Ich bin sehr ängstlich oder deprimiert"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I am severely anxious or depressed"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 4
-* item[=].answerOption[+].valueString = "Ich bin extrem ängstlich oder deprimiert"
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "I am extremely anxious or depressed"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #AD-5
+* item[=].answerOption[=].valueCoding.display = "Ich bin extrem ängstlich oder deprimiert"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "I am extremely anxious or depressed"
 * item[=].answerOption[=].extension.url = $hl7-item-weight
 * item[=].answerOption[=].extension.valueDecimal = 5
-* item[=].answerOption[+].valueString = "Fehlender Wert"
+* item[=].answerOption[+].valueCoding.system = $mii-cs-pro-eq-5d-value-set
+* item[=].answerOption[=].valueCoding.code = #9
+* item[=].answerOption[=].valueCoding.display = "Fehlender Wert"
 * item[=].answerOption[=].initialSelected = true
-* item[=].answerOption[=].valueString.extension[+].url = $hl7-translation
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "lang"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueCode = #en
-* item[=].answerOption[=].valueString.extension[=].extension[+].url = "content"
-* item[=].answerOption[=].valueString.extension[=].extension[=].valueString = "Missing value"
+* item[=].answerOption[=].valueCoding.display.extension[+].url = $hl7-translation
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "lang"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueCode = #en
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[+].url = "content"
+* item[=].answerOption[=].valueCoding.display.extension[=].extension[=].valueString = "Missing value"
 * item[=].answerOption[=].extension[+].url = $hl7-item-weight
 * item[=].answerOption[=].extension[=].valueDecimal = 9
 * item[=].required = true

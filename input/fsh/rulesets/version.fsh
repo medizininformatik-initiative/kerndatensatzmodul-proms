@@ -21,6 +21,11 @@ RuleSet: Version
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm"
 * extension[=].valueCoding = http://hl7.org/fhir/version-algorithm#natural "Natural"
 
+// For instances whose resource type does not allow the artifact-versionAlgorithm
+// extension (e.g. TestScript): the version only.
+RuleSet: VersionOnly
+* version = "2027.0.0-ballot.2"
+
 // For Profile, CodeSystem, ValueSet, Extension definitions (caret notation)
 RuleSet: PR_CS_VS_Version
 * ^version = "2027.0.0-ballot.2"
