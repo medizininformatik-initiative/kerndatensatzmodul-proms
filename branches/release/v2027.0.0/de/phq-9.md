@@ -43,7 +43,7 @@ Die vollständige Ressource finden Sie in der [Questionnaire-Definition](Questio
 Der PHQ-9 Score wird auf mehreren Ebenen repräsentiert:
 
 1. **Als berechnetes Item**in der QuestionnaireResponse (linkId:`phq9-total-score`)
-1. **Als Observation**mit LOINC-Code 44261-6 “PHQ-9 total score”
+1. **Als Observation**mit LOINC-Code 44261-6 "PHQ-9 total score"
 1. **Als Domain-Score**gemappt auf PROMIS Depression T-Score
 
 **ObservationDefinition:** `mii-obsdef-pro-phq9-score`

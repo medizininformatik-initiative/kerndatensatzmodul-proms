@@ -318,45 +318,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#overview" id="markdown-toc-overview">Overview</a>    <ul>
-      <li><a href="#key-properties" id="markdown-toc-key-properties">Key Properties</a></li>
-    </ul>
-  </li>
-  <li><a href="#questionnaire-structure" id="markdown-toc-questionnaire-structure">Questionnaire Structure</a>    <ul>
-      <li><a href="#function-scales-5-scales" id="markdown-toc-function-scales-5-scales">Function Scales (5 Scales)</a></li>
-      <li><a href="#symptom-scales-3-scales" id="markdown-toc-symptom-scales-3-scales">Symptom Scales (3 Scales)</a></li>
-      <li><a href="#single-symptoms-6-items" id="markdown-toc-single-symptoms-6-items">Single Symptoms (6 Items)</a></li>
-      <li><a href="#global-healthquality-of-life-1-scale" id="markdown-toc-global-healthquality-of-life-1-scale">Global Health/Quality of Life (1 Scale)</a></li>
-    </ul>
-  </li>
-  <li><a href="#response-scales" id="markdown-toc-response-scales">Response Scales</a>    <ul>
-      <li><a href="#standard-4-point-scale-q1-28" id="markdown-toc-standard-4-point-scale-q1-28">Standard 4-Point Scale (Q1-28)</a></li>
-      <li><a href="#7-point-scale-q29-30" id="markdown-toc-7-point-scale-q29-30">7-Point Scale (Q29-30)</a></li>
-    </ul>
-  </li>
-  <li><a href="#score-calculation" id="markdown-toc-score-calculation">Score Calculation</a>    <ul>
-      <li><a href="#step-1-raw-score-calculation" id="markdown-toc-step-1-raw-score-calculation">Step 1: Raw Score Calculation</a></li>
-      <li><a href="#step-2-linear-transformation-0-100-scale" id="markdown-toc-step-2-linear-transformation-0-100-scale">Step 2: Linear Transformation (0-100 Scale)</a>        <ul>
-          <li><a href="#function-scales-inversion-required" id="markdown-toc-function-scales-inversion-required">Function Scales (Inversion Required)</a></li>
-          <li><a href="#symptom-scales-and-single-symptoms" id="markdown-toc-symptom-scales-and-single-symptoms">Symptom Scales and Single Symptoms</a></li>
-          <li><a href="#global-quality-of-life" id="markdown-toc-global-quality-of-life">Global Quality of Life</a></li>
-        </ul>
-      </li>
-      <li><a href="#score-interpretation" id="markdown-toc-score-interpretation">Score Interpretation</a></li>
-    </ul>
-  </li>
-  <li><a href="#fhir-implementation" id="markdown-toc-fhir-implementation">FHIR Implementation</a>    <ul>
-      <li><a href="#questionnaire-resource" id="markdown-toc-questionnaire-resource">Questionnaire Resource</a></li>
-      <li><a href="#codesystem--valuesets" id="markdown-toc-codesystem--valuesets">CodeSystem &amp; ValueSets</a></li>
-      <li><a href="#scoring-implementation" id="markdown-toc-scoring-implementation">Scoring Implementation</a></li>
-      <li><a href="#observationdefinition-resources" id="markdown-toc-observationdefinition-resources">ObservationDefinition Resources</a></li>
-    </ul>
-  </li>
-  <li><a href="#missing-data" id="markdown-toc-missing-data">Missing Data</a>    <ul>
-      <li><a href="#eortc-guidelines" id="markdown-toc-eortc-guidelines">EORTC Guidelines</a></li>
-      <li><a href="#fhir-implementation-1" id="markdown-toc-fhir-implementation-1">FHIR Implementation</a></li>
-    </ul>
-  </li>
+  <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
+  <li><a href="#questionnaire-structure" id="markdown-toc-questionnaire-structure">Questionnaire Structure</a></li>
+  <li><a href="#response-scales" id="markdown-toc-response-scales">Response Scales</a></li>
+  <li><a href="#score-calculation" id="markdown-toc-score-calculation">Score Calculation</a></li>
+  <li><a href="#fhir-implementation" id="markdown-toc-fhir-implementation">FHIR Implementation</a></li>
+  <li><a href="#missing-data" id="markdown-toc-missing-data">Missing Data</a></li>
   <li><a href="#references" id="markdown-toc-references">References</a></li>
   <li><a href="#usage-in-the-mii-context" id="markdown-toc-usage-in-the-mii-context">Usage in the MII Context</a></li>
 </ul>
@@ -519,21 +486,21 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="standard-4-point-scale-q1-28">Standard 4-Point Scale (Q1-28)</h4>
 <ol>
-  <li><strong>“Not at all”</strong> / <em>“Uberhaupt nicht”</em></li>
-  <li><strong>“A little”</strong> / <em>“Wenig”</em></li>
-  <li><strong>“Quite a bit”</strong> / <em>“Massig”</em></li>
-  <li><strong>“Very much”</strong> / <em>“Sehr”</em></li>
+  <li><strong>"Not at all"</strong> / <em>"Uberhaupt nicht"</em></li>
+  <li><strong>"A little"</strong> / <em>"Wenig"</em></li>
+  <li><strong>"Quite a bit"</strong> / <em>"Massig"</em></li>
+  <li><strong>"Very much"</strong> / <em>"Sehr"</em></li>
 </ol>
 
 <h4 id="7-point-scale-q29-30">7-Point Scale (Q29-30)</h4>
 <ol>
-  <li><strong>“Very poor”</strong> / <em>“Sehr schlecht”</em></li>
-  <li><strong>“Poor”</strong> / <em>“Schlecht”</em></li>
-  <li><strong>“Fair”</strong> / <em>“Mittelmassig”</em></li>
-  <li><strong>“Good”</strong> / <em>“Gut”</em></li>
-  <li><strong>“Very good”</strong> / <em>“Sehr gut”</em></li>
-  <li><strong>“Excellent”</strong> / <em>“Ausgezeichnet”</em></li>
-  <li><strong>“Perfect”</strong> / <em>“Vollkommen”</em></li>
+  <li><strong>"Very poor"</strong> / <em>"Sehr schlecht"</em></li>
+  <li><strong>"Poor"</strong> / <em>"Schlecht"</em></li>
+  <li><strong>"Fair"</strong> / <em>"Mittelmassig"</em></li>
+  <li><strong>"Good"</strong> / <em>"Gut"</em></li>
+  <li><strong>"Very good"</strong> / <em>"Sehr gut"</em></li>
+  <li><strong>"Excellent"</strong> / <em>"Ausgezeichnet"</em></li>
+  <li><strong>"Perfect"</strong> / <em>"Vollkommen"</em></li>
 </ol>
 
 <h3 id="score-calculation">Score Calculation</h3>
@@ -716,7 +683,7 @@ European Organisation for Research and Treatment of Cancer, Brussels
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

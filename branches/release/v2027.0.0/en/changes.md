@@ -8,7 +8,7 @@ This page documents the changes between versions of the MII PRO module.
 
 **PROMIS-33 as the first modular questionnaire** (SDC Modular Forms; catalogue code `promis-promis33` activated): the modular root `mii-qst-pro-promis-33-modular` references PROMIS-29 and Cognitive Function SF 4a as sub-questionnaires (`sdc-questionnaire-subQuestionnaire`, version-specific; `assemble-expectation = assemble-root`); the assembled, executable form `mii-qst-pro-promis-33` (33 items, scores, variables and CQL binding of the parts; `derivedFrom` root, `assembledFrom` parts) is generated from the SUSHI output by `scripts/assemble-questionnaire.py` and lives under `input/predefined-resources/`. PROMIS-29 and Cognitive Function SF 4a now carry `assemble-expectation = independent-root-or-child`. Deliberate deviation from SDC: root and assembled form have different canonicals because an IG package cannot hold two resources under one canonical (publisher error, validator lottery) — rationale on the [PROMIS-33](promis-33.md) page. Example `mii-exa-pro-promis-33-response`. New RuleSet `SubQuestionnaire(canonical)` in `version.fsh`.
 
-**Logical Model aligned with the profiles** (`mii-lm-pro`, bead ntr): new elements for the questionnaire’s derivation (`FragebogenAbgeleitetVon` → `Questionnaire.derivedFrom`) and capabilities (`FragebogenFaehigkeiten` → capabilities extension), the language of a completed questionnaire (`Sprache` → `QuestionnaireResponse.language`), the item and answer wording as presented (`Fragetext`, `AntwortAnzeigetext` → `item.text`, `answer.valueCoding.display`, each with translations), and the score definition as a canonical (`ScoreBerechnet.ScoreVorlage` → `Observation.extension:instantiatesCanonical`, now 0..1 like the profile). The scoring weight now maps to `itemWeight`. The complete UML diagram shows the new elements and carries `' lm:` references to the Logical Model; `scripts/check-lm-uml.py` reports drift between the two.
+**Logical Model aligned with the profiles** (`mii-lm-pro`, bead ntr): new elements for the questionnaire's derivation (`FragebogenAbgeleitetVon` → `Questionnaire.derivedFrom`) and capabilities (`FragebogenFaehigkeiten` → capabilities extension), the language of a completed questionnaire (`Sprache` → `QuestionnaireResponse.language`), the item and answer wording as presented (`Fragetext`, `AntwortAnzeigetext` → `item.text`, `answer.valueCoding.display`, each with translations), and the score definition as a canonical (`ScoreBerechnet.ScoreVorlage` → `Observation.extension:instantiatesCanonical`, now 0..1 like the profile). The scoring weight now maps to `itemWeight`. The complete UML diagram shows the new elements and carries `' lm:` references to the Logical Model; `scripts/check-lm-uml.py` reports drift between the two.
 
 **Logical model derives from `Element`**: `mii-lm-pro` had no parent and therefore derived from `Base`, which exists from FHIR R5 on.
 
@@ -20,7 +20,7 @@ This page documents the changes between versions of the MII PRO module.
 
 **Logical Model: collection context** (HDB-1030): `AusgefuellterFragebogen.Erhebungskontext` and `Score.ScoreBerechnet.Erhebungskontext` (trigger event, event date, collection purpose, protocol, protocol position, collection plan, encounter) with mappings to the collection-context extension, `basedOn` and `encounter`; shown in the complete UML diagram.
 
-**PROMIS-29 example scores corrected**: the stored score answers of `mii-exa-pro-promis-29-response`, `mii-exa-pro-promis-29-de-response` and the QuestionnaireResponse and score Observations in `mii-exa-pro-promis-29-bundle` did not match the values the questionnaire computes from the example’s own answers. Corrected: Physical Function T-score 42.6 → 37.9, Anxiety 56.8 → 57.7, Fatigue 64.9 → 62.7, Sleep Disturbance 53.6 → 52.4, Social Roles raw score 11 → 13 and T-score 39.7 → 46.2, Pain Interference 60.9 → 59.9. Item answers, questionnaire and scoring tables are unchanged.
+**PROMIS-29 example scores corrected**: the stored score answers of `mii-exa-pro-promis-29-response`, `mii-exa-pro-promis-29-de-response` and the QuestionnaireResponse and score Observations in `mii-exa-pro-promis-29-bundle` did not match the values the questionnaire computes from the example's own answers. Corrected: Physical Function T-score 42.6 → 37.9, Anxiety 56.8 → 57.7, Fatigue 64.9 → 62.7, Sleep Disturbance 53.6 → 52.4, Social Roles raw score 11 → 13 and T-score 39.7 → 46.2, Pain Interference 60.9 → 59.9. Item answers, questionnaire and scoring tables are unchanged.
 
 **Profiles page corrected** (GitHub issue #98): the page described the four generic profiles as `abstract = true` and not directly instantiable. They are `abstract = false` and every questionnaire, response and score definition of the module declares them directly; the page now says so, and the inheritance diagram that showed instrument-specific Questionnaire profiles is removed; the intro notes on the four profile pages are corrected accordingly. The profiles themselves are unchanged.
 
@@ -59,7 +59,7 @@ Second ballot iteration of the 2027 line: reconciles the ballot comments on 2027
 
 **PROMIS Scale v1.2 – Global Health** (`mii-qst-pro-promis-global-health`, catalogue code `promis-global-health`, LOINC panel `85524-7`; bead 92b): all ten items with LOINC codes and answer lists, Global Physical/Mental Health raw scores (4–20) with the v1.2 recodings as `itemWeight` on the options (Global07 as `integer` item 0–10, recoded in the `gphRaw` variable), two ObservationDefinitions, example. `status = draft` because the official German translation is available only for Global01/02/07 — the remaining seven will be added from the CPCOR document, T-scores follow as CQL. Canonical full form for the local 2-item Questionnaire `PROMISGH` in PCOR-MII (to be derived there via `derivedFrom`).
 
-**Finding on PROMIS Sleep-Related Impairment SF 4a** (bead py5.1): the PCOR-MII Item Level Dictionary lists under “Sleep-Related Impairment” only the PROMIS-16 item Sleep25 (merged-cell pitfall); PCOR-MII does not collect an SRI SF 4a. The need is covered by PROMIS-16.
+**Finding on PROMIS Sleep-Related Impairment SF 4a** (bead py5.1): the PCOR-MII Item Level Dictionary lists under "Sleep-Related Impairment" only the PROMIS-16 item Sleep25 (merged-cell pitfall); PCOR-MII does not collect an SRI SF 4a. The need is covered by PROMIS-16.
 
 **CQL scoring library PROMIS-29** (`mii-lib-pro-promis-29`, beads 6yu.12): server channel of the dual-channel architecture, generated from the same weight and T-score tables as the FHIRPath expressions (`scripts/generate-promis29-cql.py`), packaged as a Library with CQL and pre-compiled ELM (`scripts/package-cql-library.py`, cql-translation-service) and bound to the Questionnaire via `cqf-library`. Define names = score linkIds. Differential test with cql-execution over all 22 scenarios in both call paths (parameter and retrieve).
 
@@ -98,8 +98,8 @@ The ballot version of the 2027 line. Relative to rc5, five QA error classes were
 
 The remaining QA findings are **documented environment and upstream classes**, not defects of the module:
 
-* **~171 LOINC answer displays** — the module deliberately renders the **instrument-validated** German wordings (PHQ-D, Löwe et al.; PROMIS German, PHO/CPCOR), which differ from LOINC’s en-US displays. The shipped [LOINC supplement](CodeSystem-mii-cs-pro-loinc-supplement.md) documents them machine-readably; measured on both relevant publishers (2.2.11, 2.3.2), display validation does not yet consult local supplements. The class disappears once the terminology server loads the supplement.
-* **23 supplement concept checks** — the validator cannot confirm the LA codes against LOINC’s content and flags every supplement concept. The codes verifiably exist (`$lookup` against tx.fhir.org, 2026-09-06).
+* **~171 LOINC answer displays** — the module deliberately renders the **instrument-validated** German wordings (PHQ-D, Löwe et al.; PROMIS German, PHO/CPCOR), which differ from LOINC's en-US displays. The shipped [LOINC supplement](CodeSystem-mii-cs-pro-loinc-supplement.md) documents them machine-readably; measured on both relevant publishers (2.2.11, 2.3.2), display validation does not yet consult local supplements. The class disappears once the terminology server loads the supplement.
+* **23 supplement concept checks** — the validator cannot confirm the LA codes against LOINC's content and flags every supplement concept. The codes verifiably exist (`$lookup` against tx.fhir.org, 2026-09-06).
 * **4 inherited SDC links** — a dead link inside element documentation inherited from the SDC parent profile (`2025Jan/rendering.html`); an upstream issue of the SDC package.
 * **~10 preview-only download links** — `package.tgz` and the `*.zip` downloads resolve in the formal publication (measured HTTP 200) but not in branch previews.
 * **1 dependency FHIR-version notice** — `subscriptions-backport.r4` declares FHIR 4.0.0 and arrives transitively; not pinnable from this module.
@@ -119,9 +119,9 @@ What does change:
 * **One page set instead of two.** The IG-Publisher website and the Simplifier guide are produced from the same sources; the drift between the two documentation trees (e.g. the scoring page: 2025-08 vs. 2026-08 state) is structurally over.
 * **Bilingual with an English default.** English is the default language, German the complete translation — 61 pages per language, switchable on every page. Twelve English pages were newly created from the German originals for this (review pending).
 * **TF-KDS menu structure** with artifact intro notes: the descriptions of the abstract profiles and extensions now sit directly on the generated artifact pages.
-* **Formal publication prepared:** the template’s release workflows (tag → build → draft release → Zulip), a pinned toolchain instead of `:latest`, GitHub Pages deployment via Actions.
-* **Jurisdiction** switched from m49#276 to `urn:iso:std:iso:3166#DE` (same meaning; the m49 encoding rendered “Unknown region code” in every page header).
-* Two small data fixes: the WHODAS example QuestionnaireResponse declares `language = #de`; the PROMIS-29 bundle no longer references the person module’s patient profile with the PRO module version.
+* **Formal publication prepared:** the template's release workflows (tag → build → draft release → Zulip), a pinned toolchain instead of `:latest`, GitHub Pages deployment via Actions.
+* **Jurisdiction** switched from m49#276 to `urn:iso:std:iso:3166#DE` (same meaning; the m49 encoding rendered "Unknown region code" in every page header).
+* Two small data fixes: the WHODAS example QuestionnaireResponse declares `language = #de`; the PROMIS-29 bundle no longer references the person module's patient profile with the PRO module version.
 
 **EORTC QLQ-C30 restructured to standalone terminology (2026-09-08):** the main questionnaire no longer contains its CodeSystem/ValueSets — it binds the standalone `mii-vs-pro-eortc-qlq-c30-scale-4pt/-7pt`, whose CodeSystem now carries the answer weights as `itemWeight` properties (ported 1:1 from the retired contained resources; EORTC scales are 1-based). The two modelling-experiment variants (`…-variant-a`, `…-variant-b`) are removed — they were referenced nowhere. Resolves the largest remaining QA class (82 contained-resource profile violations).
 
@@ -179,7 +179,7 @@ The `display` value of an answer concept is in the **language of the questionnai
 #### Modelling notes
 
 * **ISR-Z forms a mean, not a sum.** The ISR defines scale values as means of the items (Tritt et al. 2008); the FHIRPath calculation accordingly uses `.avg()` instead of `.sum()`, range 0-4.
-* **Language per instrument.** `language` follows the instrument’s original language: SCOFF, WI-7 and EURONET-SOMA are EN-primary with a German translation, PC-PTSD, SSD-12 and ISR-Z DE-primary. Where no validated original could be evidenced, **no** translation was invented.
+* **Language per instrument.** `language` follows the instrument's original language: SCOFF, WI-7 and EURONET-SOMA are EN-primary with a German translation, PC-PTSD, SSD-12 and ISR-Z DE-primary. Where no validated original could be evidenced, **no** translation was invented.
 * **Cut-offs stay documentation.** Published cut-offs (SCOFF ≥ 2, PC-PTSD ≥ 3) are documented as `qualifiedInterval` in the ObservationDefinitions but not shipped as executable interpretation logic.
 * **Terminology.** For none of the six instruments do LOINC or SNOMED CT carry a code for the instrument itself (checked against LOINC 2.83 and SNOMED International 2026-05-01); coding is via the MII questionnaire catalogue.
 
@@ -238,7 +238,7 @@ Minor release: two new instruments (**WHODAS 2.0 12-item** and **PHQ-15**), the 
 
 #### Technical improvements
 
-* Changed: **CI** — `expand-valuesets.js` now runs after SUSHI in the IG build and writes `vs.expansion` from local CodeSystems. The validator can thereby resolve the MII-controlled `answerValueSet` answer scales; the previously reported “value not in the specified options” findings on example QuestionnaireResponses disappear (PHQ-15, WHODAS and future answerValueSet instruments).
+* Changed: **CI** — `expand-valuesets.js` now runs after SUSHI in the IG build and writes `vs.expansion` from local CodeSystems. The validator can thereby resolve the MII-controlled `answerValueSet` answer scales; the previously reported "value not in the specified options" findings on example QuestionnaireResponses disappear (PHQ-15, WHODAS and future answerValueSet instruments).
 
 ### 2026.4.1 — 2026-06-15 (released, tag v2026.4.1)
 
@@ -286,8 +286,8 @@ IG documentation & examples:
 
 PRO instruments:
 
-* Added: **PROMIS-16 Profile v2.1 (PROPr)** — ultra-short multi-domain instrument, 16 items across 8 domains (incl. Cognitive Function); all items with the official German wordings from the PHO PDF “PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024”. Score calculation (PROPr utility + 8 domain T-scores) deliberately deferred (CQL library `mii-lib-promis-16` planned)
-* Fixed: **PROMIS-29 wording migration** — 25 item texts aligned with the official German wordings (previously AI-generated/LOINC-fragment translations). Source hierarchy: the PHO PDF “PROMIS-29 Profile v2.1 German, 06 April 2020” is normative; the PCOR-MII Master Item-Level Dictionary is the secondary cross-check
+* Added: **PROMIS-16 Profile v2.1 (PROPr)** — ultra-short multi-domain instrument, 16 items across 8 domains (incl. Cognitive Function); all items with the official German wordings from the PHO PDF "PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024". Score calculation (PROPr utility + 8 domain T-scores) deliberately deferred (CQL library `mii-lib-promis-16` planned)
+* Fixed: **PROMIS-29 wording migration** — 25 item texts aligned with the official German wordings (previously AI-generated/LOINC-fragment translations). Source hierarchy: the PHO PDF "PROMIS-29 Profile v2.1 German, 06 April 2020" is normative; the PCOR-MII Master Item-Level Dictionary is the secondary cross-check
 * Fixed: **PROMIS-29 pain-interference verb tense** — 4 items switched to past tense per the PHO PDF; **answer scales** — 5 items (HI7, AN3, Sleep116, Sleep20, Sleep44) moved from the frequency to the intensity scale with the corresponding LOINC code swap; **SRPPER23-CaPS** — wrong LOINC 62041-9 replaced by 76709-5 with matching German text
 * Changed: **PROMIS Cognitive Function SF 4a** — copyright RuleSet added (wordings were already PHO-conform)
 

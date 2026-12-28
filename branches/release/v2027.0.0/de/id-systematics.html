@@ -326,63 +326,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#anwendungsbereiche-für-identifier" id="markdown-toc-anwendungsbereiche-für-identifier">Anwendungsbereiche für Identifier</a></li>
-  <li><a href="#fhir-ressourcen--und-dateinamenkonventionen" id="markdown-toc-fhir-ressourcen--und-dateinamenkonventionen">FHIR Ressourcen- und Dateinamenkonventionen</a>    <ul>
-      <li><a href="#grundstruktur" id="markdown-toc-grundstruktur">Grundstruktur</a></li>
-      <li><a href="#ressourcentyp-abkürzungen" id="markdown-toc-ressourcentyp-abkürzungen">Ressourcentyp-Abkürzungen</a>        <ul>
-          <li><a href="#allgemeine-mii-konventionen" id="markdown-toc-allgemeine-mii-konventionen">Allgemeine MII-Konventionen</a></li>
-          <li><a href="#pro-modul-spezifische-ergänzungen" id="markdown-toc-pro-modul-spezifische-ergänzungen">PRO-Modul spezifische Ergänzungen</a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li><a href="#namespace-systematik-für-fragebögen" id="markdown-toc-namespace-systematik-für-fragebögen">Namespace-Systematik für Fragebögen</a>    <ul>
-      <li><a href="#grundprinzipien" id="markdown-toc-grundprinzipien">Grundprinzipien</a></li>
-      <li><a href="#namespace-struktur-für-questionnaires" id="markdown-toc-namespace-struktur-für-questionnaires">Namespace-Struktur für Questionnaires</a>        <ul>
-          <li><a href="#herausforderungen-bei-der-namespace-definition" id="markdown-toc-herausforderungen-bei-der-namespace-definition">Herausforderungen bei der Namespace-Definition</a></li>
-        </ul>
-      </li>
-      <li><a href="#etablierte-namespaces-aktueller-stand" id="markdown-toc-etablierte-namespaces-aktueller-stand">Etablierte Namespaces (Aktueller Stand)</a>        <ul>
-          <li><a href="#nach-organisation-strukturiert" id="markdown-toc-nach-organisation-strukturiert">Nach Organisation strukturiert:</a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li><a href="#linkid-konventionen-für-questionnaire-items" id="markdown-toc-linkid-konventionen-für-questionnaire-items">LinkId-Konventionen für Questionnaire-Items</a>    <ul>
-      <li><a href="#grundstruktur-für-linkids" id="markdown-toc-grundstruktur-für-linkids">Grundstruktur für linkIds</a></li>
-      <li><a href="#aktuell-implementierte-patterns" id="markdown-toc-aktuell-implementierte-patterns">Aktuell implementierte Patterns</a>        <ul>
-          <li><a href="#1-fragenkürzel--nummerierung-mit-führenden-nullen" id="markdown-toc-1-fragenkürzel--nummerierung-mit-führenden-nullen">1. Fragenkürzel + Nummerierung (mit führenden Nullen)</a></li>
-          <li><a href="#2-euroqol-domain-basierte-ids" id="markdown-toc-2-euroqol-domain-basierte-ids">2. EuroQol Domain-basierte IDs</a></li>
-          <li><a href="#3-promis-item-bank-ids" id="markdown-toc-3-promis-item-bank-ids">3. PROMIS Item Bank IDs</a></li>
-        </ul>
-      </li>
-      <li><a href="#score-item-konventionen" id="markdown-toc-score-item-konventionen">Score-Item Konventionen</a></li>
-      <li><a href="#spezielle-item-typen" id="markdown-toc-spezielle-item-typen">Spezielle Item-Typen</a>        <ul>
-          <li><a href="#display-items-instruktionen-beschreibungen" id="markdown-toc-display-items-instruktionen-beschreibungen">Display-Items (Instruktionen, Beschreibungen)</a></li>
-        </ul>
-      </li>
-      <li><a href="#entscheidungsmatrix-für-linkid-patterns" id="markdown-toc-entscheidungsmatrix-für-linkid-patterns">Entscheidungsmatrix für linkId-Patterns</a></li>
-      <li><a href="#konsistenzregeln" id="markdown-toc-konsistenzregeln">Konsistenzregeln</a></li>
-      <li><a href="#umgang-mit-internationalen-standards" id="markdown-toc-umgang-mit-internationalen-standards">Umgang mit internationalen Standards</a></li>
-      <li><a href="#herausforderungen-und-lösungsansätze" id="markdown-toc-herausforderungen-und-lösungsansätze">Herausforderungen und Lösungsansätze</a>        <ul>
-          <li><a href="#problem-mehrfachverwendung-von-items" id="markdown-toc-problem-mehrfachverwendung-von-items">Problem: Mehrfachverwendung von Items</a></li>
-          <li><a href="#problem-fehlende-offizielle-item-ids" id="markdown-toc-problem-fehlende-offizielle-item-ids">Problem: Fehlende offizielle Item-IDs</a></li>
-        </ul>
-      </li>
-      <li><a href="#best-practices-für-neue-instrumente" id="markdown-toc-best-practices-für-neue-instrumente">Best Practices für neue Instrumente</a></li>
-    </ul>
-  </li>
-  <li><a href="#terminologie-strategien-für-antwortoptionen" id="markdown-toc-terminologie-strategien-für-antwortoptionen">Terminologie-Strategien für Antwortoptionen</a>    <ul>
-      <li><a href="#strategische-entscheidung-answeroption-vs-answervalueset" id="markdown-toc-strategische-entscheidung-answeroption-vs-answervalueset">Strategische Entscheidung: answerOption vs answerValueSet</a></li>
-      <li><a href="#entscheidungsmatrix" id="markdown-toc-entscheidungsmatrix">Entscheidungsmatrix</a></li>
-      <li><a href="#implementierungsbeispiele" id="markdown-toc-implementierungsbeispiele">Implementierungsbeispiele</a>        <ul>
-          <li><a href="#pattern-1-loinc--itemweight-extensions-phq-9" id="markdown-toc-pattern-1-loinc--itemweight-extensions-phq-9">Pattern 1: LOINC + itemWeight Extensions (PHQ-9)</a></li>
-          <li><a href="#pattern-2-mii-codesystem--valueset-bdi-ii" id="markdown-toc-pattern-2-mii-codesystem--valueset-bdi-ii">Pattern 2: MII CodeSystem + ValueSet (BDI-II)</a></li>
-          <li><a href="#pattern-3-einfache-inline-codes-eq-5d-5l" id="markdown-toc-pattern-3-einfache-inline-codes-eq-5d-5l">Pattern 3: Einfache Inline Codes (EQ-5D-5L)</a></li>
-        </ul>
-      </li>
-      <li><a href="#entscheidungshilfe" id="markdown-toc-entscheidungshilfe">Entscheidungshilfe</a></li>
-    </ul>
-  </li>
+  <li><a href="#fhir-ressourcen--und-dateinamenkonventionen" id="markdown-toc-fhir-ressourcen--und-dateinamenkonventionen">FHIR Ressourcen- und Dateinamenkonventionen</a></li>
+  <li><a href="#namespace-systematik-für-fragebögen" id="markdown-toc-namespace-systematik-für-fragebögen">Namespace-Systematik für Fragebögen</a></li>
+  <li><a href="#linkid-konventionen-für-questionnaire-items" id="markdown-toc-linkid-konventionen-für-questionnaire-items">LinkId-Konventionen für Questionnaire-Items</a></li>
+  <li><a href="#terminologie-strategien-für-antwortoptionen" id="markdown-toc-terminologie-strategien-für-antwortoptionen">Terminologie-Strategien für Antwortoptionen</a></li>
 </ul>
 
 </div>
@@ -398,7 +345,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Fragebogen-Identifikation</strong>: Eindeutige Kennzeichnung einzelner Fragebögen (z.B. PHQ-9, EQ-5D-5L)</li>
   <li><strong>Fragengruppen-Identifikation</strong>: Kennzeichnung von Item-Blöcken/Domänen (z.B. PROMIS-29 Physical Function 4a)</li>
   <li><strong>Item-Identifikation</strong>: Eindeutige Kennzeichnung einzelner Fragen (z.B. EQ-5D-5L Mobility)</li>
-  <li><strong>Antwortoptionen-Identifikation</strong>: Kennzeichnung spezifischer Auswahlmöglichkeiten (z.B. “0: Keine Schmerzen”)</li>
+  <li><strong>Antwortoptionen-Identifikation</strong>: Kennzeichnung spezifischer Auswahlmöglichkeiten (z.B. "0: Keine Schmerzen")</li>
   <li><strong>Score-Identifikation</strong>: Eindeutige Kennzeichnung von Score-Definitionen (z.B. EQ-5D-VAS-Score)</li>
   <li><strong>Domänen-Identifikation</strong>: Kennzeichnung gesundheitsbezogener Domänen (z.B. Depression, Angst)</li>
 </ol>
@@ -875,7 +822,7 @@ PROMIS-Depression.Description   # PROMIS Depression Instruktion
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

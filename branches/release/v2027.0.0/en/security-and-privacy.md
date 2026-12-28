@@ -14,7 +14,7 @@ How data leaving a Data Integration Center is de-identified in practice is speci
 
 ### 3. Module-specific aspects
 
-Patient-reported outcomes are **direct self-reports** — that shapes this module’s own aspects:
+Patient-reported outcomes are **direct self-reports** — that shapes this module's own aspects:
 
 * **Sensitive content categories.** Most implemented instruments screen for mental health (PHQ-9, BDI-II, DASS-21, EPDS, HADS, …). Single answers can be as sensitive as scores — PHQ-9 item 9 (suicidality) in particular. Systems SHOULD apply the same access protection to raw QuestionnaireResponses as to diagnoses, not treat them as mere survey data.
 * **Free-text answers.** Instruments with open text fields (MIDOS2 free text, remark items) can carry directly identifying information the patients entered themselves. Pseudonymisation at the profile level does not cover this; data releases SHALL treat free-text answers as potentially identifying and exclude or manually curate them.

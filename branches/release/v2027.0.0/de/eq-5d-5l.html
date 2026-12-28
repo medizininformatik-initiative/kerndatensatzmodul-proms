@@ -327,13 +327,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#architektonisches-muster-varianten-architektur" id="markdown-toc-architektonisches-muster-varianten-architektur">Architektonisches Muster: Varianten-Architektur</a></li>
   <li><a href="#klinischer-kontext" id="markdown-toc-klinischer-kontext">Klinischer Kontext</a></li>
-  <li><a href="#fhir-implementierung-durch-varianten" id="markdown-toc-fhir-implementierung-durch-varianten">FHIR-Implementierung durch Varianten</a>    <ul>
-      <li><a href="#minimal-variante-referenz-implementation" id="markdown-toc-minimal-variante-referenz-implementation">Minimal-Variante (Referenz-Implementation)</a></li>
-      <li><a href="#displayable-variante-nur-anzeige" id="markdown-toc-displayable-variante-nur-anzeige">Displayable-Variante (Nur-Anzeige)</a></li>
-      <li><a href="#collectable-variante-datenerfassung" id="markdown-toc-collectable-variante-datenerfassung">Collectable-Variante (Datenerfassung)</a></li>
-      <li><a href="#answer-coding-variante-mii-spezifische-kodierung" id="markdown-toc-answer-coding-variante-mii-spezifische-kodierung">Answer-Coding-Variante (MII-spezifische Kodierung)</a></li>
-    </ul>
-  </li>
+  <li><a href="#fhir-implementierung-durch-varianten" id="markdown-toc-fhir-implementierung-durch-varianten">FHIR-Implementierung durch Varianten</a></li>
   <li><a href="#score-berechnung-und-interpretation" id="markdown-toc-score-berechnung-und-interpretation">Score-Berechnung und Interpretation</a></li>
   <li><a href="#architektonische-vorteile-der-varianten-trennung" id="markdown-toc-architektonische-vorteile-der-varianten-trennung">Architektonische Vorteile der Varianten-Trennung</a></li>
   <li><a href="#implementierungsempfehlungen" id="markdown-toc-implementierungsempfehlungen">Implementierungsempfehlungen</a></li>
@@ -350,12 +344,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="klinischer-kontext">Klinischer Kontext</h3>
 
-<p>Der EQ-5D-5L ist ein generisches Instrument zur Messung der gesundheitsbezogenen Lebensqualität. Das Instrument besteht aus fünf Dimensionen, die jeweils zentrale Aspekte der Gesundheit erfassen: Mobilität, Selbstversorgung, alltägliche Tätigkeiten, Schmerzen/Beschwerden sowie Angst/Depression. Jede Dimension wird auf einer fünfstufigen Skala von “keine Probleme” bis “extreme Probleme” bewertet. Zusätzlich enthält das Instrument eine visuelle Analogskala (VAS), auf der Patienten ihren aktuellen Gesundheitszustand von 0 (schlechtester vorstellbarer Gesundheitszustand) bis 100 (bester vorstellbarer Gesundheitszustand) einschätzen.</p>
+<p>Der EQ-5D-5L ist ein generisches Instrument zur Messung der gesundheitsbezogenen Lebensqualität. Das Instrument besteht aus fünf Dimensionen, die jeweils zentrale Aspekte der Gesundheit erfassen: Mobilität, Selbstversorgung, alltägliche Tätigkeiten, Schmerzen/Beschwerden sowie Angst/Depression. Jede Dimension wird auf einer fünfstufigen Skala von "keine Probleme" bis "extreme Probleme" bewertet. Zusätzlich enthält das Instrument eine visuelle Analogskala (VAS), auf der Patienten ihren aktuellen Gesundheitszustand von 0 (schlechtester vorstellbarer Gesundheitszustand) bis 100 (bester vorstellbarer Gesundheitszustand) einschätzen.</p>
 
 <p>Die Auswertung des EQ-5D-5L erfolgt auf drei Ebenen:</p>
 <ul>
   <li>Der <strong>EQ-5D-5L Index</strong> ist ein gewichteter Utility-Score, der auf populationsspezifischen Wertesets basiert und (basierend auf der deutschen Population) Werte zwischen -0.661 und 1.0 annehmen kann. Der Index-Score wird insbesondere für gesundheitsökonomische Berechnungen genutzt.</li>
-  <li>Das <strong>EQ-5D-5L Profil</strong> ist ein fünfstelliger Code, der die Antworten direkt repräsentiert (beispielsweise “11223” für keine Probleme in den ersten beiden Dimensionen und leichte bis moderate Probleme in den weiteren). Er dient häufig als schnelle Zusammenfassung des Gesamtzustands über die fünf verschiedenen Gesundheitsdomänen.</li>
+  <li>Das <strong>EQ-5D-5L Profil</strong> ist ein fünfstelliger Code, der die Antworten direkt repräsentiert (beispielsweise "11223" für keine Probleme in den ersten beiden Dimensionen und leichte bis moderate Probleme in den weiteren). Er dient häufig als schnelle Zusammenfassung des Gesamtzustands über die fünf verschiedenen Gesundheitsdomänen.</li>
   <li>Die <strong>EQ VAS</strong> stellt die direkte Selbsteinschätzung des individuellen Gesundheitszustands anhand einer Skala von 0-100 dar.</li>
 </ul>
 
@@ -377,7 +371,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="collectable-variante-datenerfassung">Collectable-Variante (Datenerfassung)</h4>
 
-<p>Die Collectable-Variante ist für die aktive Datenerfassung durch Patienten konzipiert. Sie enthält vollständige Validierungsregeln, Required-Markierungen für alle Items und eine versteckte “Keine Angabe” Option für Situationen, in denen Patienten einzelne Fragen nicht beantworten können oder möchten. Diese Variante wird typischerweise in Patientenportalen oder mobilen Apps eingesetzt und stellt sicher, dass die erfassten Daten vollständig und valide sind.</p>
+<p>Die Collectable-Variante ist für die aktive Datenerfassung durch Patienten konzipiert. Sie enthält vollständige Validierungsregeln, Required-Markierungen für alle Items und eine versteckte "Keine Angabe" Option für Situationen, in denen Patienten einzelne Fragen nicht beantworten können oder möchten. Diese Variante wird typischerweise in Patientenportalen oder mobilen Apps eingesetzt und stellt sicher, dass die erfassten Daten vollständig und valide sind.</p>
 
 <p>Die vollständige Ressource finden Sie in der <a href="Questionnaire-mii-qst-pro-euroqol-eq5d5l-collectable.html">Questionnaire-Definition</a>.</p>
 
@@ -391,7 +385,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Die Berechnung der EQ-5D-5L Scores erfolgt auf drei verschiedenen Ebenen, die unterschiedliche Aspekte der Lebensqualität erfassen. Der EQ-5D-5L Index ist der komplexeste Score und erfordert populationsspezifische Wertetabellen. Für die deutsche Population existieren spezifische Koeffizienten, die die gesellschaftlichen Präferenzen für verschiedene Gesundheitszustände widerspiegeln. Die Berechnung erfolgt durch eine nicht-lineare Transformation der fünf Dimensionsantworten unter Berücksichtigung von Interaktionseffekten zwischen den Dimensionen.</p>
 
-<p>Das EQ-5D-5L Profil ist eine direkte Repräsentation der Antworten als fünfstelliger Code. Dieser Code ermöglicht eine schnelle Erfassung des Gesundheitszustands ohne numerische Transformation und eignet sich besonders für die deskriptive Darstellung von Gesundheitszuständen in klinischen Berichten. Die EQ VAS repräsentiert die subjektive Einschätzung des Patienten und wird häufig als Ergänzung zum Index-Score verwendet, um Diskrepanzen zwischen “objektiver” und subjektiver Gesundheitsbewertung zu identifizieren.</p>
+<p>Das EQ-5D-5L Profil ist eine direkte Repräsentation der Antworten als fünfstelliger Code. Dieser Code ermöglicht eine schnelle Erfassung des Gesundheitszustands ohne numerische Transformation und eignet sich besonders für die deskriptive Darstellung von Gesundheitszuständen in klinischen Berichten. Die EQ VAS repräsentiert die subjektive Einschätzung des Patienten und wird häufig als Ergänzung zum Index-Score verwendet, um Diskrepanzen zwischen "objektiver" und subjektiver Gesundheitsbewertung zu identifizieren.</p>
 
 <p>Detaillierte Score-Definitionen finden Sie auf der Seite <a href="eq-5d-5l-scores.html">EQ-5D-5L Scores</a>.</p>
 
@@ -454,7 +448,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

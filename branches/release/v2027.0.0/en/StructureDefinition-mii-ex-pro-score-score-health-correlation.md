@@ -8,7 +8,7 @@ An extension stating the direction in which a score is to be interpreted — whe
 
 **Examples**
 
-For the PHQ-9 the “healthy” end of the scale is 0 points and the “pathological” end is 27, so the PHQ-9 score carries `decrease` — a rising score indicates declining health or quality of life.
+For the PHQ-9 the "healthy" end of the scale is 0 points and the "pathological" end is 27, so the PHQ-9 score carries `decrease` — a rising score indicates declining health or quality of life.
 
 The EORTC QLQ-C30 has both function and symptom scales. On the function scales high values correspond to high physiological function, so those scales carry `increase` — a rising score indicates better health or function.
 
@@ -44,7 +44,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-pro-score-
   "name" : "MII_EX_PRO_Score_Score_Health_Correlation",
   "title" : "MII Ex PRO Score Score Health Correlation",
   "status" : "active",
-  "date" : "2026-12-28T15:09:37+00:00",
+  "date" : "2026-12-28T16:41:32+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

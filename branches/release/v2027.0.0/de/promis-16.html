@@ -327,11 +327,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#übersicht" id="markdown-toc-übersicht">Übersicht</a></li>
   <li><a href="#abgedeckte-domänen" id="markdown-toc-abgedeckte-domänen">Abgedeckte Domänen</a></li>
-  <li><a href="#technische-details" id="markdown-toc-technische-details">Technische Details</a>    <ul>
-      <li><a href="#questionnaire-resource" id="markdown-toc-questionnaire-resource">Questionnaire Resource</a></li>
-      <li><a href="#score-berechnung-in-dieser-version-nicht-implementiert" id="markdown-toc-score-berechnung-in-dieser-version-nicht-implementiert">Score-Berechnung (in dieser Version nicht implementiert)</a></li>
-    </ul>
-  </li>
+  <li><a href="#technische-details" id="markdown-toc-technische-details">Technische Details</a></li>
   <li><a href="#sprachunterstützung" id="markdown-toc-sprachunterstützung">Sprachunterstützung</a></li>
   <li><a href="#implementierungsstand" id="markdown-toc-implementierungsstand">Implementierungsstand</a></li>
   <li><a href="#item-überlapp-mit-promis-29--cog-fn-sf-4a" id="markdown-toc-item-überlapp-mit-promis-29--cog-fn-sf-4a">Item-Überlapp mit PROMIS-29 / Cog Fn SF 4a</a></li>
@@ -423,7 +419,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="score-berechnung-in-dieser-version-nicht-implementiert">Score-Berechnung (in dieser Version nicht implementiert)</h4>
 
-<p>PROMIS-16 ist eigentlich <strong>“PROMIS-16 Profile v2.1 (PROPr)”</strong> und ist auf die Berechnung des <strong>PROMIS-Präferenz-Scores (PROPr)</strong> ausgelegt — eines einzelnen Utility-Scores (analog zum EQ-5D-Index), der für vergleichende Wirksamkeits- und Kosten-Nutzen-Analysen verwendet wird. Die vollständige Score-Berechnung erfolgt in 3 Stufen:</p>
+<p>PROMIS-16 ist eigentlich <strong>"PROMIS-16 Profile v2.1 (PROPr)"</strong> und ist auf die Berechnung des <strong>PROMIS-Präferenz-Scores (PROPr)</strong> ausgelegt — eines einzelnen Utility-Scores (analog zum EQ-5D-Index), der für vergleichende Wirksamkeits- und Kosten-Nutzen-Analysen verwendet wird. Die vollständige Score-Berechnung erfolgt in 3 Stufen:</p>
 
 <ol>
   <li><strong>8 Domänen-T-Scores</strong> — je Domäne aus einem 5×5-Antwortmusterraster (25 Kombinationen, Pattern-Lookup nach Edelen et al. 2024 Supplement S4)</li>
@@ -444,7 +440,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="implementierungsstand">Implementierungsstand</h3>
 
-<p>Alle 16 Items sind in <code class="language-plaintext highlighter-rouge">input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh</code> mit den offiziellen Wordings aus dem PHO PDF “PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024” implementiert. Die Wordings wurden automatisiert gegen das PCOR-MII Master Item-Level Dictionary verifiziert (<code class="language-plaintext highlighter-rouge">MATCH=15, DIFF=0</code>).</p>
+<p>Alle 16 Items sind in <code class="language-plaintext highlighter-rouge">input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh</code> mit den offiziellen Wordings aus dem PHO PDF "PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024" implementiert. Die Wordings wurden automatisiert gegen das PCOR-MII Master Item-Level Dictionary verifiziert (<code class="language-plaintext highlighter-rouge">MATCH=15, DIFF=0</code>).</p>
 
 <p>Die fünf PROMIS-16-spezifischen LOINC-Codes (Sleep25, Sleep90, SRPPER31-CaPS, PC27r, PC-CaPS3r) sind im FSH-File als TODO markiert — sie müssen noch gegen die offizielle LOINC-Liste verifiziert werden, sobald die PROMIS-16 Panel-Codes in LOINC publiziert sind.</p>
 
@@ -612,7 +608,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

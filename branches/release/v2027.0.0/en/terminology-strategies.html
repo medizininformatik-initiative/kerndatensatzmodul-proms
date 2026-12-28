@@ -319,41 +319,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#overview-of-terminology-approaches" id="markdown-toc-overview-of-terminology-approaches">Overview of Terminology Approaches</a></li>
-  <li><a href="#strategic-decision-criteria" id="markdown-toc-strategic-decision-criteria">Strategic Decision Criteria</a>    <ul>
-      <li><a href="#using-inline-answeroption" id="markdown-toc-using-inline-answeroption">Using Inline answerOption</a>        <ul>
-          <li><a href="#available-international-standards" id="markdown-toc-available-international-standards">Available International Standards</a></li>
-          <li><a href="#simple-static-answer-lists" id="markdown-toc-simple-static-answer-lists">Simple, Static Answer Lists</a></li>
-          <li><a href="#extensive-metadata-per-answer-option" id="markdown-toc-extensive-metadata-per-answer-option">Extensive Metadata per Answer Option</a></li>
-        </ul>
-      </li>
-      <li><a href="#using-answervalueset-with-mii-codesystem" id="markdown-toc-using-answervalueset-with-mii-codesystem">Using answerValueSet with MII CodeSystem</a>        <ul>
-          <li><a href="#multiple-answer-format-variants" id="markdown-toc-multiple-answer-format-variants">Multiple Answer Format Variants</a></li>
-          <li><a href="#reuse-across-questionnaires" id="markdown-toc-reuse-across-questionnaires">Reuse Across Questionnaires</a></li>
-          <li><a href="#complex-scoring-requirements" id="markdown-toc-complex-scoring-requirements">Complex Scoring Requirements</a></li>
-          <li><a href="#questionnaire-capabilities-based-decisions" id="markdown-toc-questionnaire-capabilities-based-decisions">Questionnaire Capabilities-Based Decisions</a></li>
-          <li><a href="#mii-terminology-strategy" id="markdown-toc-mii-terminology-strategy">MII Terminology Strategy</a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
+  <li><a href="#strategic-decision-criteria" id="markdown-toc-strategic-decision-criteria">Strategic Decision Criteria</a></li>
   <li><a href="#decision-matrix" id="markdown-toc-decision-matrix">Decision Matrix</a></li>
   <li><a href="#visual-overview" id="markdown-toc-visual-overview">Visual Overview</a></li>
-  <li><a href="#implementation-examples" id="markdown-toc-implementation-examples">Implementation Examples</a>    <ul>
-      <li><a href="#example-1-phq-9-loinc--inline" id="markdown-toc-example-1-phq-9-loinc--inline">Example 1: PHQ-9 (LOINC + Inline)</a></li>
-      <li><a href="#example-2-bdi-ii-mii-codesystem--valueset" id="markdown-toc-example-2-bdi-ii-mii-codesystem--valueset">Example 2: BDI-II (MII CodeSystem + ValueSet)</a></li>
-      <li><a href="#example-3-eq-5d-5l-simple-inline" id="markdown-toc-example-3-eq-5d-5l-simple-inline">Example 3: EQ-5D-5L (Simple Inline)</a></li>
-    </ul>
-  </li>
-  <li><a href="#calculated-expressions-and-weight-functions" id="markdown-toc-calculated-expressions-and-weight-functions">Calculated Expressions and .weight() Functions</a>    <ul>
-      <li><a href="#with-inline-answeroption" id="markdown-toc-with-inline-answeroption">With Inline answerOption:</a></li>
-      <li><a href="#with-codesystem--valueset" id="markdown-toc-with-codesystem--valueset">With CodeSystem + ValueSet:</a></li>
-    </ul>
-  </li>
-  <li><a href="#governance-and-lifecycle-management" id="markdown-toc-governance-and-lifecycle-management">Governance and Lifecycle Management</a>    <ul>
-      <li><a href="#mii-terminology" id="markdown-toc-mii-terminology">MII Terminology</a></li>
-      <li><a href="#international-standards-integration" id="markdown-toc-international-standards-integration">International Standards Integration</a></li>
-    </ul>
-  </li>
+  <li><a href="#implementation-examples" id="markdown-toc-implementation-examples">Implementation Examples</a></li>
+  <li><a href="#calculated-expressions-and-weight-functions" id="markdown-toc-calculated-expressions-and-weight-functions">Calculated Expressions and .weight() Functions</a></li>
+  <li><a href="#governance-and-lifecycle-management" id="markdown-toc-governance-and-lifecycle-management">Governance and Lifecycle Management</a></li>
   <li><a href="#conclusion" id="markdown-toc-conclusion">Conclusion</a></li>
 </ul>
 
@@ -640,7 +611,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
 
 <p>The choice of terminology strategy is a <strong>strategic architectural decision</strong> that significantly impacts the long-term maintainability, interoperability, and scalability of PRO implementations.</p>
 
-<p><strong>Guiding principle</strong>: “International standards first, MII terminology where necessary, simple inline where appropriate”</p>
+<p><strong>Guiding principle</strong>: "International standards first, MII terminology where necessary, simple inline where appropriate"</p>
 
 <p>This strategy enables leveraging the advantages of international interoperability while simultaneously addressing the specific requirements of the German healthcare system.</p>
 
@@ -672,7 +643,7 @@ ValueSet: MII_VS_PRO_BDI_BDI2_AnswerListShort
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

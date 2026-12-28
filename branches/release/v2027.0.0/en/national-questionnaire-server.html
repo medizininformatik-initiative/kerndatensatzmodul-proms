@@ -324,21 +324,21 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#architecture-sketch--and-a-working-prototype-pair" id="markdown-toc-architecture-sketch--and-a-working-prototype-pair">Architecture sketch — and a working prototype pair</a></li>
   <li><a href="#why-a-terminology-server-does-not-fill-this-role" id="markdown-toc-why-a-terminology-server-does-not-fill-this-role">Why a terminology server does not fill this role</a></li>
   <li><a href="#open-decisions" id="markdown-toc-open-decisions">Open decisions</a></li>
-  <li><a href="#where-this-pages-claims-come-from" id="markdown-toc-where-this-pages-claims-come-from">Where this page’s claims come from</a></li>
+  <li><a href="#where-this-pages-claims-come-from" id="markdown-toc-where-this-pages-claims-come-from">Where this page's claims come from</a></li>
 </ul>
 
 </div>
 <blockquote>
-  <p><strong>Status:</strong> concept for the 2027 work programme. Nothing on this page is implemented; it describes the target picture the module’s architecture is being built towards, and the decisions still open.</p>
+  <p><strong>Status:</strong> concept for the 2027 work programme. Nothing on this page is implemented; it describes the target picture the module's architecture is being built towards, and the decisions still open.</p>
 </blockquote>
 
 <h3 id="the-problem">The problem</h3>
 
-<p>Today the module’s instruments reach implementers exclusively <strong>at build time</strong>, as a versioned FHIR package. That is right for validation and reproducibility — and structurally too slow for everything else: a corrected item wording, a newly licensed instrument or an updated answer scale reaches a renderer only after the site’s next package upgrade. Every site resolves licences separately, every ePRO system caches its own copies, and nobody can say which questionnaire version is actually in use where. The questionnaire catalogue (CodeSystem <code class="language-plaintext highlighter-rouge">mii-cs-pro-questionnaire-catalogue</code>) names the instruments — but a name registry is not a distribution channel.</p>
+<p>Today the module's instruments reach implementers exclusively <strong>at build time</strong>, as a versioned FHIR package. That is right for validation and reproducibility — and structurally too slow for everything else: a corrected item wording, a newly licensed instrument or an updated answer scale reaches a renderer only after the site's next package upgrade. Every site resolves licences separately, every ePRO system caches its own copies, and nobody can say which questionnaire version is actually in use where. The questionnaire catalogue (CodeSystem <code class="language-plaintext highlighter-rouge">mii-cs-pro-questionnaire-catalogue</code>) names the instruments — but a name registry is not a distribution channel.</p>
 
 <h3 id="the-concept">The concept</h3>
 
-<p>A <strong>national questionnaire server</strong>: one FHIR endpoint, analogous in role to the central terminology server, hosting the module’s <em>definitional</em> resources at runtime —</p>
+<p>A <strong>national questionnaire server</strong>: one FHIR endpoint, analogous in role to the central terminology server, hosting the module's <em>definitional</em> resources at runtime —</p>
 
 <table>
   <thead>
@@ -371,7 +371,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<p>Clients resolve by <strong>canonical URL and version</strong> (<code class="language-plaintext highlighter-rouge">Questionnaire?url=…&amp;version=…</code>), discover by catalogue code and by capability — the module’s SearchParameters (e.g. <code class="language-plaintext highlighter-rouge">mii-sp-pro-questionnaire-capabilities</code>) exist precisely for this — and always get the current published state. The package does not go away: it stays the <strong>reproducible snapshot</strong> for validation and archival; the server is the <strong>living distribution</strong>.</p>
+<p>Clients resolve by <strong>canonical URL and version</strong> (<code class="language-plaintext highlighter-rouge">Questionnaire?url=…&amp;version=…</code>), discover by catalogue code and by capability — the module's SearchParameters (e.g. <code class="language-plaintext highlighter-rouge">mii-sp-pro-questionnaire-capabilities</code>) exist precisely for this — and always get the current published state. The package does not go away: it stays the <strong>reproducible snapshot</strong> for validation and archival; the server is the <strong>living distribution</strong>.</p>
 
 <h3 id="what-a-central-server-makes-possible">What a central server makes possible</h3>
 
@@ -380,7 +380,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Licence enforcement at the source.</strong> Tier-B/C instruments (metadata-only, licensed) can be served access-controlled: metadata public, item texts behind an authorisation the licence holder grants — enforced once, centrally, instead of hoped-for at every site. The WHODAS and BDI-II situations are the concrete drivers.</li>
   <li><strong>A home for the scoring service.</strong> Channel B (<code class="language-plaintext highlighter-rouge">Library/$evaluate</code>) wants to live where the Libraries live; co-locating turns the server from a file store into the <strong>authoritative scoring endpoint</strong>.</li>
   <li><strong>The CAT perspective.</strong> <a href="cat.html">Computer-adaptive testing</a> needs a server holding item banks and IRT parameters and answering <code class="language-plaintext highlighter-rouge">$next-question</code> — the same infrastructure, one capability further.</li>
-  <li><strong>Deployment transparency.</strong> Version-resolved retrieval makes “which version is in the field” an answerable question — the precondition for managed linkId migrations like the PHQ-9 one.</li>
+  <li><strong>Deployment transparency.</strong> Version-resolved retrieval makes "which version is in the field" an answerable question — the precondition for managed linkId migrations like the PHQ-9 one.</li>
 </ol>
 
 <h3 id="architecture-sketch--and-a-working-prototype-pair">Architecture sketch — and a working prototype pair</h3>
@@ -435,7 +435,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Offline capture:</strong> ePRO apps need a defined caching contract (how long may a fetched questionnaire be used before re-resolution?).</li>
 </ul>
 
-<h3 id="where-this-pages-claims-come-from">Where this page’s claims come from</h3>
+<h3 id="where-this-pages-claims-come-from">Where this page's claims come from</h3>
 
 <p>The building blocks named here exist in the module today: the catalogue CodeSystem, the capability SearchParameters, versioned canonicals throughout, CQL libraries for EQ-5D/PHQ-9/PRO-CTCAE, and the three-channel scoring architecture the server would slot into. What does not exist is the server itself — hence: concept, 2027.</p>
 
@@ -467,7 +467,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

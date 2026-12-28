@@ -366,7 +366,7 @@ Ergebnis: CDS Cards / PlanDefinition ($apply) → CarePlan, ServiceRequest, Task
 <ul>
   <li><code class="language-plaintext highlighter-rouge">quantitativeDetails</code> legt Einheit und Wertebereich fest,</li>
   <li><code class="language-plaintext highlighter-rouge">qualifiedInterval</code> trägt die publizierten Cut-offs und Schweregrade (z. B. PHQ-9: 5/10/15/20; GAD-7: 5/10/15), jeweils mit <code class="language-plaintext highlighter-rouge">context</code> (Kategorie) und <code class="language-plaintext highlighter-rouge">appliesTo</code>/<code class="language-plaintext highlighter-rouge">age</code> (Population),</li>
-  <li>die <a href="StructureDefinition-mii-ex-pro-score-score-health-correlation.html">Score-Health-Correlation-Extension</a> sagt dem Service, <strong>welche Richtung schlecht ist</strong> — ohne sie ist „Score um 10 gestiegen” nicht interpretierbar (EORTC-Funktionsskalen steigen mit der Gesundheit, Symptomskalen mit der Last).</li>
+  <li>die <a href="StructureDefinition-mii-ex-pro-score-score-health-correlation.html">Score-Health-Correlation-Extension</a> sagt dem Service, <strong>welche Richtung schlecht ist</strong> — ohne sie ist „Score um 10 gestiegen" nicht interpretierbar (EORTC-Funktionsskalen steigen mit der Gesundheit, Symptomskalen mit der Last).</li>
 </ul>
 
 <p>Ein CDS-Service braucht damit kein einprogrammiertes Instrumentenwissen: Er löst die <code class="language-plaintext highlighter-rouge">instantiates</code>-Referenz der Observation zur ObservationDefinition auf und wertet die dort gefundenen Intervalle aus. Neues Instrument, derselbe Service.</p>
@@ -376,8 +376,8 @@ Ergebnis: CDS Cards / PlanDefinition ($apply) → CarePlan, ServiceRequest, Task
 <p>Das Vergleichsergebnis soll nicht in einem proprietären Alarm verschwinden. Zwei komplementäre Formen:</p>
 
 <ul>
-  <li><strong>CDS Cards</strong> (die CDS-Hooks-Antwort) für den interaktiven Moment: „PHQ-9 = 18, Stufe <em>mittelschwer bis schwer</em>; Vorschlag: …” — angezeigt im Primärsystem am Ort der Versorgung.</li>
-  <li><strong>PlanDefinition / ActivityDefinition</strong> für das stehende Wissen: Die Regel „PHQ-9 ≥ 15 → psychiatrische Abklärung empfehlen” lebt als PlanDefinition; <code class="language-plaintext highlighter-rouge">$apply</code> instanziiert sie für die konkrete Patientin in einen <strong>CarePlan</strong>, <strong>ServiceRequest</strong> oder <strong>Task</strong>. So bleibt die Empfehlung selbst versionierbar, reviewbar und — wie alles hier — eine gewöhnliche FHIR-Ressource.</li>
+  <li><strong>CDS Cards</strong> (die CDS-Hooks-Antwort) für den interaktiven Moment: „PHQ-9 = 18, Stufe <em>mittelschwer bis schwer</em>; Vorschlag: …" — angezeigt im Primärsystem am Ort der Versorgung.</li>
+  <li><strong>PlanDefinition / ActivityDefinition</strong> für das stehende Wissen: Die Regel „PHQ-9 ≥ 15 → psychiatrische Abklärung empfehlen" lebt als PlanDefinition; <code class="language-plaintext highlighter-rouge">$apply</code> instanziiert sie für die konkrete Patientin in einen <strong>CarePlan</strong>, <strong>ServiceRequest</strong> oder <strong>Task</strong>. So bleibt die Empfehlung selbst versionierbar, reviewbar und — wie alles hier — eine gewöhnliche FHIR-Ressource.</li>
 </ul>
 
 <p>Longitudinale Metriken (Änderungsscores, Reliable-Change-Indizes, MID/MCID-Überschreitung) folgen demselben Muster: Das Vergleichswissen erweitert die ObservationDefinition-Seite, die Berechnung liegt in CQL, das Ergebnis ist wieder eine Observation oder eine Card.</p>
@@ -427,7 +427,7 @@ Ergebnis: CDS Cards / PlanDefinition ($apply) → CarePlan, ServiceRequest, Task
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

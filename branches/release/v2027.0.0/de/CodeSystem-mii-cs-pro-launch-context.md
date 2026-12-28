@@ -25,7 +25,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "title" : "MII CS PRO Launch Context",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-28T15:09:37+00:00",
+  "date" : "2026-12-28T16:41:32+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -194,8 +194,8 @@ For every mapping, document:
 
 #### Scientific Publications
 
-* Choi et al. (2014): “Establishing a common metric for depressive symptoms”
-* Schalet et al. (2015): “Linking scores with patient-reported health outcome instruments”
+* Choi et al. (2014): "Establishing a common metric for depressive symptoms"
+* Schalet et al. (2015): "Linking scores with patient-reported health outcome instruments"
 
 #### Related Documentation
 

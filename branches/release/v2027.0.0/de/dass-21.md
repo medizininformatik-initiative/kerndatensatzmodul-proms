@@ -147,9 +147,9 @@ Automatische Score-Berechnung über FHIR-Variablen und SDC `calculatedExpression
 
 #### Interne Konsistenz
 
-* **Depression**: Cronbach’s alpha = 0.88 (deutsche Version, Nilges & Essau 2015)
-* **Angst**: Cronbach’s alpha = 0.76
-* **Stress**: Cronbach’s alpha = 0.86
+* **Depression**: Cronbach's alpha = 0.88 (deutsche Version, Nilges & Essau 2015)
+* **Angst**: Cronbach's alpha = 0.76
+* **Stress**: Cronbach's alpha = 0.86
 
 #### Faktorenstruktur
 

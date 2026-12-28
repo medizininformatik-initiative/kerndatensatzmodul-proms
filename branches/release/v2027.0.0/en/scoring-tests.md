@@ -18,7 +18,7 @@ Each scenario ships as a conformant example `QuestionnaireResponse` (`promis29-*
 
 ### Running the TestScripts yourself
 
-The TestScripts run on [AEGIS Touchstone](https://touchstone.aegis.net/) or the open-source [fhir-crucible/testscript-engine](https://github.com/fhir-crucible/testscript-engine). `scripts/assemble-testscript-rundir.mjs` builds the engine’s run directory from the published artefacts (it rewrites fixture references to files and synthesizes the `$extract` tests, whose `Parameters` wrapper is deliberately not an IG artefact). Target requirements: a FHIR R4 server with the PROMIS-29 questionnaire loaded; SDC `$extract` for the extraction tests; LOINC-capable terminology for the terminology TestScript. German display validation (`displayLanguage=de`) will follow with the planned CodeSystem supplement.
+The TestScripts run on [AEGIS Touchstone](https://touchstone.aegis.net/) or the open-source [fhir-crucible/testscript-engine](https://github.com/fhir-crucible/testscript-engine). `scripts/assemble-testscript-rundir.mjs` builds the engine's run directory from the published artefacts (it rewrites fixture references to files and synthesizes the `$extract` tests, whose `Parameters` wrapper is deliberately not an IG artefact). Target requirements: a FHIR R4 server with the PROMIS-29 questionnaire loaded; SDC `$extract` for the extraction tests; LOINC-capable terminology for the terminology TestScript. German display validation (`displayLanguage=de`) will follow with the planned CodeSystem supplement.
 
 The generators and sources are documented in the script headers (`scripts/generate-promis29-testscripts.py`).
 

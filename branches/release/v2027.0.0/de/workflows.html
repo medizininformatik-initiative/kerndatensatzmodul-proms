@@ -326,29 +326,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#capabilities" id="markdown-toc-capabilities">Capabilities</a></li>
-  <li><a href="#workflow-patterns" id="markdown-toc-workflow-patterns">Workflow-Patterns</a>    <ul>
-      <li><a href="#standard-workflow" id="markdown-toc-standard-workflow">Standard Workflow</a></li>
-      <li><a href="#workflow-pattern-1-direkte-erfassung-mit-echtzeit-berechnung" id="markdown-toc-workflow-pattern-1-direkte-erfassung-mit-echtzeit-berechnung">Workflow-Pattern 1: Direkte Erfassung mit Echtzeit-Berechnung</a></li>
-      <li><a href="#workflow-pattern-2-mobile-erfassung-mit-server-berechnung" id="markdown-toc-workflow-pattern-2-mobile-erfassung-mit-server-berechnung">Workflow-Pattern 2: Mobile Erfassung mit Server-Berechnung</a></li>
-      <li><a href="#workflow-pattern-3-historische-neuberechnung" id="markdown-toc-workflow-pattern-3-historische-neuberechnung">Workflow-Pattern 3: Historische Neuberechnung</a></li>
-      <li><a href="#workflow-pattern-4-klinische-ergebnisansicht" id="markdown-toc-workflow-pattern-4-klinische-ergebnisansicht">Workflow-Pattern 4: Klinische Ergebnisansicht</a></li>
-      <li><a href="#workflow-pattern-5-reine-datenerfassung" id="markdown-toc-workflow-pattern-5-reine-datenerfassung">Workflow-Pattern 5: Reine Datenerfassung</a></li>
-    </ul>
-  </li>
+  <li><a href="#workflow-patterns" id="markdown-toc-workflow-patterns">Workflow-Patterns</a></li>
   <li><a href="#score-repräsentation" id="markdown-toc-score-repräsentation">Score-Repräsentation</a></li>
   <li><a href="#collection-context" id="markdown-toc-collection-context">Erhebungskontext</a></li>
-  <li><a href="#implementierungsmuster" id="markdown-toc-implementierungsmuster">Implementierungsmuster</a>    <ul>
-      <li><a href="#calculated-expressions" id="markdown-toc-calculated-expressions">Calculated Expressions</a></li>
-      <li><a href="#initial-expressions-für-populatable" id="markdown-toc-initial-expressions-für-populatable">Initial Expressions für Populatable</a></li>
-      <li><a href="#extraction-zu-observations" id="markdown-toc-extraction-zu-observations">Extraction zu Observations</a></li>
-    </ul>
-  </li>
-  <li><a href="#best-practices" id="markdown-toc-best-practices">Best Practices</a>    <ul>
-      <li><a href="#capability-auswahl" id="markdown-toc-capability-auswahl">Capability-Auswahl</a></li>
-      <li><a href="#performance-überlegungen" id="markdown-toc-performance-überlegungen">Performance-Überlegungen</a></li>
-      <li><a href="#fehlerbehandlung" id="markdown-toc-fehlerbehandlung">Fehlerbehandlung</a></li>
-    </ul>
-  </li>
+  <li><a href="#implementierungsmuster" id="markdown-toc-implementierungsmuster">Implementierungsmuster</a></li>
+  <li><a href="#best-practices" id="markdown-toc-best-practices">Best Practices</a></li>
 </ul>
 
 </div>
@@ -613,7 +595,7 @@ erhoben wurde.</p>
   <li>Der Formular-Filler oder das anfordernde System setzt den Kontext aus dem
 Launch-Context bzw. aus <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.basedOn</code> (CarePlan /
 ServiceRequest), nie die Patientin oder der Patient. Gemeint ist nicht das
-Zeitfenster im Instrument („in den letzten zwei Wochen”).</li>
+Zeitfenster im Instrument („in den letzten zwei Wochen").</li>
   <li>Score-Observations übernehmen den Wert der QuestionnaireResponse, aus der sie
 abgeleitet sind (<code class="language-plaintext highlighter-rouge">derivedFrom</code>); eine Messreihe lässt sich so allein über
 Observations abfragen.</li>
@@ -733,7 +715,7 @@ iif(%sourceResponse.exists(), %sourceResponse.item.where(linkId='q1').answer.val
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

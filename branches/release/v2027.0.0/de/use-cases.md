@@ -80,7 +80,7 @@ Frau Dirsch vom Datenintegrationszentrum harmonisiert diese heterogenen Datenque
 
 ### Use Case 3: Standortübergreifende Harmonisierung
 
-Dr. Schmidt betreut ein Verbundprojekt “Depressive Erkrankungen und Burnout im Home-Office”. Alle beteiligten Krankenhäuser nutzen den PHQ-9, aber mit unterschiedlichen ePROM-Systemen.
+Dr. Schmidt betreut ein Verbundprojekt "Depressive Erkrankungen und Burnout im Home-Office". Alle beteiligten Krankenhäuser nutzen den PHQ-9, aber mit unterschiedlichen ePROM-Systemen.
 
 Die Harmonisierung erfolgt über die Datenintegrationszentren mit standardisierten FHIR-Profilen.
 

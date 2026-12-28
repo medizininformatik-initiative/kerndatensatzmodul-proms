@@ -325,39 +325,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#aktuelle-implementierung-kommentierungsversion-2026" id="markdown-toc-aktuelle-implementierung-kommentierungsversion-2026">Aktuelle Implementierung (Kommentierungsversion 2026)</a>    <ul>
-      <li><a href="#bereits-implementierte-pro-instrumente" id="markdown-toc-bereits-implementierte-pro-instrumente">Bereits implementierte PRO-Instrumente</a></li>
-      <li><a href="#metadata-only-referenzen-lizenzeinschränkungen" id="markdown-toc-metadata-only-referenzen-lizenzeinschränkungen">Metadata-Only Referenzen (Lizenzeinschränkungen)</a></li>
-    </ul>
-  </li>
-  <li><a href="#zukünftige-entwicklungen" id="markdown-toc-zukünftige-entwicklungen">Zukünftige Entwicklungen</a>    <ul>
-      <li><a href="#2026--phase-1-cql-integration-und-abgeleitete-metriken" id="markdown-toc-2026--phase-1-cql-integration-und-abgeleitete-metriken">2026 – Phase 1: CQL-Integration und Abgeleitete Metriken</a>        <ul>
-          <li><a href="#cql-basierte-score-berechnung" id="markdown-toc-cql-basierte-score-berechnung">CQL-basierte Score-Berechnung</a></li>
-          <li><a href="#abgeleitete-metriken" id="markdown-toc-abgeleitete-metriken">Abgeleitete Metriken</a></li>
-          <li><a href="#cross-instrument-score-mapping" id="markdown-toc-cross-instrument-score-mapping">Cross-Instrument Score Mapping</a></li>
-        </ul>
-      </li>
-      <li><a href="#2026--phase-2-sdc-stu4-features-nach-ballotierung" id="markdown-toc-2026--phase-2-sdc-stu4-features-nach-ballotierung">2026 – Phase 2: SDC STU4 Features (nach Ballotierung)</a>        <ul>
-          <li><a href="#migration-zu-sdc-stu4" id="markdown-toc-migration-zu-sdc-stu4">Migration zu SDC STU4</a></li>
-        </ul>
-      </li>
-      <li><a href="#2027--phase-3-item-basierte-architektur" id="markdown-toc-2027--phase-3-item-basierte-architektur">2027 – Phase 3: Item-basierte Architektur</a>        <ul>
-          <li><a href="#item-bank-management" id="markdown-toc-item-bank-management">Item Bank Management</a></li>
-          <li><a href="#advanced-sdc-capabilities" id="markdown-toc-advanced-sdc-capabilities">Advanced SDC Capabilities</a></li>
-          <li><a href="#modular-questionnaire-design" id="markdown-toc-modular-questionnaire-design">Modular Questionnaire Design</a></li>
-          <li><a href="#computer-adaptive-testing-cat" id="markdown-toc-computer-adaptive-testing-cat">Computer Adaptive Testing (CAT)</a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li><a href="#voraussetzungen-für-bearbeitung" id="markdown-toc-voraussetzungen-für-bearbeitung">Voraussetzungen für Bearbeitung</a>    <ul>
-      <li><a href="#für-jedes-neue-pro-instrument" id="markdown-toc-für-jedes-neue-pro-instrument">Für jedes neue PRO-Instrument</a></li>
-    </ul>
-  </li>
+  <li><a href="#aktuelle-implementierung-kommentierungsversion-2026" id="markdown-toc-aktuelle-implementierung-kommentierungsversion-2026">Aktuelle Implementierung (Kommentierungsversion 2026)</a></li>
+  <li><a href="#zukünftige-entwicklungen" id="markdown-toc-zukünftige-entwicklungen">Zukünftige Entwicklungen</a></li>
+  <li><a href="#voraussetzungen-für-bearbeitung" id="markdown-toc-voraussetzungen-für-bearbeitung">Voraussetzungen für Bearbeitung</a></li>
 </ul>
 
 </div>
-<p>Das Modul “PROs, PROMs und abgeleitete Metriken” der Medizininformatik-Initiative standardisiert die Erfassung und Auswertung von patientenberichteten Gesundheitsdaten (Patient-Reported Outcomes) durch FHIR-basierte Spezifikationen. Es werden Vorgaben zur Fragebogengestaltung im Hinblick auf verschiedene Anwendungsfelder gemacht (Darstellung, Erfassung, Berechnung, Umwandlung von Fragebogeninhalten in andere FHIR-Ressourcen). Außerdem werden häufig genutzte validierte Fragebögen wie PHQ-9, PROMIS-29, EQ-5D-5L und EORTC QLQ-C30 zentral zur Nutzung für die Datenerfassung oder als gemeinsames Harmonisierungsmapping bereitgestellt, sowie Strategien zur instrumentenunabhängigen Sekundärdatennutzung erläutert.</p>
+<p>Das Modul "PROs, PROMs und abgeleitete Metriken" der Medizininformatik-Initiative standardisiert die Erfassung und Auswertung von patientenberichteten Gesundheitsdaten (Patient-Reported Outcomes) durch FHIR-basierte Spezifikationen. Es werden Vorgaben zur Fragebogengestaltung im Hinblick auf verschiedene Anwendungsfelder gemacht (Darstellung, Erfassung, Berechnung, Umwandlung von Fragebogeninhalten in andere FHIR-Ressourcen). Außerdem werden häufig genutzte validierte Fragebögen wie PHQ-9, PROMIS-29, EQ-5D-5L und EORTC QLQ-C30 zentral zur Nutzung für die Datenerfassung oder als gemeinsames Harmonisierungsmapping bereitgestellt, sowie Strategien zur instrumentenunabhängigen Sekundärdatennutzung erläutert.</p>
 
 <h3 id="aktuelle-implementierung-kommentierungsversion-2026">Aktuelle Implementierung (Kommentierungsversion 2026)</h3>
 
@@ -511,7 +485,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

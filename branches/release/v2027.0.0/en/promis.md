@@ -22,7 +22,7 @@ Multi-domain instrument for assessing health-related quality of life across 7 do
 
 #### PROMIS-33 (PROMIS-29 + Cognitive Function SF 4a)
 
-Eight-domain profile for the PCOR-MII site variant “PROMIS SF 4a, 8 domains”: PROMIS-29 plus the Cognitive Function Short Form 4a. Implemented as the module’s first **modular questionnaire** (SDC Modular Forms) — a modular root references the two existing questionnaires, the assembled form `mii-qst-pro-promis-33` inlines their 33 items without duplicating any content.
+Eight-domain profile for the PCOR-MII site variant "PROMIS SF 4a, 8 domains": PROMIS-29 plus the Cognitive Function Short Form 4a. Implemented as the module's first **modular questionnaire** (SDC Modular Forms) — a modular root references the two existing questionnaires, the assembled form `mii-qst-pro-promis-33` inlines their 33 items without duplicating any content.
 
 **–> [Detailed documentation](promis-33.md)**
 
@@ -44,5 +44,5 @@ Exemplary single-domain instrument for the physical function domain. Planned as 
 
 #### Licensing & Copyright
 
-PROMIS instruments are free to use, but their use requires a usage agreement with the rights holders. Distribution is organised regionally: for projects in the DACH region, the **CPCOR (Charité)** — the PROMIS National Center Germany — distributes the validated German instruments; multinational projects obtain instruments through **HealthMeasures**. The attribution in this module is layered accordingly: the MII owns the FHIR structures, the PROMIS Health Organization owns the item wordings, the German translations come from the PCOR-MII master files, and the LOINC codes follow LOINC’s terms of use. The module ships the items with this layered attribution; adopters running PROMIS instruments productively conclude the usage agreement themselves.
+PROMIS instruments are free to use, but their use requires a usage agreement with the rights holders. Distribution is organised regionally: for projects in the DACH region, the **CPCOR (Charité)** — the PROMIS National Center Germany — distributes the validated German instruments; multinational projects obtain instruments through **HealthMeasures**. The attribution in this module is layered accordingly: the MII owns the FHIR structures, the PROMIS Health Organization owns the item wordings, the German translations come from the PCOR-MII master files, and the LOINC codes follow LOINC's terms of use. The module ships the items with this layered attribution; adopters running PROMIS instruments productively conclude the usage agreement themselves.
 

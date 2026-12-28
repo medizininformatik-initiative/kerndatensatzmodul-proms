@@ -319,23 +319,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
-  <li><a href="#domains-and-short-forms" id="markdown-toc-domains-and-short-forms">Domains and short forms</a>    <ul>
-      <li><a href="#loinc-coding-rule-for-the-scores" id="markdown-toc-loinc-coding-rule-for-the-scores">LOINC coding rule for the scores</a></li>
-    </ul>
-  </li>
-  <li><a href="#technical-details" id="markdown-toc-technical-details">Technical Details</a>    <ul>
-      <li><a href="#questionnaire-resource" id="markdown-toc-questionnaire-resource">Questionnaire Resource</a></li>
-      <li><a href="#score-calculation" id="markdown-toc-score-calculation">Score Calculation</a></li>
-      <li><a href="#two-scoring-channels-fhirpath-and-cql" id="markdown-toc-two-scoring-channels-fhirpath-and-cql">Two scoring channels (FHIRPath and CQL)</a></li>
-    </ul>
-  </li>
+  <li><a href="#domains-and-short-forms" id="markdown-toc-domains-and-short-forms">Domains and short forms</a></li>
+  <li><a href="#technical-details" id="markdown-toc-technical-details">Technical Details</a></li>
   <li><a href="#language-support" id="markdown-toc-language-support">Language Support</a></li>
-  <li><a href="#implementation-notes" id="markdown-toc-implementation-notes">Implementation Notes</a>    <ul>
-      <li><a href="#variable-based-architecture" id="markdown-toc-variable-based-architecture">Variable-based architecture</a></li>
-      <li><a href="#item-identifiers" id="markdown-toc-item-identifiers">Item identifiers</a></li>
-      <li><a href="#known-limitations" id="markdown-toc-known-limitations">Known limitations</a></li>
-    </ul>
-  </li>
+  <li><a href="#implementation-notes" id="markdown-toc-implementation-notes">Implementation Notes</a></li>
   <li><a href="#example-questionnaireresponse" id="markdown-toc-example-questionnaireresponse">Example QuestionnaireResponse</a></li>
   <li><a href="#references" id="markdown-toc-references">References</a></li>
 </ul>
@@ -491,7 +478,7 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
 
 <h4 id="two-scoring-channels-fhirpath-and-cql">Two scoring channels (FHIRPath and CQL)</h4>
 
-<p>PROMIS-29 is the reference implementation of the module’s dual-channel scoring architecture:</p>
+<p>PROMIS-29 is the reference implementation of the module's dual-channel scoring architecture:</p>
 
 <table>
   <thead>
@@ -518,7 +505,7 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
   </tbody>
 </table>
 
-<p>Both channels are <strong>generated from the same two tables</strong> (<code class="language-plaintext highlighter-rouge">scripts/data/promis29-answer-weights.csv</code>, <code class="language-plaintext highlighter-rouge">scripts/data/promis29-t-score-tables.csv</code>), so they cannot drift. The CQL define names are the score item <code class="language-plaintext highlighter-rouge">linkId</code>s (<code class="language-plaintext highlighter-rouge">promis-29-anxiety-tscore</code> …), which lets a server map item to define without parsing expressions. The library accepts the response either as the <code class="language-plaintext highlighter-rouge">Response</code> parameter or, following the SDC retrieve pattern, as the most recent completed QuestionnaireResponse of the instrument in the patient’s data. The 22 scoring scenarios are executed against both channels in CI (<code class="language-plaintext highlighter-rouge">scripts/promis29-scoring.test.mjs</code> with fhirpath.js, <code class="language-plaintext highlighter-rouge">scripts/promis29-cql.test.mjs</code> with cql-execution).</p>
+<p>Both channels are <strong>generated from the same two tables</strong> (<code class="language-plaintext highlighter-rouge">scripts/data/promis29-answer-weights.csv</code>, <code class="language-plaintext highlighter-rouge">scripts/data/promis29-t-score-tables.csv</code>), so they cannot drift. The CQL define names are the score item <code class="language-plaintext highlighter-rouge">linkId</code>s (<code class="language-plaintext highlighter-rouge">promis-29-anxiety-tscore</code> …), which lets a server map item to define without parsing expressions. The library accepts the response either as the <code class="language-plaintext highlighter-rouge">Response</code> parameter or, following the SDC retrieve pattern, as the most recent completed QuestionnaireResponse of the instrument in the patient's data. The 22 scoring scenarios are executed against both channels in CI (<code class="language-plaintext highlighter-rouge">scripts/promis29-scoring.test.mjs</code> with fhirpath.js, <code class="language-plaintext highlighter-rouge">scripts/promis29-cql.test.mjs</code> with cql-execution).</p>
 
 <h3 id="language-support">Language Support</h3>
 
@@ -565,7 +552,7 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
 <h4 id="known-limitations">Known limitations</h4>
 
 <ol>
-  <li><strong>Partial responses</strong>: a domain with a missing item yields its raw sum of the answered items but no T-score. PROMIS’ pro-rating rules for short forms are intentionally not applied; use the item-bank CAT or the CQL channel for imputation strategies.</li>
+  <li><strong>Partial responses</strong>: a domain with a missing item yields its raw sum of the answered items but no T-score. PROMIS' pro-rating rules for short forms are intentionally not applied; use the item-bank CAT or the CQL channel for imputation strategies.</li>
   <li><strong>Group nesting is not optional</strong>: QuestionnaireResponses must keep the domain groups (<code class="language-plaintext highlighter-rouge">PROMIS-29.Anxiety</code> → items), because the score expressions address <code class="language-plaintext highlighter-rouge">item.item</code> and the domain headers carry part of the question meaning.</li>
 </ol>
 
@@ -630,7 +617,7 @@ iif(%resource.item.item.where(linkId.matches('^promis-edanx(01|40|41|53)$')).ans
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

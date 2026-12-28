@@ -6,7 +6,7 @@ Guidance for **vendors of ePRO systems**: patient apps and portals, form rendere
 
 > **Note on status:** the collection lifecycle below (ServiceRequest, Task, Communication) is a **recommended pattern**; the module does not profile these resources. What the module requires is stated as a rule and enforced by the [profiles](profiles.md) for QuestionnaireResponse and score Observation. Feedback on the pattern is welcome.
 
-### Your system’s role
+### Your system's role
 
 | | | | |
 | :--- | :--- | :--- | :--- |
@@ -70,6 +70,6 @@ Task, ServiceRequest and Communication usually stay in the clinical or ePRO syst
 ### Getting the artefacts
 
 * **Package (build time, reproducible):** `fhir install de.medizininformatikinitiative.kerndatensatz.pros@<version>`
-* **Rendered artefacts (human review):** this IG’s [Artifacts](artifacts.md) pages
+* **Rendered artefacts (human review):** this IG's [Artifacts](artifacts.md) pages
 * A runtime distribution channel for questionnaires is on the roadmap: [National questionnaire server](national-questionnaire-server.md).
 

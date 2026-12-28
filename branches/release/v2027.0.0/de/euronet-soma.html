@@ -326,11 +326,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#klinischer-kontext" id="markdown-toc-klinischer-kontext">Klinischer Kontext</a></li>
-  <li><a href="#fhir-implementierung" id="markdown-toc-fhir-implementierung">FHIR-Implementierung</a>    <ul>
-      <li><a href="#questionnaire" id="markdown-toc-questionnaire">Questionnaire</a></li>
-      <li><a href="#score-repräsentation" id="markdown-toc-score-repräsentation">Score-Repräsentation</a></li>
-    </ul>
-  </li>
+  <li><a href="#fhir-implementierung" id="markdown-toc-fhir-implementierung">FHIR-Implementierung</a></li>
   <li><a href="#lizenz" id="markdown-toc-lizenz">Lizenz</a></li>
   <li><a href="#quellen" id="markdown-toc-quellen">Quellen</a></li>
 </ul>
@@ -367,11 +363,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Numerische Modellierung statt kodierter Antworten: <code class="language-plaintext highlighter-rouge">type = #integer</code> mit <code class="language-plaintext highlighter-rouge">minValue</code> 0, <code class="language-plaintext highlighter-rouge">maxValue</code> 10 und <code class="language-plaintext highlighter-rouge">sliderStepValue</code> 1 und dem Item-Control <code class="language-plaintext highlighter-rouge">slider</code> — kein CodeSystem, kein <code class="language-plaintext highlighter-rouge">answerValueSet</code>.</li>
   <li>Die Ankertexte der Skalenenden stehen als eigene <code class="language-plaintext highlighter-rouge">display</code>-Kind-Items mit den Item-Controls <code class="language-plaintext highlighter-rouge">lower</code> und <code class="language-plaintext highlighter-rouge">upper</code>: Ein Slider-Renderer setzt sie an die Skalenenden, und in Renderern ohne Slider-Unterstützung bleiben sie sichtbar.</li>
   <li><code class="language-plaintext highlighter-rouge">observation-extract</code> steht direkt auf den beiden Items (nicht auf einem Score-Item, da keines existiert), sodass jedes Item einzeln als Observation extrahiert wird.</li>
-  <li>Weder LOINC noch SNOMED CT führen passende Codes; die vorhandenen LOINC-Codes zu „somatic symptom” gehören zu anderen Instrumenten und wurden bewusst nicht verwendet. Die Items tragen deshalb die Codes <code class="language-plaintext highlighter-rouge">euronet-soma-intensity</code> und <code class="language-plaintext highlighter-rouge">euronet-soma-interference</code> des MII-Score-Katalogs als <code class="language-plaintext highlighter-rouge">item.code</code>; die Observation-basierte Extraktion übernimmt sie nach <code class="language-plaintext highlighter-rouge">Observation.code</code>.</li>
+  <li>Weder LOINC noch SNOMED CT führen passende Codes; die vorhandenen LOINC-Codes zu „somatic symptom" gehören zu anderen Instrumenten und wurden bewusst nicht verwendet. Die Items tragen deshalb die Codes <code class="language-plaintext highlighter-rouge">euronet-soma-intensity</code> und <code class="language-plaintext highlighter-rouge">euronet-soma-interference</code> des MII-Score-Katalogs als <code class="language-plaintext highlighter-rouge">item.code</code>; die Observation-basierte Extraktion übernimmt sie nach <code class="language-plaintext highlighter-rouge">Observation.code</code>.</li>
 </ul>
 
 <blockquote>
-  <p><strong>Bekannte Abweichung in der Quelldatei:</strong> Das PCOR-MII Item Level Dictionary gibt für beide Items denselben deutschen Ankertext an, während das englische Original je Item unterschiedliche Anker verwendet (Intensität: „No symptoms at all”/„Worst possible symptoms”; Beeinträchtigung: „Not at all”/„Interfered completely”). Die Quelle wurde wortgetreu übernommen und nicht angeglichen; die Klärung mit dem PCOR-Team steht aus.</p>
+  <p><strong>Bekannte Abweichung in der Quelldatei:</strong> Das PCOR-MII Item Level Dictionary gibt für beide Items denselben deutschen Ankertext an, während das englische Original je Item unterschiedliche Anker verwendet (Intensität: „No symptoms at all"/„Worst possible symptoms"; Beeinträchtigung: „Not at all"/„Interfered completely"). Die Quelle wurde wortgetreu übernommen und nicht angeglichen; die Klärung mit dem PCOR-Team steht aus.</p>
 </blockquote>
 
 <p>Die vollständige Ressource: <a href="Questionnaire-mii-qst-pro-euronet-soma.html">Questionnaire-Definition</a>.</p>
@@ -418,7 +414,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

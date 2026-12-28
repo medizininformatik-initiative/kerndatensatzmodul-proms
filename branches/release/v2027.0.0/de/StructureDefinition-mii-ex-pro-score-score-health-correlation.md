@@ -8,7 +8,7 @@ Extension zur Angabe der Interpretationsrichtung eines Scores — ob höhere Wer
 
 **Beispiele**
 
-Beim PHQ-9 ist das „gesunde” Ende der Skala 0 Punkte, das „pathologische” Ende 27, daher trägt der PHQ-9-Score den Wert `decrease` — ein steigender Punktwert weist auf sinkende Gesundheit bzw. Lebensqualität hin.
+Beim PHQ-9 ist das „gesunde" Ende der Skala 0 Punkte, das „pathologische" Ende 27, daher trägt der PHQ-9-Score den Wert `decrease` — ein steigender Punktwert weist auf sinkende Gesundheit bzw. Lebensqualität hin.
 
 Der EORTC QLQ-C30 besitzt Funktions- und Symptom-Skalen. Bei den Funktions-Skalen entsprechen hohe Werte hoher physiologischer Funktion, daher tragen diese Skalen den Wert `increase` — ein steigender Punktwert weist auf bessere Gesundheit bzw. Funktion hin.
 
@@ -65,7 +65,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-pro-s
   "name" : "MII_EX_PRO_Score_Score_Health_Correlation",
   "title" : "MII Ex PRO Score Score Health Correlation",
   "status" : "active",
-  "date" : "2026-12-28T15:09:37+00:00",
+  "date" : "2026-12-28T16:41:32+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

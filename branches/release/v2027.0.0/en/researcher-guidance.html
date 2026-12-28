@@ -335,17 +335,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <ol>
   <li><strong>Construct and population</strong> — the per-instrument pages document validation sources and known population caveats (e.g. PC-PTSD four-item vs. PC-PTSD-5 are distinct instruments; the ISR-Z is a subscale, not a full ISR).</li>
-  <li><strong>Licensing before first data capture.</strong> The tiers differ materially: public-domain (PHQ family, DASS-21, PSS set), registration (EuroQol, EORTC), usage request (PROMIS via CPCOR), WHO agreement for electronic capture (WHODAS), commercial (BDI-II — item texts not displayable from this module). The authoritative statement sits in each Questionnaire’s <code class="language-plaintext highlighter-rouge">copyright</code> element.</li>
+  <li><strong>Licensing before first data capture.</strong> The tiers differ materially: public-domain (PHQ family, DASS-21, PSS set), registration (EuroQol, EORTC), usage request (PROMIS via CPCOR), WHO agreement for electronic capture (WHODAS), commercial (BDI-II — item texts not displayable from this module). The authoritative statement sits in each Questionnaire's <code class="language-plaintext highlighter-rouge">copyright</code> element.</li>
   <li><strong>Which capability combination the study needs</strong> — direct patient capture, server-side scoring of imported data, or read-only display change which <a href="questionnaire-capabilities.html">capabilities</a> the deployed variant must declare.</li>
 </ol>
 
 <h3 id="what-the-data-means">What the data means</h3>
 
 <ul>
-  <li><strong>A score Observation is traceable by construction:</strong> <code class="language-plaintext highlighter-rouge">derivedFrom</code> points to the QuestionnaireResponse, <code class="language-plaintext highlighter-rouge">instantiates</code> (R5 backport extension) to the ObservationDefinition that documents unit, range and published cut-offs. Severity thresholds are <em>documented</em> there (<code class="language-plaintext highlighter-rouge">qualifiedInterval</code>) but deliberately not shipped as executable interpretation — interpretation is the study’s or clinician’s responsibility (<a href="derived-metrics.html">Derived Metrics</a>).</li>
+  <li><strong>A score Observation is traceable by construction:</strong> <code class="language-plaintext highlighter-rouge">derivedFrom</code> points to the QuestionnaireResponse, <code class="language-plaintext highlighter-rouge">instantiates</code> (R5 backport extension) to the ObservationDefinition that documents unit, range and published cut-offs. Severity thresholds are <em>documented</em> there (<code class="language-plaintext highlighter-rouge">qualifiedInterval</code>) but deliberately not shipped as executable interpretation — interpretation is the study's or clinician's responsibility (<a href="derived-metrics.html">Derived Metrics</a>).</li>
   <li><strong>Item-level data is comparable across instruments</strong> where items are shared: the PHQ-D block namespace means a GAD-2 embedded in GAD-7 uses the same linkIds wherever it appears (<a href="id-systematics.html">ID systematics</a>).</li>
   <li><strong>Language:</strong> items carry the validated wording of their primary language with translations as extensions; the source of every German wording is named on the instrument page (PHQ-D, CPCOR, PCOR-MII Item Level Dictionary, NCI).</li>
-  <li><strong>Score direction is machine-readable</strong> via the health-correlation extension — do not assume “higher = worse” (EORTC function scales invert).</li>
+  <li><strong>Score direction is machine-readable</strong> via the health-correlation extension — do not assume "higher = worse" (EORTC function scales invert).</li>
 </ul>
 
 <h3 id="cross-instrument-and-longitudinal-use">Cross-instrument and longitudinal use</h3>
@@ -384,7 +384,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

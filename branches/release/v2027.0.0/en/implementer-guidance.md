@@ -28,6 +28,6 @@ The questionnaires use SDC rendering and behaviour extensions (calculated expres
 ### Getting the artefacts
 
 * **Package (build time, reproducible):** `fhir install de.medizininformatikinitiative.kerndatensatz.pros@<version>`
-* **Rendered artefacts (human review):** this IG’s [Artifacts](artifacts.md) pages
+* **Rendered artefacts (human review):** this IG's [Artifacts](artifacts.md) pages
 * A runtime distribution channel is on the roadmap: [National questionnaire server](national-questionnaire-server.md).
 

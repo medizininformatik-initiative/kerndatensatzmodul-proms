@@ -329,11 +329,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <h3 id="overview">Overview</h3>
 
-<p><strong>Status</strong>: Implemented as the module’s first <strong>modular questionnaire</strong> (SDC Modular Forms)
+<p><strong>Status</strong>: Implemented as the module's first <strong>modular questionnaire</strong> (SDC Modular Forms)
 <strong>Version</strong>: 2027.0.0
 <strong>Last Updated</strong>: 2026-12-16</p>
 
-<p>PROMIS-33 is the PROMIS-29 Profile v2.1 extended by the Cognitive Function domain: the seven 4-item short forms plus pain intensity of the PROMIS-29, and the four items of the PROMIS Cognitive Function Short Form 4a — eight domains, 33 items. PCOR-MII collects this combination as one instrument (“PROMIS SF 4a, 8 domains”) at the sites that do not use the PROMIS-16.</p>
+<p>PROMIS-33 is the PROMIS-29 Profile v2.1 extended by the Cognitive Function domain: the seven 4-item short forms plus pain intensity of the PROMIS-29, and the four items of the PROMIS Cognitive Function Short Form 4a — eight domains, 33 items. PCOR-MII collects this combination as one instrument ("PROMIS SF 4a, 8 domains") at the sites that do not use the PROMIS-16.</p>
 
 <p>The module does <strong>not</strong> copy the 33 items into a third questionnaire. PROMIS-33 is built from the two existing questionnaires with the SDC mechanism for <a href="http://hl7.org/fhir/uv/sdc/STU4/modular.html">modular forms</a>: a modular root references <a href="promis-29.html">PROMIS-29</a> and <a href="promis-cognitive-function.html">Cognitive Function SF 4a</a> as sub-questionnaires, and the assembled form inlines their items. Items, answer options, weights, score items, FHIRPath variables and the bound CQL library therefore exist exactly once and change only in their home questionnaire.</p>
 
@@ -393,7 +393,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>The sub-questionnaires declare <code class="language-plaintext highlighter-rouge">assemble-expectation = independent-root-or-child</code>: they remain usable stand-alone and are safe as child modules.</p>
 
-<p><strong>One deliberate deviation from SDC.</strong> SDC says a stored assembled questionnaire SHALL carry the same URL and version as its root. Inside an IG package that is not workable: the IG Publisher refuses two resources under one canonical (“URL is also used by”), and a validator resolving <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.questionnaire</code> would pick one of the two at random — against the root every answered item fails with “linkId not found”. The package therefore carries the root under its own canonical (<code class="language-plaintext highlighter-rouge">…-modular</code>) and the assembled form under the plain canonical; <code class="language-plaintext highlighter-rouge">derivedFrom</code> and <code class="language-plaintext highlighter-rouge">assembledFrom</code> keep the link. Both were checked with the FHIR validator: the example response validates without error against the assembled form and fails with ten “linkId not found” errors against the root.</p>
+<p><strong>One deliberate deviation from SDC.</strong> SDC says a stored assembled questionnaire SHALL carry the same URL and version as its root. Inside an IG package that is not workable: the IG Publisher refuses two resources under one canonical ("URL is also used by"), and a validator resolving <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.questionnaire</code> would pick one of the two at random — against the root every answered item fails with "linkId not found". The package therefore carries the root under its own canonical (<code class="language-plaintext highlighter-rouge">…-modular</code>) and the assembled form under the plain canonical; <code class="language-plaintext highlighter-rouge">derivedFrom</code> and <code class="language-plaintext highlighter-rouge">assembledFrom</code> keep the link. Both were checked with the FHIR validator: the example response validates without error against the assembled form and fails with ten "linkId not found" errors against the root.</p>
 
 <h3 id="assembly">Assembly</h3>
 
@@ -450,7 +450,7 @@ python3 scripts/assemble-questionnaire.py mii-qst-pro-promis-33-modular
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 15:09:00 +0000">
+  <span title="2026-12-28 16:41:00 +0000">
     2026-12-28
   </span>
 

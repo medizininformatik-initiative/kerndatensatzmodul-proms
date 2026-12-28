@@ -6,7 +6,7 @@
 
 The **PROMIS Cognitive Function Short Form 4a** measures self-reported cognitive function — perceived mental clarity, memory and the ability to keep track of and switch between activities — with four items over a seven-day recall. It comes from the PROMIS Cognitive Function item bank; scores are reported on the common **T-score metric** (mean 50, SD 10, US reference population).
 
-**Direction:** unlike the symptom-oriented PROMIS domains, **higher values mean better cognitive function** (`increase` on the health-correlation extension). The four items are worded as problems (“My thinking has been slow”) and answered on a five-point frequency scale whose weights run inverted accordingly.
+**Direction:** unlike the symptom-oriented PROMIS domains, **higher values mean better cognitive function** (`increase` on the health-correlation extension). The four items are worded as problems ("My thinking has been slow") and answered on a five-point frequency scale whose weights run inverted accordingly.
 
 **Scoring:** raw score 4–20 (sum of the four item weights), converted to the T-score (range 20–80) via the official conversion table.
 
