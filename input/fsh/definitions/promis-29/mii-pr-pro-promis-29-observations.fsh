@@ -220,9 +220,9 @@ Description: "Profile for PROMIS-29 Pain Intensity single item Observations"
 * value[x] only Quantity
 * valueQuantity MS
 * valueQuantity.value 1..1 MS
-* valueQuantity.unit = "1" (exactly)
+* valueQuantity.unit = "{score}" (exactly)
 * valueQuantity.system = $UCUM (exactly)
-* valueQuantity.code = #1 (exactly)
+* valueQuantity.code = #{score} (exactly)
 
 * method.text = "PROMIS-29 Profile v2.1 - Pain Intensity single item"
 * method MS

@@ -220,7 +220,7 @@ Usage: #definition
 * item[=].text.extension[=].extension[+].url = "content"
 * item[=].text.extension[=].extension[=].valueString = "Wie würden Sie Ihre Schmerzen im Allgemeinen einschätzen?"
 * item[=].extension[+].url = $hl7-questionnaire-unit
-* item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/minValue"
 * item[=].extension[=].valueInteger = 0
 * item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/maxValue"
@@ -247,7 +247,7 @@ Usage: #definition
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract
 * item[=].extension[=].valueBoolean = true
 * item[=].extension[+].url = $hl7-questionnaire-unit
-* item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract-category
 * item[=].extension[=].valueCodeableConcept.coding = $hl7-observation-category#survey
 
@@ -271,7 +271,7 @@ Usage: #definition
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract
 * item[=].extension[=].valueBoolean = true
 * item[=].extension[+].url = $hl7-questionnaire-unit
-* item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract-category
 * item[=].extension[=].valueCodeableConcept.coding = $hl7-observation-category#survey
 
@@ -295,7 +295,7 @@ Usage: #definition
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract
 * item[=].extension[=].valueBoolean = true
 * item[=].extension[+].url = $hl7-questionnaire-unit
-* item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract-category
 * item[=].extension[=].valueCodeableConcept.coding = $hl7-observation-category#survey
 
@@ -319,6 +319,6 @@ Usage: #definition
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract
 * item[=].extension[=].valueBoolean = true
 * item[=].extension[+].url = $hl7-questionnaire-unit
-* item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract-category
 * item[=].extension[=].valueCodeableConcept.coding = $hl7-observation-category#survey

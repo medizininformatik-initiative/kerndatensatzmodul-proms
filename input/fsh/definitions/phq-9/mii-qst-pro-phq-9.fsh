@@ -27,17 +27,16 @@ Usage: #definition
 * extension[=].valueExpression.language = #text/fhirpath
 * extension[=].valueExpression.expression = "%resource.item.where(linkId.matches('^phq-phq2[a-i]$')).answer.value.weight().sum()"
 
-/* QuestionnaireResponses können nicht als Context übergeben werden (inv-1)
-// SDC pre-population configuration for server-side calculation use case
+// Launch context for the initialExpressions below: they read %sourceResponse, so the name
+// must be declared. sdc-lcext-1 restricts the type only for the names of the SDC CodeSystem
+// (patient, user, encounter, ...); sourceResponse is an MII name (extensible binding).
 * extension[+].url = "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-launchContext"
 * extension[=].extension[+].url = "name"
-* extension[=].extension[=].valueCoding.system = "http://hl7.org/fhir/uv/sdc/CodeSystem/launchContext"
-* extension[=].extension[=].valueCoding.code = #patient
+* extension[=].extension[=].valueCoding = $mii-cs-pro-launch-context#sourceResponse "Source QuestionnaireResponse"
 * extension[=].extension[+].url = "type"
 * extension[=].extension[=].valueCode = #QuestionnaireResponse
 * extension[=].extension[+].url = "description"
-* extension[=].extension[=].valueString = "Optional: Pre-populate from completed PHQ-9 QuestionnaireResponse for server-side calculation"
-*/
+* extension[=].extension[=].valueString = "Optional: a completed PHQ-9 QuestionnaireResponse whose answers pre-populate this form, for example for server-side score calculation."
 
 * item[0].linkId = "PHQ-9.Description"
 * item[0].type = #display

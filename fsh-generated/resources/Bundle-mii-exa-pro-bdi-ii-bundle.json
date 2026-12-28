@@ -119,7 +119,7 @@
             ]
           }
         ],
-        "version": "2027.0.0-ballot.2",
+        "version": "2027.0.0",
         "experimental": true,
         "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2",
         "property": [
@@ -144,10 +144,10 @@
         "id": "mii-vs-pro-bdi-bdi2-short",
         "status": "active",
         "name": "MII_VS_PRO_BDI_BDI2_AnswerListShort",
-        "title": "MII VS PRO BDI-II",
+        "title": "MII VS PRO BDI-II (Short Answer List)",
         "description": "MII VS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire",
         "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-short",
-        "version": "2027.0.0-ballot.2",
+        "version": "2027.0.0",
         "experimental": true,
         "compose": {
           "include": [
@@ -183,10 +183,10 @@
         "id": "mii-vs-pro-bdi-bdi2-long",
         "status": "active",
         "name": "MII_VS_PRO_BDI_BDI2_AnswerListLong",
-        "title": "MII VS PRO BDI-II",
+        "title": "MII VS PRO BDI-II (Long Answer List)",
         "description": "MII VS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire",
         "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-bdi-bdi2-long",
-        "version": "2027.0.0-ballot.2",
+        "version": "2027.0.0",
         "experimental": true,
         "compose": {
           "include": [
@@ -231,7 +231,7 @@
         "id": "mii-qst-pro-bdi-bdi2",
         "meta": {
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"
           ]
         },
         "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-bdi-bdi2",
@@ -482,7 +482,7 @@
             "readOnly": true
           }
         ],
-        "version": "2027.0.0-ballot.2",
+        "version": "2027.0.0",
         "status": "active",
         "experimental": true,
         "language": "de"
@@ -499,7 +499,7 @@
         "id": "mii-exa-pro-bdi-bdi2",
         "meta": {
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0-ballot.2"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0"
           ]
         },
         "subject": {
@@ -778,7 +778,7 @@
           }
         ],
         "language": "de",
-        "questionnaire": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-bdi-bdi2|2027.0.0-ballot.2",
+        "questionnaire": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-bdi-bdi2|2027.0.0",
         "status": "completed",
         "authored": "2023-10-01T12:00:00Z"
       }
@@ -794,7 +794,7 @@
         "id": "mii-exa-pro-bdi-ii-observation",
         "meta": {
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"
           ]
         },
         "valueQuantity": {

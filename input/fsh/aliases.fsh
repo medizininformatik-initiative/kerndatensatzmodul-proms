@@ -19,6 +19,7 @@ Alias: $mii-qst-pro-phq-9-sdc-rendering = https://www.medizininformatik-initiati
 Alias: $mii-vs-pro-phq-9-answer-list-ll358-3 = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-phq-9-answer-list-ll358-3
 Alias: $mii-vs-pro-phq-9-answer-list-ll359-1 = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-phq-9-answer-list-ll359-1
 Alias: $mii-cs-pro-score-catalogue = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue
+Alias: $mii-cs-pro-launch-context = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-launch-context
 Alias: $mii-cs-pro-questionnaire-catalogue = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-questionnaire-catalogue
 Alias: $mii-qst-pro-bdi-bdi2 = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-bdi-bdi2
 Alias: $mii-cs-pro-bdi-bdi2 = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-bdi-bdi2

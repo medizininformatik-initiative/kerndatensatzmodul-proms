@@ -12,7 +12,7 @@ Usage: #definition
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
 * method = $LNC#44249-1 "PHQ-9 quick depression assessment panel [Reported.PHQ]" 
-* quantitativeDetails.unit = $UCUM#1 // check if this is correct, or if we need to use a different unit of measure like score
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 * qualifiedInterval.category = #absolute
 * qualifiedInterval.range.high.value = 27 

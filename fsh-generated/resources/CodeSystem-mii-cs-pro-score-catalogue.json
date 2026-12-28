@@ -243,8 +243,16 @@
     {
       "code": "promis-global-health-mental-tscore",
       "display": "PROMIS Global Health - Global Mental Health T-Score"
+    },
+    {
+      "code": "euronet-soma-intensity",
+      "display": "EURONET-SOMA Symptom Intensity (0-10)"
+    },
+    {
+      "code": "euronet-soma-interference",
+      "display": "EURONET-SOMA Symptom Interference (0-10)"
     }
   ],
-  "version": "2027.0.0-ballot.2",
-  "count": 59
+  "version": "2027.0.0",
+  "count": 61
 }

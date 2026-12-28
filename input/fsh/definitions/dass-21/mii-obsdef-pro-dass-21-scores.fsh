@@ -24,7 +24,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#dass21-depression-raw "DASS-21 Depression Raw Score"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval.category = #absolute
@@ -49,7 +49,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#dass21-anxiety-raw "DASS-21 Anxiety Raw Score"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval.category = #absolute
@@ -75,7 +75,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#dass21-stress-raw "DASS-21 Stress Raw Score"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval.category = #absolute
@@ -101,7 +101,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#dass21-depression-equiv "DASS-21 Depression DASS-42 Equivalent Score"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval.category = #absolute
@@ -126,7 +126,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#dass21-anxiety-equiv "DASS-21 Anxiety DASS-42 Equivalent Score"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval.category = #absolute
@@ -152,7 +152,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#dass21-stress-equiv "DASS-21 Stress DASS-42 Equivalent Score"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval.category = #absolute

@@ -11,7 +11,7 @@ comes from one RuleSet file. Default branch is `dev`; `main` holds released stat
 
 ```bash
 sushi .                                            # FSH -> fsh-generated/ (committed)
-./_updatePublisher.sh && ./_genonce.sh             # full IG into output/ (publisher pinned in CI: 2.3.2)
+scripts/build-local.sh                             # full IG into output/ with the SUSHI and IG Publisher CI pins (3.0.11)
 npm ci --prefix scripts                            # once; test dependencies (fhirpath, cql-execution)
 node --test scripts/*.test.mjs                     # all unit + scoring guards, same as CI (after sushi)
 node --test scripts/scoring-smoke.test.mjs         # one guard: every .weight() expression yields a value
@@ -30,7 +30,7 @@ scripts/hapi-smoketest.sh                          # release gate: package boots
   Types: `pr` profile, `qst` Questionnaire, `obsdef`, `cs`, `vs`, `cm`, `ex` extension, `exa` example,
   `lm` logical model, `lib` CQL Library. One folder per instrument under `input/fsh/definitions/`.
 - Never hardcode a version. Use the RuleSets in `input/fsh/rulesets/version.fsh`: `Version`
-  (Questionnaire), `PR_CS_VS_Version`, `InstanceVersion`, `ObsDefVersion`, `MetaProfile(c)`,
+  (Questionnaire), `VersionOnly` (TestScript and other types that do not allow `versionAlgorithm`), `PR_CS_VS_Version`, `InstanceVersion`, `ObsDefVersion`, `MetaProfile(c)`,
   `QuestionnaireRef(c)`, `CqfLibrary(c)`, `SubQuestionnaire(c)`. Versions are MII CalVer `YYYY.n.n`.
 - Weights are SDC 4.0 `itemWeight`, written only through `input/fsh/rulesets/answer-scales.fsh`:
   MII-owned answer CodeSystem -> `itemWeight` property on the concept (`ItemWeightProperty` +

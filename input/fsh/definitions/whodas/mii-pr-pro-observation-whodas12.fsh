@@ -8,7 +8,7 @@ Description: "Profile for WHODAS 2.0 12-item simple sum (disability) score Obser
 * ^status = #active
 * ^experimental = true
 
-// The concrete code (SNOMED 715823002 + MII score-catalogue whodas12-simple-sum) is
+// The concrete code (SNOMED 1354562007 + MII score-catalogue whodas12-simple-sum) is
 // carried by the instance and defined authoritatively by the ObservationDefinition;
 // no LOINC code exists for WHODAS.
 * code MS

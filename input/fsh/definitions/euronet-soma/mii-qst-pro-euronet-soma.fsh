@@ -20,7 +20,7 @@
 // primary; see docs/design/pcor-pss-instrumente.md section 6).
 //
 // ANSWER MODELLING: Fall C (numerical scale, docs/design/pcor-pss-instrumente.md section 4).
-// type = #integer, no answerOption/answerValueSet/CodeSystem. sliderStepValue = 1,
+// type = #integer, no answerOption/answerValueSet/CodeSystem. itemControl slider, sliderStepValue = 1,
 // minValue = 0, maxValue = 10 (questionnaire-unit {score}).
 //
 // ANCHOR TEXTS: Figure 1 places two short labels at the ends of each 0-10 axis (e.g. "No symptoms
@@ -31,6 +31,7 @@
 // with item.prefix set to the numeric endpoint (0 / 10) it belongs to. This mirrors the existing
 // intro-display-item pattern (see scoff item[0]) and needs no non-standard extension; a renderer
 // without special NRS support can still show the labels as plain text next to the number.
+// The anchors carry itemControl lower / upper, so a slider renderer places them at the scale ends.
 //
 // NORMATIVE-SOURCE QUIRK: the PCOR-MII Item Level Dictionary gives the identical German anchor
 // description for BOTH items — "0 – überhaupt nicht … 10 – extrem beeinträchtigt" — even though
@@ -43,12 +44,14 @@
 // (checked against LOINC 2.83 and SNOMED International 2026-05-01; the closest LOINC hits —
 // 94027-0/94028-8 "Somatic symptom disorder score/severity" — are ordinal interpretation codes
 // belonging to a different, unrelated instrument, not to this two-item NRS pair). Hence item.code
-// is omitted; only the MII questionnaire catalogue code is set at the Questionnaire level.
+// carries an MII score catalogue code (euronet-soma-intensity / -interference): observation-based
+// extraction copies item.code into Observation.code and needs one (GitHub issue #158).
 //
 // SCORING: none. Per docs/design/pcor-pss-instrumente.md section 5, EURONET-SOMA1/2 are single
 // items without an aggregate score — they are extracted as individual Observations, not combined.
 // capabilities.calculatable = false; observation-extract = true is set directly on each NRS item
-// (not on a score item, since there is none).
+// (not on a score item, since there is none). Each item has its own ObservationDefinition
+// (mii-obsdef-pro-score-euronet-soma-intensity / -interference).
 //
 // SCHICHT: PRO Library (Instrumenten-Katalog), siehe docs/design/pcor-pss-instrumente.md Abschnitt 10.
 
@@ -78,6 +81,7 @@ Usage: #definition
 // "During the last 7 days, the overall intensity of my bodily symptoms was:" (Fig. 1)
 * item[0].linkId = "euronet-soma-q01"
 * item[0].type = #integer
+* item[0].code = $mii-cs-pro-score-catalogue#euronet-soma-intensity "EURONET-SOMA Symptom Intensity (0-10)"
 * item[0].prefix = "1"
 * item[0].text = "During the last 7 days, the overall intensity of my bodily symptoms was:"
 * item[0].text.extension[0].url = $hl7-translation
@@ -85,6 +89,8 @@ Usage: #definition
 * item[0].text.extension[0].extension[0].valueCode = #de
 * item[0].text.extension[0].extension[1].url = "content"
 * item[0].text.extension[0].extension[1].valueString = "Wie war die Gesamtstärke Ihrer Körperbeschwerden in den letzten 7 Tagen?"
+* item[0].extension[+].url = $sdc-questionnaire-item-control-ex
+* item[0].extension[=].valueCodeableConcept = $sdc-questionnaire-item-control#slider "Slider"
 * item[0].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-sliderStepValue"
 * item[0].extension[=].valueInteger = 1
 * item[0].extension[+].url = $hl7-min-value
@@ -92,7 +98,7 @@ Usage: #definition
 * item[0].extension[+].url = $hl7-max-value
 * item[0].extension[=].valueInteger = 10
 * item[0].extension[+].url = $hl7-questionnaire-unit
-* item[0].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[0].extension[=].valueCoding = $UCUM#{score}
 * item[0].extension[+].url = $sdc-questionnaire-observation-extract
 * item[0].extension[=].valueBoolean = true
 * item[0].extension[+].url = $sdc-questionnaire-observation-extract-category
@@ -102,6 +108,8 @@ Usage: #definition
 // Item 1 anchors (Fig. 1 endpoint labels; DE per PCOR-MII Item Level Dictionary, identical for both items)
 * item[0].item[0].linkId = "euronet-soma-q01-anchor-min"
 * item[0].item[0].type = #display
+* item[0].item[0].extension[+].url = $sdc-questionnaire-item-control-ex
+* item[0].item[0].extension[=].valueCodeableConcept = $sdc-questionnaire-item-control#lower "Lower-bound"
 * item[0].item[0].prefix = "0"
 * item[0].item[0].text = "No symptoms at all"
 * item[0].item[0].text.extension[0].url = $hl7-translation
@@ -111,6 +119,8 @@ Usage: #definition
 * item[0].item[0].text.extension[0].extension[1].valueString = "überhaupt nicht"
 * item[0].item[1].linkId = "euronet-soma-q01-anchor-max"
 * item[0].item[1].type = #display
+* item[0].item[1].extension[+].url = $sdc-questionnaire-item-control-ex
+* item[0].item[1].extension[=].valueCodeableConcept = $sdc-questionnaire-item-control#upper "Upper-bound"
 * item[0].item[1].prefix = "10"
 * item[0].item[1].text = "Worst possible symptoms"
 * item[0].item[1].text.extension[0].url = $hl7-translation
@@ -123,6 +133,7 @@ Usage: #definition
 // "During the last 7 days, my bodily symptoms interfered with daily life activities" (Fig. 1)
 * item[1].linkId = "euronet-soma-q02"
 * item[1].type = #integer
+* item[1].code = $mii-cs-pro-score-catalogue#euronet-soma-interference "EURONET-SOMA Symptom Interference (0-10)"
 * item[1].prefix = "2"
 * item[1].text = "During the last 7 days, my bodily symptoms interfered with daily life activities"
 * item[1].text.extension[0].url = $hl7-translation
@@ -130,6 +141,8 @@ Usage: #definition
 * item[1].text.extension[0].extension[0].valueCode = #de
 * item[1].text.extension[0].extension[1].url = "content"
 * item[1].text.extension[0].extension[1].valueString = "Wie sehr waren Sie in den letzten 7 Tagen durch Ihre Körperbeschwerden beeinträchtigt?"
+* item[1].extension[+].url = $sdc-questionnaire-item-control-ex
+* item[1].extension[=].valueCodeableConcept = $sdc-questionnaire-item-control#slider "Slider"
 * item[1].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-sliderStepValue"
 * item[1].extension[=].valueInteger = 1
 * item[1].extension[+].url = $hl7-min-value
@@ -137,7 +150,7 @@ Usage: #definition
 * item[1].extension[+].url = $hl7-max-value
 * item[1].extension[=].valueInteger = 10
 * item[1].extension[+].url = $hl7-questionnaire-unit
-* item[1].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[1].extension[=].valueCoding = $UCUM#{score}
 * item[1].extension[+].url = $sdc-questionnaire-observation-extract
 * item[1].extension[=].valueBoolean = true
 * item[1].extension[+].url = $sdc-questionnaire-observation-extract-category
@@ -147,6 +160,8 @@ Usage: #definition
 // Item 2 anchors (Fig. 1 endpoint labels; DE per PCOR-MII Item Level Dictionary, identical for both items)
 * item[1].item[0].linkId = "euronet-soma-q02-anchor-min"
 * item[1].item[0].type = #display
+* item[1].item[0].extension[+].url = $sdc-questionnaire-item-control-ex
+* item[1].item[0].extension[=].valueCodeableConcept = $sdc-questionnaire-item-control#lower "Lower-bound"
 * item[1].item[0].prefix = "0"
 * item[1].item[0].text = "Not at all"
 * item[1].item[0].text.extension[0].url = $hl7-translation
@@ -156,6 +171,8 @@ Usage: #definition
 * item[1].item[0].text.extension[0].extension[1].valueString = "überhaupt nicht"
 * item[1].item[1].linkId = "euronet-soma-q02-anchor-max"
 * item[1].item[1].type = #display
+* item[1].item[1].extension[+].url = $sdc-questionnaire-item-control-ex
+* item[1].item[1].extension[=].valueCodeableConcept = $sdc-questionnaire-item-control#upper "Upper-bound"
 * item[1].item[1].prefix = "10"
 * item[1].item[1].text = "Interfered completely"
 * item[1].item[1].text.extension[0].url = $hl7-translation

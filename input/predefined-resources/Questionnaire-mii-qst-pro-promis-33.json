@@ -3,7 +3,7 @@
   "id": "mii-qst-pro-promis-33",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"
     ]
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-33",
@@ -49,15 +49,15 @@
     },
     {
       "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-assembledFrom",
-      "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-29|2027.0.0-ballot.2"
+      "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-29|2027.0.0"
     },
     {
       "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-assembledFrom",
-      "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a|2027.0.0-ballot.2"
+      "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a|2027.0.0"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-library",
-      "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Library/mii-lib-pro-promis-29|2027.0.0-ballot.2"
+      "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Library/mii-lib-pro-promis-29|2027.0.0"
     },
     {
       "valueExpression": {
@@ -171,7 +171,7 @@
       "display": "PROMIS-33 Questionnaire (PROMIS-29 + Cognitive Function SF 4a)"
     }
   ],
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "publisher": "Medizininformatik-Initiative (MII) – PRO Modul",
   "copyright": "The FHIR Questionnaire resource (linkIds, extensions, score calculation logic, observation extraction definitions) is part of the MII PRO Module and is licensed under CC-BY 4.0.\n\nThe PROMIS items contained herein (item text, response options, scoring algorithms, IRT parameters) are © 2008–2024 PROMIS Health Organization and PROMIS Cooperative Group. PROMIS® is a registered trademark. See https://www.healthmeasures.net for the upstream license.\n\nThe official German translations are provided by PCOR-MII (Patient-Centered Outcomes Research within the Medizininformatik-Initiative) and curated by the PROMIS National Center Germany (CPCOR, Charité – Universitätsmedizin Berlin; head: Felix Fischer).\n\nInstitutional use outside the PCOR-MII / MII context requires a usage request to CPCOR: https://cpcor.charite.de/promis_national_center_deutschland/nutzungsanfragen\n\nLOINC® codes are © Regenstrief Institute, Inc. and used under the LOINC license: https://loinc.org/license/",
   "status": "active",
@@ -5561,8 +5561,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -5632,8 +5631,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -5676,8 +5674,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -5734,8 +5731,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -5778,8 +5774,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -5836,8 +5831,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -5880,8 +5874,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -5938,8 +5931,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -5982,8 +5974,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -6040,8 +6031,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -6084,8 +6074,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -6142,8 +6131,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -6186,8 +6174,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -6244,8 +6231,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -6288,8 +6274,7 @@
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "code": "{score}",
-                "system": "http://unitsofmeasure.org",
-                "display": "{score}"
+                "system": "http://unitsofmeasure.org"
               }
             },
             {
@@ -7209,7 +7194,7 @@
     }
   ],
   "derivedFrom": [
-    "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-33-modular|2027.0.0-ballot.2"
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-33-modular|2027.0.0"
   ],
   "_derivedFrom": [
     {

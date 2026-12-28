@@ -3,7 +3,7 @@
   "id": "mii-qst-pro-whodas-whodas12",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"
     ]
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-whodas-whodas12",
@@ -443,6 +443,18 @@
       "answerValueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-whodas-12-answer-list"
     },
     {
+      "code": [
+        {
+          "code": "1354562007",
+          "system": "http://snomed.info/sct",
+          "display": "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
+        },
+        {
+          "code": "whodas12-simple-sum",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "WHODAS 2.0 12-Item Simple Sum Score (0-48)"
+        }
+      ],
       "extension": [
         {
           "valueExpression": {
@@ -499,7 +511,7 @@
       }
     }
   ],
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "status": "active",
   "experimental": true,
   "language": "en",

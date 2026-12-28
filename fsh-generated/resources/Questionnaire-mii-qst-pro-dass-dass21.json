@@ -3,7 +3,7 @@
   "id": "mii-qst-pro-dass-dass21",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"
     ]
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-dass-dass21",
@@ -3270,6 +3270,18 @@
       }
     },
     {
+      "code": [
+        {
+          "code": "416954004",
+          "system": "http://snomed.info/sct",
+          "display": "Depression anxiety stress scales depression score"
+        },
+        {
+          "code": "dass21-depression-raw",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "DASS-21 Depression Raw Score"
+        }
+      ],
       "extension": [
         {
           "valueExpression": {
@@ -3326,6 +3338,13 @@
       }
     },
     {
+      "code": [
+        {
+          "code": "dass21-anxiety-raw",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "DASS-21 Anxiety Raw Score"
+        }
+      ],
       "extension": [
         {
           "valueExpression": {
@@ -3382,6 +3401,18 @@
       }
     },
     {
+      "code": [
+        {
+          "code": "416767005",
+          "system": "http://snomed.info/sct",
+          "display": "Depression anxiety stress scales stress score"
+        },
+        {
+          "code": "dass21-stress-raw",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "DASS-21 Stress Raw Score"
+        }
+      ],
       "extension": [
         {
           "valueExpression": {
@@ -3438,6 +3469,18 @@
       }
     },
     {
+      "code": [
+        {
+          "code": "416954004",
+          "system": "http://snomed.info/sct",
+          "display": "Depression anxiety stress scales depression score"
+        },
+        {
+          "code": "dass21-depression-equiv",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "DASS-21 Depression DASS-42 Equivalent Score"
+        }
+      ],
       "extension": [
         {
           "valueExpression": {
@@ -3494,6 +3537,13 @@
       }
     },
     {
+      "code": [
+        {
+          "code": "dass21-anxiety-equiv",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "DASS-21 Anxiety DASS-42 Equivalent Score"
+        }
+      ],
       "extension": [
         {
           "valueExpression": {
@@ -3550,6 +3600,18 @@
       }
     },
     {
+      "code": [
+        {
+          "code": "416767005",
+          "system": "http://snomed.info/sct",
+          "display": "Depression anxiety stress scales stress score"
+        },
+        {
+          "code": "dass21-stress-equiv",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "DASS-21 Stress DASS-42 Equivalent Score"
+        }
+      ],
       "extension": [
         {
           "valueExpression": {
@@ -3606,7 +3668,7 @@
       }
     }
   ],
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "status": "active",
   "experimental": true,
   "language": "en"

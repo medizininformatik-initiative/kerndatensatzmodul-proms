@@ -252,7 +252,7 @@ Usage: #definition
 * item[=].text = "PROMIS Depression Raw Score"
 * insert TranslationDE(item[=].text, [["Rohwert (Summenscore)"]])
 * item[=].extension[+].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
-* item[=].extension[=].valueCoding = $UCUM#{score} "{score}"
+* item[=].extension[=].valueCoding = $UCUM#{score}
 * item[=].readOnly = true
 * item[=].extension[+].url = $sdc-questionnaire-calculated-expression
 * item[=].extension[=].valueExpression.language = #text/fhirpath

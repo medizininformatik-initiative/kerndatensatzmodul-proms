@@ -70,7 +70,7 @@ Usage: #inline
 // (canonical|2026.x.x) onto whatever it is given — correct for our own
 // profiles, wrong for the person module's. Claim it unversioned instead.
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient"
-* identifier[+].system = "http://example.org/fhir/sid/patients"
+* identifier[+].system = "http://identifiers.org/patient-ids"
 * identifier[=].value = "12345"
 * name[+].family = "Mustermann"
 * name[=].given = "Erika"
@@ -653,9 +653,9 @@ Usage: #inline
 * effectiveDateTime = "2025-01-30T14:30:00Z"
 
 * valueQuantity.value = 5
-* valueQuantity.unit = "1"
+* valueQuantity.unit = "{score}"
 * valueQuantity.system = $UCUM
-* valueQuantity.code = #1
+* valueQuantity.code = #{score}
 
 * method.text = "PROMIS-29 Profile v2.1 - Pain Intensity single item"
 

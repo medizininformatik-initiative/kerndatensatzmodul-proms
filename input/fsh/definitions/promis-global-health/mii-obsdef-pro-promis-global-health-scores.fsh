@@ -17,7 +17,7 @@ Usage: #definition
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
 * method.text = "PROMIS Scale v1.2 - Global Health (Scoring Manual v1.2: Global07/Global08 recoded)"
-* quantitativeDetails.unit = $UCUM#{score} "{score}"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 * qualifiedInterval.category = #absolute
 * qualifiedInterval.range.low.value = 4
@@ -39,7 +39,7 @@ Usage: #definition
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
 * method.text = "PROMIS Scale v1.2 - Global Health (Scoring Manual v1.2: Global10 recoded)"
-* quantitativeDetails.unit = $UCUM#{score} "{score}"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 * qualifiedInterval.category = #absolute
 * qualifiedInterval.range.low.value = 4
@@ -61,7 +61,7 @@ Usage: #definition
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
 * method.text = "PROMIS Scale v1.2 - Global Health (raw sum to T-score conversion table, Scoring Manual Appendix 1)"
-* quantitativeDetails.unit = $UCUM#{score} "{score}"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 1
 * qualifiedInterval.category = #absolute
 * qualifiedInterval.range.low.value = 16.2
@@ -86,7 +86,7 @@ Usage: #definition
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
 * method.text = "PROMIS Scale v1.2 - Global Health (raw sum to T-score conversion table, Scoring Manual Appendix 1)"
-* quantitativeDetails.unit = $UCUM#{score} "{score}"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 1
 * qualifiedInterval.category = #absolute
 * qualifiedInterval.range.low.value = 21.2

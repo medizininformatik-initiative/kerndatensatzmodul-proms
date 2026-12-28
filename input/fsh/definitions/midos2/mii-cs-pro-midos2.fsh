@@ -82,9 +82,9 @@ Description: "CodeSystem for the Minimal Documentation System v2 (MIDOS2) — Ge
 // TODO: SNOMED-Codes via Snowstorm verifizieren (Termserver-Reset ausstehend)
 // ============================================================================
 
-* ^property[0].code = #snomed
-* ^property[0].type = #code
-* ^property[0].description = "SNOMED CT Equivalent für externe Interoperabilität"
+* ^property[+].code = #snomed
+* ^property[=].type = #code
+* ^property[=].description = "SNOMED CT Equivalent für externe Interoperabilität"
 
 // Q1 — Schmerz
 * #midos2-q01-schmerz "Schmerz"

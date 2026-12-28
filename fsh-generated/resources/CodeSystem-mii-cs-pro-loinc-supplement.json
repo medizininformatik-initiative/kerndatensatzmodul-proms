@@ -209,27 +209,9 @@
         }
       ],
       "code": "LA9615-1"
-    },
-    {
-      "designation": [
-        {
-          "language": "en",
-          "value": "Are you able to go up and down stairs at a normal pace?"
-        }
-      ],
-      "code": "62826-3"
-    },
-    {
-      "designation": [
-        {
-          "language": "en",
-          "value": "Are you able to go for a walk of at least 15 minutes?"
-        }
-      ],
-      "code": "62827-1"
     }
   ],
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "name": "MII_CS_PRO_LOINC_Supplement",
   "title": "MII CS PRO LOINC Supplement (validated answer wordings)",
   "status": "active",

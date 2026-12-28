@@ -12,7 +12,7 @@ Usage: #definition
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
 * method = $SCT#73041000052103 "EuroQoL five dimension five level questionnaire"
-* quantitativeDetails.unit = $UCUM#1 
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 * qualifiedInterval.category = #absolute
 * qualifiedInterval.range.high.value = 100

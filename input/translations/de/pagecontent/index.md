@@ -21,13 +21,13 @@ Vier Instrumente (HADS, EPDS, CES-D, K6) sind aus Lizenzgründen als [Metadata-o
 ### Zielgruppen
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Softwarehersteller und Implementierende</h5>
+<h4>Softwarehersteller und Implementierende</h4>
 <p>Formular-Renderer, KIS-Integrationen, ePRO-Apps, ETL-Strecken und Scoring-Services.<br/>
 → Einstieg über die <a href="implementer-guidance.html">Hinweise für Implementierende</a> — fünf Regeln, die jede Implementierung einhalten muss.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Studien und Forschende</h5>
+<h4>Studien und Forschende</h4>
 <p>Instrumentenauswahl, Lizenzstufen und was die erhobenen Daten nachgelagert bedeuten.<br/>
 → Einstieg über die <a href="researcher-guidance.html">Hinweise für Forschende</a>.</p>
 </div>

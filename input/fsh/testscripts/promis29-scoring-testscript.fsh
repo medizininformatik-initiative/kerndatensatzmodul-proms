@@ -10,7 +10,7 @@ Title: "PROMIS-29 Scoring — Validierung und Persistenz"
 Description: "Je Szenario: QuestionnaireResponse serverseitig validieren ($validate) und anlegen. Die Fixtures sind die IG-Beispiele promis29-*. Voraussetzung am Ziel: PROMIS-29-Questionnaire geladen. Die $extract-Prüfungen synthetisiert scripts/assemble-testscript-rundir.mjs für den CI-Lauf."
 Usage: #definition
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/TestScript/promis29-scoring"
-* insert Version
+* insert VersionOnly
 * name = "PROMIS29ScoringTestScript"
 * status = #draft
 * experimental = true
@@ -488,7 +488,7 @@ Title: "PROMIS-29 Scoring — Terminologie der Antwortoptionen"
 Description: "Validiert jedes in den Szenarien verwendete Coding nativ per CodeSystem/$validate-code (Code UND Display) gegen LOINC. Voraussetzung am Ziel: LOINC-fähige Terminologie. displayLanguage=de folgt mit dem geplanten CodeSystem-Supplement (HDB-1008)."
 Usage: #definition
 * url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/TestScript/promis29-terminology"
-* insert Version
+* insert VersionOnly
 * name = "PROMIS29TerminologyTestScript"
 * status = #draft
 * experimental = true

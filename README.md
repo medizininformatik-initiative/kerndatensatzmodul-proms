@@ -116,9 +116,8 @@ Prerequisites: Node.js 18+, [SUSHI](https://fshschool.org/docs/sushi/) (`npm ins
 # 1. Compile FSH to FHIR JSON (fsh-generated/)
 sushi .
 
-# 2. Build the Implementation Guide (first run downloads the publisher into input-cache/)
-./_updatePublisher.sh
-./_genonce.sh
+# 2. Build the Implementation Guide with the SUSHI and IG Publisher versions CI pins
+scripts/build-local.sh
 # site lands in output/
 ```
 

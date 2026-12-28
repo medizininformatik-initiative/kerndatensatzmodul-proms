@@ -23,6 +23,7 @@
         "coding": [
           {
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "code": "package",
             "display": "Package"
           }
@@ -140,12 +141,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ImplementationGuide/mii-ig-pro",
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "name": "MII_IG_PRO",
   "title": "MII IG PRO",
   "status": "active",
   "experimental": false,
-  "date": "2026-11-10",
+  "date": "2026-12-28",
   "publisher": "Medizininformatik-Initiative",
   "contact": [
     {
@@ -702,6 +703,14 @@
       },
       {
         "reference": {
+          "reference": "CodeSystem/mii-cs-pro-launch-context"
+        },
+        "name": "MII CS PRO Launch Context",
+        "description": "Names of launch context variables that questionnaires of the MII PRO module declare with the SDC launchContext extension, in addition to the names defined by SDC. A questionnaire that reads such a variable in a FHIRPath expression declares it with a code from this CodeSystem.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "CodeSystem/mii-cs-pro-loinc-supplement"
         },
         "name": "MII CS PRO LOINC Supplement (validated answer wordings)",
@@ -1078,6 +1087,22 @@
       },
       {
         "reference": {
+          "reference": "ObservationDefinition/mii-obsdef-pro-score-euronet-soma-intensity"
+        },
+        "name": "MII ObsDef PRO Score EURONET-SOMA Symptom Intensity",
+        "description": "EURONET-SOMA symptom intensity (0-10) — overall intensity of bodily symptoms during the last 7 days, single item",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ObservationDefinition/mii-obsdef-pro-score-euronet-soma-interference"
+        },
+        "name": "MII ObsDef PRO Score EURONET-SOMA Symptom Interference",
+        "description": "EURONET-SOMA symptom interference (0-10) — interference of bodily symptoms with daily life during the last 7 days, single item",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "ObservationDefinition/mii-obsdef-pro-score-gad-7"
         },
         "name": "MII ObsDef PRO Score GAD-7",
@@ -1376,15 +1401,7 @@
         "reference": {
           "reference": "Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding"
         },
-        "name": "MII QST PRO EQ-5D-5L",
-        "description": "MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal"
-        },
-        "name": "MII QST PRO EQ-5D-5L",
+        "name": "MII QST PRO EQ-5D-5L (Answer Coding)",
         "description": "MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire",
         "exampleBoolean": false
       },
@@ -1394,6 +1411,14 @@
         },
         "name": "MII QST PRO EQ-5D-5L (Displayable)",
         "description": "MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire - Displayable version",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal"
+        },
+        "name": "MII QST PRO EQ-5D-5L (Minimal)",
+        "description": "MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire",
         "exampleBoolean": false
       },
       {
@@ -1582,17 +1607,17 @@
       },
       {
         "reference": {
-          "reference": "ValueSet/mii-vs-pro-bdi-bdi2-short"
+          "reference": "ValueSet/mii-vs-pro-bdi-bdi2-long"
         },
-        "name": "MII VS PRO BDI-II",
+        "name": "MII VS PRO BDI-II (Long Answer List)",
         "description": "MII VS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire",
         "exampleBoolean": false
       },
       {
         "reference": {
-          "reference": "ValueSet/mii-vs-pro-bdi-bdi2-long"
+          "reference": "ValueSet/mii-vs-pro-bdi-bdi2-short"
         },
-        "name": "MII VS PRO BDI-II",
+        "name": "MII VS PRO BDI-II (Short Answer List)",
         "description": "MII VS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire",
         "exampleBoolean": false
       },

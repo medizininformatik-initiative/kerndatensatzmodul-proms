@@ -4,13 +4,13 @@ Die folgenden Ressourcen stehen zum Download bereit:
 
 Der vollständige Implementation Guide ist als herunterladbare Ressource verfügbar:
 
-- [Vollständiger IG (zip)](full-ig.zip)
+- [Vollständiger IG (zip)](../full-ig.zip)
 
 ### Paket
 
 Das NPM-Paket für diesen IG kann mit FHIR-kompatiblen Werkzeugen verwendet werden:
 
-- [Paket (tgz)](package.tgz)
+- [Paket (tgz)](../package.tgz)
 
 ### Definitionen
 
@@ -18,8 +18,8 @@ Die folgenden Definitionsformate sind verfügbar:
 
 | Format | Alle Profile | Alle Beispiele |
 |--------|-------------|----------------|
-| JSON   | [Definitionen (JSON)](definitions.json.zip) | [Beispiele (JSON)](examples.json.zip) |
-| XML    | [Definitionen (XML)](definitions.xml.zip)   | [Beispiele (XML)](examples.xml.zip)   |
+| JSON   | [Definitionen (JSON)](../definitions.json.zip) | [Beispiele (JSON)](../examples.json.zip) |
+| XML    | [Definitionen (XML)](../definitions.xml.zip)   | [Beispiele (XML)](../examples.xml.zip)   |
 
 ### Validierung
 

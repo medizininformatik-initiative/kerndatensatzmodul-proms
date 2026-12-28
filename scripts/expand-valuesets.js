@@ -3,7 +3,7 @@
  * expand-valuesets.js
  * Post-SUSHI ValueSet expansion using local CodeSystem resources.
  *
- * Usage: node expand-valuesets.js
+ * Usage: node scripts/expand-valuesets.js
  * Run after: sushi .
  *
  * Expands:
@@ -16,9 +16,10 @@
 const fs = require('fs');
 const path = require('path');
 
-const RESOURCES_DIR = path.join(__dirname, 'fsh-generated', 'resources');
+const REPO_ROOT = path.join(__dirname, '..');
+const RESOURCES_DIR = path.join(REPO_ROOT, 'fsh-generated', 'resources');
 const TIMESTAMP = new Date().toISOString();
-const PKG_VERSION = JSON.parse(fs.readFileSync(path.join(__dirname, 'package.json'), 'utf8')).version;
+const PKG_VERSION = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'package.json'), 'utf8')).version;
 
 // ── CodeSystem index ────────────────────────────────────────────────────────
 

@@ -18,10 +18,10 @@
 // rescales to 0-100. This is intentionally NOT implemented in this version and
 // is recorded as future work.
 //
-// SNOMED: code 715823002 "WHODAS (World Health Organization Disability
-// Assessment Schedule) 2.0 score" — externally confirmed via the SNOMED CT
-// browser/FindACode; not yet verified against the local tx-server (Snowstorm
-// was unavailable during implementation). tx-server verification still pending.
+// SNOMED: code 1354562007 "WHODAS (World Health Organization Disability
+// Assessment Schedule) 2.0 12-item short version score" (observable entity),
+// verified against the German Edition 2026-11-15 and International 2026-12-01.
+// It replaces 715823002 "WHODAS 2.0 score", which is inactive in both.
 // ============================================================================
 
 Instance: mii-obsdef-pro-score-whodas12-simple-sum
@@ -34,11 +34,11 @@ Usage: #definition
 
 * category.coding = http://terminology.hl7.org/CodeSystem/observation-category#survey
 // SNOMED code provisional / not server-verified - see header note
-* code.coding[snomed] = $SCT#715823002 "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score"
+* code.coding[snomed] = $SCT#1354562007 "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
 * code.coding[mii] = $mii-cs-pro-score-catalogue#whodas12-simple-sum "WHODAS 2.0 12-Item Simple Sum Score (0-48)"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#{score} "score"
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 
 * qualifiedInterval.category = #absolute

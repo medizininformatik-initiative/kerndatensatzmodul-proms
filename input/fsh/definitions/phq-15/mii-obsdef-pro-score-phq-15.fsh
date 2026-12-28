@@ -16,7 +16,7 @@ Usage: #definition
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
 * method = $LNC#69728-4 "Patient Health Questionnaire 15 item (PHQ-15) [Reported]"
-* quantitativeDetails.unit = $UCUM#1
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 0
 // Overall measurable range + scoring direction (higher = greater somatic symptom burden)
 * qualifiedInterval[0].category = #absolute

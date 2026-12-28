@@ -22,8 +22,12 @@ Description: "MII PR PRO Questionnaire, based on the FHIR Structure Data Capture
 // Laufzeit-Guard scripts/scoring-smoke.test.mjs.
 * item.answerOption.extension contains http://hl7.org/fhir/StructureDefinition/itemWeight named itemWeight 0..1 MS
 * item.answerOption.extension[itemWeight] ^short = "Scoring weight of this option (SDC .weight())"
+* item.answerOption.extension[itemWeight] ^comment = "The weight this answer option contributes to a score, read with the FHIRPath function weight(). Answer options with MII-owned codes may carry the weight as the itemWeight property of their CodeSystem instead. See the Scoring page of this implementation guide and the behaviour guidance of the SDC implementation guide."
 * item.answerOption.valueCoding.extension contains http://hl7.org/fhir/StructureDefinition/itemWeight named itemWeightOnCoding 0..0
 * item.answerOption.valueCoding.extension[itemWeightOnCoding] ^short = "Not allowed here: put itemWeight on the answerOption, not on its Coding"
+* item.answerOption.valueCoding.extension[itemWeightOnCoding] ^comment = "Excluded in this profile: form renderers read the weight from the answer option, not from its Coding."
+// Kommentar ueberschrieben: der geerbte Text verlinkt einen SDC-Ballot-Snapshot, den der IG Publisher nicht aufloest.
+* item.extension[hidden] ^comment = "If an item is hidden, all descendant items are hidden as well. See the rendering guidance of the SDC implementation guide."
 * derivedFrom MS
 * code MS 
 * code 1..*

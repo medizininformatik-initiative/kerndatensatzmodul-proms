@@ -20,7 +20,7 @@ Usage: #definition
 * code.coding[mii] = $mii-cs-pro-score-catalogue#isr-z-mean "ISR-Z Skalenwert (Mittelwert 0-4)"
 * permittedDataType = #Quantity
 * multipleResultsAllowed = false
-* quantitativeDetails.unit = $UCUM#1
+* quantitativeDetails.unit = $UCUM#{score}
 * quantitativeDetails.decimalPrecision = 2
 
 // Messbereich + Scoring-Richtung (höher = stärkere Zwangssymptomatik)

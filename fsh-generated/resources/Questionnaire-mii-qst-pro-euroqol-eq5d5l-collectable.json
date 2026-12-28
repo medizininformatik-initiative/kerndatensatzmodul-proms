@@ -3,7 +3,7 @@
   "id": "mii-qst-pro-euroqol-eq5d5l-collectable",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"
     ]
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable",
@@ -793,22 +793,15 @@
     {
       "code": [
         {
-          "code": "405157008",
-          "system": "http://snomed.info/sct",
-          "display": "Personal health status"
+          "code": "euroqol-eq5d5l-profile",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "EuroQol EQ-5D-5L Profile"
         }
       ],
       "extension": [
         {
           "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observationExtract",
           "valueBoolean": true
-        },
-        {
-          "valueCoding": {
-            "system": "http://unitsofmeasure.org",
-            "code": "{score}"
-          },
-          "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit"
         },
         {
           "valueCodeableConcept": {
@@ -830,7 +823,7 @@
         }
       ],
       "linkId": "euroqol-eq5d5l-score-profile",
-      "type": "integer",
+      "type": "string",
       "text": "Gesundheitszustand",
       "_text": {
         "extension": [
@@ -854,9 +847,14 @@
     {
       "code": [
         {
-          "code": "406222005",
+          "code": "736534008",
           "system": "http://snomed.info/sct",
-          "display": "Population health status"
+          "display": "EuroQol five dimension five level index value (observable entity)"
+        },
+        {
+          "code": "euroqol-eq5d5l-index",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "EuroQol EQ-5D-5L Index Score"
         }
       ],
       "extension": [
@@ -938,9 +936,14 @@
     {
       "code": [
         {
-          "code": "446515003",
+          "code": "736535009",
           "system": "http://snomed.info/sct",
-          "display": "Health assessment questionnaire score"
+          "display": "EuroQol visual analogue score (observable entity)"
+        },
+        {
+          "code": "euroqol-eq5d5l-vas",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "EuroQol EQ-5D-5L Visual Analog Scale (VAS) Score"
         }
       ],
       "extension": [
@@ -1004,7 +1007,7 @@
       "repeats": false
     }
   ],
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "status": "active",
   "experimental": true,
   "language": "de"
