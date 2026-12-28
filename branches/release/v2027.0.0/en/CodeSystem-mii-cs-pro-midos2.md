@@ -25,7 +25,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS PRO MIDOS2 Items and Response Scales",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-28T13:50:25+00:00",
+  "date" : "2026-12-28T15:09:37+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,10 +1,10 @@
 MII_IG_PRO : Validation Results
 =========================================
 
-err = 6, warn = 1038, info = 5316, broken links = 0
+err = 4, warn = 1038, info = 5316, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.pros#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro)
- Build Errors : 2 / 33 / 0
+ Build Errors : 0 / 33 / 0
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Bundle-mii-exa-pro-bdi-ii-bundle : 0 / 11 / 75
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Bundle-mii-exa-pro-eortc-qlq-c30-bundle : 0 / 31 / 115
  /home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms/fsh-generated/resources/Bundle-mii-exa-pro-phq-9-bundle : 0 / 3 / 42
@@ -271,9 +271,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
 </table>
 
 == n/a ==
-WARNING: ImplementationGuide: The IG's repository has 71 scripts or programs in sub-folders: .beads/hooks/post-checkout, .beads/hooks/post-merge, .beads/hooks/pre-commit, .beads/hooks/pre-push, .beads/hooks/prepare-commit-msg, .claude/export/analyze_validation.py, .claude/hooks/post_tool_use_validate.py, .claude/scripts/analyze_validation.py, .claude/skills/extract-qst-translations/diff-against-master.sh, .claude/skills/extract-qst-translations/extract-de.sh, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
-ERROR: ImplementationGuide: The IG's repository has 9 scripts or programs in its root folder (/home/runner/work/kerndatensatzmodul-proms/kerndatensatzmodul-proms): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, expand-valuesets.js. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /home/runner/work/_temp/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
-ERROR: ImplementationGuide/mii-ig-pro: This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-backport.r4#1.1.0' is for FHIR version 4.0.0
+WARNING: ImplementationGuide: The IG's repository has 72 scripts or programs in sub-folders: .beads/hooks/post-checkout, .beads/hooks/post-merge, .beads/hooks/pre-commit, .beads/hooks/pre-push, .beads/hooks/prepare-commit-msg, .claude/export/analyze_validation.py, .claude/hooks/post_tool_use_validate.py, .claude/scripts/analyze_validation.py, .claude/skills/extract-qst-translations/diff-against-master.sh, .claude/skills/extract-qst-translations/extract-de.sh, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
 WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.pros
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/mii-exa-pro-bdi-ii-observation.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Observation/mii-exa-pro-eortc-qlq-c30-observation-ap.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
