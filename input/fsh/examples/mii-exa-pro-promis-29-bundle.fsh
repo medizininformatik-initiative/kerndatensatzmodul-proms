@@ -70,7 +70,7 @@ Usage: #inline
 // (canonical|2026.x.x) onto whatever it is given — correct for our own
 // profiles, wrong for the person module's. Claim it unversioned instead.
 * meta.profile = "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient"
-* identifier[+].system = "http://example.org/fhir/sid/patients"
+* identifier[+].system = "http://identifiers.org/patient-ids"
 * identifier[=].value = "12345"
 * name[+].family = "Mustermann"
 * name[=].given = "Erika"

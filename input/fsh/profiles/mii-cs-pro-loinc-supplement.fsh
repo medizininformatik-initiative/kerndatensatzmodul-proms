@@ -15,8 +15,6 @@
 // every validator that loads the IG. It claims no translation authority over
 // LOINC — each wording names its validated source below.
 //
-// The two English designations (62826-3, 62827-1) are the full PROMIS item
-// wordings used as display where LOINC's canonical display is shorter.
 // ============================================================================
 
 Instance: mii-cs-pro-loinc-supplement
@@ -111,11 +109,3 @@ Usage: #definition
 * concept[+].code = #LA9615-1
 * concept[=].designation[+].language = #de
 * concept[=].designation[=].value = "Sehr schlecht"
-
-// --- PROMIS physical function items: full item wordings (English) ---
-* concept[+].code = #62826-3
-* concept[=].designation[+].language = #en
-* concept[=].designation[=].value = "Are you able to go up and down stairs at a normal pace?"
-* concept[+].code = #62827-1
-* concept[=].designation[+].language = #en
-* concept[=].designation[=].value = "Are you able to go for a walk of at least 15 minutes?"

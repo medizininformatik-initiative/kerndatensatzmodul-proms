@@ -3,11 +3,11 @@
   "id": "mii-qst-pro-euroqol-eq5d5l-minimal",
   "meta": {
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"
     ]
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal",
-  "title": "MII QST PRO EQ-5D-5L",
+  "title": "MII QST PRO EQ-5D-5L (Minimal)",
   "description": "MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire",
   "extension": [
     {
@@ -341,7 +341,7 @@
       "text": "IHRE GESUNDHEIT HEUTE"
     }
   ],
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "status": "active",
   "experimental": true,
   "language": "de"

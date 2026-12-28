@@ -38,7 +38,7 @@ Usage: #definition
 // PF Item 1: PFA21 - Stairs
 * item[=].item[+].linkId = "promis-pfa21"
 * item[=].item[=].type = #choice
-* item[=].item[=].code = $LNC#62826-3 "Are you able to go up and down stairs at a normal pace [PROMIS]"
+* item[=].item[=].code = $LNC#61607-8 "Are you able to go up and down stairs at a normal pace [PROMIS]"
 * item[=].item[=].text = "Are you able to go up and down stairs at a normal pace?"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
 * item[=].item[=].text.extension[=].extension[+].url = "lang"
@@ -51,7 +51,7 @@ Usage: #definition
 // PF Item 2: PFA23 - 15-min walk
 * item[=].item[+].linkId = "promis-pfa23"
 * item[=].item[=].type = #choice
-* item[=].item[=].code = $LNC#62827-1 "Are you able to go for a walk of at least 15 minutes [PROMIS]"
+* item[=].item[=].code = $LNC#61609-4 "Are you able to go for a walk of at least 15 minutes [PROMIS]"
 * item[=].item[=].text = "Are you able to go for a walk of at least 15 minutes?"
 * item[=].item[=].text.extension[+].url = "http://hl7.org/fhir/StructureDefinition/translation"
 * item[=].item[=].text.extension[=].extension[+].url = "lang"

@@ -4,7 +4,7 @@
 
 This page documents the changes between versions of the MII PRO module.
 
-### Unreleased (dev)
+### 2027.0.0 — Release (2026-12-28)
 
 **PROMIS-33 as the first modular questionnaire** (SDC Modular Forms; catalogue code `promis-promis33` activated): the modular root `mii-qst-pro-promis-33-modular` references PROMIS-29 and Cognitive Function SF 4a as sub-questionnaires (`sdc-questionnaire-subQuestionnaire`, version-specific; `assemble-expectation = assemble-root`); the assembled, executable form `mii-qst-pro-promis-33` (33 items, scores, variables and CQL binding of the parts; `derivedFrom` root, `assembledFrom` parts) is generated from the SUSHI output by `scripts/assemble-questionnaire.py` and lives under `input/predefined-resources/`. PROMIS-29 and Cognitive Function SF 4a now carry `assemble-expectation = independent-root-or-child`. Deliberate deviation from SDC: root and assembled form have different canonicals because an IG package cannot hold two resources under one canonical (publisher error, validator lottery) — rationale on the [PROMIS-33](promis-33.html) page. Example `mii-exa-pro-promis-33-response`. New RuleSet `SubQuestionnaire(canonical)` in `version.fsh`.
 
@@ -29,6 +29,20 @@ This page documents the changes between versions of the MII PRO module.
 **UCUM units cleaned up**: the `display` on UCUM unit codings is removed everywhere (63 places: `questionnaire-unit` on score items, `quantitativeDetails.unit` in ObservationDefinitions). UCUM defines no display names, and the MII terminology server rejects any display on a UCUM code. `Quantity.unit` texts are unchanged. In addition, every score now uses the unit `{score}`. Eleven ObservationDefinitions named `1` before: PHQ-9, PHQ-15, GAD-7, SCOFF, ISR-Z, WI-7, PC-PTSD, SSD-12, EQ-5D-5L index, EQ-5D-5L VAS and PROMIS-29 pain intensity. **Profile change:** the Observation profiles `mii-pr-pro-observation-eq5d5l-index`, `mii-pr-pro-observation-eq5d5l-vas` and `mii-pr-pro-promis-29-pain-intensity` now fix the unit code `{score}` instead of `1`; existing instances of these three profiles must change `valueQuantity.code` and `valueQuantity.unit` accordingly. In UCUM both codes denote a dimensionless number.
 
 **EQ-5D-5L displayable variant: answer options are Codings** (`mii-qst-pro-euroqol-eq5d5l-displayable`): the 30 answer options were plain strings (`valueString`), which the Questionnaire profile does not allow, and their translation extension therefore sat at a place where it is not permitted. They are now `valueCoding` from `mii-cs-pro-eq-5d-value-set` with the same codes as the collectable variant (`MO-1` … `AD-5`, `9` for the missing value); texts, translations and weights are unchanged. **TestScripts** no longer carry the `artifact-versionAlgorithm` extension, which is not defined for TestScript (new RuleSet `VersionOnly`).
+
+**MIDOS2 CodeSystem: property declarations corrected** (`mii-cs-pro-midos2`): the declaration of the `snomed` property overwrote the declaration of `itemWeight`, leaving one property `snomed` of type `code` under the `itemWeight` URI. Both properties are now declared (`itemWeight` decimal, `snomed` code); concepts and weights are unchanged.
+
+**EQ-5D-5L example response corrected** (`mii-exa-pro-euroqol-eq5d5l-response`): the five answers used the bare level codes `1`–`5`, which are not answer options of the questionnaire; they now use the dimension-specific codes (`MO-2`, `SC-1`, `UA-2`, `PD-3`, `AD-4`). Displays, health state and index value are unchanged.
+
+**PROMIS-16: LOINC codes of two Physical Function items corrected** (`mii-qst-pro-promis-16`): `promis-pfa21` and `promis-pfa23` carried `62826-3` and `62827-1`, which are PhenX codes on sedentary behaviour; they now carry `61607-8` and `61609-4`, the codes PROMIS-29 uses for the same items. The two designations that `mii-cs-pro-loinc-supplement` added to the wrong codes are removed. **Existing data:** QuestionnaireResponses are unaffected (they reference `linkId`); anything that selected these items by LOINC code must switch to the new codes.
+
+**Titles made unique**: the ValueSets `mii-vs-pro-bdi-bdi2-short` and `-long` are now titled “MII VS PRO BDI-II (Short Answer List)” and “(Long Answer List)”, the Questionnaires `mii-qst-pro-euroqol-eq5d5l-minimal` and `-answer-coding` “MII QST PRO EQ-5D-5L (Minimal)” and “(Answer Coding)”; identical titles produced duplicate entries in the table of contents.
+
+**Pages**: the download links pointed into the language folder and returned 404; they now point to the root of the guide. The link to the PROMIS-29 review page now points to the continuous build, because the page is not part of a released version. The audience boxes on the home page use the correct heading level.
+
+**Questionnaire profile: comments on three extension elements** (`mii-pr-pro-questionnaire`): `item.extension:hidden`, `item.answerOption.extension:itemWeight` and `…valueCoding.extension:itemWeightOnCoding` now carry their own `comment`. The inherited text links a ballot snapshot of the SDC guide that the IG Publisher cannot resolve. No constraint changes.
+
+**PROMIS-29 example bundle and version policy**: the example patient in `mii-exa-pro-promis-29-bundle` used an identifier system under `example.org`, which the validator rejects; it now uses `http://identifiers.org/patient-ids` like the other example patient of the module. The `artifact-versionPolicy` coding of the ImplementationGuide now names version `3.0.0` of `artifact-version-policy-codes`, because validators otherwise pick an older copy of that CodeSystem that lacks the code `package`.
 
 ### 2027.0.0-ballot.2 — Ballot reconciliation 2 (2026-11-10)
 

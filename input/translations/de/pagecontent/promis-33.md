@@ -1,7 +1,7 @@
 ### Überblick
 
 **Status**: Umgesetzt als erster **modularer Fragebogen** des Moduls (SDC Modular Forms)
-**Version**: 2027.0.0-ballot.2
+**Version**: 2027.0.0
 **Zuletzt aktualisiert**: 2026-12-16
 
 PROMIS-33 ist das PROMIS-29 Profile v2.1, erweitert um die Domäne Kognitive Funktion: die sieben 4-Item-Kurzformen plus Schmerzintensität des PROMIS-29 und die vier Items der PROMIS Cognitive Function Short Form 4a — acht Domänen, 33 Items. PCOR-MII erhebt diese Kombination als ein Instrument („PROMIS SF 4a, 8 Domänen“) an den Standorten, die nicht den PROMIS-16 einsetzen.

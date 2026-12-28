@@ -24,13 +24,13 @@ Four instruments (HADS, EPDS, CES-D, K6) are represented as [metadata-only refer
 ### Target audience
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Software vendors and implementers</h5>
+<h4>Software vendors and implementers</h4>
 <p>Form renderers, EHR/KIS integrations, ePRO apps, ETL pipelines and scoring services.<br/>
 → start with the <a href="implementer-guidance.html">Implementer Guidance</a> — five rules every implementation must respect.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Studies and researchers</h5>
+<h4>Studies and researchers</h4>
 <p>Instrument selection, licensing tiers, and what the collected data means downstream.<br/>
 → start with the <a href="researcher-guidance.html">Researcher Guidance</a>.</p>
 </div>

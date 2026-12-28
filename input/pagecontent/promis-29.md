@@ -1,7 +1,7 @@
 ### Overview
 
 **Status**: Fully implemented (items, both scoring channels, review framework)
-**Version**: 2027.0.0-ballot.2
+**Version**: 2027.0.0
 **Last Updated**: 2026-11-04
 
 The PROMIS-29 is a comprehensive instrument for assessing health-related quality of life across 7 domains plus pain intensity.
@@ -72,7 +72,7 @@ Rules that matter for implementers:
 * Weights are `itemWeight` extensions on the `answerOption`s (LOINC answer codes); Social Roles and Sleep items are reverse-keyed (e.g. Never = 5 … Always = 1), the official polarity.
 * A T-score is produced **only for a fully answered short form** (count guard); a missing item yields no T-score rather than a wrong one.
 * The seven T-score tables are **generated** from `scripts/data/promis29-t-score-tables.csv` (`scripts/generate-promis29-tscores.py`), never typed into the FSH.
-* 22 scoring scenarios (floor, ceiling, asymmetric, partial response per domain) run as unit tests, TestScripts and server end-to-end tests — see the [PROM review page](reviews/promis-29.html) for the item-by-item view with expected vs. computed values.
+* 22 scoring scenarios (floor, ceiling, asymmetric, partial response per domain) run as unit tests, TestScripts and server end-to-end tests — see the [PROM review page](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/branches/dev/reviews/promis-29.html) for the item-by-item view with expected vs. computed values.
 
 #### Two scoring channels (FHIRPath and CQL)
 

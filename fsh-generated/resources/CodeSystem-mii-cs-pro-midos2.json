@@ -321,15 +321,20 @@
       ]
     }
   ],
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "experimental": true,
   "caseSensitive": true,
   "property": [
     {
-      "code": "snomed",
+      "code": "itemWeight",
       "uri": "http://hl7.org/fhir/concept-properties#itemWeight",
-      "description": "SNOMED CT Equivalent für externe Interoperabilität",
-      "type": "code"
+      "description": "Numerical weight for SDC calculatedExpression scoring via .weight()",
+      "type": "decimal"
+    },
+    {
+      "code": "snomed",
+      "type": "code",
+      "description": "SNOMED CT Equivalent für externe Interoperabilität"
     }
   ],
   "copyright": "MIDOS2 ist ein Instrument der Deutschen Gesellschaft für Palliativmedizin (DGP), frei verwendbar für klinische und Forschungszwecke.",

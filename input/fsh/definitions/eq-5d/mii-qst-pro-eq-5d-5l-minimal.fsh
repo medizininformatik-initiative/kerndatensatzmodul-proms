@@ -1,6 +1,6 @@
 Instance: mii-qst-pro-euroqol-eq5d5l-minimal
 InstanceOf: mii-pr-pro-questionnaire
-Title: "MII QST PRO EQ-5D-5L"
+Title: "MII QST PRO EQ-5D-5L (Minimal)"
 Description: "MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire"
 Usage: #definition
 * insert Version
