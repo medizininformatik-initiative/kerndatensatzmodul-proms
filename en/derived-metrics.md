@@ -1,8 +1,4 @@
-# Derived Metrics - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Scoring**](scoring.md)
-* **Derived Metrics**
+# Derived Metrics - MII IG PRO v2027.0.0
 
 ## Derived Metrics
 

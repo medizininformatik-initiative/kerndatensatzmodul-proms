@@ -1,23 +1,11 @@
-# MII PR PRO Depression Domain T-Score - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR PRO Depression Domain T-Score**
+# MII PR PRO Depression Domain T-Score - MII IG PRO v2027.0.0
 
 ## Ressourcenprofil: MII PR PRO Depression Domain T-Score 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-depression-t-score | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-11 | *Maschinenlesbarer Name*:MII_PR_PRO_Depression_T_Score |
-
- 
-Generic profile for depression domain T-score observations (all depression questionnaires) 
-
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-pro-promis-depression-sf4a-tscore](Observation-mii-exa-pro-promis-depression-sf4a-tscore.md)
-* CapabilityStatements using this Profile: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-pro-promis-depression-sf4a-tscore](Observation-mii-exa-pro-promis-depression-sf4a-tscore.md)
+* CapabilityStatements using this Profil: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.pros|current/StructureDefinition/StructureDefinition-mii-pr-pro-depression-t-score.json)
 
@@ -43,24 +31,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Must-Support: 10 elements
- Prohibited: 1 element
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-* The element 1 is sliced based on the value of Observation.value[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -79,24 +49,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Must-Support: 10 elements
- Prohibited: 1 element
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-instantiatesCanonical.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-* The element 1 is sliced based on the value of Observation.value[x]
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-depression-t-score.csv), [Excel](../StructureDefinition-mii-pr-pro-depression-t-score.xlsx), [Schematron](../StructureDefinition-mii-pr-pro-depression-t-score.sch) 
@@ -110,11 +62,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-d
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-pro-depression-t-score",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-depression-t-score",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_PRO_Depression_T_Score",
   "title" : "MII PR PRO Depression Domain T-Score",
   "status" : "active",
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

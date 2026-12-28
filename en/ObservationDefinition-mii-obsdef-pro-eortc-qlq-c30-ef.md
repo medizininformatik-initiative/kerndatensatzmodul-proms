@@ -1,10 +1,6 @@
-# EORTC QLQ-C30 Emotional Functioning Score Definition - MII IG PRO v2027.0.0-ballot.2
+# EORTC QLQ-C30 Emotional Functioning Score Definition - MII IG PRO v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **EORTC QLQ-C30 Emotional Functioning Score Definition**
-
-## ObservationDefinition: EORTC QLQ-C30 Emotional Functioning Score Definition
+## ObservationDefinition: EORTC QLQ-C30 Emotional Functioning Score Definition 
 
 -------
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0
 
-**ArtifactVersion**: 2027.0.0-ballot.2
+**ArtifactVersion**: 2027.0.0
 
 **code**: EORTC QLQ-C30 Emotional Functioning Score
 
@@ -34,11 +30,11 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
   "resourceType" : "ObservationDefinition",
   "id" : "mii-obsdef-pro-eortc-qlq-c30-ef",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-version",
-    "valueString" : "2027.0.0-ballot.2"
+    "valueString" : "2027.0.0"
   }],
   "code" : {
     "coding" : [{
@@ -51,8 +47,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
     "unit" : {
       "coding" : [{
         "system" : "http://unitsofmeasure.org",
-        "code" : "{score}",
-        "display" : "{score}"
+        "code" : "{score}"
       }]
     },
     "decimalPrecision" : 2

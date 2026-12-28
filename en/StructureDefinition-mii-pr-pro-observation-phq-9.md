@@ -1,29 +1,17 @@
-# MII PR PRO Observation PHQ-9 - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR PRO Observation PHQ-9**
+# MII PR PRO Observation PHQ-9 - MII IG PRO v2027.0.0
 
 ## Resource Profile: MII PR PRO Observation PHQ-9 ( Experimental ) 
 
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9 | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-11 | *Computable Name*:MII_PR_PRO_Observation_PHQ_9 |
-
- 
-Profile for Patient Health Questionnaire-9 (PHQ-9) total score Observations (0-27; higher scores indicate more severe depression). 
-
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-pro-phq-9-observation](Observation-mii-exa-pro-phq-9-observation.md)
+* Examples for this Profile: [Observation/mii-exa-pro-phq-9-observation-discharge](Observation-mii-exa-pro-phq-9-observation-discharge.md), [Observation/mii-exa-pro-phq-9-observation-follow-up-3m](Observation-mii-exa-pro-phq-9-observation-follow-up-3m.md) and [Observation/mii-exa-pro-phq-9-observation](Observation-mii-exa-pro-phq-9-observation.md)
 * CapabilityStatements using this Profile: [MII CPS PRO CapabilityStatement](CapabilityStatement-mii-cps-pro-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.pros|current/StructureDefinition/StructureDefinition-mii-pr-pro-observation-phq-9.json)
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -38,12 +26,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-observ
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-pro-observation-phq-9",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_PRO_Observation_PHQ_9",
   "title" : "MII PR PRO Observation PHQ-9",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

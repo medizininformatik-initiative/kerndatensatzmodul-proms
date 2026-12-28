@@ -1,18 +1,6 @@
-# MII VS PRO PROMIS Intensity Response Scale - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS PRO PROMIS Intensity Response Scale**
+# MII VS PRO PROMIS Intensity Response Scale - MII IG PRO v2027.0.0
 
 ## ValueSet: MII VS PRO PROMIS Intensity Response Scale (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-intensity-response-scale | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-11 | *Maschinenlesbarer Name*:MII_VS_PRO_PROMIS_Intensity_Response_Scale |
-
- 
-PROMIS Intensity response scale (Not at all / A little bit / Somewhat / Quite a bit / Very much) based on LOINC LL1024-0 
 
  **References** 
 
@@ -38,12 +26,12 @@ PROMIS Intensity response scale (Not at all / A little bit / Somewhat / Quite a 
   "id" : "mii-vs-pro-promis-intensity-response-scale",
   "language" : "en",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-promis-intensity-response-scale",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_PRO_PROMIS_Intensity_Response_Scale",
   "title" : "MII VS PRO PROMIS Intensity Response Scale",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

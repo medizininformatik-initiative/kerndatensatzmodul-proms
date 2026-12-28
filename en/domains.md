@@ -1,8 +1,4 @@
-# Domains - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Domains**
+# Domains - MII IG PRO v2027.0.0
 
 ## Domains
 

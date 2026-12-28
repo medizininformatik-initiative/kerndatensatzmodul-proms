@@ -1,8 +1,4 @@
-# PROMIS - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS**
+# PROMIS - MII IG PRO v2027.0.0
 
 ## PROMIS
 
@@ -24,6 +20,12 @@ Multi-domain instrument for assessing health-related quality of life across 7 do
 
 **–> [Detailed documentation and preview](promis-29.md)**
 
+#### PROMIS-33 (PROMIS-29 + Cognitive Function SF 4a)
+
+Eight-domain profile for the PCOR-MII site variant "PROMIS SF 4a, 8 domains": PROMIS-29 plus the Cognitive Function Short Form 4a. Implemented as the module's first **modular questionnaire** (SDC Modular Forms) — a modular root references the two existing questionnaires, the assembled form `mii-qst-pro-promis-33` inlines their 33 items without duplicating any content.
+
+**–> [Detailed documentation](promis-33.md)**
+
 #### PROMIS Depression Short Form 4a
 
 Single-domain short form for assessing depression symptoms with 4 items from the PROMIS Depression Item Bank. Serves as an exemplary implementation of single-domain PROMIS instruments.
@@ -32,7 +34,7 @@ Single-domain short form for assessing depression symptoms with 4 items from the
 
 #### PROMIS Scale v1.2 – Global Health
 
-Ten items (Global01–Global10) on global physical and mental health yielding the Global Physical Health and Global Mental Health raw scores (4–20 each). Canonical full form for the PCOR-MII subset Global01/Global02/Global07; German translation so far only for these three items (`status = draft`).
+Ten items (Global01–Global10) on global physical and mental health yielding the Global Physical Health and Global Mental Health raw scores (4–20 each) and T-scores. Canonical full form for the PCOR-MII subset Global01/Global02/Global07; German translation so far only for these three items (`status = draft`).
 
 **–> [Detailed documentation](promis-global-health.md)**
 

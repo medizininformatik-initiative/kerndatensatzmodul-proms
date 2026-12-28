@@ -1,8 +1,4 @@
-# WHODAS 2.0 12-Item Simple Sum Score Observation - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **WHODAS 2.0 12-Item Simple Sum Score Observation**
+# WHODAS 2.0 12-Item Simple Sum Score Observation - MII IG PRO v2027.0.0
 
 ## Example Observation: WHODAS 2.0 12-Item Simple Sum Score Observation
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-pro-observation-whodas12.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-pro-observation-whodas12.md) version: 2027.0.0
 
 **status**: Final
 
 **category**: Survey
 
-**code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score
+**code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score
 
 **subject**: [Max Mustermann Male, DoB: 1980-05-15 ( http://identifiers.org/patient-ids#12345)](Patient-mii-exa-pro-patient.md)
 
@@ -37,7 +33,7 @@ Profile: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-
   "resourceType" : "Observation",
   "id" : "mii-exa-pro-whodas12-score-simple-sum",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-whodas12|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-whodas12|2027.0.0"]
   },
   "status" : "final",
   "category" : [{
@@ -50,8 +46,8 @@ Profile: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "715823002",
-      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score"
+      "code" : "1354562007",
+      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",

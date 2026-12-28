@@ -1,8 +1,4 @@
-# Module Description - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Module Description**
+# Module Description - MII IG PRO v2027.0.0
 
 ## Module Description
 

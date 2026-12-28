@@ -1,8 +1,4 @@
-# Oncology Base Screening - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **Oncology Base Screening**
+# Oncology Base Screening - MII IG PRO v2027.0.0
 
 ## Oncology Base Screening
 

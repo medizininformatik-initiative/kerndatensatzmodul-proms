@@ -1,18 +1,6 @@
-# mii-sp-pro-questionnaire-capabilities - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-pro-questionnaire-capabilities**
+# mii-sp-pro-questionnaire-capabilities - MII IG PRO v2027.0.0
 
 ## SearchParameter: mii-sp-pro-questionnaire-capabilities (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-questionnaire-capabilities | *Version*:2027.0.0-ballot.2 |
-| Active as of 2025-05-24 | *Computable Name*:MII_SP_PRO_Questionnaire_Capabilities |
-
- 
-SearchParameter for Questionnaire.extension[capabilities] to filter questionnaires by capability flags (displayable, collectable, calculatable, extractable, populatable, domainAligned) 
 
 
 
@@ -44,7 +32,7 @@ SearchParameter for Questionnaire.extension[capabilities] to filter questionnair
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-questionnaire-capabilities",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_SP_PRO_Questionnaire_Capabilities",
   "status" : "active",
   "experimental" : true,

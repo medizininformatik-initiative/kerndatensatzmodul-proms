@@ -1,14 +1,8 @@
-# Home - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII IG PRO v2027.0.0
 
 ## Home
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ImplementationGuide/mii-ig-pro | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2026-11-10 | *Maschinenlesbarer Name*:MII_IG_PRO |
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Einführung
 
@@ -18,7 +12,7 @@ Das Modul basiert maßgeblich auf der [FHIR-Structured-Data-Capture-Spezifikatio
 
 | | |
 | :--- | :--- |
-| Version | 2027.0.0-ballot.2 (CalVer`YYYY.n.n`) |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 
@@ -30,12 +24,12 @@ Vier Instrumente (HADS, EPDS, CES-D, K6) sind aus Lizenzgründen als [Metadata-o
 
 ### Zielgruppen
 
-##### Softwarehersteller und Implementierende
+#### Softwarehersteller und Implementierende
 
 Formular-Renderer, KIS-Integrationen, ePRO-Apps, ETL-Strecken und Scoring-Services.
  → Einstieg über die [Hinweise für Implementierende](implementer-guidance.md) — fünf Regeln, die jede Implementierung einhalten muss.
 
-##### Studien und Forschende
+#### Studien und Forschende
 
 Instrumentenauswahl, Lizenzstufen und was die erhobenen Daten nachgelagert bedeuten.
  → Einstieg über die [Hinweise für Forschende](researcher-guidance.md).

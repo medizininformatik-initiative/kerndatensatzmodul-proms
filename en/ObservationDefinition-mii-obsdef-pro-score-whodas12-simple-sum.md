@@ -1,10 +1,6 @@
-# WHODAS 2.0 12-Item Simple Sum Score - MII IG PRO v2027.0.0-ballot.2
+# WHODAS 2.0 12-Item Simple Sum Score - MII IG PRO v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **WHODAS 2.0 12-Item Simple Sum Score**
-
-## ObservationDefinition: WHODAS 2.0 12-Item Simple Sum Score
+## ObservationDefinition: WHODAS 2.0 12-Item Simple Sum Score 
 
 -------
 
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0
 
-**ArtifactVersion**: 2027.0.0-ballot.2
+**ArtifactVersion**: 2027.0.0
 
 **category**: Survey
 
-**code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score
+**code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score
 
 **permittedDataType**: Quantity
 
@@ -29,7 +25,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
 | | | |
 | :--- | :--- | :--- |
 | - | **Unit** | **DecimalPrecision** |
-| * | score | 0 |
+| * | {score} | 0 |
 
 ### QualifiedIntervals
 
@@ -47,11 +43,11 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
   "resourceType" : "ObservationDefinition",
   "id" : "mii-obsdef-pro-score-whodas12-simple-sum",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-version",
-    "valueString" : "2027.0.0-ballot.2"
+    "valueString" : "2027.0.0"
   }],
   "category" : [{
     "coding" : [{
@@ -62,8 +58,8 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "715823002",
-      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score"
+      "code" : "1354562007",
+      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
@@ -77,8 +73,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
     "unit" : {
       "coding" : [{
         "system" : "http://unitsofmeasure.org",
-        "code" : "{score}",
-        "display" : "score"
+        "code" : "{score}"
       }]
     },
     "decimalPrecision" : 0

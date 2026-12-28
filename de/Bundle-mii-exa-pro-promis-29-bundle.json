@@ -17,7 +17,7 @@
         "status" : "generated"
       },
       "identifier" : [{
-        "system" : "http://example.org/fhir/sid/patients",
+        "system" : "http://identifiers.org/patient-ids",
         "value" : "12345"
       }],
       "name" : [{
@@ -34,13 +34,13 @@
       "resourceType" : "QuestionnaireResponse",
       "id" : "promis-29-response-1",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0"]
       },
       "language" : "de",
       "text" : {
         "status" : "generated"
       },
-      "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-29|2027.0.0-ballot.2",
+      "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-29|2027.0.0",
       "status" : "completed",
       "subject" : {
         "reference" : "Patient/patient-example-1"
@@ -427,7 +427,7 @@
           "linkId" : "promis-29-physical-function-tscore",
           "text" : "PROMIS-29 Körperliche Funktion - T-Score",
           "answer" : [{
-            "valueDecimal" : 42.6
+            "valueDecimal" : 37.9
           }]
         },
         {
@@ -441,7 +441,7 @@
           "linkId" : "promis-29-anxiety-tscore",
           "text" : "PROMIS-29 Angst - T-Score",
           "answer" : [{
-            "valueDecimal" : 56.8
+            "valueDecimal" : 57.7
           }]
         },
         {
@@ -469,7 +469,7 @@
           "linkId" : "promis-29-fatigue-tscore",
           "text" : "PROMIS-29 Erschöpfung - T-Score",
           "answer" : [{
-            "valueDecimal" : 64.9
+            "valueDecimal" : 62.7
           }]
         },
         {
@@ -483,21 +483,21 @@
           "linkId" : "promis-29-sleep-tscore",
           "text" : "PROMIS-29 Schlafstörungen - T-Score",
           "answer" : [{
-            "valueDecimal" : 53.6
+            "valueDecimal" : 52.4
           }]
         },
         {
           "linkId" : "promis-29-social-raw",
           "text" : "PROMIS-29 Soziale Teilhabe - Rohwert",
           "answer" : [{
-            "valueDecimal" : 11
+            "valueDecimal" : 13
           }]
         },
         {
           "linkId" : "promis-29-social-tscore",
           "text" : "PROMIS-29 Soziale Teilhabe - T-Score",
           "answer" : [{
-            "valueDecimal" : 39.7
+            "valueDecimal" : 46.2
           }]
         },
         {
@@ -511,7 +511,7 @@
           "linkId" : "promis-29-pain-interference-tscore",
           "text" : "PROMIS-29 Schmerzbedingte Beeinträchtigung - T-Score",
           "answer" : [{
-            "valueDecimal" : 60.9
+            "valueDecimal" : 59.9
           }]
         }]
       }]
@@ -523,7 +523,7 @@
       "resourceType" : "Observation",
       "id" : "obs-promis-29-physical-function-tscore",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-physical-function-tscore|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-physical-function-tscore|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -546,7 +546,7 @@
       },
       "effectiveDateTime" : "2025-01-30T14:30:00Z",
       "valueQuantity" : {
-        "value" : 42.6,
+        "value" : 37.9,
         "unit" : "{score}",
         "system" : "http://unitsofmeasure.org",
         "code" : "{score}"
@@ -565,7 +565,7 @@
       "resourceType" : "Observation",
       "id" : "obs-promis-29-anxiety-tscore",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-anxiety-tscore|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-anxiety-tscore|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -588,7 +588,7 @@
       },
       "effectiveDateTime" : "2025-01-30T14:30:00Z",
       "valueQuantity" : {
-        "value" : 56.8,
+        "value" : 57.7,
         "unit" : "{score}",
         "system" : "http://unitsofmeasure.org",
         "code" : "{score}"
@@ -607,7 +607,7 @@
       "resourceType" : "Observation",
       "id" : "obs-promis-29-depression-tscore",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-depression-tscore|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-depression-tscore|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -649,7 +649,7 @@
       "resourceType" : "Observation",
       "id" : "obs-promis-29-fatigue-tscore",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-fatigue-tscore|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-fatigue-tscore|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -672,7 +672,7 @@
       },
       "effectiveDateTime" : "2025-01-30T14:30:00Z",
       "valueQuantity" : {
-        "value" : 64.9,
+        "value" : 62.7,
         "unit" : "{score}",
         "system" : "http://unitsofmeasure.org",
         "code" : "{score}"
@@ -691,7 +691,7 @@
       "resourceType" : "Observation",
       "id" : "obs-promis-29-sleep-tscore",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-sleep-disturbance-tscore|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-sleep-disturbance-tscore|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -714,7 +714,7 @@
       },
       "effectiveDateTime" : "2025-01-30T14:30:00Z",
       "valueQuantity" : {
-        "value" : 53.6,
+        "value" : 52.4,
         "unit" : "{score}",
         "system" : "http://unitsofmeasure.org",
         "code" : "{score}"
@@ -733,7 +733,7 @@
       "resourceType" : "Observation",
       "id" : "obs-promis-29-social-tscore",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-social-function-tscore|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-social-function-tscore|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -756,7 +756,7 @@
       },
       "effectiveDateTime" : "2025-01-30T14:30:00Z",
       "valueQuantity" : {
-        "value" : 39.7,
+        "value" : 46.2,
         "unit" : "{score}",
         "system" : "http://unitsofmeasure.org",
         "code" : "{score}"
@@ -775,7 +775,7 @@
       "resourceType" : "Observation",
       "id" : "obs-promis-29-pain-interference-tscore",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-pain-interference-tscore|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-pain-interference-tscore|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -798,7 +798,7 @@
       },
       "effectiveDateTime" : "2025-01-30T14:30:00Z",
       "valueQuantity" : {
-        "value" : 60.9,
+        "value" : 59.9,
         "unit" : "{score}",
         "system" : "http://unitsofmeasure.org",
         "code" : "{score}"
@@ -817,7 +817,7 @@
       "resourceType" : "Observation",
       "id" : "obs-promis-29-pain-intensity",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-pain-intensity|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-pain-intensity|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -841,9 +841,9 @@
       "effectiveDateTime" : "2025-01-30T14:30:00Z",
       "valueQuantity" : {
         "value" : 5,
-        "unit" : "1",
+        "unit" : "{score}",
         "system" : "http://unitsofmeasure.org",
-        "code" : "1"
+        "code" : "{score}"
       },
       "method" : {
         "text" : "PROMIS-29 Profile v2.1 - Pain Intensity single item"

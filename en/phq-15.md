@@ -1,8 +1,4 @@
-# PHQ-15 - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PHQ-15**
+# PHQ-15 - MII IG PRO v2027.0.0
 
 ## PHQ-15
 

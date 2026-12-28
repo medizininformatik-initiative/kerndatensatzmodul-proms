@@ -1,8 +1,4 @@
-# PROMIS-16 - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS-16**
+# PROMIS-16 - MII IG PRO v2027.0.0
 
 ## PROMIS-16
 

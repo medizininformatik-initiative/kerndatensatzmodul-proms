@@ -1,8 +1,4 @@
-# PHQ-9 Observation Example - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **PHQ-9 Observation Example**
+# PHQ-9 Observation Example - MII IG PRO v2027.0.0
 
 ## Example Observation: PHQ-9 Observation Example
 
@@ -12,7 +8,12 @@
 
 -------
 
-Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0
+
+> **MII EX PRO Collection Context**
+* triggerType: Baseline / admission
+* triggerDate: 2023-10-01
+* purpose: Screening
 
 **status**: Final
 
@@ -24,6 +25,8 @@ Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observati
 
 **value**: 27 {score} (Details: UCUM code{score} = '{score}')
 
+**derivedFrom**: [Response to Questionnaire '->MII QST PRO PHQ-9' about '->Max Mustermann Male, DoB: 1980-05-15 ( http://identifiers.org/patient-ids#12345)'](QuestionnaireResponse-mii-exa-pro-phq-9-response.md)
+
 
 
 ## Resource Content
@@ -33,8 +36,35 @@ Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observati
   "resourceType" : "Observation",
   "id" : "mii-exa-pro-phq-9-observation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0"]
   },
+  "extension" : [{
+    "extension" : [{
+      "url" : "triggerType",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+          "code" : "baseline",
+          "display" : "Baseline / admission"
+        }]
+      }
+    },
+    {
+      "url" : "triggerDate",
+      "valueDate" : "2023-10-01"
+    },
+    {
+      "url" : "purpose",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+          "code" : "screening",
+          "display" : "Screening"
+        }]
+      }
+    }],
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
+  }],
   "status" : "final",
   "code" : {
     "coding" : [{
@@ -52,7 +82,10 @@ Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observati
     "unit" : "{score}",
     "system" : "http://unitsofmeasure.org",
     "code" : "{score}"
-  }
+  },
+  "derivedFrom" : [{
+    "reference" : "QuestionnaireResponse/mii-exa-pro-phq-9-response"
+  }]
 }
 
 ```

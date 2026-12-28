@@ -1,18 +1,6 @@
-# MII QST PRO DASS-21 - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII QST PRO DASS-21**
+# MII QST PRO DASS-21 - MII IG PRO v2027.0.0
 
 ## Questionnaire: MII QST PRO DASS-21 (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-dass-dass21 | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-11 | *Computable Name*: |
-
- 
-Depression Anxiety Stress Scales - 21 Items (DASS-21) 
 
 *  [Tree view](#tabs-tree) 
 *  [Sample Rendering](#tabs-sample) 
@@ -33,7 +21,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-dass-dass21",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
   },
   "language" : "en",
   "extension" : [{
@@ -92,11 +80,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-dass-dass21",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "title" : "MII QST PRO DASS-21",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -2669,6 +2657,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "dass-dass21-score-raw-depression",
+    "code" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "416954004",
+      "display" : "Depression anxiety stress scales depression score"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "dass21-depression-raw",
+      "display" : "DASS-21 Depression Raw Score"
+    }],
     "prefix" : "Depression (Raw)",
     "text" : "DASS-21 Depression Raw Score",
     "_text" : {
@@ -2717,6 +2715,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "dass-dass21-score-raw-anxiety",
+    "code" : [{
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "dass21-anxiety-raw",
+      "display" : "DASS-21 Anxiety Raw Score"
+    }],
     "prefix" : "Anxiety (Raw)",
     "text" : "DASS-21 Anxiety Raw Score",
     "_text" : {
@@ -2765,6 +2768,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "dass-dass21-score-raw-stress",
+    "code" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "416767005",
+      "display" : "Depression anxiety stress scales stress score"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "dass21-stress-raw",
+      "display" : "DASS-21 Stress Raw Score"
+    }],
     "prefix" : "Stress (Raw)",
     "text" : "DASS-21 Stress Raw Score",
     "_text" : {
@@ -2813,6 +2826,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "dass-dass21-score-equiv-depression",
+    "code" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "416954004",
+      "display" : "Depression anxiety stress scales depression score"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "dass21-depression-equiv",
+      "display" : "DASS-21 Depression DASS-42 Equivalent Score"
+    }],
     "prefix" : "Depression (DASS-42 equiv.)",
     "text" : "DASS-21 Depression Score (DASS-42 equivalent)",
     "_text" : {
@@ -2861,6 +2884,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "dass-dass21-score-equiv-anxiety",
+    "code" : [{
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "dass21-anxiety-equiv",
+      "display" : "DASS-21 Anxiety DASS-42 Equivalent Score"
+    }],
     "prefix" : "Anxiety (DASS-42 equiv.)",
     "text" : "DASS-21 Anxiety Score (DASS-42 equivalent)",
     "_text" : {
@@ -2909,6 +2937,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "dass-dass21-score-equiv-stress",
+    "code" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "416767005",
+      "display" : "Depression anxiety stress scales stress score"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "dass21-stress-equiv",
+      "display" : "DASS-21 Stress DASS-42 Equivalent Score"
+    }],
     "prefix" : "Stress (DASS-42 equiv.)",
     "text" : "DASS-21 Stress Score (DASS-42 equivalent)",
     "_text" : {

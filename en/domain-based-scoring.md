@@ -1,8 +1,4 @@
-# Domain-based Scoring - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Scoring**](scoring.md)
-* **Domain-based Scoring**
+# Domain-based Scoring - MII IG PRO v2027.0.0
 
 ## Domain-based Scoring
 

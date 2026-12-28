@@ -1,10 +1,6 @@
-# MII ObsDef PRO Score EQ-5D-5L VAS - MII IG PRO v2027.0.0-ballot.2
+# MII ObsDef PRO Score EQ-5D-5L VAS - MII IG PRO v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII ObsDef PRO Score EQ-5D-5L VAS**
-
-## ObservationDefinition: MII ObsDef PRO Score EQ-5D-5L VAS
+## ObservationDefinition: MII ObsDef PRO Score EQ-5D-5L VAS 
 
 -------
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0
 
-**ArtifactVersion**: 2027.0.0-ballot.2
+**ArtifactVersion**: 2027.0.0
 
 **category**: Survey
 
@@ -31,7 +27,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
 | | | |
 | :--- | :--- | :--- |
 | - | **Unit** | **DecimalPrecision** |
-| * | 1 | 0 |
+| * | {score} | 0 |
 
 ### QualifiedIntervals
 
@@ -49,11 +45,11 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
   "resourceType" : "ObservationDefinition",
   "id" : "mii-obsdef-pro-score-eq5d5l-vas",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-version",
-    "valueString" : "2027.0.0-ballot.2"
+    "valueString" : "2027.0.0"
   }],
   "category" : [{
     "coding" : [{
@@ -86,7 +82,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
     "unit" : {
       "coding" : [{
         "system" : "http://unitsofmeasure.org",
-        "code" : "1"
+        "code" : "{score}"
       }]
     },
     "decimalPrecision" : 0

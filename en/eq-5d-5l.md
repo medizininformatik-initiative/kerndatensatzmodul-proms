@@ -1,8 +1,4 @@
-# EQ-5D-5L - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **EQ-5D-5L**
+# EQ-5D-5L - MII IG PRO v2027.0.0
 
 ## EQ-5D-5L
 

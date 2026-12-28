@@ -1,8 +1,4 @@
-# PC-PTSD - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PC-PTSD**
+# PC-PTSD - MII IG PRO v2027.0.0
 
 ## PC-PTSD
 

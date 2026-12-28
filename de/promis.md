@@ -1,10 +1,8 @@
-# PROMIS - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS**
+# PROMIS - MII IG PRO v2027.0.0
 
 ## PROMIS
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Das [Patient-Reported Outcomes Measurement Information System (PROMIS)](https://www.healthmeasures.net/explore-measurement-systems/promis) ist ein vom US National Institute of Health (NIH) entwickeltes, IRT-basiertes Messsystem zur standardisierten Erfassung patientenberichteter Outcomes. PROMIS-Instrumente sind international validiert und liefern T-Scores (Mean=50, SD=10 der US-Normalbevölkerung), die instrument- und populationsübergreifend vergleichbar sind.
 
@@ -24,6 +22,12 @@ Multi-Domain Instrument zur Erfassung der gesundheitsbezogenen Lebensqualität �
 
 **–> [Detaillierte Dokumentation und Vorschau](promis-29.md)**
 
+#### PROMIS-33 (PROMIS-29 + Cognitive Function SF 4a)
+
+Acht-Domänen-Profil für die PCOR-MII-Standortvariante „PROMIS SF 4a, 8 Domänen“: PROMIS-29 plus die Cognitive Function Short Form 4a. Umgesetzt als erster **modularer Fragebogen** des Moduls (SDC Modular Forms) — eine modulare Wurzel referenziert die beiden vorhandenen Fragebögen, die assemblierte Fassung `mii-qst-pro-promis-33` zieht deren 33 Items ein, ohne Inhalte zu duplizieren.
+
+**–> [Detaillierte Dokumentation](promis-33.md)**
+
 #### PROMIS-16 Profile v1.0
 
 Ultrakurzes Multi-Domain Instrument mit 16 Items über 8 Domänen (je 2 Items). Enthält im Gegensatz zum PROMIS-29 auch die Cognitive-Function-Domäne. Geeignet für wiederholte Messung, Screening und Settings mit hoher Erhebungslast.
@@ -32,7 +36,7 @@ Ultrakurzes Multi-Domain Instrument mit 16 Items über 8 Domänen (je 2 Items). 
 
 #### PROMIS Scale v1.2 – Global Health
 
-Zehn Items (Global01–Global10) zur globalen körperlichen und psychischen Gesundheit mit den Rohwerten Global Physical Health und Global Mental Health (je 4–20). Kanonische Vollfassung für den PCOR-MII-Zuschnitt Global01/Global02/Global07; deutsche Übersetzung bislang nur für diese drei Items hinterlegt (`status = draft`).
+Zehn Items (Global01–Global10) zur globalen körperlichen und psychischen Gesundheit mit den Rohwerten Global Physical Health und Global Mental Health (je 4–20) und den zugehörigen T-Scores. Kanonische Vollfassung für den PCOR-MII-Zuschnitt Global01/Global02/Global07; deutsche Übersetzung bislang nur für diese drei Items hinterlegt (`status = draft`).
 
 **–> [Detaillierte Dokumentation](promis-global-health.md)**
 

@@ -1,10 +1,8 @@
-# Guidance for Researchers - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Researchers**
+# Guidance for Researchers - MII IG PRO v2027.0.0
 
 ## Guidance for Researchers
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Hinweise für **Studien und Forschungsprojekte**, die das PRO-Modul nutzen — Instrumentenauswahl, Lizenzfragen, und was die erhobenen Daten nachgelagert bedeuten.
 

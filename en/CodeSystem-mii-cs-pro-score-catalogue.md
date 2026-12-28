@@ -1,18 +1,6 @@
-# MII CS PRO Score Catalogue - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS PRO Score Catalogue**
+# MII CS PRO Score Catalogue - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO Score Catalogue 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-11 | *Computable Name*:MII_CS_PRO_Score_Catalogue |
-
- 
-MII CS PRO Score Catalogue for PRO Scores used in the MII PROMs Module 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -31,11 +19,11 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-pro-score-catalogue",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_Score_Catalogue",
   "title" : "MII CS PRO Score Catalogue",
   "status" : "active",
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -57,7 +45,7 @@ This Code system is referenced in the definition of the following value sets:
     }]
   }],
   "content" : "complete",
-  "count" : 57,
+  "count" : 61,
   "concept" : [{
     "code" : "euroqol-eq5d5l-index",
     "display" : "EuroQol EQ-5D-5L Index Score"
@@ -285,6 +273,22 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "promis-global-health-mental-raw",
     "display" : "PROMIS Global Health - Global Mental Health Raw Score (4-20)"
+  },
+  {
+    "code" : "promis-global-health-physical-tscore",
+    "display" : "PROMIS Global Health - Global Physical Health T-Score"
+  },
+  {
+    "code" : "promis-global-health-mental-tscore",
+    "display" : "PROMIS Global Health - Global Mental Health T-Score"
+  },
+  {
+    "code" : "euronet-soma-intensity",
+    "display" : "EURONET-SOMA Symptom Intensity (0-10)"
+  },
+  {
+    "code" : "euronet-soma-interference",
+    "display" : "EURONET-SOMA Symptom Interference (0-10)"
   }]
 }
 

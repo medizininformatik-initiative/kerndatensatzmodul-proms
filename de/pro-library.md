@@ -1,9 +1,8 @@
-# PRO Library - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* **PRO Library**
+# PRO Library - MII IG PRO v2027.0.0
 
 ## PRO Library
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Die PRO-Bibliothek ist die strukturierte Sammlung der Patient-Reported Outcome Measures (PROMs) des Moduls, standardisiert für das deutsche Gesundheitswesen. Jedes Instrument folgt derselben Architektur — kanonische linkIds, Antwortskalen mit ordinalen Gewichten, Score-Item plus ObservationDefinition — und deklariert seine [Capabilities](questionnaire-capabilities.md) (displayable, collectable, calculatable, extractable, populatable, domain-aligned) maschinenlesbar in der Questionnaire-Ressource selbst; die Instrumentenseiten benennen sie im Einzelnen. Wie und von wem Scores berechnet werden, steht auf der [Scoring](scoring.md)-Seite.
 
@@ -18,10 +17,11 @@ Die PRO-Bibliothek ist die strukturierte Sammlung der Patient-Reported Outcome M
 | [BDI-II](bdi-ii.md) | Depressionsinventar | 21 | de | Summe 0–63 | kommerziell (Pearson) — nur Daten + Scoring, nicht anzeigbar |
 | [EQ-5D-5L](eq-5d-5l.md) | Gesundheitsbezogene Lebensqualität | 5 + VAS | de | [Index, VAS, Profil](eq-5d-5l-scores.md)(CQL) | Registrierung (EuroQol) |
 | [PROMIS-29](promis-29.md) | Multi-Domänen-HRQoL-Profil | 29 | en (de: CPCOR) | Domänen-Roh- + T-Scores | Nutzungsanfrage via[CPCOR](promis.md) |
+| [PROMIS-33](promis-33.md) | PROMIS-29 + Cognitive Function SF 4a, modular (SDC-Sub-Questionnaires, assemblierte Fassung) | 33 | en (de: CPCOR) | wie PROMIS-29 und Cognitive Function; kein Gesamtscore | Nutzungsanfrage via CPCOR |
 | [PROMIS-16](promis-16.md) | Ultrakurzes HRQoL-Profil | 16 | en (de: CPCOR) | nur Datenerfassung; PROPr als CQL geplant | Nutzungsanfrage via CPCOR |
 | [PROMIS Depression SF 4a](promis-depression.md) | Depressions-Kurzform | 4 | en (de: CPCOR) | Roh- + T-Score | Nutzungsanfrage via CPCOR |
 | [PROMIS Cognitive Function SF 4a](promis-cognitive-function.md) | Kognitive Funktion | 4 | en (de: CPCOR) | Roh- + T-Score | Nutzungsanfrage via CPCOR |
-| [PROMIS Global Health v1.2](promis-global-health.md) | Globale körperliche/psychische Gesundheit | 10 | en (de: 3 von 10 Items, CPCOR ausstehend) | GPH/GMH-Rohwert 4–20; T-Scores als CQL geplant | Nutzungsanfrage via CPCOR |
+| [PROMIS Global Health v1.2](promis-global-health.md) | Globale körperliche/psychische Gesundheit | 10 | en (de: 3 von 10 Items, CPCOR ausstehend) | GPH/GMH-Rohwert 4–20 und T-Scores | Nutzungsanfrage via CPCOR |
 | [EORTC QLQ-C30](eortc-qlq-c30.md) | Onkologische Lebensqualität | 30 | en (de: EORTC) | [15 Subskalen, 0–100](eortc-qlq-c30-scoring.md) | Registrierung (EORTC) |
 | [PRO-CTCAE](pro-ctcae.md) | Symptomatische Nebenwirkungen (Item-Bibliothek) | 124 (Bibliothek) | en+de (NCI) | Composite Grade + ACS (CQL) | frei (NCI) |
 | [Onkologisches Basisscreening](proms-onkologisches-basisscreening.md) | PRO-CTCAE-Onkologie-Subset | 23 | de (NCI) | Composite Grade (CQL) | frei (NCI) |

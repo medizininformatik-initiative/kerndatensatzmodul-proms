@@ -1,18 +1,6 @@
-# MII QST PRO EQ-5D-5L - MII IG PRO v2027.0.0-ballot.2
+# MII QST PRO EQ-5D-5L (Minimal) - MII IG PRO v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII QST PRO EQ-5D-5L**
-
-## Questionnaire: MII QST PRO EQ-5D-5L (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-11 | *Computable Name*: |
-
- 
-MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire 
+## Questionnaire: MII QST PRO EQ-5D-5L (Minimal) (Experimental) 
 
 *  [Tree view](#tabs-tree) 
 *  [Sample Rendering](#tabs-sample) 
@@ -33,7 +21,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-euroqol-eq5d5l-minimal",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
   },
   "language" : "de",
   "extension" : [{
@@ -68,12 +56,12 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal",
-  "version" : "2027.0.0-ballot.2",
-  "title" : "MII QST PRO EQ-5D-5L",
+  "version" : "2027.0.0",
+  "title" : "MII QST PRO EQ-5D-5L (Minimal)",
   "derivedFrom" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l"],
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

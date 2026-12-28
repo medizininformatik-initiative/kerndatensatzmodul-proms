@@ -1,19 +1,6 @@
-# MII QST PRO EORTC QLQ-C30 - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII QST PRO EORTC QLQ-C30**
+# MII QST PRO EORTC QLQ-C30 - MII IG PRO v2027.0.0
 
 ## Questionnaire: EORTC QLQ-C30 Quality of Life Questionnaire Version 3.0 (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-eortc-qlq-c30 | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-11 | *Computable Name*: |
-| **Copyright/Legal**: © Copyright 1995 EORTC Quality of Life Group. All rights reserved. Version 3.0 | |
-
- 
-EORTC QLQ-C30 Version 3.0 Quality of Life Questionnaire - Complete implementation with all 30 items and 15 scale scores 
 
 *  [Tree view](#tabs-tree) 
 *  [Sample Rendering](#tabs-sample) 
@@ -34,7 +21,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-eortc-qlq-c30",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
   },
   "language" : "en",
   "extension" : [{
@@ -69,11 +56,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-eortc-qlq-c30",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "title" : "EORTC QLQ-C30 Quality of Life Questionnaire Version 3.0",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -750,6 +737,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-pf",
+      "code" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "273446001",
+        "display" : "European Organisation for Research and Treatment of Cancer - Quality of Life questionnaire (assessment scale)"
+      },
+      {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-pf",
+        "display" : "EORTC QLQ-C30 Physical Functioning Score"
+      }],
       "text" : "Physical Functioning Score",
       "_text" : {
         "extension" : [{
@@ -780,6 +777,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-rf",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-rf",
+        "display" : "EORTC QLQ-C30 Role Functioning Score"
+      }],
       "text" : "Role Functioning Score",
       "_text" : {
         "extension" : [{
@@ -810,6 +812,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-ef",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-ef",
+        "display" : "EORTC QLQ-C30 Emotional Functioning Score"
+      }],
       "text" : "Emotional Functioning Score",
       "_text" : {
         "extension" : [{
@@ -840,6 +847,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-cf",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-cf",
+        "display" : "EORTC QLQ-C30 Cognitive Functioning Score"
+      }],
       "text" : "Cognitive Functioning Score",
       "_text" : {
         "extension" : [{
@@ -870,6 +882,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-sf",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-sf",
+        "display" : "EORTC QLQ-C30 Social Functioning Score"
+      }],
       "text" : "Social Functioning Score",
       "_text" : {
         "extension" : [{
@@ -900,6 +917,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-fa",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-fa",
+        "display" : "EORTC QLQ-C30 Fatigue Score"
+      }],
       "text" : "Fatigue Score",
       "_text" : {
         "extension" : [{
@@ -930,6 +952,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-nv",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-nv",
+        "display" : "EORTC QLQ-C30 Nausea and Vomiting Score"
+      }],
       "text" : "Nausea and Vomiting Score",
       "_text" : {
         "extension" : [{
@@ -960,6 +987,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-pa",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-pa",
+        "display" : "EORTC QLQ-C30 Pain Score"
+      }],
       "text" : "Pain Score",
       "_text" : {
         "extension" : [{
@@ -990,6 +1022,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-dy",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-dy",
+        "display" : "EORTC QLQ-C30 Dyspnoea Score"
+      }],
       "text" : "Dyspnoea Score",
       "_text" : {
         "extension" : [{
@@ -1020,6 +1057,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-sl",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-sl",
+        "display" : "EORTC QLQ-C30 Insomnia Score"
+      }],
       "text" : "Insomnia Score",
       "_text" : {
         "extension" : [{
@@ -1050,6 +1092,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-ap",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-ap",
+        "display" : "EORTC QLQ-C30 Appetite Loss Score"
+      }],
       "text" : "Appetite Loss Score",
       "_text" : {
         "extension" : [{
@@ -1080,6 +1127,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-co",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-co",
+        "display" : "EORTC QLQ-C30 Constipation Score"
+      }],
       "text" : "Constipation Score",
       "_text" : {
         "extension" : [{
@@ -1110,6 +1162,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-di",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-di",
+        "display" : "EORTC QLQ-C30 Diarrhoea Score"
+      }],
       "text" : "Diarrhoea Score",
       "_text" : {
         "extension" : [{
@@ -1140,6 +1197,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-fi",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-fi",
+        "display" : "EORTC QLQ-C30 Financial Difficulties Score"
+      }],
       "text" : "Financial Difficulties Score",
       "_text" : {
         "extension" : [{
@@ -1170,6 +1232,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
         "valueBoolean" : true
       }],
       "linkId" : "score-ql",
+      "code" : [{
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+        "code" : "eortc-qlq-c30-ql",
+        "display" : "EORTC QLQ-C30 Global Health Status / Quality of Life Score"
+      }],
       "text" : "Global Health Status / Quality of Life Score",
       "_text" : {
         "extension" : [{

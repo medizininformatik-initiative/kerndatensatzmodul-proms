@@ -1,8 +1,4 @@
-# Computer-Adaptive Testing (CAT) - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Computer-Adaptive Testing (CAT)**
+# Computer-Adaptive Testing (CAT) - MII IG PRO v2027.0.0
 
 ## Computer-Adaptive Testing (CAT)
 

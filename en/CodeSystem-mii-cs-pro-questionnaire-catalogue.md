@@ -1,18 +1,6 @@
-# MII CS PRO Questionnaire Catalogue - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS PRO Questionnaire Catalogue**
+# MII CS PRO Questionnaire Catalogue - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO Questionnaire Catalogue 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-questionnaire-catalogue | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-11 | *Computable Name*:MII_CS_PRO_Questionnaire_Catalogue |
-
- 
-MII CS PRO Questionnaire Catalogue for PRO Questionnaires used in the MII PROMs Module 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -31,11 +19,11 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-pro-questionnaire-catalogue",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-questionnaire-catalogue",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_Questionnaire_Catalogue",
   "title" : "MII CS PRO Questionnaire Catalogue",
   "status" : "active",
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -57,7 +45,7 @@ This Code system is referenced in the definition of the following value sets:
     }]
   }],
   "content" : "complete",
-  "count" : 27,
+  "count" : 28,
   "concept" : [{
     "code" : "euroqol-eq5d5l",
     "display" : "EuroQol EQ-5D-5L Questionnaire"
@@ -81,6 +69,10 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "promis-promis16",
     "display" : "PROMIS-16 Profile Questionnaire (ultra-short 8-domain profile)"
+  },
+  {
+    "code" : "promis-promis33",
+    "display" : "PROMIS-33 Questionnaire (PROMIS-29 + Cognitive Function SF 4a)"
   },
   {
     "code" : "promis-depression-sf4a",

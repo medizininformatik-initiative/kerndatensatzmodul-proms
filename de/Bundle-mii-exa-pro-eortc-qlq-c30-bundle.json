@@ -9,7 +9,7 @@
       "resourceType" : "Questionnaire",
       "id" : "mii-qst-pro-eortc-qlq-c30",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -47,7 +47,7 @@
         "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities"
       }],
       "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-eortc-qlq-c30",
-      "version" : "2027.0.0-ballot.2",
+      "version" : "2027.0.0",
       "title" : "EORTC QLQ-C30 Quality of Life Questionnaire Version 3.0",
       "status" : "active",
       "experimental" : true,
@@ -306,6 +306,16 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-pf",
+          "code" : [{
+            "system" : "http://snomed.info/sct",
+            "code" : "273446001",
+            "display" : "European Organisation for Research and Treatment of Cancer - Quality of Life questionnaire (assessment scale)"
+          },
+          {
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-pf",
+            "display" : "EORTC QLQ-C30 Physical Functioning Score"
+          }],
           "text" : "Skalenwert Körperliche Funktion",
           "type" : "decimal",
           "readOnly" : true
@@ -323,6 +333,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-rf",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-rf",
+            "display" : "EORTC QLQ-C30 Role Functioning Score"
+          }],
           "text" : "Skalenwert Rollenfunktion",
           "type" : "decimal",
           "readOnly" : true
@@ -340,6 +355,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-ef",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-ef",
+            "display" : "EORTC QLQ-C30 Emotional Functioning Score"
+          }],
           "text" : "Skalenwert Emotionale Funktion",
           "type" : "decimal",
           "readOnly" : true
@@ -357,6 +377,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-cf",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-cf",
+            "display" : "EORTC QLQ-C30 Cognitive Functioning Score"
+          }],
           "text" : "Skalenwert Kognitive Funktion",
           "type" : "decimal",
           "readOnly" : true
@@ -374,6 +399,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-sf",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-sf",
+            "display" : "EORTC QLQ-C30 Social Functioning Score"
+          }],
           "text" : "Skalenwert Soziale Funktion",
           "type" : "decimal",
           "readOnly" : true
@@ -391,6 +421,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-fa",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-fa",
+            "display" : "EORTC QLQ-C30 Fatigue Score"
+          }],
           "text" : "Skalenwert Fatigue",
           "type" : "decimal",
           "readOnly" : true
@@ -408,6 +443,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-nv",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-nv",
+            "display" : "EORTC QLQ-C30 Nausea and Vomiting Score"
+          }],
           "text" : "Skalenwert Übelkeit und Erbrechen",
           "type" : "decimal",
           "readOnly" : true
@@ -425,6 +465,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-pa",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-pa",
+            "display" : "EORTC QLQ-C30 Pain Score"
+          }],
           "text" : "Skalenwert Schmerz",
           "type" : "decimal",
           "readOnly" : true
@@ -442,6 +487,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-dy",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-dy",
+            "display" : "EORTC QLQ-C30 Dyspnoea Score"
+          }],
           "text" : "Skalenwert Atemnot",
           "type" : "decimal",
           "readOnly" : true
@@ -459,6 +509,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-sl",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-sl",
+            "display" : "EORTC QLQ-C30 Insomnia Score"
+          }],
           "text" : "Skalenwert Schlaflosigkeit",
           "type" : "decimal",
           "readOnly" : true
@@ -476,6 +531,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-ap",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-ap",
+            "display" : "EORTC QLQ-C30 Appetite Loss Score"
+          }],
           "text" : "Skalenwert Appetitverlust",
           "type" : "decimal",
           "readOnly" : true
@@ -493,6 +553,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-co",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-co",
+            "display" : "EORTC QLQ-C30 Constipation Score"
+          }],
           "text" : "Skalenwert Verstopfung",
           "type" : "decimal",
           "readOnly" : true
@@ -510,6 +575,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-di",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-di",
+            "display" : "EORTC QLQ-C30 Diarrhoea Score"
+          }],
           "text" : "Skalenwert Durchfall",
           "type" : "decimal",
           "readOnly" : true
@@ -527,6 +597,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-fi",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-fi",
+            "display" : "EORTC QLQ-C30 Financial Difficulties Score"
+          }],
           "text" : "Skalenwert Finanzielle Schwierigkeiten",
           "type" : "decimal",
           "readOnly" : true
@@ -544,6 +619,11 @@
             "valueBoolean" : true
           }],
           "linkId" : "score-ql",
+          "code" : [{
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+            "code" : "eortc-qlq-c30-ql",
+            "display" : "EORTC QLQ-C30 Global Health Status / Quality of Life Score"
+          }],
           "text" : "Skalenwert Globaler Gesundheitsstatus / Lebensqualität",
           "type" : "decimal",
           "readOnly" : true
@@ -561,13 +641,13 @@
       "resourceType" : "QuestionnaireResponse",
       "id" : "mii-exa-pro-eortc-qlq-c30-response",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0"]
       },
       "language" : "de",
       "text" : {
         "status" : "generated"
       },
-      "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-eortc-qlq-c30|2027.0.0-ballot.2",
+      "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-eortc-qlq-c30|2027.0.0",
       "status" : "completed",
       "subject" : {
         "reference" : "Patient/mii-exa-pro-patient"
@@ -915,7 +995,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-pf",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -969,7 +1049,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-rf",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1015,7 +1095,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-ef",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1061,7 +1141,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-cf",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1107,7 +1187,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-sf",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1153,7 +1233,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-fa",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1199,7 +1279,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-nv",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1245,7 +1325,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-pa",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1291,7 +1371,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-dy",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1337,7 +1417,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-sl",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1383,7 +1463,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-ap",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1429,7 +1509,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-co",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1475,7 +1555,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-di",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1521,7 +1601,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-fi",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -1567,7 +1647,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-eortc-qlq-c30-observation-ql",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
       },
       "language" : "de",
       "text" : {

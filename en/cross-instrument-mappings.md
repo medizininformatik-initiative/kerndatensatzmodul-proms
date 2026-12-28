@@ -1,8 +1,4 @@
-# Cross-Instrument Mappings - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Scoring**](scoring.md)
-* **Cross-Instrument Mappings**
+# Cross-Instrument Mappings - MII IG PRO v2027.0.0
 
 ## Cross-Instrument Mappings
 

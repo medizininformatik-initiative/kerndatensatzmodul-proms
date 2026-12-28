@@ -1,9 +1,70 @@
 {
   "package": "de.medizininformatikinitiative.kerndatensatz.pros",
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DE",
   "extensions": [
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context",
+      "title": "MII EX PRO Collection Context",
+      "types": [
+        "CodeableConcept",
+        "date",
+        "CodeableConcept",
+        "canonical",
+        "Coding",
+        "base64Binary",
+        "boolean",
+        "canonical",
+        "code",
+        "date",
+        "dateTime",
+        "decimal",
+        "id",
+        "instant",
+        "integer",
+        "markdown",
+        "oid",
+        "positiveInt",
+        "string",
+        "time",
+        "unsignedInt",
+        "uri",
+        "url",
+        "uuid",
+        "Address",
+        "Age",
+        "Annotation",
+        "Attachment",
+        "CodeableConcept",
+        "Coding",
+        "ContactPoint",
+        "Count",
+        "Distance",
+        "Duration",
+        "HumanName",
+        "Identifier",
+        "Money",
+        "Period",
+        "Quantity",
+        "Range",
+        "Ratio",
+        "Reference",
+        "SampledData",
+        "Signature",
+        "Timing",
+        "ContactDetail",
+        "Contributor",
+        "DataRequirement",
+        "Expression",
+        "ParameterDefinition",
+        "RelatedArtifact",
+        "TriggerDefinition",
+        "UsageContext",
+        "Dosage",
+        "Meta"
+      ]
+    },
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities",
       "title": "MII PR PRO Questionnaire Capabilities",
@@ -112,6 +173,12 @@
     ]
   },
   "usage": {
+    "http://hl7.org/fhir/4.0/StructureDefinition/extension-Expression.language": [
+      "TestScript.test.action.assert.expression"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile": [
+      "ImplementationGuide.definition.resource"
+    ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-Questionnaire.item.answerConstraint": [
       "Questionnaire.item"
     ],
@@ -155,8 +222,7 @@
       "ImplementationGuide",
       "Library",
       "Questionnaire",
-      "SearchParameter",
-      "TestScript"
+      "SearchParameter"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm|5.3.0-ballot-tc1": [
       "Questionnaire"
@@ -179,7 +245,8 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability": [
       "ImplementationGuide",
-      "Library"
+      "Library",
+      "Questionnaire"
     ],
     "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeRepresentationLevel": [
       "Library"
@@ -233,8 +300,15 @@
       "Questionnaire",
       "Questionnaire.item"
     ],
+    "http://hl7.org/fhir/StructureDefinition/questionnaire-derivationType": [
+      "Questionnaire.derivedFrom"
+    ],
     "http://hl7.org/fhir/StructureDefinition/questionnaire-hidden|5.3.0-ballot-tc1": [
       "Questionnaire.item"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl": [
+      "Questionnaire.item",
+      "Questionnaire.item.item"
     ],
     "http://hl7.org/fhir/StructureDefinition/questionnaire-optionPrefix": [
       "Questionnaire.item.answerOption"
@@ -273,7 +347,6 @@
       "Bundle.entry.resource.item.item.text",
       "Bundle.entry.resource.item.text",
       "Questionnaire.item.answerOption.valueCoding.display",
-      "Questionnaire.item.answerOption.valueString",
       "Questionnaire.item.item.answerOption.valueCoding.display",
       "Questionnaire.item.item.text",
       "Questionnaire.item.text",
@@ -304,13 +377,11 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
@@ -318,7 +389,13 @@
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
     ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
+    ],
     "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-assemble-expectation": [
+      "Questionnaire"
+    ],
+    "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-assembledFrom": [
       "Questionnaire"
     ],
     "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression": [
@@ -337,6 +414,10 @@
     "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-itemMedia": [
       "QuestionnaireResponse.item"
     ],
+    "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-launchContext": [
+      "Bundle.entry.resource",
+      "Questionnaire"
+    ],
     "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observation-extract-category": [
       "Bundle.entry.resource.item",
       "Questionnaire.item"
@@ -353,6 +434,14 @@
     ],
     "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-performerType": [
       "Questionnaire"
+    ],
+    "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-subQuestionnaire": [
+      "Questionnaire.item"
+    ],
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context": [
+      "Bundle.entry.resource",
+      "Observation",
+      "QuestionnaireResponse"
     ],
     "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities": [
       "Bundle.entry.resource",

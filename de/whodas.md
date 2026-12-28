@@ -1,10 +1,8 @@
-# WHODAS 2.0 - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **WHODAS 2.0**
+# WHODAS 2.0 - MII IG PRO v2027.0.0
 
 ## WHODAS 2.0
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Klinischer Kontext
 
@@ -34,7 +32,7 @@ Die 12 Items decken **sechs ICF-Domänen** ab: Kognition, Mobilität, Selbstvers
 
 **Score-Repräsentation:**
 
-* **ObservationDefinition:** `mii-obsdef-pro-score-whodas12-simple-sum` — Wertebereich 0–48, SNOMED `715823002`, MII-Score-Catalogue `whodas12-simple-sum`, Richtung: höher = größere Beeinträchtigung.
+* **ObservationDefinition:** `mii-obsdef-pro-score-whodas12-simple-sum` — Wertebereich 0–48, SNOMED `1354562007`, MII-Score-Catalogue `whodas12-simple-sum`, Richtung: höher = größere Beeinträchtigung.
 
 ### Lizenz
 

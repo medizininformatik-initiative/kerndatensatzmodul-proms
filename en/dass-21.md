@@ -1,8 +1,4 @@
-# DASS-21 - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **DASS-21**
+# DASS-21 - MII IG PRO v2027.0.0
 
 ## DASS-21
 

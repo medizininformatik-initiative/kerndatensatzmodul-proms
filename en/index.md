@@ -1,14 +1,6 @@
-# Home - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII IG PRO v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ImplementationGuide/mii-ig-pro | *Version*:2027.0.0-ballot.2 |
-| Active as of 2026-11-10 | *Computable Name*:MII_IG_PRO |
 
 ### Introduction
 
@@ -18,7 +10,7 @@ The module is primarily based on the [FHIR Structured Data Capture (SDC)](https:
 
 | | |
 | :--- | :--- |
-| Version | 2027.0.0-ballot.2 (CalVer`YYYY.n.n`) |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 
@@ -30,12 +22,12 @@ Four instruments (HADS, EPDS, CES-D, K6) are represented as [metadata-only refer
 
 ### Target audience
 
-##### Software vendors and implementers
+#### Software vendors and implementers
 
 Form renderers, EHR/KIS integrations, ePRO apps, ETL pipelines and scoring services.
  → start with the [Implementer Guidance](implementer-guidance.md) — five rules every implementation must respect.
 
-##### Studies and researchers
+#### Studies and researchers
 
 Instrument selection, licensing tiers, and what the collected data means downstream.
  → start with the [Researcher Guidance](researcher-guidance.md).

@@ -1,9 +1,8 @@
-# Guidance - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* **Guidance**
+# Guidance - MII IG PRO v2027.0.0
 
 ## Guidance
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Dieser Abschnitt bündelt die fachlichen Hinweise zur Umsetzung und Nutzung des Moduls **PRO**.
 
@@ -16,6 +15,7 @@ Dieser Abschnitt bündelt die fachlichen Hinweise zur Umsetzung und Nutzung des 
 
 * **[Anleitung für Forschende](researcher-guidance.md)** — für Forschende, die Moduldaten nutzen.
 * **[Anleitung für Implementierende](implementer-guidance.md)** — technische Hinweise für DIZ-Implementierende.
+* **[Hinweise für ePRO-Systeme](epro-guidance.md)** — für Hersteller von Patienten-Apps, Portalen, Formular-Renderern und Formularservern: Erhebungsablauf, Erhebungskontext und was eine QuestionnaireResponse tragen muss.
 
 Das PRO-Modul standardisiert **patient-berichtete** Outcomes: Instrumente, die Patientinnen und Patienten selbst beantworten. Die Abgrenzungen: Fremdbeurteilungsinstrumente sind außerhalb des Scopes; onkologiespezifische Instrumente jenseits des PRO-CTCAE-Basisscreenings gehören ins dedizierte MII-Modul Onkologie; Score-**Interpretation** (Cut-offs, MID/MCID, Entscheidungsunterstützung) kommt mit der CQL-Roadmap. Welchen Use Case ein Fragebogen bedient, bestimmt seine Capability-Kombination — siehe [Questionnaire-Capabilities](questionnaire-capabilities.md).
 
@@ -25,7 +25,9 @@ Für die KDS-weiten Konformitätsanforderungen siehe die [Konformitätsregeln de
 
 ### Für Anwendende
 
-**Softwarehersteller** — Formular-Renderer, KIS-Integrationen, ePRO-Apps, Scoring-Services: Einstieg über die [Hinweise für Implementierende](implementer-guidance.md); dort stehen die fünf Regeln, die jede Implementierung einhalten muss, und was jede Systemrolle konsumiert und erzeugt.
+**ePRO-Hersteller** — Patienten-Apps und -Portale, Formular-Renderer, Formularserver: Einstieg über die [Hinweise für ePRO-Systeme](epro-guidance.md); dort stehen der Erhebungsablauf und was eine QuestionnaireResponse tragen muss.
+
+**Datenintegrationszentren und KIS-Integrationen** — ETL-Strecken, Scoring-Services: Einstieg über die [Hinweise für Implementierende](implementer-guidance.md); dort stehen die fünf Regeln, die jede Implementierung einhalten muss, und was jede Systemrolle konsumiert und erzeugt.
 
 **Studien und Forschungsprojekte** — Instrumentenauswahl, Lizenzstufen und was die erhobenen Daten bedeuten: Einstieg über die [Hinweise für Forschende](researcher-guidance.md).
 

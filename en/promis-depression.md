@@ -1,8 +1,4 @@
-# PROMIS Depression SF 4a - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **PROMIS Depression SF 4a**
+# PROMIS Depression SF 4a - MII IG PRO v2027.0.0
 
 ## PROMIS Depression SF 4a
 

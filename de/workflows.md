@@ -1,10 +1,8 @@
-# Workflows - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Workflows**
+# Workflows - MII IG PRO v2027.0.0
 
 ## Workflows
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 * [Capabilities](#capabilities)
 * [Workflow-Patterns](#workflow-patterns) 
@@ -154,6 +152,31 @@ Anhand der verschiedenen Workflow-Patterns wird ersichtlich, dass unterschiedlic
 Die grundlegende Repräsentationsform für einen berechneten Score ist die Abbildung als eigenständiges Item in einem FHIR QuestionnaireResponse. Falls für die weiterführenden Analysen nur der Score und nicht die tatsächlichen Antworten relevant sind, lässt sich der berechnete Score aus dem FHIR QuestionnaireResponse extrahieren und als FHIR Observation darstellen. Ein auf diese Weise extrahierter und gespeicherter Score kann, sofern empirisch validierte Regeln zum Mapping auf einen domänenspezifischen T-Score existieren und definiert wurden, auf den domänenspezifischen T-Score abbilden.
 
 Auf diese Weise kann eine Instrument-unabhängige Auswertung und ein domänenspezifischer Vergleich der erhobenen Daten durchgeführt werden.
+
+-------
+
+### Erhebungskontext
+
+Eine QuestionnaireResponse oder Score-Observation sagt für sich allein nicht, **zu welchem Zeitpunkt im Versorgungs- oder Studienverlauf** sie erhoben wurde. Veränderungsscores, MCID/MID, Verlaufsdarstellungen und Registerauswertungen brauchen genau das: Der PHQ-9 bei Aufnahme, bei Entlassung und drei Monate später bildet nur dann eine Messreihe, wenn jede Instanz ihre Position trägt. Die Extension [Collection Context](StructureDefinition-mii-ex-pro-collection-context.md) (Ballot-Kommentar HDB-1030) hält sie an der QuestionnaireResponse und an jeder daraus abgeleiteten Score-Observation fest.
+
+| | | |
+| :--- | :--- | :--- |
+| `triggerType` | [Trigger-Ereignistyp](ValueSet-mii-vs-pro-trigger-event-type.md): Baseline, prä-/post-interventionell, Entlassung, Follow-up, kliniker- oder patienteninitiiert … | Routine |
+| `triggerDate` | Datum des auslösenden Ereignisses (OP, Entlassung),**nicht**das Ausfülldatum; Follow-ups beziehen sich auf das Referenzereignis | Routine |
+| `purpose` | [Erhebungszweck](ValueSet-mii-vs-pro-collection-purpose.md): Screening, Diagnostik, Monitoring, Studienendpunkt | Routine, optional |
+| `protocol` | Canonical des Studien- oder Pfadprotokolls (PlanDefinition) | Protokoll |
+| `protocolPosition` | Position im Protokoll, z. B. Visitencode`FU-3M` | Protokoll |
+
+Mindestens `triggerType`, `purpose` oder `protocol` ist Pflicht (Invariante `mii-pro-cc-1`); beide Modi sind kombinierbar, etwa wenn die Entlassung zugleich Referenzereignis einer Studie ist. Ereignis und Zweck sind unabhängig: Ein PHQ-9 bei Aufnahme ist `baseline` mit Zweck `screening`, dasselbe Instrument bei Entlassung `discharge` mit Zweck `monitoring`. Messreihen bilden sich über das Ereignis; der Zweck sagt, warum erhoben wurde.
+
+Regeln:
+
+* Der Formular-Filler oder das anfordernde System setzt den Kontext aus dem Launch-Context bzw. aus `QuestionnaireResponse.basedOn` (CarePlan / ServiceRequest), nie die Patientin oder der Patient. Gemeint ist nicht das Zeitfenster im Instrument („in den letzten zwei Wochen").
+* Score-Observations übernehmen den Wert der QuestionnaireResponse, aus der sie abgeleitet sind (`derivedFrom`); eine Messreihe lässt sich so allein über Observations abfragen.
+* `encounter` bindet die Erhebung an die Behandlungsepisode, `basedOn` an den Erhebungsplan; beide sind in beiden Profilen must-support.
+* Eine Messreihe ist Person + Score-Code + Erhebungskontext. Die [PHQ-9-Beispiele](Observation-mii-exa-pro-phq-9-observation.md) zeigen Baseline, [Entlassung](Observation-mii-exa-pro-phq-9-observation-discharge.md) und [3-Monats-Follow-up](Observation-mii-exa-pro-phq-9-observation-follow-up-3m.md).
+
+Die Trigger-Ereignistypen erweitern den NHS Wales PROMs Trigger Event Type um Messreihenpositionen, Zweck-Konzepte und Studienendpunkte; die Property `axis` ordnet jedes Konzept Ereignis oder Zweck zu, zwei ValueSets wählen sie für `triggerType` und `purpose` aus. Die [ConceptMap](ConceptMap-mii-cm-pro-trigger-event-type-to-wales.md) bildet die Ereignisse auf Wales ab. Ein vollständig ausmodelliertes Studienbeispiel (Protokoll als PlanDefinition, Probandenplan als CarePlan) liegt im Repository unter `docs/discussion/hdb-1030-erhebungskontext/`.
 
 -------
 

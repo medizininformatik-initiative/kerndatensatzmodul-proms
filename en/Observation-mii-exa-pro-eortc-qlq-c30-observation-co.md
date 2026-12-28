@@ -1,8 +1,4 @@
-# EORTC QLQ-C30 Constipation Score - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **EORTC QLQ-C30 Constipation Score**
+# EORTC QLQ-C30 Constipation Score - MII IG PRO v2027.0.0
 
 ## Example Observation: EORTC QLQ-C30 Constipation Score
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0
 
 **status**: Final
 
@@ -37,7 +33,7 @@ Profile: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instan
   "resourceType" : "Observation",
   "id" : "mii-exa-pro-eortc-qlq-c30-observation-co",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

@@ -1,8 +1,4 @@
-# Minimal Reference Questionnaires - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**PRO Library**](pro-library.md)
-* **Minimal Reference Questionnaires**
+# Minimal Reference Questionnaires - MII IG PRO v2027.0.0
 
 ## Minimal Reference Questionnaires
 

@@ -1,0 +1,3 @@
+This is the **assembled form** of PROMIS-33, the one to use for data collection: all 33 items of [PROMIS-29](Questionnaire-mii-qst-pro-promis-29.html) and [PROMIS Cognitive Function SF 4a](Questionnaire-mii-qst-pro-promis-cognitive-function-sf4a.html) with their score items, inlined. Pin this resource in manifests and reference it from `QuestionnaireResponse.questionnaire`.
+
+The form is generated from the modular root [`mii-qst-pro-promis-33-modular`](Questionnaire-mii-qst-pro-promis-33-modular.html) and is not edited by hand; items and scoring change only in the two sub-questionnaires. See the [PROMIS-33](promis-33.html) page.

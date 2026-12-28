@@ -1,20 +1,6 @@
-# MII QST PRO PROMIS Global Health v1.2 - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII QST PRO PROMIS Global Health v1.2**
+# MII QST PRO PROMIS Global Health v1.2 - MII IG PRO v2027.0.0
 
 ## Questionnaire: MII QST PRO PROMIS Global Health v1.2 (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-global-health | *Version*:2027.0.0-ballot.2 |
-| Draft Stand: 2026-11-11 | *Maschinenlesbarer Name*: |
-| **Verwendung**: PROMIS (Patient-Reported Outcomes Measurement Information System) (https://www.healthmeasures.net/explore-measurement-systems/promis), PROMIS National Center Deutschland (CPCOR Charité) — Curator of the official German translations provided by PCOR-MII (https://cpcor.charite.de/promis_national_center_deutschland), PROMIS Global Health Scoring Manual (https://www.healthmeasures.net/images/PROMIS/manuals/Scoring_Manual_Only/PROMIS_Global_Scoring_Manual.pdf) | |
-| **Copyright/Rechtliches**: The FHIR Questionnaire resource (linkIds, extensions, score calculation logic, observation extraction definitions) is part of the MII PRO Module and is licensed under CC-BY 4.0.The PROMIS items contained herein (item text, response options, scoring algorithms, IRT parameters) are © 2008–2024 PROMIS Health Organization and PROMIS Cooperative Group. PROMIS® is a registered trademark. See https://www.healthmeasures.net for the upstream license.The official German translations are provided by PCOR-MII (Patient-Centered Outcomes Research within the Medizininformatik-Initiative) and curated by the PROMIS National Center Germany (CPCOR, Charité – Universitätsmedizin Berlin; head: Felix Fischer).Institutional use outside the PCOR-MII / MII context requires a usage request to CPCOR: https://cpcor.charite.de/promis_national_center_deutschland/nutzungsanfragenLOINC® codes are © Regenstrief Institute, Inc. and used under the LOINC license: https://loinc.org/license/ | |
-
- 
-PROMIS Scale v1.2 – Global Health: 10 items (Global01–Global10) yielding the Global Physical Health and Global Mental Health raw scores (4–20 each). English primary; German translation only where the official wording is available in the module (Global01, Global02, Global07). 
 
 *  [Baumansicht](#tabs-tree) 
 *  [Beispielanzeige](#tabs-sample) 
@@ -35,7 +21,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-promis-global-health",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
   },
   "language" : "en",
   "extension" : [{
@@ -86,11 +72,11 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-global-health",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "title" : "MII QST PRO PROMIS Global Health v1.2",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -103,7 +89,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
       "value" : "office@medizininformatik-initiative.de"
     }]
   }],
-  "description" : "PROMIS Scale v1.2 – Global Health: 10 items (Global01–Global10) yielding the Global Physical Health and Global Mental Health raw scores (4–20 each). English primary; German translation only where the official wording is available in the module (Global01, Global02, Global07).",
+  "description" : "PROMIS Scale v1.2 – Global Health: 10 items (Global01–Global10) yielding the Global Physical Health and Global Mental Health raw scores (4–20 each) and T-scores. English primary; German translation only where the official wording is available in the module (Global01, Global02, Global07).",
   "useContext" : [{
     "code" : {
       "system" : "http://terminology.hl7.org/CodeSystem/usage-context-type",
@@ -1247,8 +1233,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
       "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
       "valueCoding" : {
         "system" : "http://unitsofmeasure.org",
-        "code" : "{score}",
-        "display" : "{score}"
+        "code" : "{score}"
       }
     },
     {
@@ -1299,8 +1284,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
       "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
       "valueCoding" : {
         "system" : "http://unitsofmeasure.org",
-        "code" : "{score}",
-        "display" : "{score}"
+        "code" : "{score}"
       }
     },
     {
@@ -1358,8 +1342,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
       "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
       "valueCoding" : {
         "system" : "http://unitsofmeasure.org",
-        "code" : "{score}",
-        "display" : "{score}"
+        "code" : "{score}"
       }
     },
     {
@@ -1393,6 +1376,122 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         {
           "url" : "content",
           "valueString" : "Rohwert Global Mental Health (4-20)"
+        }],
+        "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+      }]
+    },
+    "type" : "decimal",
+    "readOnly" : true
+  },
+  {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+      "valueExpression" : {
+        "name" : "Scoreberechnung",
+        "language" : "text/fhirpath",
+        "expression" : "iif(%gphRaw=4, 16.2, iif(%gphRaw=5, 19.9, iif(%gphRaw=6, 23.5, iif(%gphRaw=7, 26.7, iif(%gphRaw=8, 29.6, iif(%gphRaw=9, 32.4, iif(%gphRaw=10, 34.9, iif(%gphRaw=11, 37.4, iif(%gphRaw=12, 39.8, iif(%gphRaw=13, 42.3, iif(%gphRaw=14, 44.9, iif(%gphRaw=15, 47.7, iif(%gphRaw=16, 50.8, iif(%gphRaw=17, 54.1, iif(%gphRaw=18, 57.7, iif(%gphRaw=19, 61.9, iif(%gphRaw=20, 67.7, {})))))))))))))))))"
+      }
+    },
+    {
+      "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observationExtract",
+      "valueBoolean" : true
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+      "valueCoding" : {
+        "system" : "http://unitsofmeasure.org",
+        "code" : "{score}"
+      }
+    },
+    {
+      "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observation-extract-category",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code" : "survey"
+        }]
+      }
+    }],
+    "linkId" : "promis-global-health-score-physical-tscore",
+    "code" : [{
+      "system" : "http://loinc.org",
+      "code" : "71971-6",
+      "display" : "PROMIS-10 Global Physical Health (GPH) score T-score"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "promis-global-health-physical-tscore",
+      "display" : "PROMIS Global Health - Global Physical Health T-Score"
+    }],
+    "prefix" : "GPH-T",
+    "text" : "Global Physical Health T-score",
+    "_text" : {
+      "extension" : [{
+        "extension" : [{
+          "url" : "lang",
+          "valueCode" : "de"
+        },
+        {
+          "url" : "content",
+          "valueString" : "T-Score Global Physical Health"
+        }],
+        "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+      }]
+    },
+    "type" : "decimal",
+    "readOnly" : true
+  },
+  {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+      "valueExpression" : {
+        "name" : "Scoreberechnung",
+        "language" : "text/fhirpath",
+        "expression" : "iif(%gmhRaw=4, 21.2, iif(%gmhRaw=5, 25.1, iif(%gmhRaw=6, 28.4, iif(%gmhRaw=7, 31.3, iif(%gmhRaw=8, 33.8, iif(%gmhRaw=9, 36.3, iif(%gmhRaw=10, 38.8, iif(%gmhRaw=11, 41.1, iif(%gmhRaw=12, 43.5, iif(%gmhRaw=13, 45.8, iif(%gmhRaw=14, 48.3, iif(%gmhRaw=15, 50.8, iif(%gmhRaw=16, 53.3, iif(%gmhRaw=17, 56.0, iif(%gmhRaw=18, 59.0, iif(%gmhRaw=19, 62.5, iif(%gmhRaw=20, 67.6, {})))))))))))))))))"
+      }
+    },
+    {
+      "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observationExtract",
+      "valueBoolean" : true
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+      "valueCoding" : {
+        "system" : "http://unitsofmeasure.org",
+        "code" : "{score}"
+      }
+    },
+    {
+      "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observation-extract-category",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code" : "survey"
+        }]
+      }
+    }],
+    "linkId" : "promis-global-health-score-mental-tscore",
+    "code" : [{
+      "system" : "http://loinc.org",
+      "code" : "71969-0",
+      "display" : "PROMIS-10 Global Mental Health (GMH) score T-score"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "promis-global-health-mental-tscore",
+      "display" : "PROMIS Global Health - Global Mental Health T-Score"
+    }],
+    "prefix" : "GMH-T",
+    "text" : "Global Mental Health T-score",
+    "_text" : {
+      "extension" : [{
+        "extension" : [{
+          "url" : "lang",
+          "valueCode" : "de"
+        },
+        {
+          "url" : "content",
+          "valueString" : "T-Score Global Mental Health"
         }],
         "url" : "http://hl7.org/fhir/StructureDefinition/translation"
       }]

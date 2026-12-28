@@ -1,18 +1,6 @@
-# mii-sp-pro-observationdefinition-health-correlation - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-pro-observationdefinition-health-correlation**
+# mii-sp-pro-observationdefinition-health-correlation - MII IG PRO v2027.0.0
 
 ## SearchParameter: mii-sp-pro-observationdefinition-health-correlation (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-observationdefinition-health-correlation | *Version*:2027.0.0-ballot.2 |
-| Active Stand: 2025-05-24 | *Maschinenlesbarer Name*:MII_SP_PRO_ObservationDefinition_ScoreHealthCorrelation |
-
- 
-SearchParameter for ObservationDefinition.qualifiedInterval.range.extension[ScoreHealthCorrelation] to filter by health correlation direction (higher scores = better/worse health) 
 
 
 
@@ -44,7 +32,7 @@ SearchParameter for ObservationDefinition.qualifiedInterval.range.extension[Scor
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-observationdefinition-health-correlation",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_SP_PRO_ObservationDefinition_ScoreHealthCorrelation",
   "status" : "active",
   "experimental" : true,

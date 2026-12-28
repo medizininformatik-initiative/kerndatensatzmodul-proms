@@ -1,8 +1,4 @@
-# MII EXA PRO PROMIS Depression SF 4a T-Score - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA PRO PROMIS Depression SF 4a T-Score**
+# MII EXA PRO PROMIS Depression SF 4a T-Score - MII IG PRO v2027.0.0
 
 ## Example Observation: MII EXA PRO PROMIS Depression SF 4a T-Score
 
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR PRO Depression Domain T-Score](StructureDefinition-mii-pr-pro-depression-t-score.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Depression Domain T-Score](StructureDefinition-mii-pr-pro-depression-t-score.md) version: 2027.0.0
 
 **status**: Final
 
@@ -37,7 +33,7 @@ Profile: [MII PR PRO Depression Domain T-Score](StructureDefinition-mii-pr-pro-d
   "resourceType" : "Observation",
   "id" : "mii-exa-pro-promis-depression-sf4a-tscore",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-depression-t-score|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-depression-t-score|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

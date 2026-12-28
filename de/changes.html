@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Changelog - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>Changelog - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"16"}
     h3,h4,h5,h6{--heading-prefix:"16"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - 
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -182,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Leitfaden</a></li>
       <li><a href="implementer-guidance.html">Hinweise für Implementierende</a></li>
+      <li><a href="epro-guidance.html">Hinweise für ePRO-Systeme</a></li>
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
       <li><a href="use-cases.html">Anwendungsfälle</a></li>
@@ -248,18 +252,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/changes.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -270,7 +276,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Changelog</b></li>
@@ -293,11 +299,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide PRO (v2027.0.0-ballot.2: 2027 Ballot 6) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide PRO (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Changelog</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -311,7 +325,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#unveröffentlicht-dev" id="markdown-toc-unveröffentlicht-dev">Unveröffentlicht (dev)</a></li>
+  <li><a href="#202700--release-2026-12-28" id="markdown-toc-202700--release-2026-12-28">2027.0.0 — Release (2026-12-28)</a></li>
   <li><a href="#202700-ballot2--ballot-reconciliation-2-2026-11-10" id="markdown-toc-202700-ballot2--ballot-reconciliation-2-2026-11-10">2027.0.0-ballot.2 — Ballot-Reconciliation 2 (2026-11-10)</a></li>
   <li><a href="#202700-ballot1--manifest-hotfix" id="markdown-toc-202700-ballot1--manifest-hotfix">2027.0.0-ballot.1 — Manifest-Hotfix</a></li>
   <li><a href="#202700-ballot" id="markdown-toc-202700-ballot">2027.0.0-ballot</a></li>
@@ -333,9 +347,56 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <p>Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Moduls.</p>
 
-<h3 id="unveröffentlicht-dev">Unveröffentlicht (dev)</h3>
+<h3 id="202700--release-2026-12-28">2027.0.0 — Release (2026-12-28)</h3>
 
-<p><em>Noch nichts.</em></p>
+<p><strong>PROMIS-33 als erster modularer Fragebogen</strong> (SDC Modular Forms; Katalogcode <code class="language-plaintext highlighter-rouge">promis-promis33</code> aktiviert): Die modulare Wurzel <code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-33-modular</code> referenziert PROMIS-29 und Cognitive Function SF 4a als Sub-Questionnaires (<code class="language-plaintext highlighter-rouge">sdc-questionnaire-subQuestionnaire</code>, versioniert; <code class="language-plaintext highlighter-rouge">assemble-expectation = assemble-root</code>); die assemblierte, ausführbare Fassung <code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-33</code> (33 Items, Scores, Variablen, CQL-Bindung der Teile; <code class="language-plaintext highlighter-rouge">derivedFrom</code> Wurzel, <code class="language-plaintext highlighter-rouge">assembledFrom</code> Teile) wird mit <code class="language-plaintext highlighter-rouge">scripts/assemble-questionnaire.py</code> aus der SUSHI-Ausgabe generiert und liegt unter <code class="language-plaintext highlighter-rouge">input/predefined-resources/</code>. PROMIS-29 und Cognitive Function SF 4a tragen jetzt <code class="language-plaintext highlighter-rouge">assemble-expectation = independent-root-or-child</code>. Bewusste Abweichung von SDC: Wurzel und assemblierte Fassung haben verschiedene Canonicals, weil ein IG-Paket keine zwei Ressourcen unter einer Canonical tragen kann (Publisher-Fehler, Validator-Zufall) — Begründung auf der Seite <a href="promis-33.html">PROMIS-33</a>. Beispiel <code class="language-plaintext highlighter-rouge">mii-exa-pro-promis-33-response</code>. Neue RuleSet <code class="language-plaintext highlighter-rouge">SubQuestionnaire(canonical)</code> in <code class="language-plaintext highlighter-rouge">version.fsh</code>.</p>
+
+<p><strong>Logical Model an die Profile angeglichen</strong> (<code class="language-plaintext highlighter-rouge">mii-lm-pro</code>, Bead ntr): neue Elemente für die Ableitung des Fragebogens (<code class="language-plaintext highlighter-rouge">FragebogenAbgeleitetVon</code> → <code class="language-plaintext highlighter-rouge">Questionnaire.derivedFrom</code>) und seine Fähigkeiten (<code class="language-plaintext highlighter-rouge">FragebogenFaehigkeiten</code> → capabilities-Extension), die Sprache des ausgefüllten Fragebogens (<code class="language-plaintext highlighter-rouge">Sprache</code> → <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.language</code>), den präsentierten Wortlaut von Item und Antwort (<code class="language-plaintext highlighter-rouge">Fragetext</code>, <code class="language-plaintext highlighter-rouge">AntwortAnzeigetext</code> → <code class="language-plaintext highlighter-rouge">item.text</code>, <code class="language-plaintext highlighter-rouge">answer.valueCoding.display</code>, jeweils mit Übersetzungen) sowie die Score-Definition als Canonical (<code class="language-plaintext highlighter-rouge">ScoreBerechnet.ScoreVorlage</code> → <code class="language-plaintext highlighter-rouge">Observation.extension:instantiatesCanonical</code>, jetzt 0..1 wie im Profil). Das Scoring-Gewicht ist auf <code class="language-plaintext highlighter-rouge">itemWeight</code> gemappt. Das vollständige UML-Diagramm zeigt die neuen Elemente und trägt <code class="language-plaintext highlighter-rouge">' lm:</code>-Verweise auf das Logical Model; <code class="language-plaintext highlighter-rouge">scripts/check-lm-uml.py</code> meldet Abweichungen zwischen beiden.</p>
+
+<p><strong>Logical Model leitet von <code class="language-plaintext highlighter-rouge">Element</code> ab</strong>: <code class="language-plaintext highlighter-rouge">mii-lm-pro</code> hatte kein Parent und leitete deshalb von <code class="language-plaintext highlighter-rouge">Base</code> ab, das es erst ab FHIR R5 gibt.</p>
+
+<p><strong>SNOMED-CT-Pin auf die German Edition 2026-11-15 umgestellt</strong> (<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code>, basiert auf International 2026-10-01; vorher: International 2025-07-01) im Expansions-Manifest, gemäß der MII Terminology Version Policy für v2027.</p>
+
+<p><strong>Abhängigkeiten auf die Pins des Meta-Moduls angehoben</strong>: <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code> 2027.0.0-ballot → 2027.0.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.3.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0 → 5.4.1.</p>
+
+<p><strong>Erhebungskontext (HDB-1030)</strong>: neue Extension <a href="StructureDefinition-mii-ex-pro-collection-context.html">Collection Context</a> (<code class="language-plaintext highlighter-rouge">mii-ex-pro-collection-context</code>) an QuestionnaireResponse und Score-Observation mit <code class="language-plaintext highlighter-rouge">triggerType</code>, <code class="language-plaintext highlighter-rouge">triggerDate</code>, <code class="language-plaintext highlighter-rouge">purpose</code>, <code class="language-plaintext highlighter-rouge">protocol</code> (PlanDefinition) und <code class="language-plaintext highlighter-rouge">protocolPosition</code>; Invariante <code class="language-plaintext highlighter-rouge">mii-pro-cc-1</code> (Trigger-Typ, Zweck oder Protokoll). Neues CodeSystem <code class="language-plaintext highlighter-rouge">mii-cs-pro-trigger-event-type</code> (17 Konzepte, englisches Display, deutsche Designation, Property <code class="language-plaintext highlighter-rouge">axis</code> Ereignis/Zweck) mit den ValueSets <code class="language-plaintext highlighter-rouge">mii-vs-pro-trigger-event-type</code> (Ereignisse) und <code class="language-plaintext highlighter-rouge">mii-vs-pro-collection-purpose</code> (Zwecke), angelehnt an den NHS Wales PROMs Trigger Event Type, mit ConceptMap <code class="language-plaintext highlighter-rouge">mii-cm-pro-trigger-event-type-to-wales</code>. Profile <code class="language-plaintext highlighter-rouge">MII_PR_PRO_QuestionnaireResponse</code> und <code class="language-plaintext highlighter-rouge">MII_PR_PRO_Score_Instance</code>: Extension <code class="language-plaintext highlighter-rouge">collectionContext</code> 0..1 MS, <code class="language-plaintext highlighter-rouge">basedOn</code> und <code class="language-plaintext highlighter-rouge">encounter</code> must-support. Die PHQ-9-Beispiele bilden eine Messreihe (Baseline, Entlassung, 3-Monats-Follow-up); neuer Abschnitt <a href="workflows.html#collection-context">Workflows › Erhebungskontext</a>.</p>
+
+<p><strong>Logical Model: Erhebungskontext</strong> (HDB-1030): <code class="language-plaintext highlighter-rouge">AusgefuellterFragebogen.Erhebungskontext</code> und <code class="language-plaintext highlighter-rouge">Score.ScoreBerechnet.Erhebungskontext</code> (auslösendes Ereignis, Ereignisdatum, Erhebungszweck, Protokoll, Position im Protokoll, Erhebungsplan, Behandlungsfall) mit Mapping auf die Collection-Context-Extension, <code class="language-plaintext highlighter-rouge">basedOn</code> und <code class="language-plaintext highlighter-rouge">encounter</code>; im vollständigen UML-Diagramm ergänzt.</p>
+
+<p><strong>Scores der PROMIS-29-Beispiele korrigiert</strong>: die gespeicherten Score-Antworten in <code class="language-plaintext highlighter-rouge">mii-exa-pro-promis-29-response</code>, <code class="language-plaintext highlighter-rouge">mii-exa-pro-promis-29-de-response</code> sowie in QuestionnaireResponse und Score-Observations von <code class="language-plaintext highlighter-rouge">mii-exa-pro-promis-29-bundle</code> stimmten nicht mit den Werten überein, die der Fragebogen aus den Antworten des Beispiels berechnet. Korrigiert: Physical Function T-Score 42,6 → 37,9, Anxiety 56,8 → 57,7, Fatigue 64,9 → 62,7, Sleep Disturbance 53,6 → 52,4, Social Roles Rohwert 11 → 13 und T-Score 39,7 → 46,2, Pain Interference 60,9 → 59,9. Item-Antworten, Fragebogen und Scoring-Tabellen sind unverändert.</p>
+
+<p><strong>Seite „Profile“ korrigiert</strong> (GitHub-Issue #98): Die Seite beschrieb die vier generischen Profile als <code class="language-plaintext highlighter-rouge">abstract = true</code> und nicht direkt instanziierbar. Sie sind <code class="language-plaintext highlighter-rouge">abstract = false</code>, und jeder Fragebogen, jede Antwort und jede Score-Definition des Moduls deklariert sie direkt; die Seite sagt das jetzt so, und das Vererbungsdiagramm mit instrumentenspezifischen Questionnaire-Profilen ist entfernt; die Intro-Notes der vier Profilseiten sind entsprechend korrigiert. Die Profile selbst sind unverändert.</p>
+
+<p><strong>PROMIS Global Health: T-Scores ergänzt</strong> (<code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-global-health</code>): zwei neue Score-Items <code class="language-plaintext highlighter-rouge">promis-global-health-score-physical-tscore</code> (LOINC <code class="language-plaintext highlighter-rouge">71971-6</code>) und <code class="language-plaintext highlighter-rouge">promis-global-health-score-mental-tscore</code> (LOINC <code class="language-plaintext highlighter-rouge">71969-0</code>) rechnen die Rohwerte mit den Umrechnungstabellen des PROMIS Global Health Scoring Manuals (Appendix 1) um; neue ObservationDefinitions <code class="language-plaintext highlighter-rouge">mii-obsdef-pro-promis-global-health-physical-tscore</code> und <code class="language-plaintext highlighter-rouge">-mental-tscore</code>, Score-Katalogcodes <code class="language-plaintext highlighter-rouge">promis-global-health-physical-tscore</code> und <code class="language-plaintext highlighter-rouge">-mental-tscore</code>, Beispiel-Observations, und die Beispiel-Antwort trägt jetzt beide T-Scores (44,9 und 43,5). Einen Gesamtscore über alle zehn Items hat das Instrument nicht; die Seite sagt das jetzt ausdrücklich.</p>
+
+<p><strong>UCUM-Einheiten bereinigt</strong>: Der <code class="language-plaintext highlighter-rouge">display</code> an UCUM-Einheiten-Codings ist überall entfernt (63 Stellen: <code class="language-plaintext highlighter-rouge">questionnaire-unit</code> an Score-Items, <code class="language-plaintext highlighter-rouge">quantitativeDetails.unit</code> in ObservationDefinitions). UCUM definiert keine Anzeigenamen, und der MII-Terminologieserver lehnt jeden Display an einem UCUM-Code ab. Die Texte in <code class="language-plaintext highlighter-rouge">Quantity.unit</code> sind unverändert. Außerdem trägt jetzt jeder Score die Einheit <code class="language-plaintext highlighter-rouge">{score}</code>. Elf ObservationDefinitions nannten bisher <code class="language-plaintext highlighter-rouge">1</code>: PHQ-9, PHQ-15, GAD-7, SCOFF, ISR-Z, WI-7, PC-PTSD, SSD-12, EQ-5D-5L-Index, EQ-5D-5L-VAS und PROMIS-29-Schmerzintensität. <strong>Profiländerung:</strong> Die Observation-Profile <code class="language-plaintext highlighter-rouge">mii-pr-pro-observation-eq5d5l-index</code>, <code class="language-plaintext highlighter-rouge">mii-pr-pro-observation-eq5d5l-vas</code> und <code class="language-plaintext highlighter-rouge">mii-pr-pro-promis-29-pain-intensity</code> legen als Einheitencode jetzt <code class="language-plaintext highlighter-rouge">{score}</code> statt <code class="language-plaintext highlighter-rouge">1</code> fest; bestehende Instanzen dieser drei Profile müssen <code class="language-plaintext highlighter-rouge">valueQuantity.code</code> und <code class="language-plaintext highlighter-rouge">valueQuantity.unit</code> entsprechend ändern. In UCUM bezeichnen beide Codes eine dimensionslose Zahl.</p>
+
+<p><strong>EQ-5D-5L-Displayable-Variante: Antwortoptionen sind Codings</strong> (<code class="language-plaintext highlighter-rouge">mii-qst-pro-euroqol-eq5d5l-displayable</code>): Die 30 Antwortoptionen waren reine Zeichenketten (<code class="language-plaintext highlighter-rouge">valueString</code>), was das Questionnaire-Profil nicht erlaubt; ihre Übersetzungs-Extension saß dadurch an einer unzulässigen Stelle. Sie sind jetzt <code class="language-plaintext highlighter-rouge">valueCoding</code> aus <code class="language-plaintext highlighter-rouge">mii-cs-pro-eq-5d-value-set</code> mit denselben Codes wie in der Collectable-Variante (<code class="language-plaintext highlighter-rouge">MO-1</code> … <code class="language-plaintext highlighter-rouge">AD-5</code>, <code class="language-plaintext highlighter-rouge">9</code> für den fehlenden Wert); Texte, Übersetzungen und Gewichte sind unverändert. <strong>TestScripts</strong> tragen die Extension <code class="language-plaintext highlighter-rouge">artifact-versionAlgorithm</code> nicht mehr, die für TestScript nicht definiert ist (neuer RuleSet <code class="language-plaintext highlighter-rouge">VersionOnly</code>).</p>
+
+<p><strong>MIDOS2-CodeSystem: Property-Deklarationen korrigiert</strong> (<code class="language-plaintext highlighter-rouge">mii-cs-pro-midos2</code>): Die Deklaration der Property <code class="language-plaintext highlighter-rouge">snomed</code> überschrieb die von <code class="language-plaintext highlighter-rouge">itemWeight</code>, übrig blieb eine Property <code class="language-plaintext highlighter-rouge">snomed</code> vom Typ <code class="language-plaintext highlighter-rouge">code</code> unter der <code class="language-plaintext highlighter-rouge">itemWeight</code>-URI. Beide Properties sind jetzt deklariert (<code class="language-plaintext highlighter-rouge">itemWeight</code> decimal, <code class="language-plaintext highlighter-rouge">snomed</code> code); Konzepte und Gewichte sind unverändert.</p>
+
+<p><strong>EQ-5D-5L-Beispielantwort korrigiert</strong> (<code class="language-plaintext highlighter-rouge">mii-exa-pro-euroqol-eq5d5l-response</code>): Die fünf Antworten trugen die bloßen Stufencodes <code class="language-plaintext highlighter-rouge">1</code>–<code class="language-plaintext highlighter-rouge">5</code>, die keine Antwortoptionen des Fragebogens sind; sie nutzen jetzt die dimensionsspezifischen Codes (<code class="language-plaintext highlighter-rouge">MO-2</code>, <code class="language-plaintext highlighter-rouge">SC-1</code>, <code class="language-plaintext highlighter-rouge">UA-2</code>, <code class="language-plaintext highlighter-rouge">PD-3</code>, <code class="language-plaintext highlighter-rouge">AD-4</code>). Anzeigetexte, Gesundheitszustand und Indexwert sind unverändert.</p>
+
+<p><strong>PROMIS-16: LOINC-Codes zweier Physical-Function-Items korrigiert</strong> (<code class="language-plaintext highlighter-rouge">mii-qst-pro-promis-16</code>): <code class="language-plaintext highlighter-rouge">promis-pfa21</code> und <code class="language-plaintext highlighter-rouge">promis-pfa23</code> trugen <code class="language-plaintext highlighter-rouge">62826-3</code> und <code class="language-plaintext highlighter-rouge">62827-1</code>, das sind PhenX-Codes zu sitzendem Verhalten; sie tragen jetzt <code class="language-plaintext highlighter-rouge">61607-8</code> und <code class="language-plaintext highlighter-rouge">61609-4</code>, die Codes, die PROMIS-29 für dieselben Items nutzt. Die beiden Designations, die <code class="language-plaintext highlighter-rouge">mii-cs-pro-loinc-supplement</code> den falschen Codes hinzufügte, sind entfernt. <strong>Bestandsdaten:</strong> QuestionnaireResponses sind nicht betroffen (sie referenzieren die <code class="language-plaintext highlighter-rouge">linkId</code>); wer diese Items über den LOINC-Code ausgewählt hat, muss auf die neuen Codes umstellen.</p>
+
+<p><strong>Titel eindeutig gemacht</strong>: Die ValueSets <code class="language-plaintext highlighter-rouge">mii-vs-pro-bdi-bdi2-short</code> und <code class="language-plaintext highlighter-rouge">-long</code> heißen jetzt „MII VS PRO BDI-II (Short Answer List)“ und „(Long Answer List)“, die Questionnaires <code class="language-plaintext highlighter-rouge">mii-qst-pro-euroqol-eq5d5l-minimal</code> und <code class="language-plaintext highlighter-rouge">-answer-coding</code> „MII QST PRO EQ-5D-5L (Minimal)“ und „(Answer Coding)“; gleiche Titel erzeugten doppelte Einträge im Inhaltsverzeichnis.</p>
+
+<p><strong>Seiten</strong>: Die Download-Links zeigten in den Sprachordner und lieferten 404; sie zeigen jetzt auf die Wurzel des Guides. Der Link zur PROMIS-29-Review-Seite zeigt jetzt auf den Continuous Build, weil die Seite nicht Teil einer veröffentlichten Version ist. Die Zielgruppen-Kästen der Startseite nutzen die richtige Überschriftenebene.</p>
+
+<p><strong>Questionnaire-Profil: Kommentare an drei Extension-Elementen</strong> (<code class="language-plaintext highlighter-rouge">mii-pr-pro-questionnaire</code>): <code class="language-plaintext highlighter-rouge">item.extension:hidden</code>, <code class="language-plaintext highlighter-rouge">item.answerOption.extension:itemWeight</code> und <code class="language-plaintext highlighter-rouge">…valueCoding.extension:itemWeightOnCoding</code> tragen jetzt einen eigenen <code class="language-plaintext highlighter-rouge">comment</code>. Der geerbte Text verlinkt einen Ballot-Snapshot des SDC-Guides, den der IG Publisher nicht auflösen kann. Keine Änderung an Constraints.</p>
+
+<p><strong>PROMIS-29-Beispiel-Bundle und Versionsregel</strong>: Der Beispielpatient in <code class="language-plaintext highlighter-rouge">mii-exa-pro-promis-29-bundle</code> nutzte ein Identifier-System unter <code class="language-plaintext highlighter-rouge">example.org</code>, das der Validator ablehnt; er nutzt jetzt <code class="language-plaintext highlighter-rouge">http://identifiers.org/patient-ids</code> wie der andere Beispielpatient des Moduls. Das <code class="language-plaintext highlighter-rouge">artifact-versionPolicy</code>-Coding des ImplementationGuide nennt jetzt Version <code class="language-plaintext highlighter-rouge">3.0.0</code> von <code class="language-plaintext highlighter-rouge">artifact-version-policy-codes</code>, weil Validatoren sonst eine ältere Kopie dieses CodeSystems wählen, der der Code <code class="language-plaintext highlighter-rouge">package</code> fehlt.</p>
+
+<p><strong>SDC-Konformität von vier Fragebögen</strong> (GitHub-Issue #158):</p>
+
+<ul>
+  <li><strong>PHQ-9</strong> (<code class="language-plaintext highlighter-rouge">mii-qst-pro-phq-9</code>): Die <code class="language-plaintext highlighter-rouge">initialExpression</code>s lesen <code class="language-plaintext highlighter-rouge">%sourceResponse</code>, das kein Launch-Kontext deklarierte. Der Fragebogen deklariert es jetzt mit <code class="language-plaintext highlighter-rouge">sdc-questionnaire-launchContext</code> (Name <code class="language-plaintext highlighter-rouge">sourceResponse</code>, Typ <code class="language-plaintext highlighter-rouge">QuestionnaireResponse</code>); der Name stammt aus dem neuen CodeSystem <code class="language-plaintext highlighter-rouge">mii-cs-pro-launch-context</code>.</li>
+  <li><strong>EQ-5D-5L</strong> (<code class="language-plaintext highlighter-rouge">mii-qst-pro-euroqol-eq5d5l-collectable</code>, <code class="language-plaintext highlighter-rouge">-displayable</code>): Das Item <code class="language-plaintext highlighter-rouge">euroqol-eq5d5l-score-profile</code> berechnet eine fünfstellige Zeichenkette und hat jetzt <code class="language-plaintext highlighter-rouge">type = string</code> (vorher <code class="language-plaintext highlighter-rouge">integer</code>); seine UCUM-Einheit entfällt. Die drei extrahierten Items tragen jetzt die Codes, die ihre Observation-Profile fixieren: <code class="language-plaintext highlighter-rouge">euroqol-eq5d5l-profile</code> (Score-Katalog), SNOMED CT <code class="language-plaintext highlighter-rouge">736534008</code> (Index) und <code class="language-plaintext highlighter-rouge">736535009</code> (VAS), jeweils mit dem Code des Score-Katalogs. <strong>Bestandsdaten:</strong> Responses, die den Gesundheitszustand als <code class="language-plaintext highlighter-rouge">valueInteger</code> gespeichert haben, müssen ihn als <code class="language-plaintext highlighter-rouge">valueString</code> speichern; wer die drei Items über die bisherigen SNOMED-CT-Codes (<code class="language-plaintext highlighter-rouge">405157008</code>, <code class="language-plaintext highlighter-rouge">406222005</code>, <code class="language-plaintext highlighter-rouge">446515003</code>) ausgewählt hat, muss umstellen.</li>
+  <li><strong>EURONET-SOMA</strong> (<code class="language-plaintext highlighter-rouge">mii-qst-pro-euronet-soma</code>): Beide Fragen tragen das Item-Control <code class="language-plaintext highlighter-rouge">slider</code>, die Ankertexte <code class="language-plaintext highlighter-rouge">lower</code> und <code class="language-plaintext highlighter-rouge">upper</code>. Beide Items haben jetzt einen Code (<code class="language-plaintext highlighter-rouge">euronet-soma-intensity</code>, <code class="language-plaintext highlighter-rouge">euronet-soma-interference</code>, neu im Score-Katalog) und je eine ObservationDefinition (<code class="language-plaintext highlighter-rouge">mii-obsdef-pro-score-euronet-soma-intensity</code>, <code class="language-plaintext highlighter-rouge">-interference</code>), sodass sie extrahiert werden können.</li>
+  <li><strong>Score-Items ohne Code</strong>: Die 15 Score-Items des EORTC QLQ-C30, die sechs des DASS-21 und der Summenscore des WHODAS 2.0 (12 Items) hatten <code class="language-plaintext highlighter-rouge">observationExtract</code>, aber keinen <code class="language-plaintext highlighter-rouge">code</code>; sie tragen jetzt die Codes ihrer ObservationDefinitions.</li>
+</ul>
+
+<p><strong>WHODAS 2.0: SNOMED-CT-Code des Summenscores ersetzt</strong> (<code class="language-plaintext highlighter-rouge">mii-obsdef-pro-score-whodas12-simple-sum</code>, Beispiel-Observation): <code class="language-plaintext highlighter-rouge">715823002</code> „WHODAS 2.0 score“ ist in der für diesen Release gepinnten SNOMED-CT-Edition inaktiv; der Score trägt jetzt <code class="language-plaintext highlighter-rouge">1354562007</code> „WHODAS 2.0 12-item short version score“. Der Code <code class="language-plaintext highlighter-rouge">whodas12-simple-sum</code> des Score-Katalogs bleibt unverändert. <strong>Bestandsdaten:</strong> Observations, die über den SNOMED-CT-Code ausgewählt werden, müssen umgestellt werden; die Auswahl über den Code des Score-Katalogs ist nicht betroffen.</p>
 
 <h3 id="202700-ballot2--ballot-reconciliation-2-2026-11-10">2027.0.0-ballot.2 — Ballot-Reconciliation 2 (2026-11-10)</h3>
 
@@ -867,9 +928,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -877,8 +940,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Wed, Nov 11, 2026 08:11+0000">2026-11-11</span>
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-28 20:53:00 +0000">
+    2026-12-28
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -888,9 +955,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -901,10 +967,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

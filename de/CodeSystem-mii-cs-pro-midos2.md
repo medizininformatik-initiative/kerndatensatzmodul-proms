@@ -1,19 +1,6 @@
-# MII CS PRO MIDOS2 Items and Response Scales - MII IG PRO v2027.0.0-ballot.2
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS PRO MIDOS2 Items and Response Scales**
+# MII CS PRO MIDOS2 Items and Response Scales - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO MIDOS2 Items and Response Scales (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2 | *Version*:2027.0.0-ballot.2 |
-| Draft Stand: 2026-11-11 | *Maschinenlesbarer Name*:MII_CS_PRO_MIDOS2 |
-| **Copyright/Rechtliches**: MIDOS2 ist ein Instrument der Deutschen Gesellschaft für Palliativmedizin (DGP), frei verwendbar für klinische und Forschungszwecke. | |
-
- 
-CodeSystem for the Minimal Documentation System v2 (MIDOS2) — German palliative care symptom screening instrument. Contains item codes, DGP-4-stufige Severity-Skala, and 4-stufige Wohlbefinden-Skala. German primary language, English translations as designations. 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -33,12 +20,12 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-pro-midos2",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_MIDOS2",
   "title" : "MII CS PRO MIDOS2 Items and Response Scales",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11T08:11:12+00:00",
+  "date" : "2026-12-28T20:53:49+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -64,8 +51,13 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "content" : "complete",
   "count" : 21,
   "property" : [{
-    "code" : "snomed",
+    "code" : "itemWeight",
     "uri" : "http://hl7.org/fhir/concept-properties#itemWeight",
+    "description" : "Numerical weight for SDC calculatedExpression scoring via .weight()",
+    "type" : "decimal"
+  },
+  {
+    "code" : "snomed",
     "description" : "SNOMED CT Equivalent für externe Interoperabilität",
     "type" : "code"
   }],
