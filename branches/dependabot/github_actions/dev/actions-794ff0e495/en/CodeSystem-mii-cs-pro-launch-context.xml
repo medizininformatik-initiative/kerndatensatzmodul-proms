@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="mii-cs-pro-launch-context"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem mii-cs-pro-launch-context</b></p><a name="mii-cs-pro-launch-context"> </a><a name="hcmii-cs-pro-launch-context"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p></div><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-launch-context</code> defines the following code:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>Deutsch (German, de)</b></td></tr><tr><td style="white-space:nowrap">sourceResponse<a name="mii-cs-pro-launch-context-sourceResponse"> </a></td><td>Source QuestionnaireResponse</td><td>A completed QuestionnaireResponse of the same questionnaire whose answers are used to pre-populate the form. Available in FHIRPath expressions as %sourceResponse.</td><td>Ausgangs-QuestionnaireResponse</td></tr></table></div>
+  </text>
+  <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-launch-context"/>
+  <version value="2027.0.0"/>
+  <name value="MII_CS_PRO_Launch_Context"/>
+  <title value="MII CS PRO Launch Context"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-28T19:10:52+00:00"/>
+  <publisher value="Medizininformatik-Initiative"/>
+  <contact>
+    <name value="Medizininformatik-Initiative"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.medizininformatik-initiative.de"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="office@medizininformatik-initiative.de"/>
+    </telecom>
+  </contact>
+  <description value="Names of launch context variables that questionnaires of the MII PRO module declare with the SDC launchContext extension, in addition to the names defined by SDC. A questionnaire that reads such a variable in a FHIRPath expression declares it with a code from this CodeSystem."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="DE"/>
+      <display value="Germany"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="1"/>
+  <concept>
+    <code value="sourceResponse"/>
+    <display value="Source QuestionnaireResponse"/>
+    <definition value="A completed QuestionnaireResponse of the same questionnaire whose answers are used to pre-populate the form. Available in FHIRPath expressions as %sourceResponse."/>
+    <designation>
+      <language value="de"/>
+      <value value="Ausgangs-QuestionnaireResponse"/>
+    </designation>
+  </concept>
+</CodeSystem>
