@@ -359,10 +359,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p><strong>Implementation notes:</strong></p>
 <ul>
   <li>linkIds <code class="language-plaintext highlighter-rouge">euronet-soma-q01</code> (overall intensity) and <code class="language-plaintext highlighter-rouge">euronet-soma-q02</code> (interference).</li>
-  <li>Numeric modelling rather than coded answers: <code class="language-plaintext highlighter-rouge">type = #integer</code> with <code class="language-plaintext highlighter-rouge">minValue</code> 0, <code class="language-plaintext highlighter-rouge">maxValue</code> 10 and <code class="language-plaintext highlighter-rouge">sliderStepValue</code> 1 — no CodeSystem, no <code class="language-plaintext highlighter-rouge">answerValueSet</code>.</li>
-  <li>The anchor labels of the scale ends are separate <code class="language-plaintext highlighter-rouge">display</code> child items so they remain visible in renderers without slider support.</li>
+  <li>Numeric modelling rather than coded answers: <code class="language-plaintext highlighter-rouge">type = #integer</code> with <code class="language-plaintext highlighter-rouge">minValue</code> 0, <code class="language-plaintext highlighter-rouge">maxValue</code> 10 and <code class="language-plaintext highlighter-rouge">sliderStepValue</code> 1 and the item control <code class="language-plaintext highlighter-rouge">slider</code> — no CodeSystem, no <code class="language-plaintext highlighter-rouge">answerValueSet</code>.</li>
+  <li>The anchor labels of the scale ends are separate <code class="language-plaintext highlighter-rouge">display</code> child items with the item controls <code class="language-plaintext highlighter-rouge">lower</code> and <code class="language-plaintext highlighter-rouge">upper</code>: a slider renderer places them at the scale ends, and they remain visible in renderers without slider support.</li>
   <li><code class="language-plaintext highlighter-rouge">observation-extract</code> sits directly on the two items (not on a score item, since none exists), so each item is extracted as its own Observation.</li>
-  <li>Neither LOINC nor SNOMED CT carries suitable codes; the available LOINC codes for “somatic symptom” belong to other instruments and were deliberately not used.</li>
+  <li>Neither LOINC nor SNOMED CT carries suitable codes; the available LOINC codes for “somatic symptom” belong to other instruments and were deliberately not used. The items therefore carry the MII score catalogue codes <code class="language-plaintext highlighter-rouge">euronet-soma-intensity</code> and <code class="language-plaintext highlighter-rouge">euronet-soma-interference</code> as <code class="language-plaintext highlighter-rouge">item.code</code>, which observation-based extraction copies into <code class="language-plaintext highlighter-rouge">Observation.code</code>.</li>
 </ul>
 
 <blockquote>
@@ -373,7 +373,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="score-representation">Score Representation</h4>
 
-<p>No score item and no ObservationDefinition. Both items are extracted as independent Observations.</p>
+<p>No score item. Both items are extracted as independent Observations; the ObservationDefinitions <a href="ObservationDefinition-mii-obsdef-pro-score-euronet-soma-intensity.html"><code class="language-plaintext highlighter-rouge">mii-obsdef-pro-score-euronet-soma-intensity</code></a> and <a href="ObservationDefinition-mii-obsdef-pro-score-euronet-soma-interference.html"><code class="language-plaintext highlighter-rouge">mii-obsdef-pro-score-euronet-soma-interference</code></a> define their code, unit and range (0–10).</p>
 
 <h3 id="license">License</h3>
 
@@ -413,7 +413,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 13:14:00 +0000">
+  <span title="2026-12-28 13:50:00 +0000">
     2026-12-28
   </span>
 

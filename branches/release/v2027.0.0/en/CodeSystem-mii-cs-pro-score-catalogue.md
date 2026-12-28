@@ -23,7 +23,7 @@ This Code system is referenced in the definition of the following value sets:
   "name" : "MII_CS_PRO_Score_Catalogue",
   "title" : "MII CS PRO Score Catalogue",
   "status" : "active",
-  "date" : "2026-12-28T13:14:09+00:00",
+  "date" : "2026-12-28T13:50:25+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -45,7 +45,7 @@ This Code system is referenced in the definition of the following value sets:
     }]
   }],
   "content" : "complete",
-  "count" : 59,
+  "count" : 61,
   "concept" : [{
     "code" : "euroqol-eq5d5l-index",
     "display" : "EuroQol EQ-5D-5L Index Score"
@@ -281,6 +281,14 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "promis-global-health-mental-tscore",
     "display" : "PROMIS Global Health - Global Mental Health T-Score"
+  },
+  {
+    "code" : "euronet-soma-intensity",
+    "display" : "EURONET-SOMA Symptom Intensity (0-10)"
+  },
+  {
+    "code" : "euronet-soma-interference",
+    "display" : "EURONET-SOMA Symptom Interference (0-10)"
   }]
 }
 

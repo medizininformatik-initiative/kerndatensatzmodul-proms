@@ -127,7 +127,7 @@ Profile: [MII PR PRO QuestionnaireResponse](StructureDefinition-mii-pr-pro-quest
     "linkId" : "euroqol-eq5d5l-score-profile",
     "text" : "Gesundheitszustand",
     "answer" : [{
-      "valueInteger" : 21234
+      "valueString" : "21234"
     }]
   },
   {

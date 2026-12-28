@@ -30,7 +30,7 @@ The 12 items cover **six ICF domains**: cognition, mobility, self-care, getting 
 
 **Score representation:**
 
-* **ObservationDefinition:** `mii-obsdef-pro-score-whodas12-simple-sum` — value range 0–48, SNOMED `715823002`, MII score catalogue `whodas12-simple-sum`, direction: higher = greater impairment.
+* **ObservationDefinition:** `mii-obsdef-pro-score-whodas12-simple-sum` — value range 0–48, SNOMED `1354562007`, MII score catalogue `whodas12-simple-sum`, direction: higher = greater impairment.
 
 ### License
 

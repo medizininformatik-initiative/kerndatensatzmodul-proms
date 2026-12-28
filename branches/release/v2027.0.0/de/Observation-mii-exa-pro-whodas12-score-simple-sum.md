@@ -14,7 +14,7 @@ Profil: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-p
 
 **category**: Survey
 
-**code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score
+**code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score
 
 **subject**: [Max Mustermann Male, DoB: 1980-05-15 ( http://identifiers.org/patient-ids#12345)](Patient-mii-exa-pro-patient.md)
 
@@ -46,8 +46,8 @@ Profil: [MII PR PRO Observation WHODAS 2.0 12-Item](StructureDefinition-mii-pr-p
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "715823002",
-      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score"
+      "code" : "1354562007",
+      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",

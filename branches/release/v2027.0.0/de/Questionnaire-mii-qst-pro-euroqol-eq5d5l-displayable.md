@@ -61,7 +61,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
   "derivedFrom" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l"],
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-28T13:14:09+00:00",
+  "date" : "2026-12-28T13:50:25+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -941,13 +941,6 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
       "valueBoolean" : true
     },
     {
-      "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
-      "valueCoding" : {
-        "system" : "http://unitsofmeasure.org",
-        "code" : "{score}"
-      }
-    },
-    {
       "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observation-extract-category",
       "valueCodeableConcept" : {
         "coding" : [{
@@ -965,9 +958,9 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     }],
     "linkId" : "euroqol-eq5d5l-score-profile",
     "code" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "405157008",
-      "display" : "Personal health status"
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "euroqol-eq5d5l-profile",
+      "display" : "EuroQol EQ-5D-5L Profile"
     }],
     "text" : "Gesundheitszustand",
     "_text" : {
@@ -983,7 +976,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/translation"
       }]
     },
-    "type" : "integer",
+    "type" : "string",
     "readOnly" : true
   },
   {
@@ -1018,8 +1011,13 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     "linkId" : "euroqol-eq5d5l-score-index",
     "code" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "406222005",
-      "display" : "Population health status"
+      "code" : "736534008",
+      "display" : "EuroQol five dimension five level index value (observable entity)"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "euroqol-eq5d5l-index",
+      "display" : "EuroQol EQ-5D-5L Index Score"
     }],
     "text" : "Indexwert",
     "_text" : {
@@ -1088,8 +1086,13 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     "linkId" : "euroqol-eq5d5l-vas",
     "code" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "446515003",
-      "display" : "Health assessment questionnaire score"
+      "code" : "736535009",
+      "display" : "EuroQol visual analogue score (observable entity)"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "euroqol-eq5d5l-vas",
+      "display" : "EuroQol EQ-5D-5L Visual Analog Scale (VAS) Score"
     }],
     "text" : "IHRE GESUNDHEIT HEUTE",
     "_text" : {

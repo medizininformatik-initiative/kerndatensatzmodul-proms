@@ -60,7 +60,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "title" : "MII QST PRO EURONET-SOMA",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-28T13:14:09+00:00",
+  "date" : "2026-12-28T13:50:25+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -89,6 +89,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   }],
   "item" : [{
     "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/questionnaire-item-control",
+          "code" : "slider",
+          "display" : "Slider"
+        }]
+      }
+    },
+    {
       "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-sliderStepValue",
       "valueInteger" : 1
     },
@@ -121,6 +131,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "euronet-soma-q01",
+    "code" : [{
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "euronet-soma-intensity",
+      "display" : "EURONET-SOMA Symptom Intensity (0-10)"
+    }],
     "prefix" : "1",
     "text" : "During the last 7 days, the overall intensity of my bodily symptoms was:",
     "_text" : {
@@ -138,6 +153,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     },
     "type" : "integer",
     "item" : [{
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+        "valueCodeableConcept" : {
+          "coding" : [{
+            "system" : "http://hl7.org/fhir/questionnaire-item-control",
+            "code" : "lower",
+            "display" : "Lower-bound"
+          }]
+        }
+      }],
       "linkId" : "euronet-soma-q01-anchor-min",
       "prefix" : "0",
       "text" : "No symptoms at all",
@@ -157,6 +182,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       "type" : "display"
     },
     {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+        "valueCodeableConcept" : {
+          "coding" : [{
+            "system" : "http://hl7.org/fhir/questionnaire-item-control",
+            "code" : "upper",
+            "display" : "Upper-bound"
+          }]
+        }
+      }],
       "linkId" : "euronet-soma-q01-anchor-max",
       "prefix" : "10",
       "text" : "Worst possible symptoms",
@@ -178,6 +213,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   },
   {
     "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+      "valueCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://hl7.org/fhir/questionnaire-item-control",
+          "code" : "slider",
+          "display" : "Slider"
+        }]
+      }
+    },
+    {
       "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-sliderStepValue",
       "valueInteger" : 1
     },
@@ -210,6 +255,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "euronet-soma-q02",
+    "code" : [{
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "euronet-soma-interference",
+      "display" : "EURONET-SOMA Symptom Interference (0-10)"
+    }],
     "prefix" : "2",
     "text" : "During the last 7 days, my bodily symptoms interfered with daily life activities",
     "_text" : {
@@ -227,6 +277,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     },
     "type" : "integer",
     "item" : [{
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+        "valueCodeableConcept" : {
+          "coding" : [{
+            "system" : "http://hl7.org/fhir/questionnaire-item-control",
+            "code" : "lower",
+            "display" : "Lower-bound"
+          }]
+        }
+      }],
       "linkId" : "euronet-soma-q02-anchor-min",
       "prefix" : "0",
       "text" : "Not at all",
@@ -246,6 +306,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       "type" : "display"
     },
     {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+        "valueCodeableConcept" : {
+          "coding" : [{
+            "system" : "http://hl7.org/fhir/questionnaire-item-control",
+            "code" : "upper",
+            "display" : "Upper-bound"
+          }]
+        }
+      }],
       "linkId" : "euronet-soma-q02-anchor-max",
       "prefix" : "10",
       "text" : "Interfered completely",

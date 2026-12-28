@@ -68,6 +68,25 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     }
   },
   {
+    "extension" : [{
+      "url" : "name",
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-launch-context",
+        "code" : "sourceResponse",
+        "display" : "Source QuestionnaireResponse"
+      }
+    },
+    {
+      "url" : "type",
+      "valueCode" : "QuestionnaireResponse"
+    },
+    {
+      "url" : "description",
+      "valueString" : "Optional: a completed PHQ-9 QuestionnaireResponse whose answers pre-populate this form, for example for server-side score calculation."
+    }],
+    "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-launchContext"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/variable",
     "valueExpression" : {
       "name" : "phq9Score",
@@ -80,7 +99,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
   "title" : "MII QST PRO PHQ-9",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-28T13:14:09+00:00",
+  "date" : "2026-12-28T13:50:25+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

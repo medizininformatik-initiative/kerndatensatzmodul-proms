@@ -14,7 +14,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
 
 **category**: Survey
 
-**code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score
+**code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score
 
 **permittedDataType**: Quantity
 
@@ -58,8 +58,8 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "715823002",
-      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score"
+      "code" : "1354562007",
+      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",

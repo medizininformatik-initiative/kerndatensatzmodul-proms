@@ -1278,6 +1278,17 @@
         <valueString value="CodeSystem"/>
       </extension>
       <reference>
+        <reference value="CodeSystem/mii-cs-pro-launch-context"/>
+      </reference>
+      <name value="MII CS PRO Launch Context"/>
+      <description value="Names of launch context variables that questionnaires of the MII PRO module declare with the SDC launchContext extension, in addition to the names defined by SDC. A questionnaire that reads such a variable in a FHIRPath expression declares it with a code from this CodeSystem."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
         <reference value="CodeSystem/mii-cs-pro-loinc-supplement"/>
       </reference>
       <name value="MII CS PRO LOINC Supplement (validated answer wordings)"/>
@@ -1845,6 +1856,34 @@
       </reference>
       <name value="MII ObsDef PRO Score EQ-5D-5L VAS"/>
       <description value="EuroQol 5 Dimensions 5 Levels (EQ-5D-5L) Visual Analog Scale (VAS) Score"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ObservationDefinition"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
+      </extension>
+      <reference>
+        <reference value="ObservationDefinition/mii-obsdef-pro-score-euronet-soma-intensity"/>
+      </reference>
+      <name value="MII ObsDef PRO Score EURONET-SOMA Symptom Intensity"/>
+      <description value="EURONET-SOMA symptom intensity (0-10) — overall intensity of bodily symptoms during the last 7 days, single item"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ObservationDefinition"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
+      </extension>
+      <reference>
+        <reference value="ObservationDefinition/mii-obsdef-pro-score-euronet-soma-interference"/>
+      </reference>
+      <name value="MII ObsDef PRO Score EURONET-SOMA Symptom Interference"/>
+      <description value="EURONET-SOMA symptom interference (0-10) — interference of bodily symptoms with daily life during the last 7 days, single item"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

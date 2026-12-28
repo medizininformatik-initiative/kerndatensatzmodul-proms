@@ -26,10 +26,10 @@ Both are answered on a numeric rating scale from 0 to 10. The purpose is compara
 **Implementation notes:**
 
 * linkIds `euronet-soma-q01` (overall intensity) and `euronet-soma-q02` (interference).
-* Numeric modelling rather than coded answers: `type = #integer` with `minValue` 0, `maxValue` 10 and `sliderStepValue` 1 — no CodeSystem, no `answerValueSet`.
-* The anchor labels of the scale ends are separate `display` child items so they remain visible in renderers without slider support.
+* Numeric modelling rather than coded answers: `type = #integer` with `minValue` 0, `maxValue` 10 and `sliderStepValue` 1 and the item control `slider` — no CodeSystem, no `answerValueSet`.
+* The anchor labels of the scale ends are separate `display` child items with the item controls `lower` and `upper`: a slider renderer places them at the scale ends, and they remain visible in renderers without slider support.
 * `observation-extract` sits directly on the two items (not on a score item, since none exists), so each item is extracted as its own Observation.
-* Neither LOINC nor SNOMED CT carries suitable codes; the available LOINC codes for “somatic symptom” belong to other instruments and were deliberately not used.
+* Neither LOINC nor SNOMED CT carries suitable codes; the available LOINC codes for “somatic symptom” belong to other instruments and were deliberately not used. The items therefore carry the MII score catalogue codes `euronet-soma-intensity` and `euronet-soma-interference` as `item.code`, which observation-based extraction copies into `Observation.code`.
 
 > **Known divergence in the source file:** the PCOR-MII Item Level Dictionary gives the same German anchor text for both items, whereas the English original uses different anchors per item (intensity: “No symptoms at all”/”Worst possible symptoms”; interference: “Not at all”/”Interfered completely”). The source was carried over verbatim and not harmonised; clarification with the PCOR team is pending.
 
@@ -37,7 +37,7 @@ The complete resource: [Questionnaire definition](Questionnaire-mii-qst-pro-euro
 
 #### Score Representation
 
-No score item and no ObservationDefinition. Both items are extracted as independent Observations.
+No score item. Both items are extracted as independent Observations; the ObservationDefinitions [`mii-obsdef-pro-score-euronet-soma-intensity`](ObservationDefinition-mii-obsdef-pro-score-euronet-soma-intensity.md) and [`mii-obsdef-pro-score-euronet-soma-interference`](ObservationDefinition-mii-obsdef-pro-score-euronet-soma-interference.md) define their code, unit and range (0–10).
 
 ### License
 
