@@ -4,12 +4,6 @@
 # (And include comments like this justifying why)
 # See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
 
-# The base template (HL7/ig-template-base2, onLoad) adds the IG parameter path-image-source;
-# the ig-parameters value set of the tools package the publisher validates against (1.3.0)
-# does not list it yet. Nothing in this module sets the parameter. Same entry as in HL7/crmi-ig.
-%The System URI could not be determined for the code 'path-image-source'%
-%The value provided ('path-image-source') was not found in the value set%
-
 # Transitive dependency of de.gematik.isik 6.0.0, published for FHIR 4.0.0. The module uses
 # nothing from that package; the publisher loads it and runs anyway.
 %This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-backport.r4#1.1.0' is for FHIR version 4.0.0%
