@@ -71,7 +71,7 @@ build:
   sushi_command: "sushi . --snapshot"
 
   # Post-SUSHI step: ValueSet expansion for LHC Forms rendering
-  post_sushi_command: "node expand-valuesets.js"
+  post_sushi_command: "node scripts/expand-valuesets.js"
 
   # IG Publisher command (if used)
   ig_publisher_command: "./_genonce.sh"
@@ -346,7 +346,7 @@ validation:
   # Validation commands
   commands:
     sushi: "sushi . --snapshot"
-    post_sushi: "node expand-valuesets.js"
+    post_sushi: "node scripts/expand-valuesets.js"
     ig_publisher: "./_genonce.sh"
 
   # Known acceptable error categories

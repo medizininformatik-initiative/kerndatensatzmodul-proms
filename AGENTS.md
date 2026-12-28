@@ -11,7 +11,7 @@ comes from one RuleSet file. Default branch is `dev`; `main` holds released stat
 
 ```bash
 sushi .                                            # FSH -> fsh-generated/ (committed)
-./_updatePublisher.sh && ./_genonce.sh             # full IG into output/ (publisher pinned in CI: 2.3.2)
+java -jar input-cache/publisher.jar -ig .          # full IG into output/; fetch the jar once, see README (pinned in go-publish: 2.3.2)
 npm ci --prefix scripts                            # once; test dependencies (fhirpath, cql-execution)
 node --test scripts/*.test.mjs                     # all unit + scoring guards, same as CI (after sushi)
 node --test scripts/scoring-smoke.test.mjs         # one guard: every .weight() expression yields a value
