@@ -44,6 +44,15 @@ This page documents the changes between versions of the MII PRO module.
 
 **PROMIS-29 example bundle and version policy**: the example patient in `mii-exa-pro-promis-29-bundle` used an identifier system under `example.org`, which the validator rejects; it now uses `http://identifiers.org/patient-ids` like the other example patient of the module. The `artifact-versionPolicy` coding of the ImplementationGuide now names version `3.0.0` of `artifact-version-policy-codes`, because validators otherwise pick an older copy of that CodeSystem that lacks the code `package`.
 
+**SDC conformance of four questionnaires** (GitHub issue #158):
+
+- **PHQ-9** (`mii-qst-pro-phq-9`): the `initialExpression`s read `%sourceResponse`, which no launch context declared. The questionnaire now declares it with `sdc-questionnaire-launchContext` (name `sourceResponse`, type `QuestionnaireResponse`); the name comes from the new CodeSystem `mii-cs-pro-launch-context`.
+- **EQ-5D-5L** (`mii-qst-pro-euroqol-eq5d5l-collectable`, `-displayable`): the item `euroqol-eq5d5l-score-profile` computes a five-character string and now has `type = string` (before: `integer`); its UCUM unit is removed. The three extracted items now carry the codes their Observation profiles fix: `euroqol-eq5d5l-profile` (score catalogue), SNOMED CT `736534008` (index) and `736535009` (VAS), each with the score catalogue code. **Existing data:** responses that stored the health state as `valueInteger` must store it as `valueString`; anything that selected the three items by the former SNOMED CT codes (`405157008`, `406222005`, `446515003`) must switch.
+- **EURONET-SOMA** (`mii-qst-pro-euronet-soma`): both questions carry the item control `slider`, the anchor texts `lower` and `upper`. Both items now have a code (`euronet-soma-intensity`, `euronet-soma-interference`, new in the score catalogue) and an ObservationDefinition each (`mii-obsdef-pro-score-euronet-soma-intensity`, `-interference`), so that they can be extracted.
+- **Score items without a code**: the 15 score items of EORTC QLQ-C30, the six of DASS-21 and the sum score of WHODAS 2.0 12-item had `observationExtract` but no `code`; they now carry the codes of their ObservationDefinitions.
+
+**WHODAS 2.0: SNOMED CT code of the sum score replaced** (`mii-obsdef-pro-score-whodas12-simple-sum`, example Observation): `715823002` “WHODAS 2.0 score” is inactive in the SNOMED CT edition pinned for this release; the score now carries `1354562007` “WHODAS 2.0 12-item short version score”. The score catalogue code `whodas12-simple-sum` is unchanged. **Existing data:** Observations selected by the SNOMED CT code must switch; selection by the score catalogue code is unaffected.
+
 ### 2027.0.0-ballot.2 — Ballot reconciliation 2 (2026-11-10)
 
 Second ballot iteration of the 2027 line: reconciles the ballot comments on 2027.0.0-ballot.1 (HDB-1007, HDB-1008, HDB-1009) and carries the follow-up fixes of the same cycle. Content changes relative to 2027.0.0-ballot.1:

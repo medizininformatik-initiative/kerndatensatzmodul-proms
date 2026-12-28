@@ -982,6 +982,8 @@ Usage: #definition
 // Depression Raw Score (items 3, 5, 10, 13, 16, 17, 21)
 * item[22].linkId = "dass-dass21-score-raw-depression"
 * item[22].type = #decimal
+* item[22].code[+] = $SCT#416954004 "Depression anxiety stress scales depression score"
+* item[22].code[+] = $mii-cs-pro-score-catalogue#dass21-depression-raw "DASS-21 Depression Raw Score"
 * item[22].prefix = "Depression (Raw)"
 * item[22].readOnly = true
 * item[22].text = "DASS-21 Depression Raw Score"
@@ -1006,6 +1008,7 @@ Usage: #definition
 // Anxiety Raw Score (items 2, 4, 7, 9, 15, 19, 20)
 * item[23].linkId = "dass-dass21-score-raw-anxiety"
 * item[23].type = #decimal
+* item[23].code[+] = $mii-cs-pro-score-catalogue#dass21-anxiety-raw "DASS-21 Anxiety Raw Score"
 * item[23].prefix = "Anxiety (Raw)"
 * item[23].readOnly = true
 * item[23].text = "DASS-21 Anxiety Raw Score"
@@ -1030,6 +1033,8 @@ Usage: #definition
 // Stress Raw Score (items 1, 6, 8, 11, 12, 14, 18)
 * item[24].linkId = "dass-dass21-score-raw-stress"
 * item[24].type = #decimal
+* item[24].code[+] = $SCT#416767005 "Depression anxiety stress scales stress score"
+* item[24].code[+] = $mii-cs-pro-score-catalogue#dass21-stress-raw "DASS-21 Stress Raw Score"
 * item[24].prefix = "Stress (Raw)"
 * item[24].readOnly = true
 * item[24].text = "DASS-21 Stress Raw Score"
@@ -1058,6 +1063,8 @@ Usage: #definition
 // Depression Equivalent Score
 * item[25].linkId = "dass-dass21-score-equiv-depression"
 * item[25].type = #decimal
+* item[25].code[+] = $SCT#416954004 "Depression anxiety stress scales depression score"
+* item[25].code[+] = $mii-cs-pro-score-catalogue#dass21-depression-equiv "DASS-21 Depression DASS-42 Equivalent Score"
 * item[25].prefix = "Depression (DASS-42 equiv.)"
 * item[25].readOnly = true
 * item[25].text = "DASS-21 Depression Score (DASS-42 equivalent)"
@@ -1082,6 +1089,7 @@ Usage: #definition
 // Anxiety Equivalent Score
 * item[26].linkId = "dass-dass21-score-equiv-anxiety"
 * item[26].type = #decimal
+* item[26].code[+] = $mii-cs-pro-score-catalogue#dass21-anxiety-equiv "DASS-21 Anxiety DASS-42 Equivalent Score"
 * item[26].prefix = "Anxiety (DASS-42 equiv.)"
 * item[26].readOnly = true
 * item[26].text = "DASS-21 Anxiety Score (DASS-42 equivalent)"
@@ -1106,6 +1114,8 @@ Usage: #definition
 // Stress Equivalent Score
 * item[27].linkId = "dass-dass21-score-equiv-stress"
 * item[27].type = #decimal
+* item[27].code[+] = $SCT#416767005 "Depression anxiety stress scales stress score"
+* item[27].code[+] = $mii-cs-pro-score-catalogue#dass21-stress-equiv "DASS-21 Stress DASS-42 Equivalent Score"
 * item[27].prefix = "Stress (DASS-42 equiv.)"
 * item[27].readOnly = true
 * item[27].text = "DASS-21 Stress Score (DASS-42 equivalent)"

@@ -100,3 +100,7 @@ Description: "MII CS PRO Score Catalogue for PRO Scores used in the MII PROMs Mo
 * #promis-global-health-mental-raw "PROMIS Global Health - Global Mental Health Raw Score (4-20)"
 * #promis-global-health-physical-tscore "PROMIS Global Health - Global Physical Health T-Score"
 * #promis-global-health-mental-tscore "PROMIS Global Health - Global Mental Health T-Score"
+
+// EURONET-SOMA: two single items, each extracted as its own Observation (no sum score)
+* #euronet-soma-intensity "EURONET-SOMA Symptom Intensity (0-10)"
+* #euronet-soma-interference "EURONET-SOMA Symptom Interference (0-10)"

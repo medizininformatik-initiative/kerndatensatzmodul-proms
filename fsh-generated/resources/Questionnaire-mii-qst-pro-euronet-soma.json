@@ -53,7 +53,26 @@
   ],
   "item": [
     {
+      "code": [
+        {
+          "code": "euronet-soma-intensity",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "EURONET-SOMA Symptom Intensity (0-10)"
+        }
+      ],
       "extension": [
+        {
+          "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "slider",
+                "system": "http://hl7.org/fhir/questionnaire-item-control",
+                "display": "Slider"
+              }
+            ]
+          }
+        },
         {
           "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-sliderStepValue",
           "valueInteger": 1
@@ -91,6 +110,20 @@
       ],
       "item": [
         {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+              "valueCodeableConcept": {
+                "coding": [
+                  {
+                    "code": "lower",
+                    "system": "http://hl7.org/fhir/questionnaire-item-control",
+                    "display": "Lower-bound"
+                  }
+                ]
+              }
+            }
+          ],
           "linkId": "euronet-soma-q01-anchor-min",
           "type": "display",
           "prefix": "0",
@@ -114,6 +147,20 @@
           }
         },
         {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+              "valueCodeableConcept": {
+                "coding": [
+                  {
+                    "code": "upper",
+                    "system": "http://hl7.org/fhir/questionnaire-item-control",
+                    "display": "Upper-bound"
+                  }
+                ]
+              }
+            }
+          ],
           "linkId": "euronet-soma-q01-anchor-max",
           "type": "display",
           "prefix": "10",
@@ -160,7 +207,26 @@
       }
     },
     {
+      "code": [
+        {
+          "code": "euronet-soma-interference",
+          "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+          "display": "EURONET-SOMA Symptom Interference (0-10)"
+        }
+      ],
       "extension": [
+        {
+          "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "slider",
+                "system": "http://hl7.org/fhir/questionnaire-item-control",
+                "display": "Slider"
+              }
+            ]
+          }
+        },
         {
           "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-sliderStepValue",
           "valueInteger": 1
@@ -198,6 +264,20 @@
       ],
       "item": [
         {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+              "valueCodeableConcept": {
+                "coding": [
+                  {
+                    "code": "lower",
+                    "system": "http://hl7.org/fhir/questionnaire-item-control",
+                    "display": "Lower-bound"
+                  }
+                ]
+              }
+            }
+          ],
           "linkId": "euronet-soma-q02-anchor-min",
           "type": "display",
           "prefix": "0",
@@ -221,6 +301,20 @@
           }
         },
         {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+              "valueCodeableConcept": {
+                "coding": [
+                  {
+                    "code": "upper",
+                    "system": "http://hl7.org/fhir/questionnaire-item-control",
+                    "display": "Upper-bound"
+                  }
+                ]
+              }
+            }
+          ],
           "linkId": "euronet-soma-q02-anchor-max",
           "type": "display",
           "prefix": "10",

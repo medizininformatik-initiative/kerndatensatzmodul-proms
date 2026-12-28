@@ -21,10 +21,10 @@ Beide werden auf einer numerischen Ratingskala von 0 bis 10 beantwortet. Der Zwe
 
 **Besonderheiten:**
 - linkIds `euronet-soma-q01` (Gesamtstärke) und `euronet-soma-q02` (Beeinträchtigung).
-- Numerische Modellierung statt kodierter Antworten: `type = #integer` mit `minValue` 0, `maxValue` 10 und `sliderStepValue` 1 — kein CodeSystem, kein `answerValueSet`.
-- Die Ankertexte der Skalenenden stehen als eigene `display`-Kind-Items, damit sie auch in Renderern ohne Slider-Unterstützung sichtbar bleiben.
+- Numerische Modellierung statt kodierter Antworten: `type = #integer` mit `minValue` 0, `maxValue` 10 und `sliderStepValue` 1 und dem Item-Control `slider` — kein CodeSystem, kein `answerValueSet`.
+- Die Ankertexte der Skalenenden stehen als eigene `display`-Kind-Items mit den Item-Controls `lower` und `upper`: Ein Slider-Renderer setzt sie an die Skalenenden, und in Renderern ohne Slider-Unterstützung bleiben sie sichtbar.
 - `observation-extract` steht direkt auf den beiden Items (nicht auf einem Score-Item, da keines existiert), sodass jedes Item einzeln als Observation extrahiert wird.
-- Weder LOINC noch SNOMED CT führen passende Codes; die vorhandenen LOINC-Codes zu „somatic symptom" gehören zu anderen Instrumenten und wurden bewusst nicht verwendet.
+- Weder LOINC noch SNOMED CT führen passende Codes; die vorhandenen LOINC-Codes zu „somatic symptom" gehören zu anderen Instrumenten und wurden bewusst nicht verwendet. Die Items tragen deshalb die Codes `euronet-soma-intensity` und `euronet-soma-interference` des MII-Score-Katalogs als `item.code`; die Observation-basierte Extraktion übernimmt sie nach `Observation.code`.
 
 > **Bekannte Abweichung in der Quelldatei:** Das PCOR-MII Item Level Dictionary gibt für beide Items denselben deutschen Ankertext an, während das englische Original je Item unterschiedliche Anker verwendet (Intensität: „No symptoms at all"/„Worst possible symptoms"; Beeinträchtigung: „Not at all"/„Interfered completely"). Die Quelle wurde wortgetreu übernommen und nicht angeglichen; die Klärung mit dem PCOR-Team steht aus.
 
@@ -32,7 +32,7 @@ Die vollständige Ressource: [Questionnaire-Definition](Questionnaire-mii-qst-pr
 
 #### Score-Repräsentation
 
-Kein Score-Item und keine ObservationDefinition. Beide Items werden als eigenständige Observations extrahiert.
+Kein Score-Item. Beide Items werden als eigenständige Observations extrahiert; die ObservationDefinitions [`mii-obsdef-pro-score-euronet-soma-intensity`](ObservationDefinition-mii-obsdef-pro-score-euronet-soma-intensity.html) und [`mii-obsdef-pro-score-euronet-soma-interference`](ObservationDefinition-mii-obsdef-pro-score-euronet-soma-interference.html) legen Code, Einheit und Wertebereich (0–10) fest.
 
 ### Lizenz
 

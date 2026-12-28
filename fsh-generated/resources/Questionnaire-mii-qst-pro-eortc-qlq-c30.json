@@ -795,6 +795,18 @@
     {
       "item": [
         {
+          "code": [
+            {
+              "code": "273446001",
+              "system": "http://snomed.info/sct",
+              "display": "European Organisation for Research and Treatment of Cancer - Quality of Life questionnaire (assessment scale)"
+            },
+            {
+              "code": "eortc-qlq-c30-pf",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Physical Functioning Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -831,6 +843,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-rf",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Role Functioning Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -867,6 +886,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-ef",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Emotional Functioning Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -903,6 +929,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-cf",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Cognitive Functioning Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -939,6 +972,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-sf",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Social Functioning Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -975,6 +1015,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-fa",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Fatigue Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1011,6 +1058,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-nv",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Nausea and Vomiting Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1047,6 +1101,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-pa",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Pain Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1083,6 +1144,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-dy",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Dyspnoea Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1119,6 +1187,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-sl",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Insomnia Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1155,6 +1230,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-ap",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Appetite Loss Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1191,6 +1273,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-co",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Constipation Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1227,6 +1316,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-di",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Diarrhoea Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1263,6 +1359,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-fi",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Financial Difficulties Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {
@@ -1299,6 +1402,13 @@
           "readOnly": true
         },
         {
+          "code": [
+            {
+              "code": "eortc-qlq-c30-ql",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+              "display": "EORTC QLQ-C30 Global Health Status / Quality of Life Score"
+            }
+          ],
           "extension": [
             {
               "valueExpression": {

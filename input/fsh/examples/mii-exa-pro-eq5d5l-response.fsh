@@ -35,7 +35,7 @@ Title: "EQ-5D-5L Questionnaire Response Example"
 * item[4].answer[0].valueCoding.display = "Ich bin sehr ängstlich oder deprimiert"
 * item[5].linkId = "euroqol-eq5d5l-score-profile"
 * item[5].text = "Gesundheitszustand"
-* item[5].answer[0].valueInteger = 21234  // Concatenated health state from answers above
+* item[5].answer[0].valueString = "21234"  // Concatenated health state from answers above
 * item[6].linkId = "euroqol-eq5d5l-score-index"
 * item[6].text = "Indexwert"
 * item[6].answer[0].valueDecimal = 0.662  // Calculated index value

@@ -393,8 +393,8 @@ Usage: #definition
 
 // Individueller Gesundheitsindikator (Konkatenation der Antwortwerte)
 * item[+].linkId = "euroqol-eq5d5l-score-profile"
-* item[=].type = #integer
-* item[=].code = $SCT#405157008 "Personal health status"
+* item[=].type = #string
+* item[=].code[+] = $mii-cs-pro-score-catalogue#euroqol-eq5d5l-profile "EuroQol EQ-5D-5L Profile"
 * item[=].text = "Gesundheitszustand"
 * item[=].text.extension[0].url = $hl7-translation
 * item[=].text.extension[0].extension[0].url = "lang"
@@ -403,9 +403,6 @@ Usage: #definition
 * item[=].text.extension[0].extension[1].valueString = "Health State"
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract
 * item[=].extension[=].valueBoolean = true
-* item[=].extension[+].url = $hl7-questionnaire-unit
-* item[=].extension[=].valueCoding.system = $UCUM
-* item[=].extension[=].valueCoding.code = #{score}
 * item[=].extension[+].url = $sdc-questionnaire-observation-extract-category
 * item[=].extension[=].valueCodeableConcept.coding.system = $hl7-observation-category
 * item[=].extension[=].valueCodeableConcept.coding.code = #survey
@@ -417,7 +414,8 @@ Usage: #definition
 // Populationsspezifischer Gesundheitsindikator (länderspezifisches EQ-5D Value Set)
 * item[+].linkId = "euroqol-eq5d5l-score-index"
 * item[=].type = #decimal
-* item[=].code = $SCT#406222005 "Population health status"
+* item[=].code[+] = $SCT#736534008 "EuroQol five dimension five level index value (observable entity)"
+* item[=].code[+] = $mii-cs-pro-score-catalogue#euroqol-eq5d5l-index "EuroQol EQ-5D-5L Index Score"
 * item[=].text = "Indexwert"
 * item[=].text.extension[+].url = $hl7-translation
 * item[=].text.extension[=].extension[+].url = "lang"
@@ -462,7 +460,8 @@ Usage: #definition
 // Subjektive Beurteilung des Gesundheitszustands
 * item[+].linkId = "euroqol-eq5d5l-vas"
 * item[=].type = #integer
-* item[=].code = $SCT#446515003 "Health assessment questionnaire score"
+* item[=].code[+] = $SCT#736535009 "EuroQol visual analogue score (observable entity)"
+* item[=].code[+] = $mii-cs-pro-score-catalogue#euroqol-eq5d5l-vas "EuroQol EQ-5D-5L Visual Analog Scale (VAS) Score"
 * item[=].text = "IHRE GESUNDHEIT HEUTE"
 * item[=].text.extension[+].url = $hl7-translation
 * item[=].text.extension[=].extension[+].url = "lang"

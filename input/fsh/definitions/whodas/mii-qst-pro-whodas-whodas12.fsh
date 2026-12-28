@@ -250,6 +250,8 @@ Usage: #definition
 
 * item[13].linkId = "whodas-whodas12-score-simple-sum"
 * item[13].type = #decimal
+* item[13].code[+] = $SCT#1354562007 "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
+* item[13].code[+] = $mii-cs-pro-score-catalogue#whodas12-simple-sum "WHODAS 2.0 12-Item Simple Sum Score (0-48)"
 * item[13].prefix = "Sum score"
 * item[13].readOnly = true
 * item[13].text = "WHODAS 2.0 12-Item simple sum score (0-48)"

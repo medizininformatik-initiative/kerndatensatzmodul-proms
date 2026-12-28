@@ -1,0 +1,28 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "content": "complete",
+  "name": "MII_CS_PRO_Launch_Context",
+  "id": "mii-cs-pro-launch-context",
+  "title": "MII CS PRO Launch Context",
+  "description": "Names of launch context variables that questionnaires of the MII PRO module declare with the SDC launchContext extension, in addition to the names defined by SDC. A questionnaire that reads such a variable in a FHIRPath expression declares it with a code from this CodeSystem.",
+  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-launch-context",
+  "concept": [
+    {
+      "code": "sourceResponse",
+      "display": "Source QuestionnaireResponse",
+      "definition": "A completed QuestionnaireResponse of the same questionnaire whose answers are used to pre-populate the form. Available in FHIRPath expressions as %sourceResponse.",
+      "designation": [
+        {
+          "language": "de",
+          "value": "Ausgangs-QuestionnaireResponse"
+        }
+      ]
+    }
+  ],
+  "version": "2027.0.0",
+  "experimental": false,
+  "caseSensitive": true,
+  "language": "en",
+  "count": 1
+}

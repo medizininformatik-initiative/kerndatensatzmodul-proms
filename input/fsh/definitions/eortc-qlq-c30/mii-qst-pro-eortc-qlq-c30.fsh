@@ -279,6 +279,8 @@ Usage: #definition
 // Functional Scales (higher=better): Formula = (1 - (RS-1)/range) × 100
 * item[=].item[+].linkId = "score-pf"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $SCT#273446001 "European Organisation for Research and Treatment of Cancer - Quality of Life questionnaire (assessment scale)"
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-pf "EORTC QLQ-C30 Physical Functioning Score"
 * item[=].item[=].text = "Physical Functioning Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Körperliche Funktion"]])
 * item[=].item[=].readOnly = true
@@ -290,6 +292,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-rf"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-rf "EORTC QLQ-C30 Role Functioning Score"
 * item[=].item[=].text = "Role Functioning Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Rollenfunktion"]])
 * item[=].item[=].readOnly = true
@@ -301,6 +304,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-ef"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-ef "EORTC QLQ-C30 Emotional Functioning Score"
 * item[=].item[=].text = "Emotional Functioning Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Emotionale Funktion"]])
 * item[=].item[=].readOnly = true
@@ -312,6 +316,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-cf"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-cf "EORTC QLQ-C30 Cognitive Functioning Score"
 * item[=].item[=].text = "Cognitive Functioning Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Kognitive Funktion"]])
 * item[=].item[=].readOnly = true
@@ -323,6 +328,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-sf"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-sf "EORTC QLQ-C30 Social Functioning Score"
 * item[=].item[=].text = "Social Functioning Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Soziale Funktion"]])
 * item[=].item[=].readOnly = true
@@ -335,6 +341,7 @@ Usage: #definition
 // Symptom Scales (higher=worse): Formula = ((RS-1)/range) × 100
 * item[=].item[+].linkId = "score-fa"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-fa "EORTC QLQ-C30 Fatigue Score"
 * item[=].item[=].text = "Fatigue Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Fatigue"]])
 * item[=].item[=].readOnly = true
@@ -346,6 +353,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-nv"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-nv "EORTC QLQ-C30 Nausea and Vomiting Score"
 * item[=].item[=].text = "Nausea and Vomiting Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Übelkeit und Erbrechen"]])
 * item[=].item[=].readOnly = true
@@ -357,6 +365,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-pa"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-pa "EORTC QLQ-C30 Pain Score"
 * item[=].item[=].text = "Pain Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Schmerz"]])
 * item[=].item[=].readOnly = true
@@ -369,6 +378,7 @@ Usage: #definition
 // Single Item Symptom Scales
 * item[=].item[+].linkId = "score-dy"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-dy "EORTC QLQ-C30 Dyspnoea Score"
 * item[=].item[=].text = "Dyspnoea Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Atemnot"]])
 * item[=].item[=].readOnly = true
@@ -380,6 +390,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-sl"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-sl "EORTC QLQ-C30 Insomnia Score"
 * item[=].item[=].text = "Insomnia Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Schlaflosigkeit"]])
 * item[=].item[=].readOnly = true
@@ -391,6 +402,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-ap"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-ap "EORTC QLQ-C30 Appetite Loss Score"
 * item[=].item[=].text = "Appetite Loss Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Appetitverlust"]])
 * item[=].item[=].readOnly = true
@@ -402,6 +414,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-co"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-co "EORTC QLQ-C30 Constipation Score"
 * item[=].item[=].text = "Constipation Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Verstopfung"]])
 * item[=].item[=].readOnly = true
@@ -413,6 +426,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-di"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-di "EORTC QLQ-C30 Diarrhoea Score"
 * item[=].item[=].text = "Diarrhoea Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Durchfall"]])
 * item[=].item[=].readOnly = true
@@ -424,6 +438,7 @@ Usage: #definition
 
 * item[=].item[+].linkId = "score-fi"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-fi "EORTC QLQ-C30 Financial Difficulties Score"
 * item[=].item[=].text = "Financial Difficulties Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Finanzielle Schwierigkeiten"]])
 * item[=].item[=].readOnly = true
@@ -436,6 +451,7 @@ Usage: #definition
 // Global Health Status/QoL (7-point scale, range=6)
 * item[=].item[+].linkId = "score-ql"
 * item[=].item[=].type = #decimal
+* item[=].item[=].code[+] = $mii-cs-pro-score-catalogue#eortc-qlq-c30-ql "EORTC QLQ-C30 Global Health Status / Quality of Life Score"
 * item[=].item[=].text = "Global Health Status / Quality of Life Score"
 * insert TranslationDE(item[=].item[=].text, [["Skalenwert Globaler Gesundheitsstatus / Lebensqualität"]])
 * item[=].item[=].readOnly = true

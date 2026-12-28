@@ -23,7 +23,7 @@ Die 12 Items decken **sechs ICF-Domänen** ab: Kognition, Mobilität, Selbstvers
 - Automatische Score-Berechnung via FHIRPath (`.weight().sum()`). Hinweis: `.weight()`-Auflösung aus `answerValueSet` ist engine-abhängig; robustes Scoring via CQL/Server.
 
 **Score-Repräsentation:**
-- **ObservationDefinition:** `mii-obsdef-pro-score-whodas12-simple-sum` — Wertebereich 0–48, SNOMED `715823002`, MII-Score-Catalogue `whodas12-simple-sum`, Richtung: höher = größere Beeinträchtigung.
+- **ObservationDefinition:** `mii-obsdef-pro-score-whodas12-simple-sum` — Wertebereich 0–48, SNOMED `1354562007`, MII-Score-Catalogue `whodas12-simple-sum`, Richtung: höher = größere Beeinträchtigung.
 
 ### Lizenz
 

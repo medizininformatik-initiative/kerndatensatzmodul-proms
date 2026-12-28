@@ -126,7 +126,7 @@ Usage: #example
 * insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-whodas12)
 * status = #final
 * category.coding = $hl7-observation-category#survey "Survey"
-* code.coding[+] = $SCT#715823002 "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 score"
+* code.coding[+] = $SCT#1354562007 "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
 * code.coding[+].system = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue"
 * code.coding[=].code = #whodas12-simple-sum
 * code.coding[=].display = "WHODAS 2.0 12-Item Simple Sum Score (0-48)"
