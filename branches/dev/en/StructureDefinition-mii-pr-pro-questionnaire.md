@@ -1,4 +1,4 @@
-# MII PR PRO Questionnaire - MII IG PRO v2027.0.0-ballot.2
+# MII PR PRO Questionnaire - MII IG PRO v2027.0.0
 
 ## Resource Profile: MII PR PRO Questionnaire ( Experimental ) 
 
@@ -37,12 +37,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-questi
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-pro-questionnaire",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_PRO_Questionnaire",
   "title" : "MII PR PRO Questionnaire",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -206,6 +206,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-questi
       "mustSupport" : true
     },
     {
+      "id" : "Questionnaire.item.extension:hidden",
+      "path" : "Questionnaire.item.extension",
+      "sliceName" : "hidden",
+      "comment" : "If an item is hidden, all descendant items are hidden as well. See the rendering guidance of the SDC implementation guide."
+    },
+    {
       "id" : "Questionnaire.item.answerOption.extension",
       "path" : "Questionnaire.item.answerOption.extension",
       "slicing" : {
@@ -222,6 +228,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-questi
       "path" : "Questionnaire.item.answerOption.extension",
       "sliceName" : "itemWeight",
       "short" : "Scoring weight of this option (SDC .weight())",
+      "comment" : "The weight this answer option contributes to a score, read with the FHIRPath function weight(). Answer options with MII-owned codes may carry the weight as the itemWeight property of their CodeSystem instead. See the Scoring page of this implementation guide and the behaviour guidance of the SDC implementation guide.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -243,6 +250,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-questi
       "path" : "Questionnaire.item.answerOption.value[x].extension",
       "sliceName" : "itemWeightOnCoding",
       "short" : "Not allowed here: put itemWeight on the answerOption, not on its Coding",
+      "comment" : "Excluded in this profile: form renderers read the weight from the answer option, not from its Coding.",
       "min" : 0,
       "max" : "0",
       "type" : [{

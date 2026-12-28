@@ -1,4 +1,4 @@
-# MII PR PRO PROMIS-29 Pain Interference T-Score - MII IG PRO v2027.0.0-ballot.2
+# MII PR PRO PROMIS-29 Pain Interference T-Score - MII IG PRO v2027.0.0
 
 ## Ressourcenprofil: MII PR PRO PROMIS-29 Pain Interference T-Score ( Experimentell ) 
 
@@ -62,12 +62,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-p
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-pro-promis-29-pain-interference-tscore",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-pain-interference-tscore",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_PRO_PROMIS_29_Pain_Interference_TScore",
   "title" : "MII PR PRO PROMIS-29 Pain Interference T-Score",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

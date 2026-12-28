@@ -1,4 +1,4 @@
-# MII VS PRO SSD-12 Answers - MII IG PRO v2027.0.0-ballot.2
+# MII VS PRO SSD-12 Answers - MII IG PRO v2027.0.0
 
 ## ValueSet: MII VS PRO SSD-12 Answers 
 
@@ -25,11 +25,11 @@
   "resourceType" : "ValueSet",
   "id" : "mii-vs-pro-ssd-12-answers",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-ssd-12-answers",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_PRO_SSD_12_Answers",
   "title" : "MII VS PRO SSD-12 Answers",
   "status" : "active",
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

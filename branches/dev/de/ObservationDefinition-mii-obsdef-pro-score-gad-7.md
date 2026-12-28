@@ -1,4 +1,4 @@
-# MII ObsDef PRO Score GAD-7 - MII IG PRO v2027.0.0-ballot.2
+# MII ObsDef PRO Score GAD-7 - MII IG PRO v2027.0.0
 
 ## ObservationDefinition: MII ObsDef PRO Score GAD-7 
 
@@ -8,9 +8,9 @@
 
 -------
 
-Profil: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0
 
-**ArtifactVersion**: 2027.0.0-ballot.2
+**ArtifactVersion**: 2027.0.0
 
 **category**: Survey
 
@@ -27,7 +27,7 @@ Profil: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-s
 | | | |
 | :--- | :--- | :--- |
 | - | **Unit** | **DecimalPrecision** |
-| * | 1 | 0 |
+| * | {score} | 0 |
 
 > **qualifiedInterval****category**: absolute range**range**: 0-21
 
@@ -48,11 +48,11 @@ Profil: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-s
   "resourceType" : "ObservationDefinition",
   "id" : "mii-obsdef-pro-score-gad-7",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-version",
-    "valueString" : "2027.0.0-ballot.2"
+    "valueString" : "2027.0.0"
   }],
   "category" : [{
     "coding" : [{
@@ -85,7 +85,7 @@ Profil: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-s
     "unit" : {
       "coding" : [{
         "system" : "http://unitsofmeasure.org",
-        "code" : "1"
+        "code" : "{score}"
       }]
     },
     "decimalPrecision" : 0

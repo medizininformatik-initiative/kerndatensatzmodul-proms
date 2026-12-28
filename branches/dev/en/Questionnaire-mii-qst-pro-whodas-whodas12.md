@@ -1,4 +1,4 @@
-# MII QST PRO WHODAS 2.0 12-Item - MII IG PRO v2027.0.0-ballot.2
+# MII QST PRO WHODAS 2.0 12-Item - MII IG PRO v2027.0.0
 
 ## Questionnaire: MII QST PRO WHODAS 2.0 12-Item (Experimental) 
 
@@ -21,7 +21,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-whodas-whodas12",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
   },
   "language" : "en",
   "extension" : [{
@@ -64,11 +64,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-whodas-whodas12",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "title" : "MII QST PRO WHODAS 2.0 12-Item",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -431,6 +431,16 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
       }
     }],
     "linkId" : "whodas-whodas12-score-simple-sum",
+    "code" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "1354562007",
+      "display" : "WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "whodas12-simple-sum",
+      "display" : "WHODAS 2.0 12-Item Simple Sum Score (0-48)"
+    }],
     "prefix" : "Sum score",
     "text" : "WHODAS 2.0 12-Item simple sum score (0-48)",
     "_text" : {

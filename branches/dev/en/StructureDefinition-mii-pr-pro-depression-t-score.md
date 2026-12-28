@@ -1,4 +1,4 @@
-# MII PR PRO Depression Domain T-Score - MII IG PRO v2027.0.0-ballot.2
+# MII PR PRO Depression Domain T-Score - MII IG PRO v2027.0.0
 
 ## Resource Profile: MII PR PRO Depression Domain T-Score 
 
@@ -26,11 +26,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-pro-depres
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-pro-depression-t-score",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-depression-t-score",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_PRO_Depression_T_Score",
   "title" : "MII PR PRO Depression Domain T-Score",
   "status" : "active",
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

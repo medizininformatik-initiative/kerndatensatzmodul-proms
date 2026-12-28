@@ -1,4 +1,4 @@
-# mii-sp-pro-questionnaire-capabilities - MII IG PRO v2027.0.0-ballot.2
+# mii-sp-pro-questionnaire-capabilities - MII IG PRO v2027.0.0
 
 ## SearchParameter: mii-sp-pro-questionnaire-capabilities (Experimentell) 
 
@@ -32,7 +32,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-questionnaire-capabilities",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_SP_PRO_Questionnaire_Capabilities",
   "status" : "active",
   "experimental" : true,

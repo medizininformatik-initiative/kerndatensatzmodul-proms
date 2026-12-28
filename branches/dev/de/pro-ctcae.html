@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>PRO-CTCAE - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>PRO-CTCAE - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>PRO-CTCAE</h2>
   
 
@@ -629,7 +629,7 @@ define ACSResult:
 
 <h3 id="dataabsentreason-bei-opt-out-antworten">dataAbsentReason bei Opt-Out-Antworten</h3>
 
-<p>Einige PRO-CTCAE Items haben Opt-Out-Optionen (z.B. “Nicht sexuell aktiv”, “Trifft nicht auf mich zu”). Diese führen zu keinem Score — die resultierende Observation erhält stattdessen <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>:</p>
+<p>Einige PRO-CTCAE Items haben Opt-Out-Optionen (z.B. "Nicht sexuell aktiv", "Trifft nicht auf mich zu"). Diese führen zu keinem Score — die resultierende Observation erhält stattdessen <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>:</p>
 
 <table>
   <thead>
@@ -674,27 +674,27 @@ define ACSResult:
     <tr>
       <td><code class="language-plaintext highlighter-rouge">severity-radiation</code></td>
       <td>Radiatio (#36)</td>
-      <td>+ “Trifft nicht auf mich zu”</td>
+      <td>+ "Trifft nicht auf mich zu"</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">severity-sexual</code></td>
       <td>Erektion, Sexuelles Interesse, Vaginalschmerz (#66, 68, 71)</td>
-      <td>+ “Nicht sexuell aktiv” + “Möchte nicht antworten”</td>
+      <td>+ "Nicht sexuell aktiv" + "Möchte nicht antworten"</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">frequency-sexual</code></td>
       <td>Ejakulationsprobleme (#67)</td>
-      <td>+ “Nicht sexuell aktiv” + “Möchte nicht antworten”</td>
+      <td>+ "Nicht sexuell aktiv" + "Möchte nicht antworten"</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">presence-na</code></td>
       <td>Regelblutung, Injektionsstelle (#57, 58, 79)</td>
-      <td>+ “Trifft nicht auf mich zu”</td>
+      <td>+ "Trifft nicht auf mich zu"</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">presence-sexual</code></td>
       <td>Orgasmus (#69, 70)</td>
-      <td>+ “Nicht sexuell aktiv” + “Möchte nicht antworten”</td>
+      <td>+ "Nicht sexuell aktiv" + "Möchte nicht antworten"</td>
     </tr>
   </tbody>
 </table>
@@ -871,8 +871,8 @@ define ACSResult:
 <h3 id="referenzen">Referenzen</h3>
 
 <ol>
-  <li>Basch E, Reeve BB, Mitchell SA, et al. Development of the National Cancer Institute’s Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). <em>J Natl Cancer Inst.</em> 2014;106(9):dju244.</li>
-  <li>Basch E, Becker C, Rogak LJ, et al. Composite grading algorithm for the National Cancer Institute’s Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). <em>Clinical Trials.</em> 2021;18(1):104-114.</li>
+  <li>Basch E, Reeve BB, Mitchell SA, et al. Development of the National Cancer Institute's Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). <em>J Natl Cancer Inst.</em> 2014;106(9):dju244.</li>
+  <li>Basch E, Becker C, Rogak LJ, et al. Composite grading algorithm for the National Cancer Institute's Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). <em>Clinical Trials.</em> 2021;18(1):104-114.</li>
   <li>Haverkamp C, et al. Validation of the German patient-reported outcomes version of the common terminology criteria for adverse events (PRO-CTCAE). <em>Ann Oncol.</em> 2016;27(suppl_6):vi369.</li>
   <li>Hamacher S, et al. Developing tumor-specific PRO-CTCAE item sets: analysis of a cross-sectional survey in three German outpatient cancer centers. <em>BMC Cancer.</em> 2023;23:638.</li>
   <li>NCI PRO-CTCAE Item Library v1.0 — German. Available at: https://healthcaredelivery.cancer.gov/pro-ctcae/</li>
@@ -904,10 +904,10 @@ define ACSResult:
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

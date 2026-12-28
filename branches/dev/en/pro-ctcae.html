@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>PRO-CTCAE - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>PRO-CTCAE - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>PRO-CTCAE</h2>
   
 
@@ -321,24 +321,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
   <li><a href="#key-properties" id="markdown-toc-key-properties">Key Properties</a></li>
   <li><a href="#the-item-library-concept" id="markdown-toc-the-item-library-concept">The Item Library Concept</a></li>
-  <li><a href="#scoring-the-composite-grading-algorithm" id="markdown-toc-scoring-the-composite-grading-algorithm">Scoring: the Composite Grading Algorithm</a>    <ul>
-      <li><a href="#principle" id="markdown-toc-principle">Principle</a></li>
-      <li><a href="#algorithm" id="markdown-toc-algorithm">Algorithm</a></li>
-      <li><a href="#average-composite-score-acs" id="markdown-toc-average-composite-score-acs">Average Composite Score (ACS)</a></li>
-    </ul>
-  </li>
-  <li><a href="#fhir-implementation" id="markdown-toc-fhir-implementation">FHIR Implementation</a>    <ul>
-      <li><a href="#architecture" id="markdown-toc-architecture">Architecture</a></li>
-      <li><a href="#resource-overview" id="markdown-toc-resource-overview">Resource Overview</a></li>
-      <li><a href="#cql-library" id="markdown-toc-cql-library">CQL Library</a></li>
-      <li><a href="#dataabsentreason-on-opt-out-answers" id="markdown-toc-dataabsentreason-on-opt-out-answers">dataAbsentReason on Opt-Out Answers</a></li>
-      <li><a href="#special-response-scales" id="markdown-toc-special-response-scales">Special Response Scales</a></li>
-    </ul>
-  </li>
-  <li><a href="#breast-centre-subset-21-symptoms" id="markdown-toc-breast-centre-subset-21-symptoms">Breast Centre Subset (21 symptoms)</a>    <ul>
-      <li><a href="#selected-symptoms" id="markdown-toc-selected-symptoms">Selected Symptoms</a></li>
-    </ul>
-  </li>
+  <li><a href="#scoring-the-composite-grading-algorithm" id="markdown-toc-scoring-the-composite-grading-algorithm">Scoring: the Composite Grading Algorithm</a></li>
+  <li><a href="#fhir-implementation" id="markdown-toc-fhir-implementation">FHIR Implementation</a></li>
+  <li><a href="#breast-centre-subset-21-symptoms" id="markdown-toc-breast-centre-subset-21-symptoms">Breast Centre Subset (21 symptoms)</a></li>
   <li><a href="#references" id="markdown-toc-references">References</a></li>
 </ul>
 
@@ -630,7 +615,7 @@ define ACSResult:
 
 <h4 id="dataabsentreason-on-opt-out-answers">dataAbsentReason on Opt-Out Answers</h4>
 
-<p>Some PRO-CTCAE items carry opt-out options (for example “not sexually active”, “does not apply to me”). These yield no score — the resulting Observation instead carries a <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>:</p>
+<p>Some PRO-CTCAE items carry opt-out options (for example "not sexually active", "does not apply to me"). These yield no score — the resulting Observation instead carries a <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>:</p>
 
 <table>
   <thead>
@@ -675,27 +660,27 @@ define ACSResult:
     <tr>
       <td><code class="language-plaintext highlighter-rouge">severity-radiation</code></td>
       <td>Radiation (#36)</td>
-      <td>+ “does not apply to me”</td>
+      <td>+ "does not apply to me"</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">severity-sexual</code></td>
       <td>Erection, sexual interest, vaginal pain (#66, 68, 71)</td>
-      <td>+ “not sexually active” + “prefer not to answer”</td>
+      <td>+ "not sexually active" + "prefer not to answer"</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">frequency-sexual</code></td>
       <td>Ejaculation problems (#67)</td>
-      <td>+ “not sexually active” + “prefer not to answer”</td>
+      <td>+ "not sexually active" + "prefer not to answer"</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">presence-na</code></td>
       <td>Menstruation, injection site (#57, 58, 79)</td>
-      <td>+ “does not apply to me”</td>
+      <td>+ "does not apply to me"</td>
     </tr>
     <tr>
       <td><code class="language-plaintext highlighter-rouge">presence-sexual</code></td>
       <td>Orgasm (#69, 70)</td>
-      <td>+ “not sexually active” + “prefer not to answer”</td>
+      <td>+ "not sexually active" + "prefer not to answer"</td>
     </tr>
   </tbody>
 </table>
@@ -872,8 +857,8 @@ define ACSResult:
 <h3 id="references">References</h3>
 
 <ol>
-  <li>Basch E, Reeve BB, Mitchell SA, et al. Development of the National Cancer Institute’s Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). <em>J Natl Cancer Inst.</em> 2014;106(9):dju244.</li>
-  <li>Basch E, Becker C, Rogak LJ, et al. Composite grading algorithm for the National Cancer Institute’s Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). <em>Clinical Trials.</em> 2021;18(1):104-114.</li>
+  <li>Basch E, Reeve BB, Mitchell SA, et al. Development of the National Cancer Institute's Patient-Reported Outcomes Version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). <em>J Natl Cancer Inst.</em> 2014;106(9):dju244.</li>
+  <li>Basch E, Becker C, Rogak LJ, et al. Composite grading algorithm for the National Cancer Institute's Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE). <em>Clinical Trials.</em> 2021;18(1):104-114.</li>
   <li>Haverkamp C, et al. Validation of the German patient-reported outcomes version of the common terminology criteria for adverse events (PRO-CTCAE). <em>Ann Oncol.</em> 2016;27(suppl_6):vi369.</li>
   <li>Hamacher S, et al. Developing tumor-specific PRO-CTCAE item sets: analysis of a cross-sectional survey in three German outpatient cancer centers. <em>BMC Cancer.</em> 2023;23:638.</li>
   <li>NCI PRO-CTCAE Item Library v1.0 — German. Available at: https://healthcaredelivery.cancer.gov/pro-ctcae/</li>
@@ -905,10 +890,10 @@ define ACSResult:
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

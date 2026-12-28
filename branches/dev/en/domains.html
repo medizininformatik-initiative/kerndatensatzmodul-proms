@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Domains - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>Domains - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Domains</h2>
   
 
@@ -321,47 +321,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#overview-of-health-domains" id="markdown-toc-overview-of-health-domains">Overview of Health Domains</a></li>
   <li><a href="#definition-and-significance" id="markdown-toc-definition-and-significance">Definition and Significance</a></li>
   <li><a href="#promis-framework-the-81-core-domains" id="markdown-toc-promis-framework-the-81-core-domains">PROMIS Framework: The 8+1 Core Domains</a></li>
-  <li><a href="#core-domains-in-the-mii-pro-module" id="markdown-toc-core-domains-in-the-mii-pro-module">Core Domains in the MII PRO Module</a>    <ul>
-      <li><a href="#1-depression-domain-promis-core-domain" id="markdown-toc-1-depression-domain-promis-core-domain">1. Depression Domain (PROMIS Core Domain)</a></li>
-      <li><a href="#2-anxiety-domain-promis-core-domain-anxiety" id="markdown-toc-2-anxiety-domain-promis-core-domain-anxiety">2. Anxiety Domain (PROMIS Core Domain: Anxiety)</a></li>
-      <li><a href="#3-physical-function-promis-core-domain-physical-function" id="markdown-toc-3-physical-function-promis-core-domain-physical-function">3. Physical Function (PROMIS Core Domain: Physical Function)</a></li>
-      <li><a href="#4-pain-domain-promis-core-domains-pain-interference-and-pain-intensity" id="markdown-toc-4-pain-domain-promis-core-domains-pain-interference-and-pain-intensity">4. Pain Domain (PROMIS Core Domains: Pain Interference and Pain Intensity)</a></li>
-      <li><a href="#5-fatigue-promis-core-domain-fatigue" id="markdown-toc-5-fatigue-promis-core-domain-fatigue">5. Fatigue (PROMIS Core Domain: Fatigue)</a></li>
-      <li><a href="#6-sleep-disturbance-promis-core-domain-sleep-disturbance" id="markdown-toc-6-sleep-disturbance-promis-core-domain-sleep-disturbance">6. Sleep Disturbance (PROMIS Core Domain: Sleep Disturbance)</a></li>
-      <li><a href="#7-social-function-promis-core-domain-ability-to-participate-in-social-roles" id="markdown-toc-7-social-function-promis-core-domain-ability-to-participate-in-social-roles">7. Social Function (PROMIS Core Domain: Ability to Participate in Social Roles)</a></li>
-      <li><a href="#8-cognitive-function-promis-cognitive-function-4a" id="markdown-toc-8-cognitive-function-promis-cognitive-function-4a">8. Cognitive Function (PROMIS Cognitive Function 4a)</a></li>
-    </ul>
-  </li>
-  <li><a href="#specialized-domains" id="markdown-toc-specialized-domains">Specialized Domains</a>    <ul>
-      <li><a href="#oncology-specific-domains-eortc-qlq-c30-framework" id="markdown-toc-oncology-specific-domains-eortc-qlq-c30-framework">Oncology-Specific Domains: EORTC QLQ-C30 Framework</a></li>
-      <li><a href="#quality-of-life-domains" id="markdown-toc-quality-of-life-domains">Quality of Life Domains</a></li>
-    </ul>
-  </li>
+  <li><a href="#core-domains-in-the-mii-pro-module" id="markdown-toc-core-domains-in-the-mii-pro-module">Core Domains in the MII PRO Module</a></li>
+  <li><a href="#specialized-domains" id="markdown-toc-specialized-domains">Specialized Domains</a></li>
   <li><a href="#domain-hierarchy-and-relationships" id="markdown-toc-domain-hierarchy-and-relationships">Domain Hierarchy and Relationships</a></li>
   <li><a href="#domain-alignment-and-questionnaire-capabilities" id="markdown-toc-domain-alignment-and-questionnaire-capabilities">Domain Alignment and Questionnaire Capabilities</a></li>
-  <li><a href="#methodological-foundations" id="markdown-toc-methodological-foundations">Methodological Foundations</a>    <ul>
-      <li><a href="#item-response-theory-irt" id="markdown-toc-item-response-theory-irt">Item Response Theory (IRT)</a></li>
-      <li><a href="#classical-test-theory-ctt" id="markdown-toc-classical-test-theory-ctt">Classical Test Theory (CTT)</a></li>
-      <li><a href="#cross-walking-and-harmonization" id="markdown-toc-cross-walking-and-harmonization">Cross-Walking and Harmonization</a></li>
-    </ul>
-  </li>
-  <li><a href="#practical-application-of-domains" id="markdown-toc-practical-application-of-domains">Practical Application of Domains</a>    <ul>
-      <li><a href="#clinical-decision-support" id="markdown-toc-clinical-decision-support">Clinical Decision Support</a></li>
-      <li><a href="#research-and-care-quality" id="markdown-toc-research-and-care-quality">Research and Care Quality</a></li>
-      <li><a href="#personalized-medicine" id="markdown-toc-personalized-medicine">Personalized Medicine</a></li>
-    </ul>
-  </li>
-  <li><a href="#implementation-notes" id="markdown-toc-implementation-notes">Implementation Notes</a>    <ul>
-      <li><a href="#fhir-resources-per-domain" id="markdown-toc-fhir-resources-per-domain">FHIR Resources per Domain</a></li>
-      <li><a href="#best-practices" id="markdown-toc-best-practices">Best Practices</a></li>
-    </ul>
-  </li>
-  <li><a href="#future-developments" id="markdown-toc-future-developments">Future Developments</a>    <ul>
-      <li><a href="#short-term-2025-2026" id="markdown-toc-short-term-2025-2026">Short-Term (2025-2026)</a></li>
-      <li><a href="#medium-term-2026-2027" id="markdown-toc-medium-term-2026-2027">Medium-Term (2026-2027)</a></li>
-      <li><a href="#long-term-2027" id="markdown-toc-long-term-2027">Long-Term (2027+)</a></li>
-    </ul>
-  </li>
+  <li><a href="#methodological-foundations" id="markdown-toc-methodological-foundations">Methodological Foundations</a></li>
+  <li><a href="#practical-application-of-domains" id="markdown-toc-practical-application-of-domains">Practical Application of Domains</a></li>
+  <li><a href="#implementation-notes" id="markdown-toc-implementation-notes">Implementation Notes</a></li>
+  <li><a href="#future-developments" id="markdown-toc-future-developments">Future Developments</a></li>
   <li><a href="#summary" id="markdown-toc-summary">Summary</a></li>
 </ul>
 
@@ -423,7 +390,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="1-depression-domain-promis-core-domain">1. Depression Domain (PROMIS Core Domain)</h4>
 <p><strong>Status</strong>: Fully implemented (2025)
-<strong>LOINC Code</strong>: 77861-3 “PROMIS Depression T-score”
+<strong>LOINC Code</strong>: 77861-3 "PROMIS Depression T-score"
 <strong>Supported instruments</strong>:</p>
 <ul>
   <li>PHQ-9 (Patient Health Questionnaire-9) – <a href="phq-9.html">Details</a></li>
@@ -614,7 +581,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="domain-alignment-and-questionnaire-capabilities">Domain Alignment and Questionnaire Capabilities</h3>
 
-<p>The MII PRO Module defines the “domain-alignment” capability for each instrument:</p>
+<p>The MII PRO Module defines the "domain-alignment" capability for each instrument:</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>* extension[questionnaire-capabilities].extension[domain-aligned].valueBoolean = true
 </code></pre></div></div>
@@ -754,10 +721,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

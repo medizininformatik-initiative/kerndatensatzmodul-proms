@@ -1,4 +1,4 @@
-# PHQ-9 Observation Example - MII IG PRO v2027.0.0-ballot.2
+# PHQ-9 Observation Example - MII IG PRO v2027.0.0
 
 ## Beispiel Observation: PHQ-9 Observation Example
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0
 
 > **MII EX PRO Collection Context**
 * triggerType: Baseline / admission
@@ -36,7 +36,7 @@ Profil: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observatio
   "resourceType" : "Observation",
   "id" : "mii-exa-pro-phq-9-observation",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0"]
   },
   "extension" : [{
     "extension" : [{

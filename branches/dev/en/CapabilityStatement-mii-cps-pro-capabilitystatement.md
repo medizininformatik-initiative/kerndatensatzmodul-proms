@@ -1,4 +1,4 @@
-# MII CPS PRO CapabilityStatement - MII IG PRO v2027.0.0-ballot.2
+# MII CPS PRO CapabilityStatement - MII IG PRO v2027.0.0
 
 ## CapabilityStatement: MII CPS PRO CapabilityStatement 
 
@@ -21,7 +21,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CapabilityStatement/mii-cps-pro-capabilitystatement",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_PRO_CapabilityStatement",
   "title" : "MII CPS PRO CapabilityStatement",
   "status" : "active",

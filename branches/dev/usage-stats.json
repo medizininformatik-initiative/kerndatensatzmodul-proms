@@ -1,6 +1,6 @@
 {
   "package": "de.medizininformatikinitiative.kerndatensatz.pros",
-  "version": "2027.0.0-ballot.2",
+  "version": "2027.0.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DE",
   "extensions": [
@@ -222,8 +222,7 @@
       "ImplementationGuide",
       "Library",
       "Questionnaire",
-      "SearchParameter",
-      "TestScript"
+      "SearchParameter"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm|5.3.0-ballot-tc1": [
       "Questionnaire"
@@ -307,6 +306,10 @@
     "http://hl7.org/fhir/StructureDefinition/questionnaire-hidden|5.3.0-ballot-tc1": [
       "Questionnaire.item"
     ],
+    "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl": [
+      "Questionnaire.item",
+      "Questionnaire.item.item"
+    ],
     "http://hl7.org/fhir/StructureDefinition/questionnaire-optionPrefix": [
       "Questionnaire.item.answerOption"
     ],
@@ -344,7 +347,6 @@
       "Bundle.entry.resource.item.item.text",
       "Bundle.entry.resource.item.text",
       "Questionnaire.item.answerOption.valueCoding.display",
-      "Questionnaire.item.answerOption.valueString",
       "Questionnaire.item.item.answerOption.valueCoding.display",
       "Questionnaire.item.item.text",
       "Questionnaire.item.text",
@@ -411,6 +413,10 @@
     ],
     "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-itemMedia": [
       "QuestionnaireResponse.item"
+    ],
+    "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-launchContext": [
+      "Bundle.entry.resource",
+      "Questionnaire"
     ],
     "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observation-extract-category": [
       "Bundle.entry.resource.item",

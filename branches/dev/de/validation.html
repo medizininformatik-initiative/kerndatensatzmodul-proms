@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Validation - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>Validation - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Validation</h2>
   
 
@@ -325,21 +325,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#bekannte-fehler" id="markdown-toc-bekannte-fehler">Bekannte Fehler</a>    <ul>
-      <li><a href="#1-sprachcode-systeminferenz-unable_to_infer_codesystem" id="markdown-toc-1-sprachcode-systeminferenz-unable_to_infer_codesystem">1. Sprachcode-Systeminferenz (UNABLE_TO_INFER_CODESYSTEM)</a></li>
-      <li><a href="#2-loinc-display-namen-wrong-display-name" id="markdown-toc-2-loinc-display-namen-wrong-display-name">2. LOINC Display-Namen (Wrong Display Name)</a></li>
-      <li><a href="#3-terminologie-validierung-terminology_tx_novalid_16" id="markdown-toc-3-terminologie-validierung-terminology_tx_novalid_16">3. Terminologie-Validierung (Terminology_TX_NoValid_16)</a></li>
-    </ul>
-  </li>
+  <li><a href="#bekannte-fehler" id="markdown-toc-bekannte-fehler">Bekannte Fehler</a></li>
   <li><a href="#unterdrückte-fehler-advisorjson" id="markdown-toc-unterdrückte-fehler-advisorjson">Unterdrückte Fehler (advisor.json)</a></li>
   <li><a href="#konfiguration" id="markdown-toc-konfiguration">Konfiguration</a></li>
-  <li><a href="#lokale-validierung-einrichten" id="markdown-toc-lokale-validierung-einrichten">Lokale Validierung einrichten</a>    <ul>
-      <li><a href="#voraussetzungen" id="markdown-toc-voraussetzungen">Voraussetzungen</a></li>
-      <li><a href="#validierung-ausführen" id="markdown-toc-validierung-ausführen">Validierung ausführen</a></li>
-      <li><a href="#pre-commit-hook-optional" id="markdown-toc-pre-commit-hook-optional">Pre-Commit Hook (optional)</a></li>
-      <li><a href="#validator-exit-codes" id="markdown-toc-validator-exit-codes">Validator Exit-Codes</a></li>
-    </ul>
-  </li>
+  <li><a href="#lokale-validierung-einrichten" id="markdown-toc-lokale-validierung-einrichten">Lokale Validierung einrichten</a></li>
   <li><a href="#empfehlungen-für-implementierer" id="markdown-toc-empfehlungen-für-implementierer">Empfehlungen für Implementierer</a></li>
 </ul>
 
@@ -364,7 +353,7 @@ Die Translation-Extension verwendet <code class="language-plaintext highlighter-
 </ul>
 
 <p><strong>Bewertung:</strong>
-Dies ist ein Validator-/Terminologieserver-Konfigurationsproblem, kein Datenfehler. Das Binding auf <code class="language-plaintext highlighter-rouge">all-languages</code> ist “preferred”, nicht “required”, daher sind die Ressourcen konform zur Spezifikation.</p>
+Dies ist ein Validator-/Terminologieserver-Konfigurationsproblem, kein Datenfehler. Das Binding auf <code class="language-plaintext highlighter-rouge">all-languages</code> ist "preferred", nicht "required", daher sind die Ressourcen konform zur Spezifikation.</p>
 
 <p><strong>Referenzen:</strong></p>
 <ul>
@@ -597,10 +586,10 @@ sushi <span class="nb">.</span> <span class="nt">--snapshot</span>
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

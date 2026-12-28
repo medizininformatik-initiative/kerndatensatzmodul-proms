@@ -1,4 +1,4 @@
-# ISR-Z - MII IG PRO v2027.0.0-ballot.2
+# ISR-Z - MII IG PRO v2027.0.0
 
 ## ISR-Z
 
@@ -47,5 +47,5 @@ Die vollständige Ressource: [Questionnaire-Definition](Questionnaire-mii-qst-pr
 
 ### Quellen
 
-* Tritt K, von Heymann F, Zaudig M, Zacharias I, Söllner W, Loew T. Entwicklung des Fragebogens „ICD-10-Symptom-Rating” (ISR). **Zeitschrift für Psychosomatische Medizin und Psychotherapie** 2008;54(4):409–418. doi:10.13109/zptm.2008.54.4.409
+* Tritt K, von Heymann F, Zaudig M, Zacharias I, Söllner W, Loew T. Entwicklung des Fragebogens „ICD-10-Symptom-Rating" (ISR). **Zeitschrift für Psychosomatische Medizin und Psychotherapie** 2008;54(4):409–418. doi:10.13109/zptm.2008.54.4.409
 

@@ -1,4 +1,4 @@
-# PROMIS Global Health Questionnaire Response Example - MII IG PRO v2027.0.0-ballot.2
+# PROMIS Global Health Questionnaire Response Example - MII IG PRO v2027.0.0
 
 ## Beispiel QuestionnaireResponse: PROMIS Global Health Questionnaire Response Example
 
@@ -10,7 +10,7 @@
 
 Language: en
 
-Profil: [MII PR PRO QuestionnaireResponse](StructureDefinition-mii-pr-pro-questionnaire-response.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO QuestionnaireResponse](StructureDefinition-mii-pr-pro-questionnaire-response.md) version: 2027.0.0
 
 * [LinkID](https://hl7.org/fhir/R4/formats.html#table): mii-exa-pro-promis-global-health-response
   * [Text](https://hl7.org/fhir/R4/formats.html#table): 
@@ -83,10 +83,10 @@ Profil: [MII PR PRO QuestionnaireResponse](StructureDefinition-mii-pr-pro-questi
   "resourceType" : "QuestionnaireResponse",
   "id" : "mii-exa-pro-promis-global-health-response",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0"]
   },
   "language" : "en",
-  "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-global-health|2027.0.0-ballot.2",
+  "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-global-health|2027.0.0",
   "status" : "completed",
   "subject" : {
     "reference" : "Patient/mii-exa-pro-patient"

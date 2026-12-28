@@ -1,4 +1,4 @@
-# MII CS PRO Trigger Event Type - MII IG PRO v2027.0.0-ballot.2
+# MII CS PRO Trigger Event Type - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO Trigger Event Type 
 
@@ -21,12 +21,12 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "id" : "mii-cs-pro-trigger-event-type",
   "language" : "en",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_Trigger_Event_Type",
   "title" : "MII CS PRO Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

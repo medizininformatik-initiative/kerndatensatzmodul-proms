@@ -1,4 +1,4 @@
-# PROMIS-29 Scoring — Validierung und Persistenz - MII IG PRO v2027.0.0-ballot.2
+# PROMIS-29 Scoring — Validierung und Persistenz - MII IG PRO v2027.0.0
 
 ## TestScript: PROMIS-29 Scoring — Validierung und Persistenz (Experimentell) 
 
@@ -10,21 +10,13 @@
 {
   "resourceType" : "TestScript",
   "id" : "promis29-scoring",
-  "extension" : [{
-    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
-    "valueCoding" : {
-      "system" : "http://hl7.org/fhir/version-algorithm",
-      "code" : "natural",
-      "display" : "Natural"
-    }
-  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/TestScript/promis29-scoring",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "PROMIS29ScoringTestScript",
   "title" : "PROMIS-29 Scoring — Validierung und Persistenz",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

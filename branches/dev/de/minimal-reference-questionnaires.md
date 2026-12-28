@@ -1,4 +1,4 @@
-# Minimal Reference Questionnaires - MII IG PRO v2027.0.0-ballot.2
+# Minimal Reference Questionnaires - MII IG PRO v2027.0.0
 
 ## Minimal Reference Questionnaires
 

@@ -1,4 +1,4 @@
-# Logical Models - MII IG PRO v2027.0.0-ballot.2
+# Logical Models - MII IG PRO v2027.0.0
 
 ## Logical Models
 
@@ -6,7 +6,7 @@ The logical data model of the **PRO** module describes the domain dataset indepe
 
 ### The model
 
-**[MII_LM_PRO](StructureDefinition-mii-lm-pro.md)** structures the domain into four top-level groups, mirroring the module’s core workflow:
+**[MII_LM_PRO](StructureDefinition-mii-lm-pro.md)** structures the domain into four top-level groups, mirroring the module's core workflow:
 
 | | | |
 | :--- | :--- | :--- |
@@ -15,7 +15,7 @@ The logical data model of the **PRO** module describes the domain dataset indepe
 | **Score**— computed values: raw scores, T-scores, reference ranges | 0..* | Observation + ObservationDefinition |
 | **Domaene**— classification by health domain (depression, HRQoL, …) | 0..* | the[domain codings](domains.md) |
 
-Element names are deliberately **German** — the model is the shared language with the clinical domain experts; the FHIR mapping to the English resource world is carried by the model’s own mapping section and realised by the [profiles](profiles.md).
+Element names are deliberately **German** — the model is the shared language with the clinical domain experts; the FHIR mapping to the English resource world is carried by the model's own mapping section and realised by the [profiles](profiles.md).
 
 ### How to read it
 

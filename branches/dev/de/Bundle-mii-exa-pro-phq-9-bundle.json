@@ -9,7 +9,7 @@
       "resourceType" : "Questionnaire",
       "id" : "mii-qst-pro-phq-9",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -59,6 +59,25 @@
         }
       },
       {
+        "extension" : [{
+          "url" : "name",
+          "valueCoding" : {
+            "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-launch-context",
+            "code" : "sourceResponse",
+            "display" : "Source QuestionnaireResponse"
+          }
+        },
+        {
+          "url" : "type",
+          "valueCode" : "QuestionnaireResponse"
+        },
+        {
+          "url" : "description",
+          "valueString" : "Optional: a completed PHQ-9 QuestionnaireResponse whose answers pre-populate this form, for example for server-side score calculation."
+        }],
+        "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-launchContext"
+      },
+      {
         "url" : "http://hl7.org/fhir/StructureDefinition/variable",
         "valueExpression" : {
           "name" : "phq9Score",
@@ -67,7 +86,7 @@
         }
       }],
       "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9",
-      "version" : "2027.0.0-ballot.2",
+      "version" : "2027.0.0",
       "title" : "MII QST PRO PHQ-9",
       "status" : "active",
       "experimental" : true,
@@ -774,7 +793,7 @@
       "resourceType" : "QuestionnaireResponse",
       "id" : "mii-exa-pro-phq-9-response",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0"]
       },
       "language" : "de",
       "text" : {
@@ -807,7 +826,7 @@
         }],
         "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
       }],
-      "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9|2027.0.0-ballot.2",
+      "questionnaire" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9|2027.0.0",
       "status" : "completed",
       "subject" : {
         "reference" : "Patient/mii-exa-pro-patient"
@@ -942,7 +961,7 @@
       "resourceType" : "Observation",
       "id" : "mii-exa-pro-phq-9-observation",
       "meta" : {
-        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0-ballot.2"]
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0"]
       },
       "language" : "de",
       "text" : {

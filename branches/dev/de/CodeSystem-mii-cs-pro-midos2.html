@@ -8,7 +8,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>MII CS PRO MIDOS2 Items and Response Scales - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>MII CS PRO MIDOS2 Items and Response Scales - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -71,8 +71,8 @@
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"21.105"}
-    h3,h4,h5,h6{--heading-prefix:"21.105"}</style>
+    <style type="text/css">h2{--heading-prefix:"21.106"}
+    h3,h4,h5,h6{--heading-prefix:"21.106"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -145,7 +145,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -294,7 +294,7 @@
 
 <!-- layouts\layout-codesystem -->
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   
 
 
@@ -344,7 +344,7 @@
       <td colspan="4"><i>Offizielle URL</i>: <span class="copy-text">https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2<button title="Klicken zum Kopieren der URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">2027.0.0-ballot.2<button title="Klicken zum Kopieren der versionierten URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2|2027.0.0-ballot.2"/></span>
+      <span class="copy-text">2027.0.0<button title="Klicken zum Kopieren der versionierten URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2|2027.0.0"/></span>
       </td>
       <td style="text-align: right;border-left-style: hidden" title="Aktivieren Sie dies, um Änderungen seit der letzten offiziellen Veröffentlichung zu sehen">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Textänderungen hervorheben?</label>
@@ -369,7 +369,7 @@
           
 
             Stand: 
-2026-12-16
+2026-12-28
 
           
         
@@ -412,94 +412,120 @@
 
   <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"></p><a name="mii-cs-pro-midos2"> </a><a name="hcmii-cs-pro-midos2"> </a><p><b>Eigenschaften</b></p><p><b>This code system defines the following properties for its concepts</b></p>
 <table class="grid" data-fhir="generated"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>URI</b></td><td><b>Type</b></td><td><b>Beschreibung</b></td></tr>
+<tr><td>itemWeight</td>
+<td>itemWeight</td>
+<td>http://hl7.org/fhir/concept-properties#itemWeight</td>
+<td>decimal</td>
+<td>Numerical weight for SDC calculatedExpression scoring via .weight()</td></tr>
 <tr><td>snomed</td>
 <td>snomed</td>
-<td>http://hl7.org/fhir/concept-properties#itemWeight</td>
+<td></td>
 <td>code</td>
 <td>SNOMED CT Equivalent für externe Interoperabilität</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2</code> defines the following codes:</p>
-<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>snomed</b></td><td><b>English (English, en)</b></td></tr>
+<table class="codes" data-fhir="generated"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>itemWeight</b></td><td><b>snomed</b></td><td><b>English (English, en)</b></td></tr>
 <tr><td style="white-space:nowrap">midos2-severity-0<a name="mii-cs-pro-midos2-midos2-severity-0"> </a></td>
 <td>keine</td>
+<td>0</td>
 <td></td>
 <td>none</td></tr>
 <tr><td style="white-space:nowrap">midos2-severity-1<a name="mii-cs-pro-midos2-midos2-severity-1"> </a></td>
 <td>leichte</td>
+<td>1</td>
 <td></td>
 <td>mild</td></tr>
 <tr><td style="white-space:nowrap">midos2-severity-2<a name="mii-cs-pro-midos2-midos2-severity-2"> </a></td>
 <td>mittlere</td>
+<td>2</td>
 <td></td>
 <td>moderate</td></tr>
 <tr><td style="white-space:nowrap">midos2-severity-3<a name="mii-cs-pro-midos2-midos2-severity-3"> </a></td>
 <td>starke</td>
+<td>3</td>
 <td></td>
 <td>severe</td></tr>
 <tr><td style="white-space:nowrap">midos2-wellbeing-0<a name="mii-cs-pro-midos2-midos2-wellbeing-0"> </a></td>
 <td>sehr gut</td>
+<td>0</td>
 <td></td>
 <td>very good</td></tr>
 <tr><td style="white-space:nowrap">midos2-wellbeing-1<a name="mii-cs-pro-midos2-midos2-wellbeing-1"> </a></td>
 <td>eher gut</td>
+<td>1</td>
 <td></td>
 <td>rather good</td></tr>
 <tr><td style="white-space:nowrap">midos2-wellbeing-2<a name="mii-cs-pro-midos2-midos2-wellbeing-2"> </a></td>
 <td>eher schlecht</td>
+<td>2</td>
 <td></td>
 <td>rather poor</td></tr>
 <tr><td style="white-space:nowrap">midos2-wellbeing-3<a name="mii-cs-pro-midos2-midos2-wellbeing-3"> </a></td>
 <td>sehr schlecht</td>
+<td>3</td>
 <td></td>
 <td>very poor</td></tr>
 <tr><td style="white-space:nowrap">midos2-q01-schmerz<a name="mii-cs-pro-midos2-midos2-q01-schmerz"> </a></td>
 <td>Schmerz</td>
+<td></td>
 <td>22253000</td>
 <td>Pain</td></tr>
 <tr><td style="white-space:nowrap">midos2-q02-uebelkeit<a name="mii-cs-pro-midos2-midos2-q02-uebelkeit"> </a></td>
 <td>Übelkeit</td>
+<td></td>
 <td>422587007</td>
 <td>Nausea</td></tr>
 <tr><td style="white-space:nowrap">midos2-q03-erbrechen<a name="mii-cs-pro-midos2-midos2-q03-erbrechen"> </a></td>
 <td>Erbrechen</td>
+<td></td>
 <td>422400008</td>
 <td>Vomiting</td></tr>
 <tr><td style="white-space:nowrap">midos2-q04-luftnot<a name="mii-cs-pro-midos2-midos2-q04-luftnot"> </a></td>
 <td>Luftnot</td>
+<td></td>
 <td>267036007</td>
 <td>Shortness of breath</td></tr>
 <tr><td style="white-space:nowrap">midos2-q05-verstopfung<a name="mii-cs-pro-midos2-midos2-q05-verstopfung"> </a></td>
 <td>Verstopfung</td>
+<td></td>
 <td>14760008</td>
 <td>Constipation</td></tr>
 <tr><td style="white-space:nowrap">midos2-q06-schwaeche<a name="mii-cs-pro-midos2-midos2-q06-schwaeche"> </a></td>
 <td>Schwäche</td>
 <td></td>
+<td></td>
 <td>Weakness</td></tr>
 <tr><td style="white-space:nowrap">midos2-q07-muedigkeit<a name="mii-cs-pro-midos2-midos2-q07-muedigkeit"> </a></td>
 <td>Müdigkeit</td>
+<td></td>
 <td>84229001</td>
 <td>Tiredness</td></tr>
 <tr><td style="white-space:nowrap">midos2-q08-appetitmangel<a name="mii-cs-pro-midos2-midos2-q08-appetitmangel"> </a></td>
 <td>Appetitmangel</td>
+<td></td>
 <td>79890006</td>
 <td>Loss of appetite</td></tr>
 <tr><td style="white-space:nowrap">midos2-q09-depressivitaet<a name="mii-cs-pro-midos2-midos2-q09-depressivitaet"> </a></td>
 <td>Depressivität</td>
+<td></td>
 <td>35489007</td>
 <td>Depression</td></tr>
 <tr><td style="white-space:nowrap">midos2-q10-angst<a name="mii-cs-pro-midos2-midos2-q10-angst"> </a></td>
 <td>Angst</td>
+<td></td>
 <td>48694002</td>
 <td>Anxiety</td></tr>
 <tr><td style="white-space:nowrap">midos2-q11-anspannung<a name="mii-cs-pro-midos2-midos2-q11-anspannung"> </a></td>
 <td>Anspannung</td>
 <td></td>
+<td></td>
 <td>Tension</td></tr>
 <tr><td style="white-space:nowrap">midos2-q12-wohlbefinden<a name="mii-cs-pro-midos2-midos2-q12-wohlbefinden"> </a></td>
 <td>Wohlbefinden</td>
 <td></td>
+<td></td>
 <td>Overall wellbeing</td></tr>
 <tr><td style="white-space:nowrap">midos2-q13-sonstiges<a name="mii-cs-pro-midos2-midos2-q13-sonstiges"> </a></td>
 <td>Andere Beschwerden</td>
+<td></td>
 <td></td>
 <td>Other complaints</td></tr></table></div>
 
@@ -539,10 +565,10 @@
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

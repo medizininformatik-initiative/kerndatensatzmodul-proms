@@ -1,4 +1,4 @@
-# PROMIS-29 - MII IG PRO v2027.0.0-ballot.2
+# PROMIS-29 - MII IG PRO v2027.0.0
 
 ## PROMIS-29
 
@@ -6,7 +6,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 ### Übersicht
 
-**Status**: Vollständig implementiert (Items, beide Scoring-Kanäle, Review-Framework) **Version**: 2027.0.0-ballot.2 **Letzte Aktualisierung**: 2026-11-04
+**Status**: Vollständig implementiert (Items, beide Scoring-Kanäle, Review-Framework) **Version**: 2027.0.0 **Letzte Aktualisierung**: 2026-11-04
 
 Der PROMIS-29 ist ein umfassendes Instrument zur Erfassung der gesundheitsbezogenen Lebensqualität über 7 Domänen plus Schmerzintensität.
 
@@ -79,7 +79,7 @@ Was Implementierer wissen müssen:
 * Gewichte sind `itemWeight`-Extensions an den `answerOption`s (LOINC-Antwortcodes); Soziale Teilhabe und Schlaf sind gegenläufig gewichtet (z. B. Nie = 5 … Immer = 1), das ist die offizielle Polung.
 * Ein T-Score entsteht **nur bei vollständig beantworteter Kurzform** (Count-Guard); ein fehlendes Item ergibt keinen T-Score statt eines falschen.
 * Die sieben T-Score-Tabellen werden aus `scripts/data/promis29-t-score-tables.csv` **generiert** (`scripts/generate-promis29-tscores.py`), nie von Hand ins FSH getippt.
-* 22 Scoring-Szenarien (Floor, Ceiling, asymmetrisch, Teilantwort je Domäne) laufen als Unit-Tests, TestScripts und Server-End-to-End-Tests, siehe die [PROM-Review-Seite](reviews/promis-29.md) mit Soll- und Ist-Werten je Item.
+* 22 Scoring-Szenarien (Floor, Ceiling, asymmetrisch, Teilantwort je Domäne) laufen als Unit-Tests, TestScripts und Server-End-to-End-Tests, siehe die [PROM-Review-Seite](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/branches/dev/reviews/promis-29.html) mit Soll- und Ist-Werten je Item.
 
 #### Zwei Scoring-Kanäle (FHIRPath und CQL)
 

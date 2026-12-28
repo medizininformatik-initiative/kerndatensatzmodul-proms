@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Cross-Instrument Mappings - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>Cross-Instrument Mappings - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Cross-Instrument Mappings</h2>
   
 
@@ -319,50 +319,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
-  <li><a href="#mapping-methods" id="markdown-toc-mapping-methods">Mapping Methods</a>    <ul>
-      <li><a href="#1-equipercentile-linking" id="markdown-toc-1-equipercentile-linking">1. Equipercentile Linking</a></li>
-      <li><a href="#2-irt-based-calibration" id="markdown-toc-2-irt-based-calibration">2. IRT-Based Calibration</a></li>
-      <li><a href="#3-regression-based-prediction" id="markdown-toc-3-regression-based-prediction">3. Regression-Based Prediction</a></li>
-    </ul>
-  </li>
-  <li><a href="#depression-domain-comprehensive-mapping-table" id="markdown-toc-depression-domain-comprehensive-mapping-table">Depression Domain: Comprehensive Mapping Table</a>    <ul>
-      <li><a href="#interpretation-guide-for-the-mapping-table" id="markdown-toc-interpretation-guide-for-the-mapping-table">Interpretation Guide for the Mapping Table</a></li>
-      <li><a href="#supported-instruments-in-the-depression-mapping" id="markdown-toc-supported-instruments-in-the-depression-mapping">Supported Instruments in the Depression Mapping</a></li>
-    </ul>
-  </li>
-  <li><a href="#practical-application" id="markdown-toc-practical-application">Practical Application</a>    <ul>
-      <li><a href="#use-case-1-study-harmonization" id="markdown-toc-use-case-1-study-harmonization">Use Case 1: Study Harmonization</a></li>
-      <li><a href="#use-case-2-instrument-change-in-longitudinal-studies" id="markdown-toc-use-case-2-instrument-change-in-longitudinal-studies">Use Case 2: Instrument Change in Longitudinal Studies</a></li>
-      <li><a href="#use-case-3-meta-analyses" id="markdown-toc-use-case-3-meta-analyses">Use Case 3: Meta-Analyses</a></li>
-    </ul>
-  </li>
-  <li><a href="#important-limitations" id="markdown-toc-important-limitations">Important Limitations</a>    <ul>
-      <li><a href="#1-consider-confidence-intervals" id="markdown-toc-1-consider-confidence-intervals">1. Consider Confidence Intervals</a></li>
-      <li><a href="#2-population-specificity" id="markdown-toc-2-population-specificity">2. Population Specificity</a></li>
-      <li><a href="#3-conceptual-differences" id="markdown-toc-3-conceptual-differences">3. Conceptual Differences</a></li>
-      <li><a href="#4-floor-and-ceiling-effects" id="markdown-toc-4-floor-and-ceiling-effects">4. Floor and Ceiling Effects</a></li>
-    </ul>
-  </li>
-  <li><a href="#fhir-implementation" id="markdown-toc-fhir-implementation">FHIR Implementation</a>    <ul>
-      <li><a href="#observation-with-mapping-documentation" id="markdown-toc-observation-with-mapping-documentation">Observation with Mapping Documentation</a></li>
-    </ul>
-  </li>
-  <li><a href="#quality-assurance" id="markdown-toc-quality-assurance">Quality Assurance</a>    <ul>
-      <li><a href="#validation-requirements" id="markdown-toc-validation-requirements">Validation Requirements</a></li>
-      <li><a href="#documentation-standards" id="markdown-toc-documentation-standards">Documentation Standards</a></li>
-    </ul>
-  </li>
-  <li><a href="#future-developments" id="markdown-toc-future-developments">Future Developments</a>    <ul>
-      <li><a href="#planned-mappings-2026-2027" id="markdown-toc-planned-mappings-2026-2027">Planned Mappings (2026-2027)</a></li>
-      <li><a href="#methodological-improvements" id="markdown-toc-methodological-improvements">Methodological Improvements</a></li>
-    </ul>
-  </li>
-  <li><a href="#resources-and-tools" id="markdown-toc-resources-and-tools">Resources and Tools</a>    <ul>
-      <li><a href="#online-calculators" id="markdown-toc-online-calculators">Online Calculators</a></li>
-      <li><a href="#scientific-publications" id="markdown-toc-scientific-publications">Scientific Publications</a></li>
-      <li><a href="#related-documentation" id="markdown-toc-related-documentation">Related Documentation</a></li>
-    </ul>
-  </li>
+  <li><a href="#mapping-methods" id="markdown-toc-mapping-methods">Mapping Methods</a></li>
+  <li><a href="#depression-domain-comprehensive-mapping-table" id="markdown-toc-depression-domain-comprehensive-mapping-table">Depression Domain: Comprehensive Mapping Table</a></li>
+  <li><a href="#practical-application" id="markdown-toc-practical-application">Practical Application</a></li>
+  <li><a href="#important-limitations" id="markdown-toc-important-limitations">Important Limitations</a></li>
+  <li><a href="#fhir-implementation" id="markdown-toc-fhir-implementation">FHIR Implementation</a></li>
+  <li><a href="#quality-assurance" id="markdown-toc-quality-assurance">Quality Assurance</a></li>
+  <li><a href="#future-developments" id="markdown-toc-future-developments">Future Developments</a></li>
+  <li><a href="#resources-and-tools" id="markdown-toc-resources-and-tools">Resources and Tools</a></li>
   <li><a href="#summary" id="markdown-toc-summary">Summary</a></li>
 </ul>
 
@@ -578,8 +542,8 @@ InstanceOf: Observation
 
 <h4 id="scientific-publications">Scientific Publications</h4>
 <ul>
-  <li>Choi et al. (2014): “Establishing a common metric for depressive symptoms”</li>
-  <li>Schalet et al. (2015): “Linking scores with patient-reported health outcome instruments”</li>
+  <li>Choi et al. (2014): "Establishing a common metric for depressive symptoms"</li>
+  <li>Schalet et al. (2015): "Linking scores with patient-reported health outcome instruments"</li>
 </ul>
 
 <h4 id="related-documentation">Related Documentation</h4>
@@ -618,10 +582,10 @@ InstanceOf: Observation
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

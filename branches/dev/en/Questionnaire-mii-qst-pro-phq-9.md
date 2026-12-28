@@ -1,4 +1,4 @@
-# MII QST PRO PHQ-9 - MII IG PRO v2027.0.0-ballot.2
+# MII QST PRO PHQ-9 - MII IG PRO v2027.0.0
 
 ## Questionnaire: MII QST PRO PHQ-9 (Experimental) 
 
@@ -21,7 +21,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-phq-9",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
   },
   "language" : "en",
   "extension" : [{
@@ -68,6 +68,25 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     }
   },
   {
+    "extension" : [{
+      "url" : "name",
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-launch-context",
+        "code" : "sourceResponse",
+        "display" : "Source QuestionnaireResponse"
+      }
+    },
+    {
+      "url" : "type",
+      "valueCode" : "QuestionnaireResponse"
+    },
+    {
+      "url" : "description",
+      "valueString" : "Optional: a completed PHQ-9 QuestionnaireResponse whose answers pre-populate this form, for example for server-side score calculation."
+    }],
+    "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-launchContext"
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/variable",
     "valueExpression" : {
       "name" : "phq9Score",
@@ -76,11 +95,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "title" : "MII QST PRO PHQ-9",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

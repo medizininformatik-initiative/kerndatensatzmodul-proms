@@ -1,4 +1,4 @@
-# MII EX PRO Collection Context - MII IG PRO v2027.0.0-ballot.2
+# MII EX PRO Collection Context - MII IG PRO v2027.0.0
 
 ## Extension: MII EX PRO Collection Context 
 
@@ -63,11 +63,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-pro-c
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-pro-collection-context",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_EX_PRO_Collection_Context",
   "title" : "MII EX PRO Collection Context",
   "status" : "draft",
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

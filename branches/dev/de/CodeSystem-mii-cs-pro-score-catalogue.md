@@ -1,4 +1,4 @@
-# MII CS PRO Score Catalogue - MII IG PRO v2027.0.0-ballot.2
+# MII CS PRO Score Catalogue - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO Score Catalogue 
 
@@ -19,11 +19,11 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-pro-score-catalogue",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_Score_Catalogue",
   "title" : "MII CS PRO Score Catalogue",
   "status" : "active",
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -45,7 +45,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     }]
   }],
   "content" : "complete",
-  "count" : 59,
+  "count" : 61,
   "concept" : [{
     "code" : "euroqol-eq5d5l-index",
     "display" : "EuroQol EQ-5D-5L Index Score"
@@ -281,6 +281,14 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "code" : "promis-global-health-mental-tscore",
     "display" : "PROMIS Global Health - Global Mental Health T-Score"
+  },
+  {
+    "code" : "euronet-soma-intensity",
+    "display" : "EURONET-SOMA Symptom Intensity (0-10)"
+  },
+  {
+    "code" : "euronet-soma-interference",
+    "display" : "EURONET-SOMA Symptom Interference (0-10)"
   }]
 }
 

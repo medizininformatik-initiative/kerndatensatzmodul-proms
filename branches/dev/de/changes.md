@@ -1,4 +1,4 @@
-# Changelog - MII IG PRO v2027.0.0-ballot.2
+# Changelog - MII IG PRO v2027.0.0
 
 ## Changelog
 
@@ -6,7 +6,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Moduls.
 
-### Unveröffentlicht (dev)
+### 2027.0.0 — Release (2026-12-28)
 
 **PROMIS-33 als erster modularer Fragebogen** (SDC Modular Forms; Katalogcode `promis-promis33` aktiviert): Die modulare Wurzel `mii-qst-pro-promis-33-modular` referenziert PROMIS-29 und Cognitive Function SF 4a als Sub-Questionnaires (`sdc-questionnaire-subQuestionnaire`, versioniert; `assemble-expectation = assemble-root`); die assemblierte, ausführbare Fassung `mii-qst-pro-promis-33` (33 Items, Scores, Variablen, CQL-Bindung der Teile; `derivedFrom` Wurzel, `assembledFrom` Teile) wird mit `scripts/assemble-questionnaire.py` aus der SUSHI-Ausgabe generiert und liegt unter `input/predefined-resources/`. PROMIS-29 und Cognitive Function SF 4a tragen jetzt `assemble-expectation = independent-root-or-child`. Bewusste Abweichung von SDC: Wurzel und assemblierte Fassung haben verschiedene Canonicals, weil ein IG-Paket keine zwei Ressourcen unter einer Canonical tragen kann (Publisher-Fehler, Validator-Zufall) — Begründung auf der Seite [PROMIS-33](promis-33.md). Beispiel `mii-exa-pro-promis-33-response`. Neue RuleSet `SubQuestionnaire(canonical)` in `version.fsh`.
 
@@ -28,13 +28,40 @@ Diese Seite dokumentiert die Änderungen zwischen den Versionen des MII PRO-Modu
 
 **PROMIS Global Health: T-Scores ergänzt** (`mii-qst-pro-promis-global-health`): zwei neue Score-Items `promis-global-health-score-physical-tscore` (LOINC `71971-6`) und `promis-global-health-score-mental-tscore` (LOINC `71969-0`) rechnen die Rohwerte mit den Umrechnungstabellen des PROMIS Global Health Scoring Manuals (Appendix 1) um; neue ObservationDefinitions `mii-obsdef-pro-promis-global-health-physical-tscore` und `-mental-tscore`, Score-Katalogcodes `promis-global-health-physical-tscore` und `-mental-tscore`, Beispiel-Observations, und die Beispiel-Antwort trägt jetzt beide T-Scores (44,9 und 43,5). Einen Gesamtscore über alle zehn Items hat das Instrument nicht; die Seite sagt das jetzt ausdrücklich.
 
+**UCUM-Einheiten bereinigt**: Der `display` an UCUM-Einheiten-Codings ist überall entfernt (63 Stellen: `questionnaire-unit` an Score-Items, `quantitativeDetails.unit` in ObservationDefinitions). UCUM definiert keine Anzeigenamen, und der MII-Terminologieserver lehnt jeden Display an einem UCUM-Code ab. Die Texte in `Quantity.unit` sind unverändert. Außerdem trägt jetzt jeder Score die Einheit `{score}`. Elf ObservationDefinitions nannten bisher `1`: PHQ-9, PHQ-15, GAD-7, SCOFF, ISR-Z, WI-7, PC-PTSD, SSD-12, EQ-5D-5L-Index, EQ-5D-5L-VAS und PROMIS-29-Schmerzintensität. **Profiländerung:** Die Observation-Profile `mii-pr-pro-observation-eq5d5l-index`, `mii-pr-pro-observation-eq5d5l-vas` und `mii-pr-pro-promis-29-pain-intensity` legen als Einheitencode jetzt `{score}` statt `1` fest; bestehende Instanzen dieser drei Profile müssen `valueQuantity.code` und `valueQuantity.unit` entsprechend ändern. In UCUM bezeichnen beide Codes eine dimensionslose Zahl.
+
+**EQ-5D-5L-Displayable-Variante: Antwortoptionen sind Codings** (`mii-qst-pro-euroqol-eq5d5l-displayable`): Die 30 Antwortoptionen waren reine Zeichenketten (`valueString`), was das Questionnaire-Profil nicht erlaubt; ihre Übersetzungs-Extension saß dadurch an einer unzulässigen Stelle. Sie sind jetzt `valueCoding` aus `mii-cs-pro-eq-5d-value-set` mit denselben Codes wie in der Collectable-Variante (`MO-1` … `AD-5`, `9` für den fehlenden Wert); Texte, Übersetzungen und Gewichte sind unverändert. **TestScripts** tragen die Extension `artifact-versionAlgorithm` nicht mehr, die für TestScript nicht definiert ist (neuer RuleSet `VersionOnly`).
+
+**MIDOS2-CodeSystem: Property-Deklarationen korrigiert** (`mii-cs-pro-midos2`): Die Deklaration der Property `snomed` überschrieb die von `itemWeight`, übrig blieb eine Property `snomed` vom Typ `code` unter der `itemWeight`-URI. Beide Properties sind jetzt deklariert (`itemWeight` decimal, `snomed` code); Konzepte und Gewichte sind unverändert.
+
+**EQ-5D-5L-Beispielantwort korrigiert** (`mii-exa-pro-euroqol-eq5d5l-response`): Die fünf Antworten trugen die bloßen Stufencodes `1`–`5`, die keine Antwortoptionen des Fragebogens sind; sie nutzen jetzt die dimensionsspezifischen Codes (`MO-2`, `SC-1`, `UA-2`, `PD-3`, `AD-4`). Anzeigetexte, Gesundheitszustand und Indexwert sind unverändert.
+
+**PROMIS-16: LOINC-Codes zweier Physical-Function-Items korrigiert** (`mii-qst-pro-promis-16`): `promis-pfa21` und `promis-pfa23` trugen `62826-3` und `62827-1`, das sind PhenX-Codes zu sitzendem Verhalten; sie tragen jetzt `61607-8` und `61609-4`, die Codes, die PROMIS-29 für dieselben Items nutzt. Die beiden Designations, die `mii-cs-pro-loinc-supplement` den falschen Codes hinzufügte, sind entfernt. **Bestandsdaten:** QuestionnaireResponses sind nicht betroffen (sie referenzieren die `linkId`); wer diese Items über den LOINC-Code ausgewählt hat, muss auf die neuen Codes umstellen.
+
+**Titel eindeutig gemacht**: Die ValueSets `mii-vs-pro-bdi-bdi2-short` und `-long` heißen jetzt „MII VS PRO BDI-II (Short Answer List)“ und „(Long Answer List)“, die Questionnaires `mii-qst-pro-euroqol-eq5d5l-minimal` und `-answer-coding` „MII QST PRO EQ-5D-5L (Minimal)“ und „(Answer Coding)“; gleiche Titel erzeugten doppelte Einträge im Inhaltsverzeichnis.
+
+**Seiten**: Die Download-Links zeigten in den Sprachordner und lieferten 404; sie zeigen jetzt auf die Wurzel des Guides. Der Link zur PROMIS-29-Review-Seite zeigt jetzt auf den Continuous Build, weil die Seite nicht Teil einer veröffentlichten Version ist. Die Zielgruppen-Kästen der Startseite nutzen die richtige Überschriftenebene.
+
+**Questionnaire-Profil: Kommentare an drei Extension-Elementen** (`mii-pr-pro-questionnaire`): `item.extension:hidden`, `item.answerOption.extension:itemWeight` und `…valueCoding.extension:itemWeightOnCoding` tragen jetzt einen eigenen `comment`. Der geerbte Text verlinkt einen Ballot-Snapshot des SDC-Guides, den der IG Publisher nicht auflösen kann. Keine Änderung an Constraints.
+
+**PROMIS-29-Beispiel-Bundle und Versionsregel**: Der Beispielpatient in `mii-exa-pro-promis-29-bundle` nutzte ein Identifier-System unter `example.org`, das der Validator ablehnt; er nutzt jetzt `http://identifiers.org/patient-ids` wie der andere Beispielpatient des Moduls. Das `artifact-versionPolicy`-Coding des ImplementationGuide nennt jetzt Version `3.0.0` von `artifact-version-policy-codes`, weil Validatoren sonst eine ältere Kopie dieses CodeSystems wählen, der der Code `package` fehlt.
+
+**SDC-Konformität von vier Fragebögen** (GitHub-Issue #158):
+
+* **PHQ-9** (`mii-qst-pro-phq-9`): Die `initialExpression`s lesen `%sourceResponse`, das kein Launch-Kontext deklarierte. Der Fragebogen deklariert es jetzt mit `sdc-questionnaire-launchContext` (Name `sourceResponse`, Typ `QuestionnaireResponse`); der Name stammt aus dem neuen CodeSystem `mii-cs-pro-launch-context`.
+* **EQ-5D-5L** (`mii-qst-pro-euroqol-eq5d5l-collectable`, `-displayable`): Das Item `euroqol-eq5d5l-score-profile` berechnet eine fünfstellige Zeichenkette und hat jetzt `type = string` (vorher `integer`); seine UCUM-Einheit entfällt. Die drei extrahierten Items tragen jetzt die Codes, die ihre Observation-Profile fixieren: `euroqol-eq5d5l-profile` (Score-Katalog), SNOMED CT `736534008` (Index) und `736535009` (VAS), jeweils mit dem Code des Score-Katalogs. **Bestandsdaten:** Responses, die den Gesundheitszustand als `valueInteger` gespeichert haben, müssen ihn als `valueString` speichern; wer die drei Items über die bisherigen SNOMED-CT-Codes (`405157008`, `406222005`, `446515003`) ausgewählt hat, muss umstellen.
+* **EURONET-SOMA** (`mii-qst-pro-euronet-soma`): Beide Fragen tragen das Item-Control `slider`, die Ankertexte `lower` und `upper`. Beide Items haben jetzt einen Code (`euronet-soma-intensity`, `euronet-soma-interference`, neu im Score-Katalog) und je eine ObservationDefinition (`mii-obsdef-pro-score-euronet-soma-intensity`, `-interference`), sodass sie extrahiert werden können.
+* **Score-Items ohne Code**: Die 15 Score-Items des EORTC QLQ-C30, die sechs des DASS-21 und der Summenscore des WHODAS 2.0 (12 Items) hatten `observationExtract`, aber keinen `code`; sie tragen jetzt die Codes ihrer ObservationDefinitions.
+
+**WHODAS 2.0: SNOMED-CT-Code des Summenscores ersetzt** (`mii-obsdef-pro-score-whodas12-simple-sum`, Beispiel-Observation): `715823002` „WHODAS 2.0 score“ ist in der für diesen Release gepinnten SNOMED-CT-Edition inaktiv; der Score trägt jetzt `1354562007` „WHODAS 2.0 12-item short version score“. Der Code `whodas12-simple-sum` des Score-Katalogs bleibt unverändert. **Bestandsdaten:** Observations, die über den SNOMED-CT-Code ausgewählt werden, müssen umgestellt werden; die Auswahl über den Code des Score-Katalogs ist nicht betroffen.
+
 ### 2027.0.0-ballot.2 — Ballot-Reconciliation 2 (2026-11-10)
 
 Zweite Ballot-Iteration der 2027er-Linie: löst die Ballot-Kommentare zu 2027.0.0-ballot.1 auf (HDB-1007, HDB-1008, HDB-1009) und nimmt die Folgekorrekturen desselben Zyklus mit. Inhaltliche Änderungen gegenüber 2027.0.0-ballot.1:
 
 **PROMIS Scale v1.2 – Global Health** (`mii-qst-pro-promis-global-health`, Katalogcode `promis-global-health`, LOINC-Panel `85524-7`; Bead 92b): alle zehn Items mit LOINC-Codes und -Answerlists, Rohwerte Global Physical/Mental Health (4–20) mit den v1.2-Umkodierungen als `itemWeight` an den Optionen (Global07 als `integer`-Item 0–10, Umkodierung in der Variable `gphRaw`), zwei ObservationDefinitions, Beispiel. `status = draft`, weil die offizielle deutsche Übersetzung nur für Global01/02/07 vorliegt — die übrigen sieben werden aus dem CPCOR-Dokument nachgetragen, T-Scores folgen als CQL. Kanonische Vollfassung für den lokalen 2-Item-Questionnaire `PROMISGH` in PCOR-MII (dort per `derivedFrom` abzuleiten).
 
-**Befund zu PROMIS Sleep-Related Impairment SF 4a** (Bead py5.1): Das PCOR-MII Item Level Dictionary enthält unter „Sleep-Related Impairment” nur das PROMIS-16-Item Sleep25 (Merged-Cell-Fallstrick); PCOR-MII erhebt kein SRI SF 4a. Der Bedarf ist mit PROMIS-16 gedeckt.
+**Befund zu PROMIS Sleep-Related Impairment SF 4a** (Bead py5.1): Das PCOR-MII Item Level Dictionary enthält unter „Sleep-Related Impairment" nur das PROMIS-16-Item Sleep25 (Merged-Cell-Fallstrick); PCOR-MII erhebt kein SRI SF 4a. Der Bedarf ist mit PROMIS-16 gedeckt.
 
 **CQL-Scoring-Library PROMIS-29** (`mii-lib-pro-promis-29`, Beads 6yu.12): Server-Kanal der Dual-Channel-Architektur, aus denselben Gewichts- und T-Score-Tabellen generiert wie die FHIRPath-Expressions (`scripts/generate-promis29-cql.py`), als Library mit CQL und vorkompiliertem ELM gepackt (`scripts/package-cql-library.py`, cql-translation-service) und per `cqf-library` am Questionnaire gebunden. Define-Namen = Score-linkIds. Differenztest mit cql-execution über alle 22 Szenarien in beiden Aufrufwegen (Parameter und Retrieve).
 
@@ -95,7 +122,7 @@ Was sich ändert:
 * **Zweisprachig mit englischem Default.** Englisch ist Standardsprache, Deutsch vollständige Übersetzung — 61 Seiten je Sprache, umschaltbar auf jeder Seite. Zwölf englische Seiten wurden dafür neu aus den deutschen Originalen erstellt (Review läuft).
 * **TF-KDS-Menüstruktur** mit Artefakt-Notizen: die Beschreibungen der abstrakten Profile und Extensions stehen jetzt direkt auf den generierten Artefaktseiten.
 * **Formale Publikation vorbereitet:** Release-Workflows des Templates (Tag → Build → Draft-Release → Zulip), gepinnte Toolchain statt `:latest`, GitHub-Pages-Deployment über Actions.
-* **Jurisdiction** von m49#276 auf `urn:iso:std:iso:3166#DE` umgestellt (bedeutungsgleich; das m49-Encoding renderte in jedem Seitenkopf „Unknown region code”).
+* **Jurisdiction** von m49#276 auf `urn:iso:std:iso:3166#DE` umgestellt (bedeutungsgleich; das m49-Encoding renderte in jedem Seitenkopf „Unknown region code").
 * Zwei kleine Datenfixes: die WHODAS-Beispiel-QuestionnaireResponse deklariert `language = #de`; das PROMIS-29-Bundle referenziert das Personen-Modul-Patientenprofil nicht mehr mit der PRO-Modulversion.
 
 **EORTC QLQ-C30 auf Standalone-Terminologie umgestellt (2026-09-08):** Das Haupt-Questionnaire enthält sein CodeSystem/seine ValueSets nicht mehr contained — es bindet die Standalone-`mii-vs-pro-eortc-qlq-c30-scale-4pt/-7pt`, deren CodeSystem die Antwortgewichte jetzt als `itemWeight`-Properties trägt (1:1 aus den stillgelegten contained-Ressourcen portiert; EORTC-Skalen sind 1-basiert). Die beiden Modellierungs-Experimente (`…-variant-a`, `…-variant-b`) sind entfernt — sie waren nirgends referenziert. Löst die größte verbliebene QA-Klasse (82 contained-Profilverletzungen).
@@ -149,7 +176,7 @@ Da SNOMED-Konzepten keine `ordinalValue`-Property angehängt werden kann, nutzen
 
 #### Präzisiert: Display-Sprache in Antwort-CodeSystems
 
-Der `display`-Wert eines Antwortkonzepts steht in der **Sprache des Fragebogens**; weitere Sprachen werden als `designation` geführt. Das ist keine Stilfrage: In einer Ressource mit `language = #de` verlangt der FHIR-Validator den deutschen Display im `valueCoding`. Steht dort der englische, schlägt die gesamte `answerValueSet`-Prüfung fehl — mit der irreführenden Folgemeldung **“Der angegebene Wert ist nicht in den im Fragebogen gesetzten options value set enthalten”**, die auf ein Terminologie-Problem hindeutet, das gar nicht existiert.
+Der `display`-Wert eines Antwortkonzepts steht in der **Sprache des Fragebogens**; weitere Sprachen werden als `designation` geführt. Das ist keine Stilfrage: In einer Ressource mit `language = #de` verlangt der FHIR-Validator den deutschen Display im `valueCoding`. Steht dort der englische, schlägt die gesamte `answerValueSet`-Prüfung fehl — mit der irreführenden Folgemeldung **"Der angegebene Wert ist nicht in den im Fragebogen gesetzten options value set enthalten"**, die auf ein Terminologie-Problem hindeutet, das gar nicht existiert.
 
 #### Hinweise zur Modellierung
 
@@ -213,7 +240,7 @@ Minor-Release: zwei neue Instrumente (**WHODAS 2.0 12-Item** und **PHQ-15**), Au
 
 #### Technische Verbesserungen
 
-* Changed: **CI** — `expand-valuesets.js` läuft jetzt nach SUSHI im IG-Build (`ig-publisher.yml`) und schreibt `vs.expansion` aus lokalen CodeSystems. Dadurch kann der Validator die MII-kontrollierten `answerValueSet`-Antwortskalen auflösen; die zuvor gemeldeten „Wert nicht in den angegebenen Optionen”-Findings auf Beispiel-QuestionnaireResponses entfallen (PHQ-15, WHODAS und künftige answerValueSet-Instrumente).
+* Changed: **CI** — `expand-valuesets.js` läuft jetzt nach SUSHI im IG-Build (`ig-publisher.yml`) und schreibt `vs.expansion` aus lokalen CodeSystems. Dadurch kann der Validator die MII-kontrollierten `answerValueSet`-Antwortskalen auflösen; die zuvor gemeldeten „Wert nicht in den angegebenen Optionen"-Findings auf Beispiel-QuestionnaireResponses entfallen (PHQ-15, WHODAS und künftige answerValueSet-Instrumente).
 
 ### 2026.4.1 — 2026-06-15 (released, Tag v2026.4.1)
 
@@ -280,11 +307,11 @@ PROMIS-Konsolidierung: vollständige Implementierung des PROMIS-16-Profile v2.1 
 
 PRO-Instrumente:
 
-* Added: **PROMIS-16 Profile v2.1 (PROPr)** – ultrakurzes Multi-Domain-Instrument mit 16 Items über 8 Domänen (inkl. Cognitive Function); alle Items mit offiziellen deutschen Wordings aus dem PHO PDF “PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024” implementiert. Score-Berechnung (PROPr Utility + 8 Domain T-Scores) bewusst auf spätere Version verschoben (CQL Library `mii-lib-promis-16` geplant)
-* Fixed: **PROMIS-29 Wording-Migration** – 25 Item-Texte in `mii-qst-pro-promis-29` und `mii-qst-pro-promis-29-de` an die offiziellen deutschen Wordings angepasst (vorher: AI-generierte/LOINC-Fragment-Übersetzungen). Quellen-Hierarchie: das PHO PDF “PROMIS-29 Profile v2.1 German, 06 April 2020” ist normativ; das PCOR-MII Master Item-Level Dictionary (DZPG-3-Entities) dient als sekundärer Cross-Check
-* Fixed: **PROMIS-29 Pain Interference Verb-Tempus** – 4 Items (`promis-painin9`, `promis-painin22`, `promis-painin31`, `promis-painin34`) von Präsens “beeinträchtigen” auf Präteritum “beeinträchtigten” umgestellt, konform mit PHO PDF und mit der eigenen Section-Description “In den letzten 7 Tagen: Inwieweit beeinträchtigten Schmerzen…” (vorheriger Stand basierte auf PCOR-MII Master Wording, das hier vom PHO-Original abweicht)
+* Added: **PROMIS-16 Profile v2.1 (PROPr)** – ultrakurzes Multi-Domain-Instrument mit 16 Items über 8 Domänen (inkl. Cognitive Function); alle Items mit offiziellen deutschen Wordings aus dem PHO PDF "PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024" implementiert. Score-Berechnung (PROPr Utility + 8 Domain T-Scores) bewusst auf spätere Version verschoben (CQL Library `mii-lib-promis-16` geplant)
+* Fixed: **PROMIS-29 Wording-Migration** – 25 Item-Texte in `mii-qst-pro-promis-29` und `mii-qst-pro-promis-29-de` an die offiziellen deutschen Wordings angepasst (vorher: AI-generierte/LOINC-Fragment-Übersetzungen). Quellen-Hierarchie: das PHO PDF "PROMIS-29 Profile v2.1 German, 06 April 2020" ist normativ; das PCOR-MII Master Item-Level Dictionary (DZPG-3-Entities) dient als sekundärer Cross-Check
+* Fixed: **PROMIS-29 Pain Interference Verb-Tempus** – 4 Items (`promis-painin9`, `promis-painin22`, `promis-painin31`, `promis-painin34`) von Präsens "beeinträchtigen" auf Präteritum "beeinträchtigten" umgestellt, konform mit PHO PDF und mit der eigenen Section-Description "In den letzten 7 Tagen: Inwieweit beeinträchtigten Schmerzen…" (vorheriger Stand basierte auf PCOR-MII Master Wording, das hier vom PHO-Original abweicht)
 * Fixed: **PROMIS-29 Antwortskalen** – 5 Items (HI7, AN3, Sleep116, Sleep20, Sleep44) von der Frequency-Skala auf die Intensity-Skala umgestellt; LOINC-Code-Tausch LA6270-8/LA10066-1/LA10082-8/LA10044-8/LA9933-8 → LA6568-5/LA13863-8/LA13909-9/LA13902-4/LA13914-9
-* Fixed: **PROMIS-29 SRPPER23-CaPS** – falscher LOINC-Code 62041-9 (“satisfied with work”) ersetzt durch 76709-5 (“trouble doing usual work”) mit passendem deutschem Text (PCOR-MII Master enthält hier einen Tippfehler “erldige”, unsere Version “erledigen” folgt PHO PDF)
+* Fixed: **PROMIS-29 SRPPER23-CaPS** – falscher LOINC-Code 62041-9 ("satisfied with work") ersetzt durch 76709-5 ("trouble doing usual work") mit passendem deutschem Text (PCOR-MII Master enthält hier einen Tippfehler "erldige", unsere Version "erledigen" folgt PHO PDF)
 * Changed: **PROMIS Cognitive Function SF 4a** – Copyright-RuleSet eingefügt (Wordings waren bereits PHO-konform und bleiben unverändert)
 
 Architektur & Lizenzierung:
@@ -304,7 +331,7 @@ IG-Dokumentation:
 * Added: `input/pagecontent/promis-16.md` – Übersicht, Capabilities, PROPr-Methodik (3-Stufen), Item-Überlapp mit PROMIS-29, Vergleichstabelle, Lizenzierungs-Abschnitt
 * Added: `implementation-guides/.../PROMIS/PROMIS-16.page.md` – Simplifier-Seite mit Vorschau/Tree/JSON/XML-Tabs
 * Added: PROMIS-16 in `sushi-config.yaml` Menü und Simplifier-`toc.yaml` registriert
-* Added: Zentrale “Lizenzierung & Urheberrecht”-Sektion in `input/pagecontent/promis.md` mit 4-Schichten-Tabelle und CPCOR-Nutzungsanfrage-Link
+* Added: Zentrale "Lizenzierung & Urheberrecht"-Sektion in `input/pagecontent/promis.md` mit 4-Schichten-Tabelle und CPCOR-Nutzungsanfrage-Link
 * Added: Hinweis auf der PROMIS-29-Seite (input + Simplifier), dass die DE-Variante nur zur Darstellung dient und nicht als eigenständige Implementierung gepflegt wird
 
 Tooling:
@@ -315,7 +342,7 @@ Tooling:
 Verifikation:
 
 * PROMIS-29 gegen PHO PDF (normativ): alle 29 Items wortgleich nach den PAININ4-Tempus-Fixes
-* PROMIS-29 gegen PCOR-MII Master (sekundär): MATCH=24, DIFF=5 – 4 davon sind die bewussten PAININ-Präteritum-Fixes nach PHO, 1 ist der bekannte Master-Tippfehler “erldige” bei SRPPER23
+* PROMIS-29 gegen PCOR-MII Master (sekundär): MATCH=24, DIFF=5 – 4 davon sind die bewussten PAININ-Präteritum-Fixes nach PHO, 1 ist der bekannte Master-Tippfehler "erldige" bei SRPPER23
 * PROMIS-16 gegen PCOR-MII Master: MATCH=15, DIFF=0
 * PROMIS Cognitive Function SF 4a gegen PCOR-MII Master: MATCH=4, DIFF=0
 

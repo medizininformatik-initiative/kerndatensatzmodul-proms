@@ -1,4 +1,4 @@
-# Logical Models - MII IG PRO v2027.0.0-ballot.2
+# Logical Models - MII IG PRO v2027.0.0
 
 ## Logical Models
 

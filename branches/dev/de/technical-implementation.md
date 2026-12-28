@@ -1,4 +1,4 @@
-# Technical Implementation - MII IG PRO v2027.0.0-ballot.2
+# Technical Implementation - MII IG PRO v2027.0.0
 
 ## Technical Implementation
 

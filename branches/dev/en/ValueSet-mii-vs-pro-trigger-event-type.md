@@ -1,4 +1,4 @@
-# MII VS PRO Trigger Event Type - MII IG PRO v2027.0.0-ballot.2
+# MII VS PRO Trigger Event Type - MII IG PRO v2027.0.0
 
 ## ValueSet: MII VS PRO Trigger Event Type 
 
@@ -26,12 +26,12 @@
   "id" : "mii-vs-pro-trigger-event-type",
   "language" : "en",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ValueSet/mii-vs-pro-trigger-event-type",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_VS_PRO_Trigger_Event_Type",
   "title" : "MII VS PRO Trigger Event Type",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

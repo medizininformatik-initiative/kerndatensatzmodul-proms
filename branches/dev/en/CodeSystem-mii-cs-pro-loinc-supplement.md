@@ -1,4 +1,4 @@
-# MII CS PRO LOINC Supplement (validated answer wordings) - MII IG PRO v2027.0.0-ballot.2
+# MII CS PRO LOINC Supplement (validated answer wordings) - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO LOINC Supplement (validated answer wordings) 
 
@@ -19,12 +19,12 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-pro-loinc-supplement",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-loinc-supplement",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_LOINC_Supplement",
   "title" : "MII CS PRO LOINC Supplement (validated answer wordings)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -206,20 +206,6 @@ This Code system is referenced in the definition of the following value sets:
     "designation" : [{
       "language" : "de",
       "value" : "Sehr schlecht"
-    }]
-  },
-  {
-    "code" : "62826-3",
-    "designation" : [{
-      "language" : "en",
-      "value" : "Are you able to go up and down stairs at a normal pace?"
-    }]
-  },
-  {
-    "code" : "62827-1",
-    "designation" : [{
-      "language" : "en",
-      "value" : "Are you able to go for a walk of at least 15 minutes?"
     }]
   }]
 }

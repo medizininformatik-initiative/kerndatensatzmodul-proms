@@ -1,4 +1,4 @@
-# Context within the MII - MII IG PRO v2027.0.0-ballot.2
+# Context within the MII - MII IG PRO v2027.0.0
 
 ## Context within the MII
 

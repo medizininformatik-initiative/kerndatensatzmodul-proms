@@ -1,4 +1,4 @@
-# Validation - MII IG PRO v2027.0.0-ballot.2
+# Validation - MII IG PRO v2027.0.0
 
 ## Validation
 
@@ -22,7 +22,7 @@ The System URI could not be determined for the code 'en' in the ValueSet 'http:/
 * PHQ-9 Questionnaire (LOINC answer codes with German translations)
 * All resources with translation extensions
 
-**Assessment:** This is a validator/terminology server configuration issue, not a data error. The binding to `all-languages` is “preferred”, not “required”, so the resources are conformant to the specification.
+**Assessment:** This is a validator/terminology server configuration issue, not a data error. The binding to `all-languages` is "preferred", not "required", so the resources are conformant to the specification.
 
 **References:**
 

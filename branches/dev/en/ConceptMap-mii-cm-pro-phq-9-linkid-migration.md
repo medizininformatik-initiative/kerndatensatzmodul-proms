@@ -1,4 +1,4 @@
-# MII CM PRO PHQ-9 linkId Migration (2026.4.x → 2026.5.0) - MII IG PRO v2027.0.0-ballot.2
+# MII CM PRO PHQ-9 linkId Migration (2026.4.x → 2026.5.0) - MII IG PRO v2027.0.0
 
 ## ConceptMap: MII CM PRO PHQ-9 linkId Migration (2026.4.x → 2026.5.0) 
 
@@ -19,11 +19,11 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ConceptMap/mii-cm-pro-phq-9-linkid-migration",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "title" : "MII CM PRO PHQ-9 linkId Migration (2026.4.x → 2026.5.0)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>ID Systematics - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>ID Systematics - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>ID Systematics</h2>
   
 
@@ -319,63 +319,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#scope-of-identifier-usage" id="markdown-toc-scope-of-identifier-usage">Scope of Identifier Usage</a></li>
-  <li><a href="#fhir-resource-and-file-naming-conventions" id="markdown-toc-fhir-resource-and-file-naming-conventions">FHIR Resource and File Naming Conventions</a>    <ul>
-      <li><a href="#basic-structure" id="markdown-toc-basic-structure">Basic Structure</a></li>
-      <li><a href="#resource-type-abbreviations" id="markdown-toc-resource-type-abbreviations">Resource Type Abbreviations</a>        <ul>
-          <li><a href="#general-mii-conventions" id="markdown-toc-general-mii-conventions">General MII Conventions</a></li>
-          <li><a href="#pro-module-specific-additions" id="markdown-toc-pro-module-specific-additions">PRO Module-Specific Additions</a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li><a href="#namespace-system-for-questionnaires" id="markdown-toc-namespace-system-for-questionnaires">Namespace System for Questionnaires</a>    <ul>
-      <li><a href="#fundamental-principles" id="markdown-toc-fundamental-principles">Fundamental Principles</a></li>
-      <li><a href="#namespace-structure-for-questionnaires" id="markdown-toc-namespace-structure-for-questionnaires">Namespace Structure for Questionnaires</a>        <ul>
-          <li><a href="#challenges-in-namespace-definition" id="markdown-toc-challenges-in-namespace-definition">Challenges in Namespace Definition</a></li>
-        </ul>
-      </li>
-      <li><a href="#established-namespaces-current-status" id="markdown-toc-established-namespaces-current-status">Established Namespaces (Current Status)</a>        <ul>
-          <li><a href="#structured-by-organization" id="markdown-toc-structured-by-organization">Structured by organization:</a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li><a href="#linkid-conventions-for-questionnaire-items" id="markdown-toc-linkid-conventions-for-questionnaire-items">LinkId Conventions for Questionnaire Items</a>    <ul>
-      <li><a href="#basic-structure-for-linkids" id="markdown-toc-basic-structure-for-linkids">Basic Structure for linkIds</a></li>
-      <li><a href="#currently-implemented-patterns" id="markdown-toc-currently-implemented-patterns">Currently Implemented Patterns</a>        <ul>
-          <li><a href="#1-question-abbreviation--numbering-with-leading-zeros" id="markdown-toc-1-question-abbreviation--numbering-with-leading-zeros">1. Question Abbreviation + Numbering (with Leading Zeros)</a></li>
-          <li><a href="#2-euroqol-domain-based-ids" id="markdown-toc-2-euroqol-domain-based-ids">2. EuroQol Domain-Based IDs</a></li>
-          <li><a href="#3-promis-item-bank-ids" id="markdown-toc-3-promis-item-bank-ids">3. PROMIS Item Bank IDs</a></li>
-        </ul>
-      </li>
-      <li><a href="#score-item-conventions" id="markdown-toc-score-item-conventions">Score Item Conventions</a></li>
-      <li><a href="#special-item-types" id="markdown-toc-special-item-types">Special Item Types</a>        <ul>
-          <li><a href="#display-items-instructions-descriptions" id="markdown-toc-display-items-instructions-descriptions">Display Items (Instructions, Descriptions)</a></li>
-        </ul>
-      </li>
-      <li><a href="#decision-matrix-for-linkid-patterns" id="markdown-toc-decision-matrix-for-linkid-patterns">Decision Matrix for linkId Patterns</a></li>
-      <li><a href="#consistency-rules" id="markdown-toc-consistency-rules">Consistency Rules</a></li>
-      <li><a href="#handling-international-standards" id="markdown-toc-handling-international-standards">Handling International Standards</a></li>
-      <li><a href="#challenges-and-solutions" id="markdown-toc-challenges-and-solutions">Challenges and Solutions</a>        <ul>
-          <li><a href="#problem-multiple-use-of-items" id="markdown-toc-problem-multiple-use-of-items">Problem: Multiple Use of Items</a></li>
-          <li><a href="#problem-missing-official-item-ids" id="markdown-toc-problem-missing-official-item-ids">Problem: Missing Official Item IDs</a></li>
-        </ul>
-      </li>
-      <li><a href="#best-practices-for-new-instruments" id="markdown-toc-best-practices-for-new-instruments">Best Practices for New Instruments</a></li>
-    </ul>
-  </li>
-  <li><a href="#terminology-strategies-for-answer-options" id="markdown-toc-terminology-strategies-for-answer-options">Terminology Strategies for Answer Options</a>    <ul>
-      <li><a href="#strategic-decision-answeroption-vs-answervalueset" id="markdown-toc-strategic-decision-answeroption-vs-answervalueset">Strategic Decision: answerOption vs answerValueSet</a></li>
-      <li><a href="#decision-matrix" id="markdown-toc-decision-matrix">Decision Matrix</a></li>
-      <li><a href="#implementation-examples" id="markdown-toc-implementation-examples">Implementation Examples</a>        <ul>
-          <li><a href="#pattern-1-loinc--itemweight-extensions-phq-9" id="markdown-toc-pattern-1-loinc--itemweight-extensions-phq-9">Pattern 1: LOINC + itemWeight Extensions (PHQ-9)</a></li>
-          <li><a href="#pattern-2-mii-codesystem--valueset-bdi-ii" id="markdown-toc-pattern-2-mii-codesystem--valueset-bdi-ii">Pattern 2: MII CodeSystem + ValueSet (BDI-II)</a></li>
-          <li><a href="#pattern-3-simple-inline-codes-eq-5d-5l" id="markdown-toc-pattern-3-simple-inline-codes-eq-5d-5l">Pattern 3: Simple Inline Codes (EQ-5D-5L)</a></li>
-        </ul>
-      </li>
-      <li><a href="#decision-guide" id="markdown-toc-decision-guide">Decision Guide</a></li>
-    </ul>
-  </li>
+  <li><a href="#fhir-resource-and-file-naming-conventions" id="markdown-toc-fhir-resource-and-file-naming-conventions">FHIR Resource and File Naming Conventions</a></li>
+  <li><a href="#namespace-system-for-questionnaires" id="markdown-toc-namespace-system-for-questionnaires">Namespace System for Questionnaires</a></li>
+  <li><a href="#linkid-conventions-for-questionnaire-items" id="markdown-toc-linkid-conventions-for-questionnaire-items">LinkId Conventions for Questionnaire Items</a></li>
+  <li><a href="#terminology-strategies-for-answer-options" id="markdown-toc-terminology-strategies-for-answer-options">Terminology Strategies for Answer Options</a></li>
 </ul>
 
 </div>
@@ -391,7 +338,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Questionnaire Identification</strong>: Unique designation of individual questionnaires (e.g., PHQ-9, EQ-5D-5L)</li>
   <li><strong>Question Group Identification</strong>: Designation of item blocks/domains (e.g., PROMIS-29 Physical Function 4a)</li>
   <li><strong>Item Identification</strong>: Unique designation of individual questions (e.g., EQ-5D-5L Mobility)</li>
-  <li><strong>Answer Option Identification</strong>: Designation of specific answer choices (e.g., “0: No pain”)</li>
+  <li><strong>Answer Option Identification</strong>: Designation of specific answer choices (e.g., "0: No pain")</li>
   <li><strong>Score Identification</strong>: Unique designation of score definitions (e.g., EQ-5D-VAS-Score)</li>
   <li><strong>Domain Identification</strong>: Designation of health-related domains (e.g., Depression, Anxiety)</li>
 </ol>
@@ -866,10 +813,10 @@ PROMIS-Depression.Description   # PROMIS Depression instruction
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

@@ -1,4 +1,4 @@
-# Security and Privacy - MII IG PRO v2027.0.0-ballot.2
+# Security and Privacy - MII IG PRO v2027.0.0
 
 ## Security and Privacy
 

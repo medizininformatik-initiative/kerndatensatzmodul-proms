@@ -1,4 +1,4 @@
-# MII PR PRO Questionnaire Capabilities - MII IG PRO v2027.0.0-ballot.2
+# MII PR PRO Questionnaire Capabilities - MII IG PRO v2027.0.0
 
 ## Extension: MII PR PRO Questionnaire Capabilities (Experimental) 
 
@@ -44,12 +44,12 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-pro-questi
   "resourceType" : "StructureDefinition",
   "id" : "mii-ex-pro-questionnaire-capabilities",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_PRO_Questionnaire_Capabilities",
   "title" : "MII PR PRO Questionnaire Capabilities",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

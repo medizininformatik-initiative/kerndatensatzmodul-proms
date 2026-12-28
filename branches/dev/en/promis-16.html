@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>PROMIS-16 - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>PROMIS-16 - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>PROMIS-16</h2>
   
 
@@ -320,11 +320,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#overview" id="markdown-toc-overview">Overview</a></li>
   <li><a href="#domains-covered" id="markdown-toc-domains-covered">Domains Covered</a></li>
-  <li><a href="#technical-details" id="markdown-toc-technical-details">Technical Details</a>    <ul>
-      <li><a href="#questionnaire-resource" id="markdown-toc-questionnaire-resource">Questionnaire Resource</a></li>
-      <li><a href="#score-calculation-not-implemented-in-this-version" id="markdown-toc-score-calculation-not-implemented-in-this-version">Score Calculation (not implemented in this version)</a></li>
-    </ul>
-  </li>
+  <li><a href="#technical-details" id="markdown-toc-technical-details">Technical Details</a></li>
   <li><a href="#language-support" id="markdown-toc-language-support">Language Support</a></li>
   <li><a href="#implementation-status" id="markdown-toc-implementation-status">Implementation Status</a></li>
   <li><a href="#item-overlap-with-promis-29--cog-fn-sf-4a" id="markdown-toc-item-overlap-with-promis-29--cog-fn-sf-4a">Item Overlap with PROMIS-29 / Cog Fn SF 4a</a></li>
@@ -418,7 +414,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h4 id="score-calculation-not-implemented-in-this-version">Score Calculation (not implemented in this version)</h4>
 
-<p>PROMIS-16 is properly <strong>“PROMIS-16 Profile v2.1 (PROPr)”</strong> and is designed for computing the <strong>PROMIS preference score (PROPr)</strong> — a single utility score (analogous to the EQ-5D index) used in comparative effectiveness and cost-utility analyses. The full score calculation proceeds in three stages:</p>
+<p>PROMIS-16 is properly <strong>"PROMIS-16 Profile v2.1 (PROPr)"</strong> and is designed for computing the <strong>PROMIS preference score (PROPr)</strong> — a single utility score (analogous to the EQ-5D index) used in comparative effectiveness and cost-utility analyses. The full score calculation proceeds in three stages:</p>
 
 <ol>
   <li><strong>8 domain T-scores</strong> — per domain from a 5×5 response-pattern grid (25 combinations, pattern lookup per Edelen et al. 2024 supplement S4)</li>
@@ -439,7 +435,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="implementation-status">Implementation Status</h3>
 
-<p>All 16 items are implemented in <code class="language-plaintext highlighter-rouge">input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh</code> with the official wordings from the PHO PDF “PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024”. The wordings were verified automatically against the PCOR-MII Master Item-Level Dictionary (<code class="language-plaintext highlighter-rouge">MATCH=15, DIFF=0</code>).</p>
+<p>All 16 items are implemented in <code class="language-plaintext highlighter-rouge">input/fsh/definitions/promis-16/mii-qst-pro-promis-16.fsh</code> with the official wordings from the PHO PDF "PROMIS-16 Profile v2.1 (PROPr), German, 20 September 2024". The wordings were verified automatically against the PCOR-MII Master Item-Level Dictionary (<code class="language-plaintext highlighter-rouge">MATCH=15, DIFF=0</code>).</p>
 
 <p>The five PROMIS-16-specific LOINC codes (Sleep25, Sleep90, SRPPER31-CaPS, PC27r, PC-CaPS3r) are marked TODO in the FSH file — they must still be verified against the official LOINC list once the PROMIS-16 panel codes are published in LOINC.</p>
 
@@ -605,10 +601,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

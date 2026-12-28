@@ -1,4 +1,4 @@
-# MIDOS2 - MII IG PRO v2027.0.0-ballot.2
+# MIDOS2 - MII IG PRO v2027.0.0
 
 ## MIDOS2
 

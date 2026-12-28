@@ -1,4 +1,4 @@
-# mii-sp-pro-observationdefinition-permitted-datatype - MII IG PRO v2027.0.0-ballot.2
+# mii-sp-pro-observationdefinition-permitted-datatype - MII IG PRO v2027.0.0
 
 ## SearchParameter: mii-sp-pro-observationdefinition-permitted-datatype (Experimentell) 
 
@@ -32,7 +32,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-observationdefinition-permitted-datatype",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_SP_PRO_ObservationDefinition_PermittedDataType",
   "status" : "active",
   "experimental" : true,

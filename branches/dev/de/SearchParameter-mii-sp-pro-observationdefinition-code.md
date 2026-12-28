@@ -1,4 +1,4 @@
-# mii-sp-pro-observationdefinition-code - MII IG PRO v2027.0.0-ballot.2
+# mii-sp-pro-observationdefinition-code - MII IG PRO v2027.0.0
 
 ## SearchParameter: mii-sp-pro-observationdefinition-code (Experimentell) 
 
@@ -32,7 +32,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/SearchParameter/mii-sp-pro-observationdefinition-code",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_SP_PRO_ObservationDefinition_Code",
   "status" : "active",
   "experimental" : true,

@@ -1,4 +1,4 @@
-# MII CS PRO MIDOS2 Items and Response Scales - MII IG PRO v2027.0.0-ballot.2
+# MII CS PRO MIDOS2 Items and Response Scales - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO MIDOS2 Items and Response Scales (Experimentell) 
 
@@ -20,12 +20,12 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-pro-midos2",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-midos2",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_MIDOS2",
   "title" : "MII CS PRO MIDOS2 Items and Response Scales",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -51,8 +51,13 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "content" : "complete",
   "count" : 21,
   "property" : [{
-    "code" : "snomed",
+    "code" : "itemWeight",
     "uri" : "http://hl7.org/fhir/concept-properties#itemWeight",
+    "description" : "Numerical weight for SDC calculatedExpression scoring via .weight()",
+    "type" : "decimal"
+  },
+  {
+    "code" : "snomed",
     "description" : "SNOMED CT Equivalent für externe Interoperabilität",
     "type" : "code"
   }],

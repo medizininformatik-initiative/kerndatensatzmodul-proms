@@ -1,11 +1,11 @@
-# MII CS PRO BDI-II - MII IG PRO v2027.0.0-ballot.2
+# MII CS PRO BDI-II - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO BDI-II (Experimental) 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [MII VS PRO BDI-II](ValueSet-mii-vs-pro-bdi-bdi2-long.md)
-* [MII VS PRO BDI-II](ValueSet-mii-vs-pro-bdi-bdi2-short.md)
+* [MII VS PRO BDI-II (Long Answer List)](ValueSet-mii-vs-pro-bdi-bdi2-long.md)
+* [MII VS PRO BDI-II (Short Answer List)](ValueSet-mii-vs-pro-bdi-bdi2-short.md)
 
 -------
 
@@ -20,12 +20,12 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "mii-cs-pro-bdi-bdi2",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-bdi-bdi2",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_BDI_BDI2_AnswerList",
   "title" : "MII CS PRO BDI-II",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

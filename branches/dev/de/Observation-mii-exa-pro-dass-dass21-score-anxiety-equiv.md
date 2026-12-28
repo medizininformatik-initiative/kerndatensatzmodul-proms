@@ -1,4 +1,4 @@
-# DASS-21 Anxiety DASS-42 Equivalent Score Observation - MII IG PRO v2027.0.0-ballot.2
+# DASS-21 Anxiety DASS-42 Equivalent Score Observation - MII IG PRO v2027.0.0
 
 ## Beispiel Observation: DASS-21 Anxiety DASS-42 Equivalent Score Observation
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0
 
 **status**: Final
 
@@ -33,7 +33,7 @@ Profil: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instanc
   "resourceType" : "Observation",
   "id" : "mii-exa-pro-dass-dass21-score-anxiety-equiv",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

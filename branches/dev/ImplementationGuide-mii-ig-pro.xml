@@ -23,6 +23,7 @@
     <valueCodeableConcept>
       <coding>
         <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+        <version value="3.0.0"/>
         <code value="package"/>
         <display value="Package"/>
       </coding>
@@ -111,12 +112,12 @@
     <valueMarkdown value="Provide the computable publication unit for the MII Core Dataset PRO module, enabling implementers to discover, validate, version, and apply the specification consistently."/>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ImplementationGuide/mii-ig-pro"/>
-  <version value="2027.0.0-ballot.2"/>
+  <version value="2027.0.0"/>
   <name value="MII_IG_PRO"/>
   <title value="MII IG PRO"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-11-10"/>
+  <date value="2026-12-28"/>
   <publisher value="Medizininformatik-Initiative"/>
   <contact>
     <name value="Medizininformatik-Initiative"/>
@@ -187,7 +188,7 @@
       </valueReference>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
-      <valueCode value="hl7.fhir.uv.tools.r4#1.3.0"/>
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.1"/>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
@@ -594,7 +595,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-raw"/>
@@ -619,7 +620,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-dass21-anxiety-equiv"/>
@@ -644,7 +645,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-dass21-depression-raw"/>
@@ -669,7 +670,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-dass21-depression-equiv"/>
@@ -694,7 +695,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-dass21-stress-raw"/>
@@ -719,7 +720,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-dass21-stress-equiv"/>
@@ -743,7 +744,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ap"/>
@@ -767,7 +768,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-cf"/>
@@ -791,7 +792,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-co"/>
@@ -815,7 +816,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-di"/>
@@ -839,7 +840,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-dy"/>
@@ -863,7 +864,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ef"/>
@@ -887,7 +888,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-fa"/>
@@ -911,7 +912,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-fi"/>
@@ -935,7 +936,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-ql"/>
@@ -959,7 +960,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-sl"/>
@@ -983,7 +984,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-nv"/>
@@ -1007,7 +1008,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pa"/>
@@ -1032,7 +1033,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-pf"/>
@@ -1056,7 +1057,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-rf"/>
@@ -1080,7 +1081,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-eortc-qlq-c30-sf"/>
@@ -1270,6 +1271,17 @@
       </reference>
       <name value="MII CS PRO ISR-Z Answers"/>
       <description value="MII-controlled Zustimmungsskala des ISR (0-4), deutsches Original. itemWeight-Property je Konzept ermöglicht SDC-Ordinalscoring via answerValueSet."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/mii-cs-pro-launch-context"/>
+      </reference>
+      <name value="MII CS PRO Launch Context"/>
+      <description value="Names of launch context variables that questionnaires of the MII PRO module declare with the SDC launchContext extension, in addition to the names defined by SDC. A questionnaire that reads such a variable in a FHIRPath expression declares it with a code from this CodeSystem."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1585,7 +1597,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-depression-t-score"/>
@@ -1599,7 +1611,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score"/>
@@ -1613,7 +1625,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-tscore"/>
@@ -1627,7 +1639,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-raw"/>
@@ -1641,7 +1653,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-global-health-mental-tscore"/>
@@ -1655,7 +1667,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-raw"/>
@@ -1669,7 +1681,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-global-health-physical-tscore"/>
@@ -1683,7 +1695,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore"/>
@@ -1697,7 +1709,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore"/>
@@ -1711,7 +1723,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-29-fatigue-tscore"/>
@@ -1725,7 +1737,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity"/>
@@ -1739,7 +1751,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-29-pain-interference-tscore"/>
@@ -1753,7 +1765,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-29-physical-function-tscore"/>
@@ -1767,7 +1779,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-29-sleep-disturbance-tscore"/>
@@ -1781,7 +1793,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-promis-29-social-function-tscore"/>
@@ -1795,7 +1807,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-bdi-ii"/>
@@ -1809,7 +1821,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-eq5d5l-index"/>
@@ -1823,7 +1835,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-eq5d5l-profile"/>
@@ -1837,7 +1849,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-eq5d5l-vas"/>
@@ -1851,7 +1863,35 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
+      </extension>
+      <reference>
+        <reference value="ObservationDefinition/mii-obsdef-pro-score-euronet-soma-intensity"/>
+      </reference>
+      <name value="MII ObsDef PRO Score EURONET-SOMA Symptom Intensity"/>
+      <description value="EURONET-SOMA symptom intensity (0-10) — overall intensity of bodily symptoms during the last 7 days, single item"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ObservationDefinition"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
+      </extension>
+      <reference>
+        <reference value="ObservationDefinition/mii-obsdef-pro-score-euronet-soma-interference"/>
+      </reference>
+      <name value="MII ObsDef PRO Score EURONET-SOMA Symptom Interference"/>
+      <description value="EURONET-SOMA symptom interference (0-10) — interference of bodily symptoms with daily life during the last 7 days, single item"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ObservationDefinition"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-gad-7"/>
@@ -1865,7 +1905,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-isr-z"/>
@@ -1879,7 +1919,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-pc-ptsd"/>
@@ -1893,7 +1933,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-phq-15"/>
@@ -1907,7 +1947,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-phq-9"/>
@@ -1921,7 +1961,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-scoff"/>
@@ -1935,7 +1975,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-ssd-12"/>
@@ -1949,7 +1989,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-wi-7"/>
@@ -2227,7 +2267,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-bdi-bdi2"/>
@@ -2241,7 +2281,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-ces-d"/>
@@ -2255,7 +2295,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-dass-dass21"/>
@@ -2269,7 +2309,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-eortc-qlq-c30"/>
@@ -2283,7 +2323,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-epds"/>
@@ -2297,12 +2337,12 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding"/>
       </reference>
-      <name value="MII QST PRO EQ-5D-5L"/>
+      <name value="MII QST PRO EQ-5D-5L (Answer Coding)"/>
       <description value="MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire"/>
       <exampleBoolean value="false"/>
     </resource>
@@ -2311,21 +2351,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
-      </extension>
-      <reference>
-        <reference value="Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal"/>
-      </reference>
-      <name value="MII QST PRO EQ-5D-5L"/>
-      <description value="MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Questionnaire"/>
-      </extension>
-      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable"/>
@@ -2339,7 +2365,21 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
+      </extension>
+      <reference>
+        <reference value="Questionnaire/mii-qst-pro-euroqol-eq5d5l-minimal"/>
+      </reference>
+      <name value="MII QST PRO EQ-5D-5L (Minimal)"/>
+      <description value="MII QST PRO EuroQol Five Dimension Five Level (EQ-5D-5L) Questionnaire"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Questionnaire"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-euroqol-eq5d5l-collectable"/>
@@ -2353,7 +2393,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-euronet-soma"/>
@@ -2367,7 +2407,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-gad-7"/>
@@ -2381,7 +2421,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-hads"/>
@@ -2395,7 +2435,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-isr-z"/>
@@ -2409,7 +2449,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-k6"/>
@@ -2423,7 +2463,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-midos-midos2"/>
@@ -2437,7 +2477,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-pc-ptsd"/>
@@ -2451,7 +2491,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-phq-15"/>
@@ -2465,7 +2505,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-phq-9"/>
@@ -2479,7 +2519,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-pro-ctcae-onkologisches-basisscreening"/>
@@ -2493,7 +2533,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a"/>
@@ -2507,7 +2547,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-depression-sf4a"/>
@@ -2521,7 +2561,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-global-health"/>
@@ -2535,7 +2575,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-16"/>
@@ -2549,7 +2589,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-29"/>
@@ -2563,7 +2603,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-29-de"/>
@@ -2577,7 +2617,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-29-minimal"/>
@@ -2591,7 +2631,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-33-modular"/>
@@ -2605,7 +2645,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-scoff"/>
@@ -2619,7 +2659,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-ssd-12"/>
@@ -2633,7 +2673,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-whodas-whodas12"/>
@@ -2647,7 +2687,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-wi-7"/>
@@ -2661,9 +2701,9 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/mii-vs-pro-bdi-bdi2-short"/>
+        <reference value="ValueSet/mii-vs-pro-bdi-bdi2-long"/>
       </reference>
-      <name value="MII VS PRO BDI-II"/>
+      <name value="MII VS PRO BDI-II (Long Answer List)"/>
       <description value="MII VS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire"/>
       <exampleBoolean value="false"/>
     </resource>
@@ -2672,9 +2712,9 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/mii-vs-pro-bdi-bdi2-long"/>
+        <reference value="ValueSet/mii-vs-pro-bdi-bdi2-short"/>
       </reference>
-      <name value="MII VS PRO BDI-II"/>
+      <name value="MII VS PRO BDI-II (Short Answer List)"/>
       <description value="MII VS PRO BDI-II ValueSet for Beck Depression Inventory II (BDI-II) Questionnaire"/>
       <exampleBoolean value="false"/>
     </resource>
@@ -3161,7 +3201,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-proctcae-acs"/>
@@ -3175,7 +3215,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-proctcae-composite-grade"/>
@@ -3189,7 +3229,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-pro-ctcae-breast-de"/>
@@ -3531,7 +3571,7 @@
         <valueString value="Questionnaire"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
       </extension>
       <reference>
         <reference value="Questionnaire/mii-qst-pro-promis-33"/>
@@ -3587,7 +3627,7 @@
         <valueString value="ObservationDefinition"/>
       </extension>
       <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile">
-        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"/>
+        <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"/>
       </extension>
       <reference>
         <reference value="ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum"/>

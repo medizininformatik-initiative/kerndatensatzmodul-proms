@@ -1,6 +1,6 @@
-# MII QST PRO EQ-5D-5L - MII IG PRO v2027.0.0-ballot.2
+# MII QST PRO EQ-5D-5L (Answer Coding) - MII IG PRO v2027.0.0
 
-## Questionnaire: MII QST PRO EQ-5D-5L (Experimental) 
+## Questionnaire: MII QST PRO EQ-5D-5L (Answer Coding) (Experimental) 
 
 *  [Tree view](#tabs-tree) 
 *  [Sample Rendering](#tabs-sample) 
@@ -21,7 +21,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-euroqol-eq5d5l-answer-coding",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
   },
   "language" : "de",
   "extension" : [{
@@ -56,12 +56,12 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-answer-coding",
-  "version" : "2027.0.0-ballot.2",
-  "title" : "MII QST PRO EQ-5D-5L",
+  "version" : "2027.0.0",
+  "title" : "MII QST PRO EQ-5D-5L (Answer Coding)",
   "derivedFrom" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l"],
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

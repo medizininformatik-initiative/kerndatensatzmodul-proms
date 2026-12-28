@@ -1,4 +1,4 @@
-# MII PR PRO PROMIS-29 Pain Intensity - MII IG PRO v2027.0.0-ballot.2
+# MII PR PRO PROMIS-29 Pain Intensity - MII IG PRO v2027.0.0
 
 ## Ressourcenprofil: MII PR PRO PROMIS-29 Pain Intensity ( Experimentell ) 
 
@@ -62,12 +62,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-p
   "resourceType" : "StructureDefinition",
   "id" : "mii-pr-pro-promis-29-pain-intensity",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-promis-29-pain-intensity",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_PR_PRO_PROMIS_29_Pain_Intensity",
   "title" : "MII PR PRO PROMIS-29 Pain Intensity",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -161,7 +161,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-p
     {
       "id" : "Observation.value[x].unit",
       "path" : "Observation.value[x].unit",
-      "fixedString" : "1"
+      "fixedString" : "{score}"
     },
     {
       "id" : "Observation.value[x].system",
@@ -171,7 +171,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-pro-p
     {
       "id" : "Observation.value[x].code",
       "path" : "Observation.value[x].code",
-      "fixedCode" : "1"
+      "fixedCode" : "{score}"
     },
     {
       "id" : "Observation.method.text",

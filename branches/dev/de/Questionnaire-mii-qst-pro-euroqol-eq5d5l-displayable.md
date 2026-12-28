@@ -1,4 +1,4 @@
-# MII QST PRO EQ-5D-5L (Displayable) - MII IG PRO v2027.0.0-ballot.2
+# MII QST PRO EQ-5D-5L (Displayable) - MII IG PRO v2027.0.0
 
 ## Questionnaire: MII QST PRO EQ-5D-5L (Displayable) (Experimentell) 
 
@@ -21,7 +21,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-euroqol-eq5d5l-displayable",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"]
   },
   "language" : "de",
   "extension" : [{
@@ -56,12 +56,12 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-questionnaire-capabilities"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l-displayable",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "title" : "MII QST PRO EQ-5D-5L (Displayable)",
   "derivedFrom" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-euroqol-eq5d5l"],
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -134,19 +134,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 1
       }],
-      "valueString" : "Ich habe keine Probleme herumzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "MO-1",
+        "display" : "Ich habe keine Probleme herumzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have no problems in walking about"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have no problems in walking about"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -154,19 +158,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 2
       }],
-      "valueString" : "Ich habe leichte Probleme herumzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "MO-2",
+        "display" : "Ich habe leichte Probleme herumzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have slight problems in walking about"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have slight problems in walking about"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -174,19 +182,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 3
       }],
-      "valueString" : "Ich habe mäßige Probleme herumzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "MO-3",
+        "display" : "Ich habe mäßige Probleme herumzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have moderate problems in walking about"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have moderate problems in walking about"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -194,19 +206,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 4
       }],
-      "valueString" : "Ich habe große Probleme herumzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "MO-4",
+        "display" : "Ich habe große Probleme herumzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have severe problems in walking about"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have severe problems in walking about"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -214,19 +230,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 5
       }],
-      "valueString" : "Ich bin nicht in der Lage herumzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "MO-5",
+        "display" : "Ich bin nicht in der Lage herumzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I am unable to walk about"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I am unable to walk about"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -234,19 +254,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 9
       }],
-      "valueString" : "Fehlender Wert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "9",
+        "display" : "Fehlender Wert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Missing value"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "Missing value"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       },
       "initialSelected" : true
     }]
@@ -275,19 +299,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 1
       }],
-      "valueString" : "Ich habe keine Probleme, mich selbst zu waschen oder anzuziehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "SC-1",
+        "display" : "Ich habe keine Probleme, mich selbst zu waschen oder anzuziehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have no problems washing or dressing myself"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have no problems washing or dressing myself"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -295,19 +323,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 2
       }],
-      "valueString" : "Ich habe leichte Probleme, mich selbst zu waschen oder anzuziehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "SC-2",
+        "display" : "Ich habe leichte Probleme, mich selbst zu waschen oder anzuziehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have slight problems washing or dressing myself"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have slight problems washing or dressing myself"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -315,19 +347,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 3
       }],
-      "valueString" : "Ich habe mäßige Probleme, mich selbst zu waschen oder anzuziehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "SC-3",
+        "display" : "Ich habe mäßige Probleme, mich selbst zu waschen oder anzuziehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have moderate problems washing or dressing myself"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have moderate problems washing or dressing myself"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -335,19 +371,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 4
       }],
-      "valueString" : "Ich habe große Probleme, mich selbst zu waschen oder anzuziehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "SC-4",
+        "display" : "Ich habe große Probleme, mich selbst zu waschen oder anzuziehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have severe problems washing or dressing myself"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have severe problems washing or dressing myself"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -355,19 +395,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 5
       }],
-      "valueString" : "Ich bin nicht in der Lage, mich selbst zu waschen oder anzuziehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "SC-5",
+        "display" : "Ich bin nicht in der Lage, mich selbst zu waschen oder anzuziehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I am unable to wash or dress myself"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I am unable to wash or dress myself"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -375,19 +419,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 9
       }],
-      "valueString" : "Fehlender Wert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "9",
+        "display" : "Fehlender Wert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Missing value"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "Missing value"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       },
       "initialSelected" : true
     }]
@@ -416,19 +464,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 1
       }],
-      "valueString" : "Ich habe keine Probleme, meinen alltäglichen Tätigkeiten nachzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "UA-1",
+        "display" : "Ich habe keine Probleme, meinen alltäglichen Tätigkeiten nachzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have no problems doing my usual activities"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have no problems doing my usual activities"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -436,19 +488,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 2
       }],
-      "valueString" : "Ich habe leichte Probleme, meinen alltäglichen Tätigkeiten nachzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "UA-2",
+        "display" : "Ich habe leichte Probleme, meinen alltäglichen Tätigkeiten nachzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have slight problems doing my usual activities"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have slight problems doing my usual activities"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -456,19 +512,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 3
       }],
-      "valueString" : "Ich habe mäßige Probleme, meinen alltäglichen Tätigkeiten nachzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "UA-3",
+        "display" : "Ich habe mäßige Probleme, meinen alltäglichen Tätigkeiten nachzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have moderate problems doing my usual activities"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have moderate problems doing my usual activities"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -476,19 +536,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 4
       }],
-      "valueString" : "Ich habe große Probleme, meinen alltäglichen Tätigkeiten nachzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "UA-4",
+        "display" : "Ich habe große Probleme, meinen alltäglichen Tätigkeiten nachzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have severe problems doing my usual activities"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have severe problems doing my usual activities"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -496,19 +560,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 5
       }],
-      "valueString" : "Ich bin nicht in der Lage, meinen alltäglichen Tätigkeiten nachzugehen",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "UA-5",
+        "display" : "Ich bin nicht in der Lage, meinen alltäglichen Tätigkeiten nachzugehen",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I am unable to do my usual activities"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I am unable to do my usual activities"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -516,19 +584,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 9
       }],
-      "valueString" : "Fehlender Wert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "9",
+        "display" : "Fehlender Wert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Missing value"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "Missing value"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       },
       "initialSelected" : true
     }]
@@ -557,19 +629,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 1
       }],
-      "valueString" : "Ich habe keine Schmerzen oder Beschwerden",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "PD-1",
+        "display" : "Ich habe keine Schmerzen oder Beschwerden",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have no pain or discomfort"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have no pain or discomfort"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -577,19 +653,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 2
       }],
-      "valueString" : "Ich habe leichte Schmerzen oder Beschwerden",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "PD-2",
+        "display" : "Ich habe leichte Schmerzen oder Beschwerden",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have slight pain or discomfort"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have slight pain or discomfort"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -597,19 +677,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 3
       }],
-      "valueString" : "Ich habe mäßige Schmerzen oder Beschwerden",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "PD-3",
+        "display" : "Ich habe mäßige Schmerzen oder Beschwerden",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have moderate pain or discomfort"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have moderate pain or discomfort"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -617,19 +701,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 4
       }],
-      "valueString" : "Ich habe starke Schmerzen oder Beschwerden",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "PD-4",
+        "display" : "Ich habe starke Schmerzen oder Beschwerden",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have severe pain or discomfort"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have severe pain or discomfort"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -637,19 +725,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 5
       }],
-      "valueString" : "Ich habe extreme Schmerzen oder Beschwerden",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "PD-5",
+        "display" : "Ich habe extreme Schmerzen oder Beschwerden",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I have extreme pain or discomfort"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I have extreme pain or discomfort"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -657,19 +749,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 9
       }],
-      "valueString" : "Fehlender Wert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "9",
+        "display" : "Fehlender Wert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Missing value"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "Missing value"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       },
       "initialSelected" : true
     }]
@@ -698,19 +794,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 1
       }],
-      "valueString" : "Ich bin nicht ängstlich oder deprimiert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "AD-1",
+        "display" : "Ich bin nicht ängstlich oder deprimiert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I am not anxious or depressed"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I am not anxious or depressed"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -718,19 +818,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 2
       }],
-      "valueString" : "Ich bin ein wenig ängstlich oder deprimiert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "AD-2",
+        "display" : "Ich bin ein wenig ängstlich oder deprimiert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I am slightly anxious or depressed"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I am slightly anxious or depressed"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -738,19 +842,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 3
       }],
-      "valueString" : "Ich bin mäßig ängstlich oder deprimiert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "AD-3",
+        "display" : "Ich bin mäßig ängstlich oder deprimiert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I am moderately anxious or depressed"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I am moderately anxious or depressed"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -758,19 +866,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 4
       }],
-      "valueString" : "Ich bin sehr ängstlich oder deprimiert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "AD-4",
+        "display" : "Ich bin sehr ängstlich oder deprimiert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I am severely anxious or depressed"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I am severely anxious or depressed"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -778,19 +890,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 5
       }],
-      "valueString" : "Ich bin extrem ängstlich oder deprimiert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "AD-5",
+        "display" : "Ich bin extrem ängstlich oder deprimiert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "I am extremely anxious or depressed"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "I am extremely anxious or depressed"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       }
     },
     {
@@ -798,19 +914,23 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/itemWeight",
         "valueDecimal" : 9
       }],
-      "valueString" : "Fehlender Wert",
-      "_valueString" : {
-        "extension" : [{
+      "valueCoding" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-eq-5d-value-set",
+        "code" : "9",
+        "display" : "Fehlender Wert",
+        "_display" : {
           "extension" : [{
-            "url" : "lang",
-            "valueCode" : "en"
-          },
-          {
-            "url" : "content",
-            "valueString" : "Missing value"
-          }],
-          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
-        }]
+            "extension" : [{
+              "url" : "lang",
+              "valueCode" : "en"
+            },
+            {
+              "url" : "content",
+              "valueString" : "Missing value"
+            }],
+            "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+          }]
+        }
       },
       "initialSelected" : true
     }]
@@ -819,13 +939,6 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     "extension" : [{
       "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observationExtract",
       "valueBoolean" : true
-    },
-    {
-      "url" : "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
-      "valueCoding" : {
-        "system" : "http://unitsofmeasure.org",
-        "code" : "{score}"
-      }
     },
     {
       "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-observation-extract-category",
@@ -845,9 +958,9 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     }],
     "linkId" : "euroqol-eq5d5l-score-profile",
     "code" : [{
-      "system" : "http://snomed.info/sct",
-      "code" : "405157008",
-      "display" : "Personal health status"
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "euroqol-eq5d5l-profile",
+      "display" : "EuroQol EQ-5D-5L Profile"
     }],
     "text" : "Gesundheitszustand",
     "_text" : {
@@ -863,7 +976,7 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
         "url" : "http://hl7.org/fhir/StructureDefinition/translation"
       }]
     },
-    "type" : "integer",
+    "type" : "string",
     "readOnly" : true
   },
   {
@@ -898,8 +1011,13 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     "linkId" : "euroqol-eq5d5l-score-index",
     "code" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "406222005",
-      "display" : "Population health status"
+      "code" : "736534008",
+      "display" : "EuroQol five dimension five level index value (observable entity)"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "euroqol-eq5d5l-index",
+      "display" : "EuroQol EQ-5D-5L Index Score"
     }],
     "text" : "Indexwert",
     "_text" : {
@@ -968,8 +1086,13 @@ Es sind derzeit keine QuestionnaireResponse-Instanzen für diesen Fragebogen in 
     "linkId" : "euroqol-eq5d5l-vas",
     "code" : [{
       "system" : "http://snomed.info/sct",
-      "code" : "446515003",
-      "display" : "Health assessment questionnaire score"
+      "code" : "736535009",
+      "display" : "EuroQol visual analogue score (observable entity)"
+    },
+    {
+      "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-score-catalogue",
+      "code" : "euroqol-eq5d5l-vas",
+      "display" : "EuroQol EQ-5D-5L Visual Analog Scale (VAS) Score"
     }],
     "text" : "IHRE GESUNDHEIT HEUTE",
     "_text" : {

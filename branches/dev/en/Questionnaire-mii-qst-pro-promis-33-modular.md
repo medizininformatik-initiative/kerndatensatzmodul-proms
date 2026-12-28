@@ -1,4 +1,4 @@
-# MII QST PRO PROMIS-33 (modular root) - MII IG PRO v2027.0.0-ballot.2
+# MII QST PRO PROMIS-33 (modular root) - MII IG PRO v2027.0.0
 
 ## Questionnaire: PROMIS-33 (PROMIS-29 Profile v2.1 + Cognitive Function SF 4a) — modular root (Experimental) 
 
@@ -25,7 +25,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "resourceType" : "Questionnaire",
   "id" : "mii-qst-pro-promis-33-modular",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2",
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0",
     "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-modular|4.0.0"]
   },
   "language" : "en",
@@ -69,11 +69,11 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
     "valueCode" : "computable"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-33-modular",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "title" : "PROMIS-33 (PROMIS-29 Profile v2.1 + Cognitive Function SF 4a) — modular root",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -130,7 +130,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   "item" : [{
     "extension" : [{
       "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-subQuestionnaire",
-      "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-29|2027.0.0-ballot.2"
+      "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-29|2027.0.0"
     }],
     "linkId" : "promis-33-module-promis-29",
     "text" : "Sub-questionnaire PROMIS-29 Profile v2.1 (mii-qst-pro-promis-29) not available. Unable to display all questions.",
@@ -139,7 +139,7 @@ There are currently no QuestionnaireResponse instances for this Questionnaire de
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-subQuestionnaire",
-      "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a|2027.0.0-ballot.2"
+      "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-promis-cognitive-function-sf4a|2027.0.0"
     }],
     "linkId" : "promis-33-module-cognitive-function-sf4a",
     "text" : "Sub-questionnaire PROMIS Cognitive Function SF 4a (mii-qst-pro-promis-cognitive-function-sf4a) not available. Unable to display all questions.",

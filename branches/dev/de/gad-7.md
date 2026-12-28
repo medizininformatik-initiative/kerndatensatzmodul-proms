@@ -1,4 +1,4 @@
-# GAD-7 - MII IG PRO v2027.0.0-ballot.2
+# GAD-7 - MII IG PRO v2027.0.0
 
 ## GAD-7
 

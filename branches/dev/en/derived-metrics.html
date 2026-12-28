@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Derived Metrics - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>Derived Metrics - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Derived Metrics</h2>
   
 
@@ -354,23 +354,23 @@ Result: CDS Cards / PlanDefinition ($apply) → CarePlan, ServiceRequest, Task
 
 <h3 id="2-the-observationdefinition-is-the-comparator">2. The ObservationDefinition is the comparator</h3>
 
-<p>The module’s ObservationDefinitions are not documentation ornaments — they are the <strong>machine-readable comparison knowledge</strong>:</p>
+<p>The module's ObservationDefinitions are not documentation ornaments — they are the <strong>machine-readable comparison knowledge</strong>:</p>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">quantitativeDetails</code> fixes unit and value range,</li>
   <li><code class="language-plaintext highlighter-rouge">qualifiedInterval</code> carries the published cut-offs and severity bands (e.g. PHQ-9: 5/10/15/20; GAD-7: 5/10/15), each with <code class="language-plaintext highlighter-rouge">context</code> (category) and <code class="language-plaintext highlighter-rouge">appliesTo</code>/<code class="language-plaintext highlighter-rouge">age</code> (population),</li>
-  <li>the <a href="StructureDefinition-mii-ex-pro-score-score-health-correlation.html">score health correlation extension</a> tells the service <strong>which direction is bad</strong> — without it, “score rose by 10” is uninterpretable (EORTC function scales rise with health, symptom scales with burden).</li>
+  <li>the <a href="StructureDefinition-mii-ex-pro-score-score-health-correlation.html">score health correlation extension</a> tells the service <strong>which direction is bad</strong> — without it, "score rose by 10" is uninterpretable (EORTC function scales rise with health, symptom scales with burden).</li>
 </ul>
 
-<p>A CDS service therefore needs no hard-coded instrument knowledge: it resolves the Observation’s <code class="language-plaintext highlighter-rouge">instantiates</code> reference to the ObservationDefinition and evaluates the intervals it finds there. New instrument, same service.</p>
+<p>A CDS service therefore needs no hard-coded instrument knowledge: it resolves the Observation's <code class="language-plaintext highlighter-rouge">instantiates</code> reference to the ObservationDefinition and evaluates the intervals it finds there. New instrument, same service.</p>
 
 <h3 id="3-the-result-is-itself-a-fhir-artefact">3. The result is itself a FHIR artefact</h3>
 
 <p>The comparison result should not vanish into a proprietary alert. Two complementary forms:</p>
 
 <ul>
-  <li><strong>CDS Cards</strong> (the CDS Hooks response) for the interactive moment: “PHQ-9 = 18, band <em>moderately severe</em>; suggestion: …” — displayed in the EHR at the point of care.</li>
-  <li><strong>PlanDefinition / ActivityDefinition</strong> for the standing knowledge: the rule “PHQ-9 ≥ 15 → recommend psychiatric assessment” lives as a PlanDefinition; <code class="language-plaintext highlighter-rouge">$apply</code> instantiates it into a <strong>CarePlan</strong>, <strong>ServiceRequest</strong> or <strong>Task</strong> for the concrete patient. That keeps the recommendation itself versionable, reviewable and — like everything else here — an ordinary FHIR resource.</li>
+  <li><strong>CDS Cards</strong> (the CDS Hooks response) for the interactive moment: "PHQ-9 = 18, band <em>moderately severe</em>; suggestion: …" — displayed in the EHR at the point of care.</li>
+  <li><strong>PlanDefinition / ActivityDefinition</strong> for the standing knowledge: the rule "PHQ-9 ≥ 15 → recommend psychiatric assessment" lives as a PlanDefinition; <code class="language-plaintext highlighter-rouge">$apply</code> instantiates it into a <strong>CarePlan</strong>, <strong>ServiceRequest</strong> or <strong>Task</strong> for the concrete patient. That keeps the recommendation itself versionable, reviewable and — like everything else here — an ordinary FHIR resource.</li>
 </ul>
 
 <p>Longitudinal metrics (change scores, reliable change indices, MID/MCID exceedance) follow the same pattern: the comparator knowledge extends the ObservationDefinition side, the computation lives in CQL, the outcome is again an Observation or a card.</p>
@@ -418,10 +418,10 @@ Result: CDS Cards / PlanDefinition ($apply) → CarePlan, ServiceRequest, Task
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

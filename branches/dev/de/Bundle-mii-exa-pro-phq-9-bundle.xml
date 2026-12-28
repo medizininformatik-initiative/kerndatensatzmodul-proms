@@ -10,7 +10,7 @@
       <Questionnaire>
         <id value="mii-qst-pro-phq-9"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0-ballot.2"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -50,6 +50,21 @@
             <expression value="%resource.item.where(linkId.matches('^phq-phq2[a-i]$')).answer.value.weight().sum()"/>
           </valueExpression>
         </extension>
+        <extension url="http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-launchContext">
+          <extension url="name">
+            <valueCoding>
+              <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-launch-context"/>
+              <code value="sourceResponse"/>
+              <display value="Source QuestionnaireResponse"/>
+            </valueCoding>
+          </extension>
+          <extension url="type">
+            <valueCode value="QuestionnaireResponse"/>
+          </extension>
+          <extension url="description">
+            <valueString value="Optional: a completed PHQ-9 QuestionnaireResponse whose answers pre-populate this form, for example for server-side score calculation."/>
+          </extension>
+        </extension>
         <extension url="http://hl7.org/fhir/StructureDefinition/variable">
           <valueExpression>
             <name value="phq9Score"/>
@@ -58,7 +73,7 @@
           </valueExpression>
         </extension>
         <url value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9"/>
-        <version value="2027.0.0-ballot.2"/>
+        <version value="2027.0.0"/>
         <title value="MII QST PRO PHQ-9"/>
         <status value="active"/>
         <experimental value="true"/>
@@ -712,7 +727,7 @@
       <QuestionnaireResponse>
         <id value="mii-exa-pro-phq-9-response"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0-ballot.2"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-questionnaire-response|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>
@@ -741,7 +756,7 @@
             </valueCodeableConcept>
           </extension>
         </extension>
-        <questionnaire value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9|2027.0.0-ballot.2"/>
+        <questionnaire value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/Questionnaire/mii-qst-pro-phq-9|2027.0.0"/>
         <status value="completed"/>
         <subject>
           <reference value="Patient/mii-exa-pro-patient"/>
@@ -877,7 +892,7 @@
       <Observation>
         <id value="mii-exa-pro-phq-9-observation"/>
         <meta>
-          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0-ballot.2"/>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0"/>
         </meta>
         <language value="de"/>
         <text>

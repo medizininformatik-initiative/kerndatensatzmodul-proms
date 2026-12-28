@@ -1,4 +1,4 @@
-# Terminology Strategies - MII IG PRO v2027.0.0-ballot.2
+# Terminology Strategies - MII IG PRO v2027.0.0
 
 ## Terminology Strategies
 
@@ -256,7 +256,7 @@ CodeSystem: MyCodeSystem
 
 Die Wahl der Terminologiestrategie ist eine **strategische Architekturentscheidung**, die die langfristige Wartbarkeit, Interoperabilität und Skalierbarkeit von PRO-Implementierungen maßgeblich beeinflusst.
 
-**Grundprinzip**: “Internationale Standards first, MII-Terminologie where necessary, simple inline where appropriate”
+**Grundprinzip**: "Internationale Standards first, MII-Terminologie where necessary, simple inline where appropriate"
 
 Diese Strategie ermöglicht es, die Vorteile internationaler Interoperabilität zu nutzen, während gleichzeitig die spezifischen Anforderungen des deutschen Gesundheitswesens berücksichtigt werden.
 

@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Workflows - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>Workflows - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Workflows</h2>
   
 
@@ -319,29 +319,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#capabilities" id="markdown-toc-capabilities">Capabilities</a></li>
-  <li><a href="#workflow-patterns" id="markdown-toc-workflow-patterns">Workflow Patterns</a>    <ul>
-      <li><a href="#standard-workflow" id="markdown-toc-standard-workflow">Standard Workflow</a></li>
-      <li><a href="#workflow-pattern-1-direct-collection-with-real-time-calculation" id="markdown-toc-workflow-pattern-1-direct-collection-with-real-time-calculation">Workflow Pattern 1: Direct Collection with Real-Time Calculation</a></li>
-      <li><a href="#workflow-pattern-2-mobile-collection-with-server-side-calculation" id="markdown-toc-workflow-pattern-2-mobile-collection-with-server-side-calculation">Workflow Pattern 2: Mobile Collection with Server-Side Calculation</a></li>
-      <li><a href="#workflow-pattern-3-historical-recalculation" id="markdown-toc-workflow-pattern-3-historical-recalculation">Workflow Pattern 3: Historical Recalculation</a></li>
-      <li><a href="#workflow-pattern-4-clinical-results-view" id="markdown-toc-workflow-pattern-4-clinical-results-view">Workflow Pattern 4: Clinical Results View</a></li>
-      <li><a href="#workflow-pattern-5-pure-data-collection" id="markdown-toc-workflow-pattern-5-pure-data-collection">Workflow Pattern 5: Pure Data Collection</a></li>
-    </ul>
-  </li>
+  <li><a href="#workflow-patterns" id="markdown-toc-workflow-patterns">Workflow Patterns</a></li>
   <li><a href="#score-representation" id="markdown-toc-score-representation">Score Representation</a></li>
   <li><a href="#collection-context" id="markdown-toc-collection-context">Collection Context</a></li>
-  <li><a href="#implementation-patterns" id="markdown-toc-implementation-patterns">Implementation Patterns</a>    <ul>
-      <li><a href="#calculated-expressions" id="markdown-toc-calculated-expressions">Calculated Expressions</a></li>
-      <li><a href="#initial-expressions-for-populatable" id="markdown-toc-initial-expressions-for-populatable">Initial Expressions for Populatable</a></li>
-      <li><a href="#extraction-to-observations" id="markdown-toc-extraction-to-observations">Extraction to Observations</a></li>
-    </ul>
-  </li>
-  <li><a href="#best-practices" id="markdown-toc-best-practices">Best Practices</a>    <ul>
-      <li><a href="#capability-selection" id="markdown-toc-capability-selection">Capability Selection</a></li>
-      <li><a href="#performance-considerations" id="markdown-toc-performance-considerations">Performance Considerations</a></li>
-      <li><a href="#error-handling" id="markdown-toc-error-handling">Error Handling</a></li>
-    </ul>
-  </li>
+  <li><a href="#implementation-patterns" id="markdown-toc-implementation-patterns">Implementation Patterns</a></li>
+  <li><a href="#best-practices" id="markdown-toc-best-practices">Best Practices</a></li>
 </ul>
 
 </div>
@@ -603,7 +585,7 @@ Measurement series are formed on the event; the purpose explains why it was coll
 <ul>
   <li>The form filler or the ordering system sets the context from the launch context
 or from <code class="language-plaintext highlighter-rouge">QuestionnaireResponse.basedOn</code> (CarePlan / ServiceRequest), never the
-patient. It is not the recall period inside an instrument (“over the last two weeks”).</li>
+patient. It is not the recall period inside an instrument ("over the last two weeks").</li>
   <li>Score Observations copy the value of the QuestionnaireResponse they are derived from
 (<code class="language-plaintext highlighter-rouge">derivedFrom</code>), so a series can be queried on Observations alone.</li>
   <li><code class="language-plaintext highlighter-rouge">encounter</code> binds the collection to the treatment episode, <code class="language-plaintext highlighter-rouge">basedOn</code> to the
@@ -719,10 +701,10 @@ iif(%sourceResponse.exists(), %sourceResponse.item.where(linkId='q1').answer.val
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

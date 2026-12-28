@@ -1,4 +1,4 @@
-# Scoring - MII IG PRO v2027.0.0-ballot.2
+# Scoring - MII IG PRO v2027.0.0
 
 ## Scoring
 

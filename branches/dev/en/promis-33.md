@@ -1,12 +1,12 @@
-# PROMIS-33 - MII IG PRO v2027.0.0-ballot.2
+# PROMIS-33 - MII IG PRO v2027.0.0
 
 ## PROMIS-33
 
 ### Overview
 
-**Status**: Implemented as the module’s first **modular questionnaire** (SDC Modular Forms) **Version**: 2027.0.0-ballot.2 **Last Updated**: 2026-12-16
+**Status**: Implemented as the module's first **modular questionnaire** (SDC Modular Forms) **Version**: 2027.0.0 **Last Updated**: 2026-12-16
 
-PROMIS-33 is the PROMIS-29 Profile v2.1 extended by the Cognitive Function domain: the seven 4-item short forms plus pain intensity of the PROMIS-29, and the four items of the PROMIS Cognitive Function Short Form 4a — eight domains, 33 items. PCOR-MII collects this combination as one instrument (“PROMIS SF 4a, 8 domains”) at the sites that do not use the PROMIS-16.
+PROMIS-33 is the PROMIS-29 Profile v2.1 extended by the Cognitive Function domain: the seven 4-item short forms plus pain intensity of the PROMIS-29, and the four items of the PROMIS Cognitive Function Short Form 4a — eight domains, 33 items. PCOR-MII collects this combination as one instrument ("PROMIS SF 4a, 8 domains") at the sites that do not use the PROMIS-16.
 
 The module does **not** copy the 33 items into a third questionnaire. PROMIS-33 is built from the two existing questionnaires with the SDC mechanism for [modular forms](http://hl7.org/fhir/uv/sdc/STU4/modular.html): a modular root references [PROMIS-29](promis-29.md) and [Cognitive Function SF 4a](promis-cognitive-function.md) as sub-questionnaires, and the assembled form inlines their items. Items, answer options, weights, score items, FHIRPath variables and the bound CQL library therefore exist exactly once and change only in their home questionnaire.
 
@@ -25,7 +25,7 @@ The module does **not** copy the 33 items into a third questionnaire. PROMIS-33 
 
 The sub-questionnaires declare `assemble-expectation = independent-root-or-child`: they remain usable stand-alone and are safe as child modules.
 
-**One deliberate deviation from SDC.** SDC says a stored assembled questionnaire SHALL carry the same URL and version as its root. Inside an IG package that is not workable: the IG Publisher refuses two resources under one canonical (“URL is also used by”), and a validator resolving `QuestionnaireResponse.questionnaire` would pick one of the two at random — against the root every answered item fails with “linkId not found”. The package therefore carries the root under its own canonical (`…-modular`) and the assembled form under the plain canonical; `derivedFrom` and `assembledFrom` keep the link. Both were checked with the FHIR validator: the example response validates without error against the assembled form and fails with ten “linkId not found” errors against the root.
+**One deliberate deviation from SDC.** SDC says a stored assembled questionnaire SHALL carry the same URL and version as its root. Inside an IG package that is not workable: the IG Publisher refuses two resources under one canonical ("URL is also used by"), and a validator resolving `QuestionnaireResponse.questionnaire` would pick one of the two at random — against the root every answered item fails with "linkId not found". The package therefore carries the root under its own canonical (`…-modular`) and the assembled form under the plain canonical; `derivedFrom` and `assembledFrom` keep the link. Both were checked with the FHIR validator: the example response validates without error against the assembled form and fails with ten "linkId not found" errors against the root.
 
 ### Assembly
 

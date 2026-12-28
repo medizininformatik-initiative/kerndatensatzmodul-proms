@@ -1,4 +1,4 @@
-# EORTC QLQ-C30 Emotional Functioning Score - MII IG PRO v2027.0.0-ballot.2
+# EORTC QLQ-C30 Emotional Functioning Score - MII IG PRO v2027.0.0
 
 ## Beispiel Observation: EORTC QLQ-C30 Emotional Functioning Score
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profil: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0-ballot.2
+Profil: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instance.md) version: 2027.0.0
 
 **status**: Final
 
@@ -33,7 +33,7 @@ Profil: [MII PR PRO Score Instance](StructureDefinition-mii-pr-pro-score-instanc
   "resourceType" : "Observation",
   "id" : "mii-exa-pro-eortc-qlq-c30-observation-ef",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-instance|2027.0.0"]
   },
   "status" : "final",
   "category" : [{

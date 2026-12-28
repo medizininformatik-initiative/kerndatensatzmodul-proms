@@ -1,4 +1,4 @@
-# MII CS PRO WHODAS 2.0 12-Item Response Scale and Item Codes - MII IG PRO v2027.0.0-ballot.2
+# MII CS PRO WHODAS 2.0 12-Item Response Scale and Item Codes - MII IG PRO v2027.0.0
 
 ## CodeSystem: MII CS PRO WHODAS 2.0 12-Item Response Scale and Item Codes (Experimental) 
 
@@ -20,12 +20,12 @@ This Code system is referenced in the definition of the following value sets:
   "id" : "mii-cs-pro-whodas-12",
   "language" : "en",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-whodas-12",
-  "version" : "2027.0.0-ballot.2",
+  "version" : "2027.0.0",
   "name" : "MII_CS_PRO_WHODAS_12",
   "title" : "MII CS PRO WHODAS 2.0 12-Item Response Scale and Item Codes",
   "status" : "active",
   "experimental" : true,
-  "date" : "2026-12-16T12:13:39+00:00",
+  "date" : "2026-12-28T18:51:15+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

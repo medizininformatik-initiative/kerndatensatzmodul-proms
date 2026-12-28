@@ -1,4 +1,4 @@
-# MII ObsDef PRO PROMIS Global Health Mental T-Score - MII IG PRO v2027.0.0-ballot.2
+# MII ObsDef PRO PROMIS Global Health Mental T-Score - MII IG PRO v2027.0.0
 
 ## ObservationDefinition: MII ObsDef PRO PROMIS Global Health Mental T-Score 
 
@@ -8,9 +8,9 @@
 
 -------
 
-Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-score-blueprint.md) version: 2027.0.0
 
-**ArtifactVersion**: 2027.0.0-ballot.2
+**ArtifactVersion**: 2027.0.0
 
 **CQF Citation**: PROMIS Global Health Scoring Manual (HealthMeasures, 6 March 2017), Appendix 1: PROMIS Scale v1.0/v1.1/v1.2 - Global Health short form conversion tables. https://www.healthmeasures.net
 
@@ -47,11 +47,11 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
   "resourceType" : "ObservationDefinition",
   "id" : "mii-obsdef-pro-promis-global-health-mental-tscore",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-score-blueprint|2027.0.0"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-version",
-    "valueString" : "2027.0.0-ballot.2"
+    "valueString" : "2027.0.0"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-citation",
@@ -84,8 +84,7 @@ Profile: [MII PR PRO Score Blueprint / Template](StructureDefinition-mii-pr-pro-
     "unit" : {
       "coding" : [{
         "system" : "http://unitsofmeasure.org",
-        "code" : "{score}",
-        "display" : "{score}"
+        "code" : "{score}"
       }]
     },
     "decimalPrecision" : 1

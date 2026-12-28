@@ -1,4 +1,4 @@
-# EQ-5D-5L Scores - MII IG PRO v2027.0.0-ballot.2
+# EQ-5D-5L Scores - MII IG PRO v2027.0.0
 
 ## EQ-5D-5L Scores
 
@@ -53,7 +53,7 @@ Das Profil ist eine fünfstellige Zahlenkombination (z.B. 21234), die den Gesund
 | **Titel** | MII ObsDef PRO Score EQ-5D-5L Profile |
 | **MII Code** | euroqol-eq5d5l-profile |
 | **Datentyp** | String |
-| **Format** | 5-stellige Zahl (z.B. “21234”) |
+| **Format** | 5-stellige Zahl (z.B. "21234") |
 | **Interpretation** | Jede Ziffer (1-5) repräsentiert den Schweregrad in einer Dimension |
 
 ### Berechnungsmethodik
@@ -102,15 +102,15 @@ Die ObservationDefinition-Ressourcen spezifizieren die Messmethodik und Referenz
 #### Implementierte ObservationDefinitions:
 
 * **EQ-5D-5L Index**: `mii-obsdef-pro-score-eq5d5l-index` 
-* SNOMED: 736534008 “EuroQol five dimension five level index value”
+* SNOMED: 736534008 "EuroQol five dimension five level index value"
 * Wertebereich: -0.661 bis 1.000
  
 * **EQ-5D-5L VAS**: `mii-obsdef-pro-score-eq5d5l-vas` 
-* SNOMED: 736535009 “EuroQol visual analogue score”
+* SNOMED: 736535009 "EuroQol visual analogue score"
 * Wertebereich: 0 bis 100
  
 * **EQ-5D-5L Profile**: `mii-obsdef-pro-score-eq5d5l-profile` 
-* Format: 5-stellige Zahl (z.B. “21234”)
+* Format: 5-stellige Zahl (z.B. "21234")
  
 
 Diese ObservationDefinitions werden von den Observation-Profilen über das `instantiates` Element referenziert.

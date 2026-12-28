@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>PROMIS Global Health v1.2 - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>PROMIS Global Health v1.2 - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>PROMIS Global Health v1.2</h2>
   
 
@@ -326,11 +326,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#klinischer-kontext" id="markdown-toc-klinischer-kontext">Klinischer Kontext</a></li>
-  <li><a href="#fhir-implementierung" id="markdown-toc-fhir-implementierung">FHIR-Implementierung</a>    <ul>
-      <li><a href="#questionnaire" id="markdown-toc-questionnaire">Questionnaire</a></li>
-      <li><a href="#score-repräsentation" id="markdown-toc-score-repräsentation">Score-Repräsentation</a></li>
-    </ul>
-  </li>
+  <li><a href="#fhir-implementierung" id="markdown-toc-fhir-implementierung">FHIR-Implementierung</a></li>
   <li><a href="#lizenz" id="markdown-toc-lizenz">Lizenz</a></li>
   <li><a href="#quellen" id="markdown-toc-quellen">Quellen</a></li>
 </ul>
@@ -338,7 +334,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <h3 id="klinischer-kontext">Klinischer Kontext</h3>
 
-<p>Die <strong>PROMIS Scale v1.2 – Global Health</strong> (PROMIS-GH, „PROMIS-10”) erfasst mit zehn Items die <strong>globale körperliche und psychische Gesundheit</strong> sowie Lebensqualität, soziale Teilhabe, Schmerz und Erschöpfung. Aus je vier Items werden zwei Summenwerte gebildet: <strong>Global Physical Health (GPH)</strong> und <strong>Global Mental Health (GMH)</strong>; Global01 (allgemeiner Gesundheitszustand) und Global09 (soziale Rollen) sind Einzelindikatoren.</p>
+<p>Die <strong>PROMIS Scale v1.2 – Global Health</strong> (PROMIS-GH, „PROMIS-10") erfasst mit zehn Items die <strong>globale körperliche und psychische Gesundheit</strong> sowie Lebensqualität, soziale Teilhabe, Schmerz und Erschöpfung. Aus je vier Items werden zwei Summenwerte gebildet: <strong>Global Physical Health (GPH)</strong> und <strong>Global Mental Health (GMH)</strong>; Global01 (allgemeiner Gesundheitszustand) und Global09 (soziale Rollen) sind Einzelindikatoren.</p>
 
 <p><strong>Scoring (v1.2, Hays et al. 2009; Scoring Manual):</strong></p>
 
@@ -481,7 +477,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul>
   <li>Hays RD, Bjorner JB, Revicki DA, Spritzer KL, Cella D. Development of physical and mental health summary scores from the patient-reported outcomes measurement information system (PROMIS) global items. <em>Qual Life Res</em> 2009;18(7):873–880. doi:10.1007/s11136-009-9496-9</li>
   <li>HealthMeasures. PROMIS Scale v1.2 – Global Health: Scoring Manual. https://www.healthmeasures.net</li>
-  <li>LOINC 2.83: Panel <code class="language-plaintext highlighter-rouge">85524-7</code> „PROMIS short form - global - version 1.2” (Item-Codes <code class="language-plaintext highlighter-rouge">61577-3</code>, <code class="language-plaintext highlighter-rouge">61578-1</code>, <code class="language-plaintext highlighter-rouge">61579-9</code>, <code class="language-plaintext highlighter-rouge">61580-7</code>, <code class="language-plaintext highlighter-rouge">61581-5</code>, <code class="language-plaintext highlighter-rouge">61585-6</code>, <code class="language-plaintext highlighter-rouge">61582-3</code>, <code class="language-plaintext highlighter-rouge">61586-4</code>, <code class="language-plaintext highlighter-rouge">61584-9</code>, <code class="language-plaintext highlighter-rouge">61583-1</code>)</li>
+  <li>LOINC 2.83: Panel <code class="language-plaintext highlighter-rouge">85524-7</code> „PROMIS short form - global - version 1.2" (Item-Codes <code class="language-plaintext highlighter-rouge">61577-3</code>, <code class="language-plaintext highlighter-rouge">61578-1</code>, <code class="language-plaintext highlighter-rouge">61579-9</code>, <code class="language-plaintext highlighter-rouge">61580-7</code>, <code class="language-plaintext highlighter-rouge">61581-5</code>, <code class="language-plaintext highlighter-rouge">61585-6</code>, <code class="language-plaintext highlighter-rouge">61582-3</code>, <code class="language-plaintext highlighter-rouge">61586-4</code>, <code class="language-plaintext highlighter-rouge">61584-9</code>, <code class="language-plaintext highlighter-rouge">61583-1</code>)</li>
 </ul>
 
 
@@ -510,10 +506,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

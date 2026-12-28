@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Domain-based Scoring - MII IG PRO v2027.0.0-ballot.2</title>
+    <title>Domain-based Scoring - MII IG PRO v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG PRO</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot.2 - ci-build
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -299,7 +299,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0-ballot.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG PRO - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Domain-based Scoring</h2>
   
 
@@ -327,50 +327,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <ul id="markdown-toc">
   <li><a href="#übersicht" id="markdown-toc-übersicht">Übersicht</a></li>
   <li><a href="#aktuelle-wissenschaftliche-evidenz-für-domänen-basierte-harmonisierung" id="markdown-toc-aktuelle-wissenschaftliche-evidenz-für-domänen-basierte-harmonisierung">Aktuelle wissenschaftliche Evidenz für domänen-basierte Harmonisierung</a></li>
-  <li><a href="#kernkonzept" id="markdown-toc-kernkonzept">Kernkonzept</a>    <ul>
-      <li><a href="#von-instrumenten-zu-domänen" id="markdown-toc-von-instrumenten-zu-domänen">Von Instrumenten zu Domänen</a></li>
-    </ul>
-  </li>
-  <li><a href="#implementierung-depressions-domäne" id="markdown-toc-implementierung-depressions-domäne">Implementierung: Depressions-Domäne</a>    <ul>
-      <li><a href="#fhir-architektur" id="markdown-toc-fhir-architektur">FHIR-Architektur</a></li>
-      <li><a href="#europäische-referenzdaten-für-depression" id="markdown-toc-europäische-referenzdaten-für-depression">Europäische Referenzdaten für Depression</a></li>
-      <li><a href="#mapping-strategien" id="markdown-toc-mapping-strategien">Mapping-Strategien</a></li>
-      <li><a href="#mapping-limitationen" id="markdown-toc-mapping-limitationen">Mapping-Limitationen</a></li>
-    </ul>
-  </li>
+  <li><a href="#kernkonzept" id="markdown-toc-kernkonzept">Kernkonzept</a></li>
+  <li><a href="#implementierung-depressions-domäne" id="markdown-toc-implementierung-depressions-domäne">Implementierung: Depressions-Domäne</a></li>
   <li><a href="#das-pro-spannungsfeld" id="markdown-toc-das-pro-spannungsfeld">Das PRO-Spannungsfeld</a></li>
   <li><a href="#item-banking-und-adaptive-messung" id="markdown-toc-item-banking-und-adaptive-messung">Item Banking und Adaptive Messung</a></li>
-  <li><a href="#praktische-anwendung" id="markdown-toc-praktische-anwendung">Praktische Anwendung</a>    <ul>
-      <li><a href="#use-case-1-longitudinales-monitoring" id="markdown-toc-use-case-1-longitudinales-monitoring">Use Case 1: Longitudinales Monitoring</a></li>
-      <li><a href="#use-case-2-multi-site-studien" id="markdown-toc-use-case-2-multi-site-studien">Use Case 2: Multi-Site Studien</a></li>
-      <li><a href="#use-case-3-qualitätssicherung" id="markdown-toc-use-case-3-qualitätssicherung">Use Case 3: Qualitätssicherung</a></li>
-    </ul>
-  </li>
-  <li><a href="#technische-implementierung" id="markdown-toc-technische-implementierung">Technische Implementierung</a>    <ul>
-      <li><a href="#conceptmaps-für-mapping" id="markdown-toc-conceptmaps-für-mapping">ConceptMaps für Mapping</a></li>
-      <li><a href="#cql-für-komplexe-berechnungen-ab-2026" id="markdown-toc-cql-für-komplexe-berechnungen-ab-2026">CQL für komplexe Berechnungen (ab 2026)</a></li>
-    </ul>
-  </li>
+  <li><a href="#praktische-anwendung" id="markdown-toc-praktische-anwendung">Praktische Anwendung</a></li>
+  <li><a href="#technische-implementierung" id="markdown-toc-technische-implementierung">Technische Implementierung</a></li>
   <li><a href="#implementierungsstatus" id="markdown-toc-implementierungsstatus">Implementierungsstatus</a></li>
   <li><a href="#fhir-architektur-übersicht" id="markdown-toc-fhir-architektur-übersicht">FHIR-Architektur Übersicht</a></li>
   <li><a href="#anwendungsfälle" id="markdown-toc-anwendungsfälle">Anwendungsfälle</a></li>
-  <li><a href="#zukünftige-erweiterungen" id="markdown-toc-zukünftige-erweiterungen">Zukünftige Erweiterungen</a>    <ul>
-      <li><a href="#geplante-domänen-2026-2027" id="markdown-toc-geplante-domänen-2026-2027">Geplante Domänen (2026-2027)</a></li>
-      <li><a href="#erweiterte-funktionalität" id="markdown-toc-erweiterte-funktionalität">Erweiterte Funktionalität</a></li>
-    </ul>
-  </li>
+  <li><a href="#zukünftige-erweiterungen" id="markdown-toc-zukünftige-erweiterungen">Zukünftige Erweiterungen</a></li>
   <li><a href="#vorteile-für-die-praxis" id="markdown-toc-vorteile-für-die-praxis">Vorteile für die Praxis</a></li>
-  <li><a href="#observationdefinition-katalog" id="markdown-toc-observationdefinition-katalog">ObservationDefinition Katalog</a>    <ul>
-      <li><a href="#depression-und-stimmung" id="markdown-toc-depression-und-stimmung">Depression und Stimmung</a></li>
-      <li><a href="#angst-und-stress" id="markdown-toc-angst-und-stress">Angst und Stress</a></li>
-      <li><a href="#körperliche-funktion" id="markdown-toc-körperliche-funktion">Körperliche Funktion</a></li>
-      <li><a href="#lebensqualität-multi-domain" id="markdown-toc-lebensqualität-multi-domain">Lebensqualität (Multi-Domain)</a></li>
-      <li><a href="#müdigkeit-und-schlaf" id="markdown-toc-müdigkeit-und-schlaf">Müdigkeit und Schlaf</a></li>
-      <li><a href="#schmerz" id="markdown-toc-schmerz">Schmerz</a></li>
-      <li><a href="#soziale-funktion" id="markdown-toc-soziale-funktion">Soziale Funktion</a></li>
-      <li><a href="#technische-hinweise" id="markdown-toc-technische-hinweise">Technische Hinweise</a></li>
-    </ul>
-  </li>
+  <li><a href="#observationdefinition-katalog" id="markdown-toc-observationdefinition-katalog">ObservationDefinition Katalog</a></li>
   <li><a href="#zusammenfassung" id="markdown-toc-zusammenfassung">Zusammenfassung</a></li>
 </ul>
 
@@ -483,8 +451,8 @@ Observation: Depression T-Score Instance
 
 <p>Die Abbildung zeigt die charakteristischen Kurven der Item Response Theory:</p>
 <ul>
-  <li>Bei niedriger Merkmalsausprägung (z.B. geringe Depression) ist die Wahrscheinlichkeit für “Nie” am höchsten</li>
-  <li>Mit steigender Merkmalsausprägung verschieben sich die Wahrscheinlichkeiten zu “Selten”, “Oft” und schließlich “Immer”</li>
+  <li>Bei niedriger Merkmalsausprägung (z.B. geringe Depression) ist die Wahrscheinlichkeit für "Nie" am höchsten</li>
+  <li>Mit steigender Merkmalsausprägung verschieben sich die Wahrscheinlichkeiten zu "Selten", "Oft" und schließlich "Immer"</li>
   <li>Die Überlappungsbereiche zeigen Unsicherheitszonen, wo verschiedene Antworten ähnlich wahrscheinlich sind</li>
 </ul>
 
@@ -560,9 +528,9 @@ Oerlemans et al. haben umfassende Crosswalks zwischen EORTC QLQ-C30 und PROMIS e
   <li><strong>Adaptive Messung</strong>: Items werden basierend auf der geschätzten Fähigkeit ausgewählt</li>
   <li><strong>Beispiele im Bild</strong>:
     <ul>
-      <li>Einfache Items (links): “selbst ankleiden?”, “vom Stuhl aufstehen?”, “Zähne putzen?”</li>
-      <li>Mittlere Items (Mitte): “kurzen Spaziergang machen?”, “Einkaufstasche tragen?”</li>
-      <li>Schwierige Items (rechts): “5km laufen?”, “über ein Hindernis klettern?”, “am Triathlon teilnehmen?”</li>
+      <li>Einfache Items (links): "selbst ankleiden?", "vom Stuhl aufstehen?", "Zähne putzen?"</li>
+      <li>Mittlere Items (Mitte): "kurzen Spaziergang machen?", "Einkaufstasche tragen?"</li>
+      <li>Schwierige Items (rechts): "5km laufen?", "über ein Hindernis klettern?", "am Triathlon teilnehmen?"</li>
     </ul>
   </li>
 </ul>
@@ -813,10 +781,10 @@ Observation
 
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0-ballot.2 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.pros#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 12:13:00 +0000">
-    2026-12-16
+  <span title="2026-12-28 18:51:00 +0000">
+    2026-12-28
   </span>
 
           <br/>

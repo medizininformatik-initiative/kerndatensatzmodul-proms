@@ -1,4 +1,4 @@
-# PHQ-9 Observation Example – 3-Month Follow-up - MII IG PRO v2027.0.0-ballot.2
+# PHQ-9 Observation Example – 3-Month Follow-up - MII IG PRO v2027.0.0
 
 ## Example Observation: PHQ-9 Observation Example – 3-Month Follow-up
 
@@ -8,7 +8,7 @@
 
 -------
 
-Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0-ballot.2
+Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observation-phq-9.md) version: 2027.0.0
 
 > **MII EX PRO Collection Context**
 * triggerType: Follow-up
@@ -34,7 +34,7 @@ Profile: [MII PR PRO Observation PHQ-9](StructureDefinition-mii-pr-pro-observati
   "resourceType" : "Observation",
   "id" : "mii-exa-pro-phq-9-observation-follow-up-3m",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0-ballot.2"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-pr-pro-observation-phq-9|2027.0.0"]
   },
   "extension" : [{
     "extension" : [{

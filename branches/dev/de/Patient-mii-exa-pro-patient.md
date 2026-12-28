@@ -1,4 +1,4 @@
-# MII EXA PRO Patient - MII IG PRO v2027.0.0-ballot.2
+# MII EXA PRO Patient - MII IG PRO v2027.0.0
 
 ## Beispiel Patient: MII EXA PRO Patient
 
